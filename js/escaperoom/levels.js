@@ -473,45 +473,43 @@ guest     : Z3Vlc3Q=
     category: { en: "Forensics · metadata", nl: "Forensisch · metadata" },
     title: { en: "The holiday photo", nl: "De vakantiefoto" },
     story: {
-      en: "FrostByte's leader posted a holiday photo online. It's just a snowman… or is it? Photos remember more than you think.",
-      nl: "De leider van FrostByte heeft een vakantiefoto online gezet. Het is gewoon een sneeuwpop… of toch niet? Foto's onthouden meer dan je denkt.",
+      en: "FrostByte's leader posted a holiday photo online. It's just a snowman… or is it? Photos remember more than you think, and FrostByte uses them to hide notes.",
+      nl: "De leider van FrostByte heeft een vakantiefoto online gezet. Het is gewoon een sneeuwpop… of toch niet? Foto's onthouden meer dan je denkt, en FrostByte verstopt er briefjes in.",
     },
     learn: {
-      en: `<p>A photo file contains more than the picture. It also holds <strong>metadata</strong> (data about the data), called <strong>EXIF</strong>: the camera or phone model, the date and time and, if location was switched on, the exact <strong>GPS coordinates</strong> where it was taken.</p>
+      en: `<p>A photo file contains more than the picture. It also holds <strong>metadata</strong> (data about the data), called <strong>EXIF</strong>: the camera or phone model, the date and time, who made it, a description and, if location was switched on, even the exact <strong>GPS coordinates</strong> where it was taken.</p>
         <p>How to read it:</p>
         <ul>
           <li><strong>Windows</strong>: right-click the file → <em>Properties</em> → <em>Details</em>.</li>
           <li><strong>Mac</strong>: open it in Preview → <em>Tools</em> → <em>Show Inspector</em> → ⓘ.</li>
           <li><strong>Online</strong>: an EXIF viewer such as <a href="https://jimpl.com/" target="_blank" rel="noopener">jimpl.com</a>.</li>
         </ul>
-        <p>GPS coordinates are two numbers: <strong>latitude</strong> (north–south) and <strong>longitude</strong> (east–west). Type them into Google Maps to see the place. Download the real file first: a screenshot doesn't contain the metadata!</p>`,
-      nl: `<p>Een fotobestand bevat meer dan alleen het plaatje. Er zit ook <strong>metadata</strong> in (data over de data), <strong>EXIF</strong> genoemd: het model camera of telefoon, de datum en tijd en, als locatie aanstond, de precieze <strong>GPS-coördinaten</strong> waar hij gemaakt is.</p>
+        <p>Download the real file first: a screenshot doesn't contain the metadata!</p>`,
+      nl: `<p>Een fotobestand bevat meer dan alleen het plaatje. Er zit ook <strong>metadata</strong> in (data over de data), <strong>EXIF</strong> genoemd: het model camera of telefoon, de datum en tijd, wie hem gemaakt heeft, een beschrijving en, als locatie aanstond, zelfs de precieze <strong>GPS-coördinaten</strong> waar hij gemaakt is.</p>
         <p>Zo lees je het:</p>
         <ul>
           <li><strong>Windows</strong>: rechtermuisknop op het bestand → <em>Eigenschappen</em> → <em>Details</em>.</li>
           <li><strong>Mac</strong>: open het in Voorvertoning → <em>Extra</em> → <em>Toon infovenster</em> → ⓘ.</li>
           <li><strong>Online</strong>: een EXIF-viewer zoals <a href="https://jimpl.com/" target="_blank" rel="noopener">jimpl.com</a>.</li>
         </ul>
-        <p>GPS-coördinaten zijn twee getallen: de <strong>breedtegraad</strong> (noord–zuid) en de <strong>lengtegraad</strong> (oost–west). Typ ze in Google Maps om de plek te zien. Download eerst het echte bestand: een screenshot bevat de metadata niet!</p>`,
+        <p>Download eerst het echte bestand: een screenshot bevat de metadata niet!</p>`,
     },
     task: {
-      en: "In which <strong>city</strong> was this photo taken?",
-      nl: "In welke <strong>stad</strong> is deze foto gemaakt?",
+      en: "FrostByte hid a <strong>backup password</strong> in this photo's metadata. What is it?",
+      nl: "FrostByte heeft een <strong>reservewachtwoord</strong> verstopt in de metadata van deze foto. Wat is het?",
     },
     tool: { name: "image", src: "files/holiday.jpg", download: "frostbyte_holiday.jpg", alt: { en: "A snowman in the snow", nl: "Een sneeuwpop in de sneeuw" } },
     hints: [
       { en: "The snowman isn't the clue: the file is. Download it with the button and open its properties or an EXIF viewer.", nl: "De sneeuwpop is niet de aanwijzing: het bestand wel. Download het met de knop en open de eigenschappen of een EXIF-viewer." },
-      { en: "Look for GPS Latitude and GPS Longitude. They are written in degrees, minutes and seconds, like 50° 53′ 41″.", nl: "Zoek naar GPS-breedtegraad en GPS-lengtegraad. Ze staan in graden, minuten en seconden, zoals 50° 53′ 41″." },
-      { en: "Type <code>50.8949, 4.3415</code> into Google Maps. Which city is that, and which famous building stands there?", nl: "Typ <code>50.8949, 4.3415</code> in Google Maps. Welke stad is dat, en welk beroemd gebouw staat daar?" },
+      { en: "Look for the <em>description</em> of the photo. Windows shows it as <em>Title</em> or <em>Subject</em>; EXIF viewers call it <em>ImageDescription</em>.", nl: "Zoek de <em>beschrijving</em> van de foto. Windows toont die als <em>Titel</em> of <em>Onderwerp</em>; EXIF-viewers noemen het <em>ImageDescription</em>." },
+      { en: "The description ends with <code>backup password: …</code>. Type the word after it.", nl: "De beschrijving eindigt met <code>backup password: …</code>. Typ het woord daarna." },
     ],
     debrief: {
-      en: "Brussels, right next to the Atomium! Many social media apps remove this metadata when you upload a photo, but not all of them do, and sending a photo \"as a file\" usually keeps it. You can switch off location for your camera app in your phone's settings.",
-      nl: "Brussel, vlak naast het Atomium! Veel sociale media halen deze metadata weg als je een foto uploadt, maar niet allemaal, en een foto \"als bestand\" versturen bewaart hem meestal wel. Je kunt locatie voor je camera-app uitzetten in de instellingen van je telefoon.",
+      en: "Found it! The photo also says who took it, with which camera and when. Real photos from a phone can even contain the exact GPS location of your home or school. Many social media apps remove this metadata when you upload a photo, but not all of them do, and sending a photo \"as a file\" usually keeps it. You can switch off location for your camera app in your phone's settings.",
+      nl: "Gevonden! De foto vertelt ook wie hem maakte, met welke camera en wanneer. Echte foto's van een telefoon kunnen zelfs de precieze GPS-locatie van je huis of school bevatten. Veel sociale media halen deze metadata weg als je een foto uploadt, maar niet allemaal, en een foto \"als bestand\" versturen bewaart hem meestal wel. Je kunt locatie voor je camera-app uitzetten in de instellingen van je telefoon.",
     },
     answers: [
-      { v: "d2fca2ddba5152746c3e81993b604cc008d085becfe11f63ad6518dd606dd716", f: "b9" },
-      { v: "417a82053bfca94bb227090a78e771e256efbe9ebad43768a3d1a34b315df917", f: "50" },
-      { v: "dfc51e46423c4db511c04cb68da641f1d6c1f3d7a4279fb5cf7bd347dbe9d32c", f: "61" },
+      { v: "b6635c3ff95157b5d13601dc2a7f713607b2f7df798ee33ba9537e5d794ca886", f: "86" },
     ],
   },
 
