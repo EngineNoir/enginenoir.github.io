@@ -14,6 +14,10 @@
  *  10. Dragging
  *  11. Icons and the 3D viewer
  *  12. Deep dive: HDD defragmentation
+ *  13. Deep dive: file search (lanes also used by the GPU race)
+ *  14. Deep dive: CPU fetch, decode, execute
+ *  15. Deep dives: memory hierarchy and thermals
+ *  16. Deep dive: CPU vs GPU painting
  */
 
 /* ===================== 1. Extra tokens ===================== */
@@ -725,4 +729,188 @@ body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12);
 
 @media (prefers-reduced-motion: reduce) {
   .defrag-block.is-reading, .defrag-block.is-writing { animation: none; outline: 2px solid #fff; }
+}
+
+/* ===================== 13. Deep dive: file search (also used by the GPU race) ===================== */
+.search-lanes {
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: 1fr;
+  margin-top: 1rem;
+}
+
+@media (min-width: 760px) {
+  .search-lanes { grid-template-columns: 1fr 1fr; }
+}
+
+.search-lane {
+  padding: 0.7rem;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  transition: border-color 0.3s;
+}
+
+.search-lane.is-done { border-color: var(--good); }
+
+.search-lane-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.6rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.85rem;
+}
+
+.search-clock {
+  margin-left: auto;
+  font: 600 0.95rem var(--font-mono);
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.search-lane.is-done .search-clock { color: var(--good); }
+
+.search-grid {
+  display: grid;
+  grid-template-columns: repeat(24, minmax(0, 1fr));
+  gap: 2px;
+  padding: 0.4rem;
+  background: #08090a;
+  border: 1px solid var(--line-strong);
+}
+
+.search-square { aspect-ratio: 1; background: #24262b; }
+.search-square.is-scanned { background: #4a6fa5; }
+.search-square.is-found { background: var(--accent); box-shadow: 0 0 0 2px #fff; }
+
+.search-lane-foot { margin: 0.5rem 0 0; font-size: 0.78rem; }
+
+/* ===================== 14. Deep dive: CPU fetch, decode, execute ===================== */
+.cpu-input { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.85rem; color: var(--text-dim); }
+
+.cpu-input input {
+  width: 3.5rem;
+  padding: 0.25rem 0.4rem;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--line-strong);
+}
+
+.cpu-phases { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 1rem 0 0.4rem; }
+
+.cpu-phase {
+  padding: 0.2rem 0.6rem;
+  font: 0.8rem var(--font-mono);
+  border: 1px solid var(--line);
+  color: var(--text-dim);
+}
+
+.cpu-phase.is-active { color: #111; background: var(--accent); border-color: var(--accent); }
+
+.cpu-caption { min-height: 4.5em; }
+
+.cpu-caption code, .cpu-board code { font-family: var(--font-mono); }
+
+.cpu-board {
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .cpu-board { grid-template-columns: minmax(15rem, 1fr) minmax(9rem, 12rem) minmax(17rem, 1.3fr); }
+}
+
+.cpu-chip, .cpu-ram { padding: 0.7rem; border: 1px solid var(--line-strong); background: var(--surface-2); }
+
+.cpu-chip-title { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.6rem; font-weight: 600; }
+
+.cpu-regs { display: grid; gap: 0.3rem; margin: 0.5rem 0; }
+
+.cpu-reg, .cpu-cu, .cpu-alu, .cpu-bus {
+  display: grid;
+  grid-template-columns: 3.2rem 1fr;
+  gap: 0.1rem 0.6rem;
+  align-items: center;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--line);
+  font-size: 0.85rem;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.cpu-cu, .cpu-alu, .cpu-bus { grid-template-columns: 1fr; }
+
+.cpu-reg-name { font-weight: 600; color: var(--text); }
+
+.cpu-reg-note, .cpu-bus-arrow { grid-column: 1 / -1; font-size: 0.72rem; color: var(--text-dim); }
+
+.cpu-reg-note { grid-column: 2; }
+
+.cpu-buses { display: grid; gap: 0.6rem; }
+
+.cpu-bus code { font-size: 1rem; letter-spacing: 0.15em; }
+
+.is-active.cpu-reg, .is-active.cpu-cu, .is-active.cpu-alu, .is-active.cpu-bus {
+  border-color: var(--accent);
+  background: rgba(227, 193, 73, 0.12);
+}
+
+.cpu-ram-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; }
+
+.cpu-ram-table th, .cpu-ram-table td { padding: 0.15rem 0.35rem; text-align: left; border-bottom: 1px solid var(--line); }
+
+.cpu-ram-table th { color: var(--text-dim); font-weight: 400; }
+
+.cpu-ram-table tr.is-active td { background: rgba(227, 193, 73, 0.18); }
+
+.cpu-pc-arrow { margin-right: 0.25rem; color: var(--accent); }
+
+/* ===================== 15. Deep dives: memory hierarchy and thermals (shared tables) ===================== */
+.mem-scroll { overflow-x: auto; }
+
+.mem-table { width: 100%; min-width: 34rem; border-collapse: collapse; font-size: 0.85rem; }
+
+.mem-table th, .mem-table td { padding: 0.45rem 0.5rem; text-align: left; vertical-align: middle; border-bottom: 1px solid var(--line); }
+
+.mem-table thead th { font-weight: 400; color: var(--text-dim); font-size: 0.78rem; }
+
+.mem-table tbody th { font-weight: 600; }
+
+.mem-where { display: block; font-weight: 400; font-size: 0.72rem; color: var(--text-dim); }
+
+.mem-table td:nth-child(3) { min-width: 12rem; }
+
+.mem-bar { height: 0.55rem; margin-bottom: 0.2rem; background: #08090a; border: 1px solid var(--line); }
+
+.mem-bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--good), var(--accent), var(--bad)); }
+
+.mem-sub { margin: 1.4rem 0 0.3rem; }
+
+.mem-slider { display: flex; align-items: center; gap: 0.6rem; font-size: 0.85rem; }
+
+.mem-slider input { flex: 1; max-width: 20rem; accent-color: var(--accent); }
+
+.mem-slider output { font-family: var(--font-mono); min-width: 3em; }
+
+.thermal-figure { margin: 0.5rem 0 1rem; }
+
+.thermal-canvas { display: block; width: 100%; height: 16rem; background: #08090a; border: 1px solid var(--line-strong); }
+
+.thermal-figure figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; margin-top: 0.4rem; font-size: 0.78rem; color: var(--text-dim); }
+
+.thermal-figure .vram-swatch { width: 0.7rem; height: 0.7rem; margin: 0 0 0 0.6rem; }
+
+.thermal-table tr.is-mine th, .thermal-table tr.is-mine td { color: var(--accent); }
+
+.thermal-table .good { color: var(--good); }
+
+/* ===================== 16. Deep dive: CPU vs GPU painting ===================== */
+.gpu-canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 96 / 54;
+  image-rendering: pixelated;
+  border: 1px solid var(--line-strong);
 }

@@ -289,10 +289,9 @@
       return;
     }
 
-    const panel = HW.PANELS.find((p) => p.category === category.id);
-    const panelLink = panel
-      ? `<button type="button" class="btn-mini btn-mini--outline" data-open-panel="${panel.id}">${esc(HW.L(panel.title))} ↓</button>`
-      : "";
+    const panelLink = HW.panelsFor(category.id)
+      .map((panel) => `<button type="button" class="btn-mini btn-mini--outline" data-open-panel="${panel.id}">${esc(HW.L(panel.title))} ↓</button>`)
+      .join(" ");
     const about = `<h4>${t("inspector.category")}</h4><p>${esc(HW.L(category.description))}</p>`;
 
     if (!part) {

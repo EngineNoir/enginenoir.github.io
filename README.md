@@ -98,7 +98,13 @@ js/hardware/engine/evaluate.js all calculations and compatibility checks; tuning
 js/hardware/engine/metrics.js  the rows under "Performance", with their explanations
 js/hardware/engine/boot.js     order of the "Power on" boot log
 js/hardware/panels/            "deep dive" close-ups: registry.js + one file per panel
-                               (vram.js: GPU memory, hdd-defrag.js: fragmentation and defragmenting)
+                               cpu-cycle.js         fetch, decode, execute on a tiny 4-bit computer
+                               memory-hierarchy.js  registers, caches, RAM, SSD, HDD side by side
+                               thermals.js          CPU temperature and clock over two minutes
+                               gpu-parallel.js      CPU vs GPU painting the same image
+                               vram.js              what fills the GPU memory
+                               file-search.js       searching files on an SSD vs an HDD
+                               hdd-defrag.js        fragmentation and defragmenting
 js/hardware/ui/viewer3d.js     small 3D viewer for the models (no libraries; drag or arrow keys to rotate)
 js/hardware/ui/drag-drop.js    dragging (mouse/pen anywhere, touch from the ⠿ grip)
 js/hardware/ui/simulator.js    draws everything and handles clicks and drops
@@ -115,10 +121,12 @@ Common changes:
 - **New problem check:** add an `add("error" | "warn" | "info", stage, slot, "issue.myKey", {...})`
   in `evaluate.js` and the text `"issue.myKey"` in both languages in `core.js`.
 - **New metric:** add an entry to `HW.METRICS` in `metrics.js`.
-- **New deep dive** (e.g. HDD defragmentation, file search, GPU shaders): create
+- **New deep dive** (e.g. boot order, PSU efficiency): create
   `js/hardware/panels/my-panel.js` that calls `HW.registerPanel({...})` (the fields are
-  explained at the top of `registry.js`), and add its `<script>` tag to both pages right
-  after `panels/vram.js`. Setting `category: "hdd"` adds a button to that component in the inspector.
+  explained at the top of `registry.js`), and add its `<script>` tag to both pages among the
+  other panels: the order of the tags is the order of the tabs. Setting `category: "hdd"`
+  (or a list such as `["ssd", "hdd"]`) adds a button to that component in the inspector.
+- **Change the CPU program:** edit `PROGRAM` and `OPCODES` at the top of `panels/cpu-cycle.js`.
 
 Prices in `components.js` are rough euro street prices. RAM, graphics cards, SSDs and
 hard drives were updated in December 2026 (the memory shortage made RAM about 4× and
