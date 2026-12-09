@@ -24,6 +24,11 @@
  *
  * To add a part: copy one in the same category, give it a unique id, change the
  * numbers. It appears in the drawer automatically.
+ *
+ * Prices are rough euro street prices from December 2026, when an AI-driven memory
+ * shortage had made RAM about 4× and SSDs/HDDs about 2× as expensive as a year before.
+ * RAM, graphics cards, SSDs and hard drives were updated then; other parts keep
+ * their earlier example prices. Update them whenever the market changes.
  */
 
 /* Spec value translations used by several categories */
@@ -401,31 +406,31 @@ HW.PARTS = [
 
   /* Memory — engine uses: ramType, capacityGB, modules, speedMT */
   { id: "ram-ddr4-8", category: "ram", name: { en: "8 GB DDR4-2666 (1 × 8)", nl: "8 GB DDR4-2666 (1 × 8)" },
-    ramType: "DDR4", capacityGB: 8, modules: 1, speedMT: 2666, casLatency: 19, powerW: 3, price: 20 },
+    ramType: "DDR4", capacityGB: 8, modules: 1, speedMT: 2666, casLatency: 19, powerW: 3, price: 75 },
   { id: "ram-ddr4-16", category: "ram", name: { en: "16 GB DDR4-3200 (2 × 8)", nl: "16 GB DDR4-3200 (2 × 8)" },
-    ramType: "DDR4", capacityGB: 16, modules: 2, speedMT: 3200, casLatency: 16, powerW: 6, price: 40 },
+    ramType: "DDR4", capacityGB: 16, modules: 2, speedMT: 3200, casLatency: 16, powerW: 6, price: 150 },
   { id: "ram-ddr5-16", category: "ram", name: { en: "16 GB DDR5-4800 (1 × 16)", nl: "16 GB DDR5-4800 (1 × 16)" },
-    ramType: "DDR5", capacityGB: 16, modules: 1, speedMT: 4800, casLatency: 40, powerW: 4, price: 50 },
+    ramType: "DDR5", capacityGB: 16, modules: 1, speedMT: 4800, casLatency: 40, powerW: 4, price: 210 },
   { id: "ram-ddr5-32", category: "ram", name: { en: "32 GB DDR5-6000 (2 × 16)", nl: "32 GB DDR5-6000 (2 × 16)" },
-    ramType: "DDR5", capacityGB: 32, modules: 2, speedMT: 6000, casLatency: 30, powerW: 8, price: 100 },
+    ramType: "DDR5", capacityGB: 32, modules: 2, speedMT: 6000, casLatency: 30, powerW: 8, price: 480 },
   { id: "ram-ddr5-64", category: "ram", name: { en: "64 GB DDR5-6000 (2 × 32)", nl: "64 GB DDR5-6000 (2 × 32)" },
-    ramType: "DDR5", capacityGB: 64, modules: 2, speedMT: 6000, casLatency: 30, powerW: 10, price: 190 },
+    ramType: "DDR5", capacityGB: 64, modules: 2, speedMT: 6000, casLatency: 30, powerW: 10, price: 920 },
   { id: "ram-ddr5-128", category: "ram", name: { en: "128 GB DDR5-5200 (4 × 32)", nl: "128 GB DDR5-5200 (4 × 32)" },
     note: { en: "Four modules: needs a board with four RAM slots.", nl: "Vier modules: heeft een bord met vier RAM-slots nodig." },
-    ramType: "DDR5", capacityGB: 128, modules: 4, speedMT: 5200, casLatency: 40, powerW: 18, price: 380 },
+    ramType: "DDR5", capacityGB: 128, modules: 4, speedMT: 5200, casLatency: 40, powerW: 18, price: 1850 },
 
   /* Graphics cards — engine uses: perf (points), vramGB, bandwidthGBs, powerW, noiseDb */
   { id: "gpu-entry", category: "gpu", name: { en: "Entry graphics card, 4 GB", nl: "Instap-videokaart, 4 GB" },
-    perf: 25, vramGB: 4, vramType: "GDDR6", bandwidthGBs: 128, powerW: 75, noiseDb: 30, price: 130 },
+    perf: 25, vramGB: 4, vramType: "GDDR6", bandwidthGBs: 128, powerW: 75, noiseDb: 30, price: 220 },
   { id: "gpu-mid", category: "gpu", name: { en: "Mid-range graphics card, 8 GB", nl: "Middenklasse-videokaart, 8 GB" },
-    perf: 55, vramGB: 8, vramType: "GDDR6", bandwidthGBs: 288, powerW: 160, noiseDb: 33, price: 300 },
+    perf: 55, vramGB: 8, vramType: "GDDR6", bandwidthGBs: 288, powerW: 160, noiseDb: 33, price: 480 },
   { id: "gpu-upper", category: "gpu", name: { en: "Upper mid-range card, 12 GB", nl: "Hogere middenklasse, 12 GB" },
-    perf: 75, vramGB: 12, vramType: "GDDR6X", bandwidthGBs: 504, powerW: 220, noiseDb: 35, price: 550 },
+    perf: 75, vramGB: 12, vramType: "GDDR6X", bandwidthGBs: 504, powerW: 220, noiseDb: 35, price: 900 },
   { id: "gpu-high", category: "gpu", name: { en: "High-end graphics card, 16 GB", nl: "High-end videokaart, 16 GB" },
-    perf: 100, vramGB: 16, vramType: "GDDR6X", bandwidthGBs: 736, powerW: 320, noiseDb: 37, price: 1000 },
+    perf: 100, vramGB: 16, vramType: "GDDR6X", bandwidthGBs: 736, powerW: 320, noiseDb: 37, price: 1450 },
   { id: "gpu-flagship", category: "gpu", name: { en: "Flagship graphics card, 24 GB", nl: "Topmodel-videokaart, 24 GB" },
     note: { en: "Popular for AI work because of the large, fast VRAM.", nl: "Populair voor AI-werk vanwege het grote, snelle VRAM." },
-    perf: 140, vramGB: 24, vramType: "GDDR7", bandwidthGBs: 1008, powerW: 450, noiseDb: 39, price: 1800 },
+    perf: 140, vramGB: 24, vramType: "GDDR7", bandwidthGBs: 1008, powerW: 450, noiseDb: 39, price: 2500 },
 
   /* Power supplies — engine uses: capacityW, efficiency, noiseDb */
   { id: "psu-300", category: "psu", name: { en: "300 W, no rating", nl: "300 W, zonder label" },
@@ -442,23 +447,23 @@ HW.PARTS = [
   /* SSDs — engine uses: interface, capacityGB, readMBs, powerW */
   { id: "ssd-sata", category: "ssd", name: { en: "SATA SSD, 500 GB", nl: "SATA-SSD, 500 GB" },
     note: { en: "Uses a SATA port, like a hard drive.", nl: "Gebruikt een SATA-poort, net als een harde schijf." },
-    interface: "sata", capacityGB: 500, readMBs: 550, writeMBs: 500, powerW: 3, price: 40 },
+    interface: "sata", capacityGB: 500, readMBs: 550, writeMBs: 500, powerW: 3, price: 85 },
   { id: "ssd-nvme3", category: "ssd", name: { en: "NVMe SSD Gen 3, 1 TB", nl: "NVMe-SSD Gen 3, 1 TB" },
-    interface: "nvme3", capacityGB: 1000, readMBs: 3500, writeMBs: 3000, powerW: 5, price: 60 },
+    interface: "nvme3", capacityGB: 1000, readMBs: 3500, writeMBs: 3000, powerW: 5, price: 130 },
   { id: "ssd-nvme4", category: "ssd", name: { en: "NVMe SSD Gen 4, 2 TB", nl: "NVMe-SSD Gen 4, 2 TB" },
-    interface: "nvme4", capacityGB: 2000, readMBs: 7000, writeMBs: 6500, powerW: 7, price: 130 },
+    interface: "nvme4", capacityGB: 2000, readMBs: 7000, writeMBs: 6500, powerW: 7, price: 260 },
   { id: "ssd-nvme5", category: "ssd", name: { en: "NVMe SSD Gen 5, 2 TB", nl: "NVMe-SSD Gen 5, 2 TB" },
     note: { en: "Extremely fast, and gets hot enough to need its own heatsink.", nl: "Extreem snel, en wordt zo warm dat hij een eigen koelblok nodig heeft." },
-    interface: "nvme5", capacityGB: 2000, readMBs: 12000, writeMBs: 11000, powerW: 10, price: 220 },
+    interface: "nvme5", capacityGB: 2000, readMBs: 12000, writeMBs: 11000, powerW: 10, price: 420 },
 
   /* Hard drives — engine uses: capacityGB, readMBs, seekMs, noiseDb, powerW */
   { id: "hdd-1tb", category: "hdd", name: { en: "1 TB, 5400 rpm", nl: "1 TB, 5400 rpm" },
-    capacityGB: 1000, rpm: 5400, readMBs: 120, seekMs: 14, noiseDb: 24, powerW: 5, price: 40 },
+    capacityGB: 1000, rpm: 5400, readMBs: 120, seekMs: 14, noiseDb: 24, powerW: 5, price: 80 },
   { id: "hdd-4tb", category: "hdd", name: { en: "4 TB, 7200 rpm", nl: "4 TB, 7200 rpm" },
-    capacityGB: 4000, rpm: 7200, readMBs: 190, seekMs: 9, noiseDb: 28, powerW: 7, price: 90 },
+    capacityGB: 4000, rpm: 7200, readMBs: 190, seekMs: 9, noiseDb: 28, powerW: 7, price: 190 },
   { id: "hdd-18tb", category: "hdd", name: { en: "18 TB, 7200 rpm (helium)", nl: "18 TB, 7200 rpm (helium)" },
     note: { en: "Filled with helium so the platters spin with less resistance.", nl: "Gevuld met helium, zodat de platen met minder weerstand draaien." },
-    capacityGB: 18000, rpm: 7200, readMBs: 270, seekMs: 8, noiseDb: 32, powerW: 8, price: 320 },
+    capacityGB: 18000, rpm: 7200, readMBs: 270, seekMs: 8, noiseDb: 32, powerW: 8, price: 450 },
 
   /* I/O panels — engine uses: videoOut, ethernetGbps, audioSnr */
   { id: "io-basic", category: "io", name: { en: "Basic I/O", nl: "Basis-I/O" },

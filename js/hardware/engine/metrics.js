@@ -246,8 +246,8 @@
       id: "price",
       label: { en: "Total price", nl: "Totaalprijs" },
       explain: {
-        en: "All installed parts together (example prices).",
-        nl: "Alle geïnstalleerde onderdelen samen (voorbeeldprijzen).",
+        en: "All installed parts together, at rough street prices from December 2026. Memory, SSDs and hard drives became much more expensive in 2025–2026 because AI data centres bought up most of the chips.",
+        nl: "Alle geïnstalleerde onderdelen samen, tegen ruwe winkelprijzen van december 2026. Geheugen, SSD's en harde schijven werden in 2025–2026 veel duurder doordat AI-datacenters de meeste chips opkochten.",
       },
       show(ctx) {
         if (!ctx.priceEUR) return null;

@@ -13,6 +13,7 @@
  *   9. Deep dive: VRAM
  *  10. Dragging
  *  11. Icons and the 3D viewer
+ *  12. Deep dive: HDD defragmentation
  */
 
 /* ===================== 1. Extra tokens ===================== */
@@ -666,3 +667,62 @@ body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12);
 .viewer3d:active { cursor: grabbing; }
 
 .viewer figcaption { margin-top: 0.3rem; font-size: 0.75rem; color: var(--text-dim); text-align: center; }
+
+/* ===================== 12. Deep dive: HDD defragmentation ===================== */
+.defrag-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; }
+
+.defrag-actions button:disabled, .defrag-file:disabled { opacity: 0.5; cursor: progress; }
+
+.defrag-file .vram-swatch { align-self: center; width: 0.7rem; height: 0.7rem; margin: 0; }
+
+.defrag-live { min-height: 1.5em; font: 0.85rem/1.5 var(--font-mono); color: var(--accent) !important; }
+
+.defrag-views {
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+
+@media (min-width: 760px) {
+  .defrag-views { grid-template-columns: minmax(14rem, 18rem) 1fr; }
+}
+
+.defrag-views figure { margin: 0; }
+
+.defrag-views figcaption { margin-top: 0.4rem; font-size: 0.78rem; color: var(--text-dim); }
+
+.defrag-platter canvas { display: block; width: 100%; max-width: 18rem; aspect-ratio: 1; margin-inline: auto; }
+
+.defrag-map {
+  display: grid;
+  grid-template-columns: repeat(32, minmax(0, 1fr));
+  gap: 2px;
+  padding: 0.5rem;
+  background: #08090a;
+  border: 1px solid var(--line-strong);
+}
+
+.defrag-block { aspect-ratio: 1; opacity: 0.55; }
+
+.defrag-block.is-selected-file { opacity: 1; }
+
+.defrag-block.is-reading { animation: block-flash 0.5s; }
+.defrag-block.is-writing { animation: block-flash 0.3s; }
+
+@keyframes block-flash {
+  0% { box-shadow: 0 0 0 2px #fff; opacity: 1; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+
+.defrag-key { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin-left: 0.8rem; }
+
+.defrag-key .vram-swatch { width: 0.7rem; height: 0.7rem; margin: 0 0 0 0.4rem; }
+
+.defrag-result { margin: 0.8rem 0 0; color: var(--text) !important; }
+
+.defrag-note { margin-top: 1rem; font-size: 0.85rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .defrag-block.is-reading, .defrag-block.is-writing { animation: none; outline: 2px solid #fff; }
+}
