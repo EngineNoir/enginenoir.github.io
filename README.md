@@ -8,6 +8,7 @@ The repository for a personal blog, plus a small web CTF for students (English +
 index.html                 home page
 misc/videos.html           video recommendations
 content/content_template.html   template for new pages on the main site
+hardware/simulator(_nl).html     hardware simulator (English / Dutch), see "Hardware simulator" below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
 css/site.css               look of the main site (home, videos, template)
@@ -77,3 +78,39 @@ and an element like:
 Features: `inspector`, `source`, `styles`, `console`, `storage`, `url`.
 Captions (English + Dutch), menus and tab names per browser are at the top of
 `devtools-demo.js`.
+
+## Hardware simulator
+
+`hardware/simulator.html` (English) and `hardware/simulator_nl.html` (Dutch) are the
+same page: the scripts read `<html lang>` and pick the text. All text in the data
+files is written as `{ en: "...", nl: "..." }`.
+
+```
+css/hardware/simulator.css     look of the simulator (slot placement is in section 5)
+js/hardware/core.js            HW namespace, language helpers, all interface text (HW.STRINGS)
+js/hardware/data/components.js component categories (description, which specs to show) and all parts
+js/hardware/data/slots.js      where parts can go (CPU socket, PCIe slots, desk, ...)
+js/hardware/data/workloads.js  what programs store in VRAM (used by the VRAM view and the FPS metric)
+js/hardware/data/presets.js    the "Start from" builds, including the broken one to repair
+js/hardware/engine/evaluate.js all calculations and compatibility checks; tuning numbers in HW.MODEL
+js/hardware/engine/metrics.js  the rows under "Performance", with their explanations
+js/hardware/engine/boot.js     order of the "Power on" boot log
+js/hardware/panels/            "deep dive" close-ups: registry.js + one file per panel (vram.js)
+js/hardware/ui/drag-drop.js    dragging (mouse/pen anywhere, touch from the ⠿ grip)
+js/hardware/ui/simulator.js    draws everything and handles clicks and drops
+```
+
+Common changes:
+
+- **New part:** copy a part in `components.js`, give it a new `id` and change the numbers.
+- **New spec on a part:** add the field to the parts and a line to its category's `specs`
+  list so the inspector shows it. Use it in `evaluate.js` if it should affect results.
+- **New problem check:** add an `add("error" | "warn" | "info", stage, slot, "issue.myKey", {...})`
+  in `evaluate.js` and the text `"issue.myKey"` in both languages in `core.js`.
+- **New metric:** add an entry to `HW.METRICS` in `metrics.js`.
+- **New deep dive** (e.g. HDD defragmentation, file search, GPU shaders): create
+  `js/hardware/panels/my-panel.js` that calls `HW.registerPanel({...})` (the fields are
+  explained at the top of `registry.js`), and add its `<script>` tag to both pages right
+  after `panels/vram.js`. Setting `category: "hdd"` adds a button to that component in the inspector.
+
+The build is saved in `localStorage` (`hw_build_v1`) so a refresh keeps it.
