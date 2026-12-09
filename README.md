@@ -27,7 +27,7 @@ js/ctf/hud.js              "x/13 flags" counter in the top bar of challenge page
 js/ctf/devtools-demo.js    animated "where do I find it?" clips with browser toggle
 js/ctf/challenges/*.js     the (deliberately obfuscated) challenge scripts
 
-images/brand, images/ctf   logo, favicon, hero and icons (SVG)
+images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
 tools/hash-flags.js        generates verifiers for new flags
 ```
 

@@ -19,7 +19,6 @@
     <header class="site-header">
       <div class="container">
         <a class="brand" href="index.html">
-          <img src="images/brand/logo.svg" alt="" width="40" height="40" />
           EngineNoir
         </a>
         <nav class="site-nav" aria-label="Main">
@@ -35,35 +34,35 @@
 
     <main id="main">
       <!-- ============ Intro ============ -->
-      <section class="hero">
-        <div class="container">
-          <div class="hero-text">
-            <p class="tagline">Hello, world!</p>
+      <section class="section">
+        <div class="container intro">
+          <div class="intro-text">
+            <p class="label">Hello, world</p>
             <h1>EngineNoir</h1>
             <p>This is my little web page where I list some things I like, and what I'm up to.</p>
             <p>
               I teach secondary school Computer Science and am interested in cybersecurity,
               game development, and operating systems.
             </p>
-            <ul class="tags" aria-label="Interests">
-              <li>Computer Science</li>
-              <li>Cybersecurity</li>
-              <li>Game dev</li>
-              <li>Operating systems</li>
-            </ul>
           </div>
+
+          <dl class="spec">
+            <div><dt>Role</dt><dd>Computer Science teacher</dd></div>
+            <div><dt>Interests</dt><dd>Cybersecurity · Game development · Operating systems</dd></div>
+            <div><dt>Projects</dt><dd><a href="#projects">Web CTF · Escape room</a></dd></div>
+            <div><dt>Code</dt><dd><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">github.com/EngineNoir</a></dd></div>
+          </dl>
         </div>
       </section>
 
       <!-- ============ Projects ============ -->
       <section class="section" id="projects">
         <div class="container">
-          <h2 class="section-title">Projects</h2>
+          <h2 class="section-title"><span class="section-index">01</span> Projects</h2>
 
           <div class="grid">
             <article class="card">
-              <img class="project-art" src="images/ctf/emblem.svg" alt="" width="56" height="56" />
-              <p class="card-kicker">Capture the flag</p>
+              <p class="label">Capture the flag</p>
               <h3>Web CTF</h3>
               <p>
                 A little CTF challenge I made for my students to learn about web technology
@@ -76,8 +75,7 @@
             </article>
 
             <article class="card">
-              <img class="project-art" src="images/brand/escape.svg" alt="" width="56" height="56" />
-              <p class="card-kicker">Puzzle</p>
+              <p class="label">Puzzle</p>
               <h3>EscapeRoom Informatica</h3>
               <p>A small escape room before Christmas for 2nd year students.</p>
               <div class="card-actions">
@@ -91,7 +89,7 @@
       <!-- ============ Links ============ -->
       <section class="section" id="links">
         <div class="container">
-          <h2 class="section-title">Important links</h2>
+          <h2 class="section-title"><span class="section-index">02</span> Important links</h2>
           <p>Links to various sites, groups and media I follow or support.</p>
 
           <!--
