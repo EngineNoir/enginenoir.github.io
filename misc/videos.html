@@ -1,69 +1,62 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <title>EngineNoir</title>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link href="../css/style.css" rel="stylesheet" />
-        <link
-            href="https://fonts.googleapis.com/css?family=Orbitron"
-            rel="stylesheet"
-        />
-        <link
-            rel="stylesheet"
-            href="https://fonts.googleapis.com/css?family=Exo+2:400,700&display=swap"
-        />
-        <script src="../js/scripts.js"></script>
-        <style>
-            .videos-list {
-                list-style: none;
-                padding: 0;
-                margin: 0 auto;
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                gap: 1rem;
-            }
-            .videos-list iframe {
-                max-width: 100%;
-                width: 560px;
-                height: 315px;
-            }
-            @media (min-width: 700px) {
-                .videos-list {
-                    flex-direction: row;
-                    flex-wrap: wrap;
-                    justify-content: center;
-                }
-                .videos-list li {
-                    flex: 0 0 auto;
-                }
-            }
-        </style>
-    </head>
-    <body>
-        <div class="grid-container">
-            <div class="header">
-                <h1>EngineNoir</h1>
-                <p class="link-class">
-                    <a href="https://github.com/EngineNoir" target="_blank">Github</a>
-                </p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Videos · EngineNoir</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
 
-                <h2>Videos</h2>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+  </head>
 
-                <ul class="videos-list">
-                    <li><iframe src="https://www.youtube.com/embed/39jsstmmUUs?si=0V3rpjI5s7I523sQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
-                    <li><iframe src="https://www.youtube.com/embed/KFYyfrTIPQY?si=fPE0rd9dVsSHUmBW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
-                    <li><iframe src="https://www.youtube.com/embed/ZEobLPh82-w?si=ebFid_Fz7UAcbfoz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
-                    <li><iframe src="https://www.youtube.com/embed/GZ5XN_mJE8Y?si=Sdt3RTo2r0e3YXm2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
-                    <li><iframe src="https://www.youtube.com/embed/KJtZARuO3JY?si=E87FS9F_QnBMECmT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
-                    <li><iframe src="https://www.youtube.com/embed/8-B6ryuBkCM?si=o-u6h-VrVmrDR6HZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
-                    <li><iframe src="https://www.youtube.com/embed/a6dp3OGd8Lw?si=mRZNvuF79jx6yYZ5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
-                    <li><iframe src="https://www.youtube.com/embed/6Cb5XJH4NMI?si=xQG4_LzcW9Ka0m_8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
-                    <li><iframe src="https://www.youtube.com/embed/eEBv0STiYhI?si=DlytvkZTKvuCMzos" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
-                </ul>
-            </div>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-        </div>
-    </body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">
+          <img src="../images/brand/logo.svg" alt="" width="40" height="40" />
+          EngineNoir
+        </a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html#projects">Projects</a></li>
+            <li><a href="../index.html#links">Links</a></li>
+            <li><a href="videos.html" aria-current="page">Videos</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container">
+        <h1 class="section-title">Videos</h1>
+        <p>Things I would recommend you to watch.</p>
+
+        <!-- To add a video: copy one <li> and replace the embed URL (YouTube: Share → Embed). -->
+        <ul class="video-grid">
+          <li><iframe src="https://www.youtube.com/embed/39jsstmmUUs?si=0V3rpjI5s7I523sQ" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+          <li><iframe src="https://www.youtube.com/embed/KFYyfrTIPQY?si=fPE0rd9dVsSHUmBW" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+          <li><iframe src="https://www.youtube.com/embed/ZEobLPh82-w?si=ebFid_Fz7UAcbfoz" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+          <li><iframe src="https://www.youtube.com/embed/GZ5XN_mJE8Y?si=Sdt3RTo2r0e3YXm2" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+          <li><iframe src="https://www.youtube.com/embed/KJtZARuO3JY?si=E87FS9F_QnBMECmT" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+          <li><iframe src="https://www.youtube.com/embed/8-B6ryuBkCM?si=o-u6h-VrVmrDR6HZ" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+          <li><iframe src="https://www.youtube.com/embed/a6dp3OGd8Lw?si=mRZNvuF79jx6yYZ5" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+          <li><iframe src="https://www.youtube.com/embed/6Cb5XJH4NMI?si=xQG4_LzcW9Ka0m_8" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+          <li><iframe src="https://www.youtube.com/embed/eEBv0STiYhI?si=DlytvkZTKvuCMzos" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <span>EngineNoir</span>
+        <a href="../index.html">Back to home</a>
+      </div>
+    </footer>
+  </body>
 </html>

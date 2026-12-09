@@ -1,40 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <title>CTF: Wat is JavaScript?</title>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link href="../../css/style_flag.css" rel="stylesheet" />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Exo+2:400,700&display=swap">
-        <script src="../../js/ctf_scripts.js"></script>
-    </head>
-<body>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wat is JavaScript? · ZCC CTF</title>
+    <link rel="icon" href="../../images/ctf/emblem.svg" type="image/svg+xml" />
 
-    <div class="grid-container">
-        <div class="header">
-            <h1 style="color: #dcd7ba;">EngineNoir</h1>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" />
+    <link rel="stylesheet" href="../../css/ctf/ctf.css" />
+    <link rel="stylesheet" href="../../css/ctf/devtools-demo.css" />
+
+    <script src="../../js/ctf/flag-data.js" defer></script>
+    <script src="../../js/ctf/progress.js" defer></script>
+    <script src="../../js/ctf/hud.js" defer></script>
+    <script src="../../js/ctf/devtools-demo.js" defer></script>
+    <script src="../../js/ctf/challenges/js_challenge.js" defer></script>
+  </head>
+
+  <body class="ctf">
+    <a class="skip-link" href="#main">Naar de inhoud</a>
+
+    <header class="ctf-topbar">
+      <a class="ctf-brand" href="../flag_submit_nl.html">
+        <img src="../../images/ctf/emblem.svg" alt="" width="28" height="28" />
+        EngineNoir <span>// zcc ctf</span>
+      </a>
+      <nav aria-label="CTF">
+        <a href="../flag_submit_nl.html">← Missiecentrum</a>
+        <span class="hud-counter" data-hud-count>vlaggen</span>
+      </nav>
+    </header>
+
+    <main id="main" class="lesson">
+      <header class="lesson-head">
+        <p class="eyebrow">Missie 03 · 1 vlag</p>
+        <h1 class="cursor-blink">Wat is JavaScript?</h1>
+      </header>
+
+      <div class="prose">
+        <p>
+          JavaScript is een programmeertaal die gebruikt wordt voor webontwikkeling. De meeste
+          interacties op een website worden uitgevoerd met behulp van JavaScript.
+        </p>
+        <p>
+          Hieronder kun je op een knop drukken die JavaScript-code uitvoert om de vlag in de
+          <em>console</em> te printen. Om de console te zien, open je de Web Developer Tools
+          (<kbd>F12</kbd>) en kies je het tabblad <em>Console</em>.
+        </p>
+      </div>
+
+      <figure class="devtools-demo" data-feature="console"></figure>
+
+      <div class="prose">
+        <div class="callout">
+          <p class="callout-title">Probeer het</p>
+          <p>Open eerst de console en druk dan op de knop.</p>
+          <button id="JSFlagButton" class="JS-button">Print Vlag</button>
         </div>
 
-        <div class="middle">
-            <h2>Wat is JavaScript?</h2>
-            <p>
-              JavaScript is een programmeertaal gebruikt voor web ontwerp. 
-              De meeste interacties op een gegeven website worden uitgevoerd met behulp van JavaScript.
-              Hieronder kun je op een knopje drukken die de vlag zal printen in de Netwerk Log. 
-              Om de log te zien moet je Web Developer Tools
-              (F12) gebruiken en de <em>console</em> tab kiezen.<br><br>
+        <p>
+          JavaScript is heel breed en veelgebruikt. Om er verder in te duiken, kun je meer leren en oefenen op
+          <a href="https://www.w3schools.com/js/default.asp" target="_blank" rel="noopener">W3Schools: JavaScript</a>.
+        </p>
+      </div>
+    </main>
 
-              <img src="../../images/console.png"><br><br>
-
-              JavaScript is heel breed en veelgebruikt. Om er verder in te duiken, kun je meer leren en oefenen 
-               <a href="https://www.w3schools.com/js/default.asp"><u>hier</u></a>.<br><br>
-
-              <button id="JSFlagButton" class="JS-button">Print Vlag</button>
-            </p>
-        </div>
-    </div>
-</body>
-
-
-
+    <footer class="ctf-footer">ZCC web-CTF · gemaakt door EngineNoir voor leerlingen die webtechnologie leren</footer>
+  </body>
 </html>

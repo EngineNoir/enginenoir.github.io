@@ -1,62 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <title>CTF: Wat is HTML?</title>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link href="../../css/style.css" rel="stylesheet" />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Exo+2:400,700&display=swap">
-    </head>
-<body>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wat is HTML? · ZCC CTF</title>
+    <link rel="icon" href="../../images/ctf/emblem.svg" type="image/svg+xml" />
 
-    <div class="grid-container">
-        <div class="header">
-            <h1 style="color: #dcd7ba;">EngineNoir</h1>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" />
+    <link rel="stylesheet" href="../../css/ctf/ctf.css" />
+    <link rel="stylesheet" href="../../css/ctf/devtools-demo.css" />
+
+    <script src="../../js/ctf/flag-data.js" defer></script>
+    <script src="../../js/ctf/progress.js" defer></script>
+    <script src="../../js/ctf/hud.js" defer></script>
+    <script src="../../js/ctf/devtools-demo.js" defer></script>
+  </head>
+
+  <body class="ctf">
+    <a class="skip-link" href="#main">Naar de inhoud</a>
+
+    <header class="ctf-topbar">
+      <a class="ctf-brand" href="../flag_submit_nl.html">
+        <img src="../../images/ctf/emblem.svg" alt="" width="28" height="28" />
+        EngineNoir <span>// zcc ctf</span>
+      </a>
+      <nav aria-label="CTF">
+        <a href="../flag_submit_nl.html">← Missiecentrum</a>
+        <span class="hud-counter" data-hud-count>vlaggen</span>
+      </nav>
+    </header>
+
+    <main id="main" class="lesson">
+      <header class="lesson-head">
+        <p class="eyebrow">Missie 01 · 1 vlag</p>
+        <h1 class="cursor-blink">Wat is HTML?</h1>
+      </header>
+
+      <div class="prose">
+        <p>
+          HTML, oftewel <strong>HyperText Markup Language</strong>, is een soort script dat
+          bepaalt wat de inhoud en structuur van een website is.
+        </p>
+
+        <h2>Tags en elementen</h2>
+        <p>
+          Het bestaat uit <em>tags</em> en <em>elementen</em>. Een tag geeft de stijl of functie
+          van iets aan, terwijl een element juist een benoemd onderdeel van het HTML-bestand is,
+          zoals een sectie.
+        </p>
+        <p>
+          Bijvoorbeeld: om tekst <strong>dikgedrukt</strong> te maken, moet de tekst tussen
+          <code>&lt;strong&gt;</code>-tags geplaatst worden. Als tags geopend worden, moeten ze ook
+          gesloten worden, in ons geval met een <code>&lt;/strong&gt;</code>-tag.
+        </p>
+        <p>Extra eigenschappen kunnen aan de tags toegevoegd worden, bijvoorbeeld:</p>
+        <pre><code><span class="tok-tag">&lt;div</span> <span class="tok-attr">style</span>=<span class="tok-val">"font-size: 5;"</span><span class="tok-tag">&gt;</span>Deze tekst heeft lettergrootte 5!<span class="tok-tag">&lt;/div&gt;</span></code></pre>
+
+        <h2>Een pagina inspecteren</h2>
+        <p>Deze pagina heeft hele makkelijke HTML en een verstopte vlag!</p>
+        <p>
+          Je kunt de pagina inspecteren via de <em>Web Developer Tools</em>, die je kunt kiezen
+          uit het applicatiemenu van je browser. Meestal is het te vinden op
+          <code>applicatiemenu → meer hulpmiddelen → web developer tools</code>,
+          maar je kunt er meestal ook bij door op <kbd>F12</kbd> te drukken!
+        </p>
+        <p>
+          Vanaf hier kies je de <em>Inspector</em> om de HTML te bekijken
+          (in Chrome, Edge en Safari heet dit <em>Elements</em>).
+          Kies hieronder je browser om te zien waar je het vindt.
+        </p>
+      </div>
+
+      <figure class="devtools-demo" data-feature="inspector"></figure>
+
+      <div class="prose">
+        <h2>Paginabron bekijken</h2>
+        <p>Je kunt ook <code>view-source:</code> vóór de URL schrijven.</p>
+      </div>
+
+      <figure class="devtools-demo" data-feature="source"></figure>
+
+      <div class="prose">
+        <p>
+          Om meer te leren over HTML, lees verder op
+          <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">W3Schools: HTML</a>.
+        </p>
+        <div class="callout">
+          <p class="callout-title">Veel plezier met de vlaggenjacht!</p>
+          <p>Iets gevonden dat eruitziet als <code>zcc{...}</code>? Lever het in bij het <a href="../flag_submit_nl.html">missiecentrum</a>.</p>
         </div>
 
-        <div class="middle">
-            <h2>Wat is HTML</h2>
-            <p>
-                HTML, oftewel HyperText Markup Language is een soort script 
-                die bepaalt wat de inhoud en structuur van een website is.<br><br>
-                
-                Het bestaat uit <em>tags</em> en <em>elementen</em>. Een tag 
-                geeft de stijl of functie van iets aan, terwijl een element 
-                juist een benoemde onderdeel van de HTML bestand is, zoals een sectie.<br><br>
+        <p style="font-size: 0;">zcc{in53ct_f0nt_5iz3}</p>
+      </div>
+    </main>
 
-                Bijvoorbeeld: om tekst <strong>dikgedrukt</strong> te maken moet het 
-                geplaatst worden tussen de "&lt;strong&gt;" tags. Als tags geopend worden 
-                moeten ze ook gesloten worden, met "&lt;/strong&gt;" tag, in ons geval.<br><br>
-
-                Additionele eigenschappen kunnen toegevoegd worden aan de tags, bijvoorbeeld:<br><br>
-
-                <img src="../../images/html.png"><br><br>
-
-                Deze pagina heeft hele makkelijke HTML en een verstopte vlag!<br><br>
-
-                Je kunt het inspecteren via de <em>Web Developer Tools</em>, die je kunt kiezen
-                uit de applicatie menu van je browser.
-                
-                Meestal is het te vinden op:<br><br>
-                applicatie menu -> tools -> web developer tools<br><br>
-                maar je kunt er meestal ook bij door op F12 te drukken!<br><br>
-
-                Vanaf hier kies je de <em>Inspector</em> tool om de HTML te bekijken.<br><br>
-
-                <img src="../../images/inspector.png"><br><br>
-
-                Je kunt anders ook "view-source:" vooraan de URL schrijven.<br><br>
-                
-                Om meer te leren over HTML, lees dan verder  
-                <a href="https://www.w3schools.com/html/" target="_blank"><u>hier</u></a>.<br><br>
-
-                Veel plezier met de vlaggen jacht!
-            
-            </p>
-
-            <p style="font-size: 0;">zcc{in53ct_f0nt_5iz3}</p>
-
-        </div>
-    </div>
-</body>
+    <footer class="ctf-footer">ZCC web-CTF · gemaakt door EngineNoir voor leerlingen die webtechnologie leren</footer>
+  </body>
 </html>

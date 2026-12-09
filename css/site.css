@@ -1,0 +1,429 @@
+/*
+ * site.css — main EngineNoir site (home page, videos page, content template).
+ * The CTF has its own theme in css/ctf/ctf.css.
+ *
+ * Sections:
+ *   1. Design tokens  — colours and fonts live here
+ *   2. Base elements
+ *   3. Layout helpers
+ *   4. Header + footer
+ *   5. Hero
+ *   6. Cards + link lists
+ *   7. Videos page
+ *   8. Accessibility helpers
+ */
+
+/* ===================== 1. Design tokens ===================== */
+:root {
+  --bg: #0b0d17;
+  --surface: #12152a;
+  --surface-2: #181c36;
+  --line: #2a2f55;
+
+  --text: #e6e9f5;
+  --text-dim: #a9b0cf;
+  --cyan: #29f0ff;
+  --magenta: #ff3cac;
+  --yellow: #f5e663;
+
+  /* Oxanium: futuristic display face. Chakra Petch: techy but very readable body text. */
+  --font-display: "Oxanium", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+
+  --radius: 10px;
+  --max-width: 1180px;
+  --gap: clamp(1rem, 2.5vw, 1.75rem);
+}
+
+/* ===================== 2. Base elements ===================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse at top right, rgba(255, 60, 172, 0.12), transparent 50%),
+    radial-gradient(ellipse at bottom left, rgba(41, 240, 255, 0.08), transparent 55%),
+    var(--bg);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 0.6em;
+  letter-spacing: 0.01em;
+}
+
+h1 { font-size: clamp(2.4rem, 7vw, 4.5rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; color: var(--cyan); }
+
+p { margin: 0 0 1em; }
+
+a {
+  color: var(--cyan);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover { color: var(--yellow); }
+
+:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+img { max-width: 100%; height: auto; }
+
+/* ===================== 3. Layout helpers ===================== */
+.container {
+  width: min(100% - 2rem, var(--max-width));
+  margin-inline: auto;
+}
+
+.section { padding: clamp(2rem, 5vw, 4rem) 0; }
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* neon rule after section titles */
+.section-title::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, var(--magenta), transparent);
+}
+
+.grid {
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+}
+
+.stack > * + * { margin-top: 1rem; }
+
+/* ===================== 4. Header + footer ===================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(11, 13, 23, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 0.75rem 0;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--text);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: 0.06em;
+}
+
+.brand img { width: 40px; height: 40px; }
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.9rem;
+}
+
+.site-nav a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: var(--cyan);
+  border-bottom-color: var(--magenta);
+}
+
+.site-footer {
+  margin-top: auto;
+  padding: 2rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--text-dim);
+  font-size: 0.95rem;
+}
+
+.site-footer .container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* ===================== 5. Hero ===================== */
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background: url("../images/brand/hero.svg") center bottom / cover no-repeat;
+}
+
+/* darken the left side so the text stays readable over the skyline */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(11, 13, 23, 0.96) 0%, rgba(11, 13, 23, 0.85) 45%, rgba(11, 13, 23, 0.2) 100%);
+}
+
+.hero .container {
+  position: relative;
+  padding: clamp(3rem, 9vw, 7rem) 0;
+}
+
+.hero-text { max-width: 38rem; }
+
+.hero h1 {
+  margin-bottom: 0.3em;
+  background: linear-gradient(90deg, var(--cyan), var(--magenta));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 18px rgba(41, 240, 255, 0.25));
+}
+
+.tagline {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--yellow);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li,
+.tag {
+  padding: 0.15rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(18, 21, 42, 0.8);
+  font-size: 0.9rem;
+  color: var(--text-dim);
+}
+
+/* ===================== 6. Cards + link lists ===================== */
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  background: linear-gradient(180deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  /* cut corner, a classic cyberpunk shape */
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.card:hover { border-color: var(--cyan); }
+
+.card > :last-child { margin-bottom: 0; }
+
+.card-kicker {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--magenta);
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1.1rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  color: var(--bg);
+  background: var(--cyan);
+  border: 1px solid var(--cyan);
+  border-radius: 4px;
+  transition: box-shadow 0.2s, background 0.2s, color 0.2s;
+}
+
+.btn:hover {
+  color: var(--bg);
+  background: var(--yellow);
+  border-color: var(--yellow);
+  box-shadow: 0 0 20px rgba(245, 230, 99, 0.35);
+}
+
+.btn-outline {
+  color: var(--cyan);
+  background: transparent;
+}
+
+.project-art {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 1rem;
+}
+
+.link-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.6rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(42, 47, 85, 0.6);
+}
+
+.link-list li:last-child { border-bottom: 0; }
+
+.link-list a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.link-list a:hover { color: var(--cyan); }
+
+.link-list .tag { font-size: 0.75rem; padding: 0 0.5rem; }
+
+/* ↗ marks links that open in a new tab */
+a[target="_blank"]:not(.btn)::after {
+  content: " ↗";
+  font-size: 0.8em;
+  color: var(--magenta);
+}
+
+/* resources list is long: two columns on wide screens */
+.card-wide { grid-column: 1 / -1; }
+
+/* link cards keep their own height instead of stretching to the tallest one */
+#links .grid { align-items: start; }
+
+.card-wide .link-list {
+  columns: 2 18rem;
+  column-gap: 2.5rem;
+}
+
+.card-wide .link-list li { break-inside: avoid; }
+
+/* ===================== 7. Videos page ===================== */
+.video-grid {
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.video-grid li {
+  padding: 0.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.video-grid iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+  border-radius: 6px;
+}
+
+/* ===================== 8. Accessibility helpers ===================== */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  background: var(--yellow);
+  color: var(--bg);
+}
+
+.skip-link:focus { top: 1rem; }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}

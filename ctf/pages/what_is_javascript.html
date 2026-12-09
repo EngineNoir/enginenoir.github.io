@@ -1,40 +1,72 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>CTF: What is JavaScript?</title>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link href="../../css/style_flag.css" rel="stylesheet" />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Exo+2:400,700&display=swap">
-        <script src="../../js/ctf_scripts.js"></script>
-    </head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What is JavaScript? · ZCC CTF</title>
+    <link rel="icon" href="../../images/ctf/emblem.svg" type="image/svg+xml" />
 
-    <div class="grid-container">
-        <div class="header">
-            <h1 style="color: #dcd7ba;">EngineNoir</h1>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" />
+    <link rel="stylesheet" href="../../css/ctf/ctf.css" />
+    <link rel="stylesheet" href="../../css/ctf/devtools-demo.css" />
+
+    <script src="../../js/ctf/flag-data.js" defer></script>
+    <script src="../../js/ctf/progress.js" defer></script>
+    <script src="../../js/ctf/hud.js" defer></script>
+    <script src="../../js/ctf/devtools-demo.js" defer></script>
+    <script src="../../js/ctf/challenges/js_challenge.js" defer></script>
+  </head>
+
+  <body class="ctf">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="ctf-topbar">
+      <a class="ctf-brand" href="../flag_submit.html">
+        <img src="../../images/ctf/emblem.svg" alt="" width="28" height="28" />
+        EngineNoir <span>// zcc ctf</span>
+      </a>
+      <nav aria-label="CTF">
+        <a href="../flag_submit.html">← Mission control</a>
+        <span class="hud-counter" data-hud-count>flags</span>
+      </nav>
+    </header>
+
+    <main id="main" class="lesson">
+      <header class="lesson-head">
+        <p class="eyebrow">Mission 03 · 1 flag</p>
+        <h1 class="cursor-blink">What is JavaScript?</h1>
+      </header>
+
+      <div class="prose">
+        <p>
+          JavaScript is a programming language used for web development. Most interactions on
+          a given website are executed by JavaScript.
+        </p>
+        <p>
+          Below you can press a button which will run JavaScript code to print the flag in the
+          <em>console</em>. To view the console, open the Web Developer Tools (<kbd>F12</kbd>)
+          and select the <em>Console</em> tab.
+        </p>
+      </div>
+
+      <figure class="devtools-demo" data-feature="console"></figure>
+
+      <div class="prose">
+        <div class="callout">
+          <p class="callout-title">Try it</p>
+          <p>Open the console first, then press the button.</p>
+          <button id="JSFlagButton" class="JS-button">Print Flag</button>
         </div>
 
-        <div class="middle">
-            <h2>What is JavaScript?</h2>
-            <p>
-              JavaScript is a programming language used for web development. 
-              Most interactions on a given website are executed by JavaScript.
-              Below you can press a button which will run the JavaScript code to
-              print the flag on the network log. To view the log, use Web Developer Tools
-              (F12) and select the <em>console</em> tab.<br><br>
+        <p>
+          JavaScript is broad and widely used. To dive further into it, consider learning and practising at
+          <a href="https://www.w3schools.com/js/default.asp" target="_blank" rel="noopener">W3Schools: JavaScript</a>.
+        </p>
+      </div>
+    </main>
 
-              <img src="../../images/console.png"><br><br>
-
-              JavaScript is broad and widely used. To dive further into it, consider 
-              learning and practising <a href="https://www.w3schools.com/js/default.asp"><u>here</u></a>.<br><br>
-
-              <button id="JSFlagButton" class="JS-button">Print Flag</button>
-            </p>
-        </div>
-    </div>
-</body>
-
-
-
+    <footer class="ctf-footer">ZCC web CTF · made by EngineNoir for students learning web technology</footer>
+  </body>
 </html>
