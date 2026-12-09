@@ -29,6 +29,7 @@ js/ctf/devtools-demo.js    animated "where do I find it?" clips with browser tog
 js/ctf/challenges/*.js     the (deliberately obfuscated) challenge scripts
 
 images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
+                           (after changing favicon.svg, raise ?v=2 in the icon links so browsers reload it)
 tools/hash-flags.js        generates verifiers for new flags
 ```
 
