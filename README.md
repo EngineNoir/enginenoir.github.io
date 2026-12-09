@@ -97,7 +97,8 @@ js/hardware/data/presets.js    the "Start from" builds, including the broken one
 js/hardware/engine/evaluate.js all calculations and compatibility checks; tuning numbers in HW.MODEL
 js/hardware/engine/metrics.js  the rows under "Performance", with their explanations
 js/hardware/engine/boot.js     order of the "Power on" boot log
-js/hardware/panels/            "deep dive" close-ups: registry.js + one file per panel (vram.js)
+js/hardware/panels/            "deep dive" close-ups: registry.js + one file per panel
+                               (vram.js: GPU memory, hdd-defrag.js: fragmentation and defragmenting)
 js/hardware/ui/viewer3d.js     small 3D viewer for the models (no libraries; drag or arrow keys to rotate)
 js/hardware/ui/drag-drop.js    dragging (mouse/pen anywhere, touch from the ⠿ grip)
 js/hardware/ui/simulator.js    draws everything and handles clicks and drops
@@ -118,5 +119,9 @@ Common changes:
   `js/hardware/panels/my-panel.js` that calls `HW.registerPanel({...})` (the fields are
   explained at the top of `registry.js`), and add its `<script>` tag to both pages right
   after `panels/vram.js`. Setting `category: "hdd"` adds a button to that component in the inspector.
+
+Prices in `components.js` are rough euro street prices. RAM, graphics cards, SSDs and
+hard drives were updated in December 2026 (the memory shortage made RAM about 4× and
+storage about 2× as expensive); update the `price` fields when the market changes.
 
 The build is saved in `localStorage` (`hw_build_v1`) so a refresh keeps it.

@@ -9,6 +9,7 @@
  *     title: { en: "Hard drive: defragmenting", nl: "Harde schijf: defragmenteren" },
  *     category: "hdd",                                     // optional: the inspector links here for this category
  *     available(result) { return !!result.parts.hdd; },    // can it be shown for this build?
+ *     unavailable: { en: "Install a hard drive first.", nl: "…" }, // optional: shown when not available
  *     render(container, result) { ... },                   // draw into container (called after every change)
  *     stop() { ... },                                      // optional: stop timers/animations when hidden
  *   });
@@ -16,7 +17,8 @@
  * result is what HW.evaluate(build) returns (parts, ctx, issues).
  * Put a new panel in its own file in js/hardware/panels/ and add a <script> tag
  * for it to both simulator pages, after registry.js and before ui/simulator.js.
- * Ideas: HDD seek/defragmentation, file search on SSD vs HDD, GPU shader cores, boot order.
+ * Existing panels: vram.js (GPU memory), hdd-defrag.js (hard drive fragmentation).
+ * Ideas: file search on SSD vs HDD, GPU shader cores, boot order.
  */
 HW.PANELS = [];
 

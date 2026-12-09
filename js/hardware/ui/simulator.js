@@ -429,8 +429,12 @@
     const panel = HW.PANELS.find((p) => p.id === state.panel);
     const body = $("hw-panel-body");
     if (HW.PANELS.length === 1) body.insertAdjacentHTML("beforebegin", `<h3>${esc(HW.L(panel.title))}</h3>`);
-    if (panel.available(result)) panel.render(body, result);
-    else body.innerHTML = `<p class="dim">${t("panels.unavailable")}</p>`;
+    if (panel.available(result)) {
+      panel.render(body, result);
+    } else {
+      if (panel.stop) panel.stop();
+      body.innerHTML = `<p class="dim">${panel.unavailable ? esc(HW.L(panel.unavailable)) : t("panels.unavailable")}</p>`;
+    }
   }
 
   /* ======================= Events ======================= */
