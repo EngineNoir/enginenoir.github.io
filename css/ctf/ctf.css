@@ -28,6 +28,7 @@
   --cyan: #5cd8ff;         /* links */
   --amber: #ffc24a;        /* warnings, highlights */
   --red: #ff6b6b;          /* errors */
+  --screen: #1a1b26;       /* deep indigo "screen" behind gallery images */
 
   --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
   --font-sans: "IBM Plex Sans", system-ui, "Segoe UI", Roboto, sans-serif;
@@ -485,9 +486,14 @@ label {
   place-items: center;
   aspect-ratio: 1;
   padding: 0.75rem;
-  background: var(--panel);
+  background: var(--screen);
   border: 1px solid var(--line);
   border-radius: var(--radius);
+  /* bezel: thin green edge + soft inner shadow, like a small monitor */
+  box-shadow:
+    inset 0 0 0 4px var(--panel),
+    inset 0 0 0 5px var(--green-dim),
+    inset 0 0 24px rgba(0, 0, 0, 0.55);
   color: var(--text-dim);
   font-family: var(--font-mono);
   font-size: 0.85rem;
