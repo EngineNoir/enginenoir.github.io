@@ -106,6 +106,7 @@ HW.CATEGORIES = [
       { key: "boostGHz", label: { en: "Boost clock", nl: "Boostkloksnelheid" }, unit: "GHz" },
       { key: "ipc", label: { en: "IPC (relative, higher = newer design)", nl: "IPC (relatief, hoger = nieuwer ontwerp)" } },
       { key: "powerW", label: { en: "TDP (heat / power)", nl: "TDP (warmte / stroom)" }, unit: "W" },
+      { key: "cacheMB", label: { en: "L3 cache (fast memory on the chip)", nl: "L3-cache (snel geheugen op de chip)" }, unit: "MB" },
       { key: "igpu", label: { en: "Integrated graphics", nl: "Ingebouwde graphics" }, values: { 0: { en: "none", nl: "geen" } } },
       { key: "generation", label: { en: "Generation (firmware needed)", nl: "Generatie (benodigde firmware)" } },
     ],
@@ -373,36 +374,38 @@ HW.PARTS = [
     note: { en: "Skips most tests when nothing changed since the last start.", nl: "Slaat de meeste tests over als er sinds de vorige start niets veranderd is." },
     mode: "uefi", firmware: "UEFI", version: "3.40 (Fast Boot)", cpuSupport: 2, postSeconds: 2, nvmeBoot: true, secureBoot: true, price: 0 },
 
-  /* Processors — engine uses: socket, cores, threads, boostGHz, ipc, powerW, igpu (graphics points, 0 = none), generation */
+  /* Processors — engine uses: socket, cores, threads, boostGHz, ipc, powerW, igpu (graphics points, 0 = none), generation.
+     cacheMB (L3 cache) is used by the memory-hierarchy deep dive. */
   { id: "cpu-am4-4c", category: "cpu", name: { en: "4-core with graphics (AM4)", nl: "4-core met graphics (AM4)" },
     note: { en: "Budget chip with integrated graphics: no graphics card needed for office work.", nl: "Budgetchip met ingebouwde graphics: geen videokaart nodig voor kantoorwerk." },
-    socket: "AM4", cores: 4, threads: 8, baseGHz: 3.7, boostGHz: 4.2, ipc: 1.0, powerW: 65, igpu: 8, generation: 1, price: 90 },
+    socket: "AM4", cores: 4, threads: 8, baseGHz: 3.7, boostGHz: 4.2, ipc: 1.0, powerW: 65, igpu: 8, cacheMB: 8, generation: 1, price: 90 },
   { id: "cpu-am4-8c", category: "cpu", name: { en: "8-core (AM4)", nl: "8-core (AM4)" },
-    socket: "AM4", cores: 8, threads: 16, baseGHz: 3.4, boostGHz: 4.6, ipc: 1.1, powerW: 105, igpu: 0, generation: 1, price: 170 },
+    socket: "AM4", cores: 8, threads: 16, baseGHz: 3.4, boostGHz: 4.6, ipc: 1.1, powerW: 105, igpu: 0, cacheMB: 32, generation: 1, price: 170 },
   { id: "cpu-am5-6c", category: "cpu", name: { en: "6-core (AM5)", nl: "6-core (AM5)" },
     note: { en: "Newer generation: needs updated firmware.", nl: "Nieuwere generatie: heeft bijgewerkte firmware nodig." },
-    socket: "AM5", cores: 6, threads: 12, baseGHz: 4.7, boostGHz: 5.3, ipc: 1.3, powerW: 105, igpu: 4, generation: 2, price: 220 },
+    socket: "AM5", cores: 6, threads: 12, baseGHz: 4.7, boostGHz: 5.3, ipc: 1.3, powerW: 105, igpu: 4, cacheMB: 32, generation: 2, price: 220 },
   { id: "cpu-am5-16c", category: "cpu", name: { en: "16-core flagship (AM5)", nl: "16-core topmodel (AM5)" },
     note: { en: "Huge multi-core power, and a lot of heat to remove.", nl: "Enorm veel multi-core-kracht, en veel warmte om af te voeren." },
-    socket: "AM5", cores: 16, threads: 32, baseGHz: 4.5, boostGHz: 5.7, ipc: 1.35, powerW: 170, igpu: 4, generation: 2, price: 600 },
+    socket: "AM5", cores: 16, threads: 32, baseGHz: 4.5, boostGHz: 5.7, ipc: 1.35, powerW: 170, igpu: 4, cacheMB: 64, generation: 2, price: 600 },
   { id: "cpu-lga1700-14c", category: "cpu", name: { en: "14-core hybrid (LGA1700)", nl: "14-core hybride (LGA1700)" },
     note: { en: "6 fast performance cores + 8 efficient cores.", nl: "6 snelle performance-cores + 8 zuinige efficiency-cores." },
-    socket: "LGA1700", cores: 14, threads: 20, baseGHz: 3.5, boostGHz: 5.1, ipc: 1.25, powerW: 125, igpu: 6, generation: 1, price: 320 },
+    socket: "LGA1700", cores: 14, threads: 20, baseGHz: 3.5, boostGHz: 5.1, ipc: 1.25, powerW: 125, igpu: 6, cacheMB: 24, generation: 1, price: 320 },
 
-  /* Cooling — engine uses: coolerType, ratedW (the CPU power it keeps at about 85 °C), noiseDb, powerW */
+  /* Cooling — engine uses: coolerType, ratedW (the CPU power it keeps at about 85 °C), noiseDb, powerW.
+     heatCapacityJK (joules needed to warm the CPU + cooler by 1 °C; bigger = heats up more slowly) is used by the thermals deep dive. */
   { id: "cool-passive", category: "cooler", name: { en: "Passive heatsink", nl: "Passief koelblok" },
-    coolerType: "passive", ratedW: 65, noiseDb: 0, powerW: 0, price: 35 },
+    coolerType: "passive", ratedW: 65, heatCapacityJK: 45, noiseDb: 0, powerW: 0, price: 35 },
   { id: "cool-stock", category: "cooler", name: { en: "Stock air cooler", nl: "Standaard luchtkoeler" },
     note: { en: "The small cooler that comes in the box with many CPUs.", nl: "De kleine koeler die bij veel CPU's in de doos zit." },
-    coolerType: "air", ratedW: 95, noiseDb: 38, powerW: 2, price: 15 },
+    coolerType: "air", ratedW: 95, heatCapacityJK: 12, noiseDb: 38, powerW: 2, price: 15 },
   { id: "cool-tower", category: "cooler", name: { en: "Tower air cooler", nl: "Torenkoeler (lucht)" },
-    coolerType: "air", ratedW: 180, noiseDb: 31, powerW: 3, price: 50 },
+    coolerType: "air", ratedW: 180, heatCapacityJK: 45, noiseDb: 31, powerW: 3, price: 50 },
   { id: "cool-aio", category: "cooler", name: { en: "All-in-one water cooler, 240 mm", nl: "All-in-one waterkoeler, 240 mm" },
     note: { en: "Closed loop: pump, tubes and radiator come pre-filled.", nl: "Gesloten systeem: pomp, slangen en radiator komen voorgevuld." },
-    coolerType: "water", ratedW: 250, noiseDb: 29, powerW: 8, price: 110 },
+    coolerType: "water", ratedW: 250, heatCapacityJK: 120, noiseDb: 29, powerW: 8, price: 110 },
   { id: "cool-loop", category: "cooler", name: { en: "Custom water loop, 360 mm", nl: "Custom waterkoeling, 360 mm" },
     note: { en: "Self-built loop with a reservoir: best cooling, most work.", nl: "Zelfgebouwd circuit met reservoir: beste koeling, meeste werk." },
-    coolerType: "water", ratedW: 400, noiseDb: 26, powerW: 15, price: 350 },
+    coolerType: "water", ratedW: 400, heatCapacityJK: 350, noiseDb: 26, powerW: 15, price: 350 },
 
   /* Memory — engine uses: ramType, capacityGB, modules, speedMT */
   { id: "ram-ddr4-8", category: "ram", name: { en: "8 GB DDR4-2666 (1 × 8)", nl: "8 GB DDR4-2666 (1 × 8)" },
