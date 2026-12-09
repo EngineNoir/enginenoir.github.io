@@ -74,6 +74,9 @@ HW.STRINGS = {
     "inspector.installedIn": "Installed in your build.",
     "inspector.notInstalled": "Not installed.",
     "inspector.tapHint": "Tip: tap a highlighted slot to install this part.",
+    "inspector.rotate": "Drag or use the arrow keys to rotate",
+    "inspector.model": "3D model of {name}",
+    "inspector.example": "The model shows an example part.",
 
     "report.title": "Results",
     "report.power": "Power on",
@@ -169,6 +172,9 @@ HW.STRINGS = {
     "inspector.installedIn": "Zit in jouw computer.",
     "inspector.notInstalled": "Niet geïnstalleerd.",
     "inspector.tapHint": "Tip: tik op een opgelicht slot om dit onderdeel te installeren.",
+    "inspector.rotate": "Sleep of gebruik de pijltjestoetsen om te draaien",
+    "inspector.model": "3D-model van {name}",
+    "inspector.example": "Het model toont een voorbeeldonderdeel.",
 
     "report.title": "Resultaten",
     "report.power": "Aanzetten",

@@ -166,7 +166,7 @@
         .map((c) => {
           const filled = HW.slotsFor(c.id).filter((s) => state.build[s.id]).length;
           return `<button type="button" class="chip${c.id === state.category ? " is-active" : ""}" data-category="${c.id}" aria-pressed="${c.id === state.category}">
-              ${esc(HW.L(c.name))}${filled ? ' <span class="chip-dot" aria-hidden="true"></span>' : ""}
+              ${HW.icon(c.id, "icon icon--chip")}${esc(HW.L(c.name))}${filled ? ' <span class="chip-dot" aria-hidden="true"></span>' : ""}
             </button>`;
         })
         .join("");
@@ -184,6 +184,7 @@
       return `<li class="part-card${installedIn ? " is-installed" : ""}${isSelected ? " is-selected" : ""}${isArmed ? " is-armed" : ""}"
               data-drag-part="${part.id}" data-select-part="${part.id}" tabindex="0">
           <span class="grip" aria-hidden="true">⠿</span>
+          ${HW.icon(part.category, "icon icon--card")}
           <span class="part-body">
             <span class="part-name">${esc(HW.L(part.name))}</span>
             <span class="part-specs">${esc(cardSpecsText(part))}</span>
@@ -225,14 +226,16 @@
             <span class="slot-part-name">${esc(HW.L(part.name))}</span>
             <span class="slot-part-spec">${esc(cardSpecsText(part))}</span>
           </span>
-        </div>
-        <button type="button" class="slot-remove" data-remove="${slot.id}" aria-label="${t("part.remove")}: ${esc(HW.L(part.name))}">×</button>`;
+        </div>`;
     } else {
       const hint = available ? t("slot.drop", { name: esc(HW.L(HW.getCategory(slot.category).name)) }) : t("slot.unavailable");
-      inner = `<span class="slot-hint">${hint}</span>`;
+      inner = `<span class="slot-hint">${hint}</span>${HW.icon(slot.category, "icon icon--ghost")}`;
     }
     return `<div class="${classes.join(" ")}" data-slot="${slot.id}" role="button" tabindex="0" aria-label="${label}${part ? ": " + esc(HW.L(part.name)) : ""}">
-        <span class="slot-label">${label}</span>${inner}
+        <div class="slot-head">
+          <span class="slot-label">${HW.icon(slot.category, "icon icon--label")}<span>${label}</span></span>
+          ${part ? `<button type="button" class="slot-remove" data-remove="${slot.id}" aria-label="${t("part.remove")}: ${esc(HW.L(part.name))}">×</button>` : ""}
+        </div>${inner}
       </div>`;
   }
 
@@ -244,6 +247,36 @@
   }
 
   /* ---------- Inspector ---------- */
+
+  /* One 3D viewer for the whole page: its canvas moves into each new inspector view. */
+  const viewerCanvas = document.createElement("canvas");
+  viewerCanvas.className = "viewer3d";
+  viewerCanvas.tabIndex = 0;
+  viewerCanvas.setAttribute("role", "img");
+  const viewer = HW.createViewer ? HW.createViewer(viewerCanvas) : null;
+  let viewerModelKey = null;
+
+  function viewerHtml(part, category) {
+    if (!viewer) return "";
+    return `<figure class="viewer">
+        <div class="viewer-host"></div>
+        <figcaption>${t("inspector.rotate")}</figcaption>
+      </figure>`;
+  }
+
+  function mountViewer(part, category) {
+    const host = $("hw-inspector").querySelector(".viewer-host");
+    if (!host || !viewer) return;
+    host.appendChild(viewerCanvas);
+    const key = part ? part.id : category.id;
+    viewerCanvas.setAttribute("aria-label", t("inspector.model", { name: HW.L(part ? part.name : category.name) }));
+    if (key !== viewerModelKey) {
+      viewerModelKey = key;
+      viewer.setModel(HW.modelFor(part || category.id));
+      viewer.spin();
+    }
+  }
+
   function renderInspector() {
     const el = $("hw-inspector");
     const sel = state.selected;
@@ -263,9 +296,11 @@
     const about = `<h4>${t("inspector.category")}</h4><p>${esc(HW.L(category.description))}</p>`;
 
     if (!part) {
-      el.innerHTML = `<p class="label">${esc(HW.L(category.name))}</p>
+      el.innerHTML = `<p class="label inspector-label">${HW.icon(category.id, "icon icon--label")}${esc(HW.L(category.name))}</p>
         <h3>${esc(HW.L(HW.getSlot(sel.slotId).label))}</h3>
-        <p class="dim">${t("slot.empty")}</p>${about}${panelLink}`;
+        <p class="dim">${t("slot.empty")} ${t("inspector.example")}</p>
+        ${viewerHtml()}${about}${panelLink}`;
+      mountViewer(null, category);
       return;
     }
 
@@ -282,8 +317,9 @@
       : `<button type="button" class="btn-mini" data-install="${part.id}">${t("part.install")}</button>`;
 
     el.innerHTML = `
-      <p class="label">${esc(HW.L(category.name))}</p>
+      <p class="label inspector-label">${HW.icon(category.id, "icon icon--label")}${esc(HW.L(category.name))}</p>
       <h3>${esc(HW.L(part.name))}</h3>
+      ${viewerHtml()}
       ${part.note ? `<p>${esc(HW.L(part.note))}</p>` : ""}
       <p class="inspector-status">${installedIn ? t("inspector.installedIn") : t("inspector.notInstalled")}</p>
       <div class="inspector-actions">${actions}${panelLink}</div>
@@ -291,6 +327,7 @@
       <h4>${t("inspector.specs")}</h4>
       <dl class="spec-table">${rows}${priceRow}</dl>
       ${about}`;
+    mountViewer(part, category);
   }
 
   /* ---------- Report: power button, problems, metrics ---------- */
