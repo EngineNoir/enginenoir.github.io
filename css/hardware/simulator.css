@@ -1,0 +1,606 @@
+/*
+ * simulator.css — the hardware simulator. Builds on css/site.css (colours, fonts, cards, buttons).
+ *
+ * Sections:
+ *   1. Extra tokens
+ *   2. Page layout (drawer · build · results)
+ *   3. Chips and small buttons
+ *   4. Parts drawer
+ *   5. Case + desk, and slot placement   ← move slots around here
+ *   6. Slots
+ *   7. Inspector
+ *   8. Results: boot log, problems, metrics
+ *   9. Deep dive: VRAM
+ *  10. Dragging
+ */
+
+/* ===================== 1. Extra tokens ===================== */
+:root {
+  --surface-2: #1a1c1f;
+  --pcb: #121714;            /* motherboard: a hint of circuit-board green */
+  --good: #7fb069;
+  --bad: #e06c6c;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+.sim-intro { max-width: 48rem; }
+
+/* the simulator gets more width than the normal text column */
+#hw-app.container { width: min(100% - 2rem, 1560px); }
+
+.sim-intro ol { padding-left: 1.2rem; color: var(--text-dim); }
+
+.dim { color: var(--text-dim); }
+
+/* ===================== 2. Page layout ===================== */
+.sim-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: var(--gap);
+}
+
+.sim-toolbar .label { margin: 0 0.5rem 0 0; }
+
+.sim-layout {
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: 1fr;
+  grid-template-areas: "side" "build" "report";
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .sim-layout {
+    grid-template-columns: minmax(17rem, 21rem) 1fr;
+    grid-template-areas: "side build" "side report";
+  }
+}
+
+@media (min-width: 1280px) {
+  .sim-layout {
+    grid-template-columns: 18rem minmax(0, 1fr) 20rem;
+    grid-template-areas: "side build report";
+  }
+}
+
+.sim-side { grid-area: side; display: grid; gap: var(--gap); }
+.sim-build { grid-area: build; display: grid; gap: var(--gap); }
+.sim-report { grid-area: report; }
+
+/* panels reuse .card from site.css, minus the hover effect */
+.sim-layout .card,
+.sim-panels.card { padding: 1.1rem; }
+
+.sim-layout .card:hover { border-color: var(--line); }
+
+.sim-layout h2,
+.sim-panels h2 { font-size: 1rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.9rem; }
+
+.sim-layout h3 { font-size: 1.05rem; }
+
+.sim-layout h4 {
+  margin: 1.1rem 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.sim-layout p { font-size: 0.95rem; }
+
+.sim-panels { margin-top: var(--gap); }
+
+/* ===================== 3. Chips and small buttons ===================== */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.7rem;
+  font: 500 0.8rem/1.3 var(--font-body);
+  color: var(--text-dim);
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  cursor: pointer;
+}
+
+.chip:hover { color: var(--text); border-color: var(--text-dim); }
+
+.chip.is-active,
+.chip[aria-pressed="true"] { color: var(--bg); background: var(--text); border-color: var(--text); }
+
+.chip-quiet { border-style: dashed; }
+
+.chip-dot { width: 0.4rem; height: 0.4rem; background: var(--accent); }
+
+.btn-mini {
+  padding: 0.25rem 0.6rem;
+  font: 600 0.72rem/1.4 var(--font-display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bg);
+  background: var(--text);
+  border: 1px solid var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-mini:hover { background: var(--accent); border-color: var(--accent); }
+
+.btn-mini--outline { color: var(--text); background: transparent; border-color: var(--line-strong); }
+
+.btn-mini--outline:hover { color: var(--text); background: transparent; border-color: var(--accent); }
+
+/* ===================== 4. Parts drawer ===================== */
+.drawer-tabs { display: grid; gap: 0.6rem; }
+
+.drawer-group { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+
+.drawer-group-name {
+  width: 100%;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.drawer-hint { margin: 0.9rem 0 0.5rem; font-size: 0.85rem !important; color: var(--text-dim); }
+
+.part-list { display: grid; gap: 0.4rem; margin: 0; padding: 0; list-style: none; }
+
+.part-card {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.55rem 0.6rem;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.part-card:hover { border-color: var(--line-strong); }
+
+.part-card.is-selected { border-color: var(--text-dim); }
+
+.part-card.is-armed { border-color: var(--accent); }
+
+.part-card.is-installed { background: transparent; }
+
+.part-body, .part-side { display: grid; gap: 0.1rem; }
+
+.part-side { justify-items: end; }
+
+.part-name { font-weight: 600; font-size: 0.92rem; line-height: 1.3; }
+
+.part-specs, .part-price { font-size: 0.78rem; color: var(--text-dim); line-height: 1.35; }
+
+.part-installed { font-size: 0.75rem; color: var(--good); white-space: nowrap; }
+
+.grip {
+  color: var(--text-dim);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: grab;
+  touch-action: none;  /* touch drags start from here; the rest of the card scrolls the page */
+  padding: 0.2rem;
+}
+
+.drawer-remove-hint {
+  display: none;
+  margin: 0.6rem 0 0;
+  padding: 0.8rem;
+  text-align: center;
+  border: 1px dashed var(--bad);
+  color: var(--bad);
+  font-size: 0.85rem !important;
+}
+
+/* ===================== 5. Case + desk, slot placement ===================== */
+.case-grid {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* On wide screens the case looks like a (very schematic) PC seen from the side:
+   the motherboard with its slots on the left, the drive bay right, the PSU at the bottom.
+   grid-area is: row-start / column-start / row-end / column-end */
+@media (min-width: 720px) {
+  .case-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 0.9fr);
+    grid-template-rows: 3.4rem repeat(4, minmax(5.2rem, auto)) auto;
+    column-gap: 0.6rem;
+    row-gap: 0.6rem;
+    padding: 0.4rem;
+  }
+
+  .case-grid [data-slot="motherboard"] { grid-area: 1 / 1 / 6 / 5; margin: -0.4rem; }
+  .case-grid [data-slot="io"]          { grid-area: 2 / 1 / 4 / 2; }
+  .case-grid [data-slot="cpu"]         { grid-area: 2 / 2 / 3 / 3; }
+  .case-grid [data-slot="cooler"]      { grid-area: 2 / 3 / 3 / 4; }
+  .case-grid [data-slot="ram"]         { grid-area: 2 / 4 / 4 / 5; }
+  .case-grid [data-slot="bios"]        { grid-area: 3 / 2 / 4 / 3; }
+  .case-grid [data-slot="ssd"]         { grid-area: 3 / 3 / 4 / 4; }
+  .case-grid [data-slot="gpu"]         { grid-area: 4 / 1 / 5 / 5; }
+  .case-grid [data-slot="pcie1"]       { grid-area: 5 / 1 / 6 / 3; }
+  .case-grid [data-slot="pcie2"]       { grid-area: 5 / 3 / 6 / 5; }
+  .case-grid [data-slot="hdd"]         { grid-area: 1 / 5 / 4 / 6; margin-left: 0.5rem; }
+  .case-grid .case-vent                { grid-area: 4 / 5 / 6 / 6; margin-left: 0.5rem; }
+  .case-grid [data-slot="psu"]         { grid-area: 6 / 1 / 7 / 6; margin-top: 0.6rem; }
+}
+
+.case-grid [data-slot="motherboard"] { grid-column: 1 / -1; }
+
+/* decorative fan grille in the empty corner of the case */
+.case-vent {
+  display: none;
+  border: 1px solid var(--line);
+  background: repeating-linear-gradient(0deg, transparent 0 7px, var(--line) 7px 8px);
+  opacity: 0.6;
+}
+
+@media (min-width: 720px) {
+  .case-vent { display: block; }
+}
+
+.desk {
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: 2fr 1.4fr 1fr;
+}
+
+@media (max-width: 560px) {
+  .desk { grid-template-columns: 1fr; }
+}
+
+/* ===================== 6. Slots ===================== */
+.slot {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-height: 4.6rem;
+  padding: 0.5rem 0.6rem;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s, box-shadow 0.15s;
+}
+
+.slot.is-empty { border-style: dashed; background: transparent; }
+
+.slot--board.is-empty { background: rgba(12, 13, 14, 0.75); }
+
+.slot:hover { border-color: var(--text-dim); }
+
+.slot-label {
+  font-family: var(--font-display);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.slot-label { padding-right: 1.4rem; }
+
+/* narrow slots on the board only show the part name; the inspector has the details */
+@media (min-width: 720px) {
+  .slot--board:not([data-slot="gpu"]):not([data-slot^="pcie"]) .slot-part-spec,
+  .slot[data-slot="hdd"] .slot-part-spec { display: none; }
+}
+
+/* with a mouse the whole part is the handle, so the grip icon in slots is not needed */
+@media (pointer: fine) {
+  .slot .grip { display: none; }
+}
+
+.slot-hint { font-size: 0.78rem; color: var(--text-dim); opacity: 0.8; }
+
+.slot-part { display: flex; gap: 0.4rem; align-items: flex-start; cursor: grab; user-select: none; -webkit-user-select: none; }
+
+.slot-part-text { display: grid; gap: 0.1rem; min-width: 0; }
+
+.slot-part-name { font-weight: 600; font-size: 0.85rem; line-height: 1.25; }
+
+.slot-part-spec { font-size: 0.72rem; color: var(--text-dim); line-height: 1.3; }
+
+.slot-remove {
+  position: absolute;
+  top: 0.2rem;
+  right: 0.25rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1;
+  color: var(--text-dim);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.slot-remove:hover { color: var(--bad); }
+
+/* the motherboard is the big board behind the other slots */
+.slot[data-slot="motherboard"] {
+  z-index: 0;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 1rem;
+  background: var(--pcb);
+  background-image:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 22px 22px;
+  background-position: -1px -1px;
+}
+
+.slot[data-slot="motherboard"].is-empty { background-color: transparent; background-image: none; }
+
+.slot[data-slot="motherboard"] .slot-part-spec { display: none; }
+
+@media (min-width: 720px) {
+  .slot[data-slot="motherboard"] { padding-right: 2.2rem; }
+}
+
+/* states: problems, selection, drag targets */
+.slot.is-error { border-color: var(--bad); border-style: solid; box-shadow: inset 3px 0 0 var(--bad); }
+
+.slot.is-warn { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
+
+.slot.is-selected { border-color: var(--text); }
+
+.slot.is-unavailable {
+  cursor: not-allowed;
+  background: repeating-linear-gradient(135deg, transparent 0 6px, var(--line) 6px 7px);
+}
+
+.slot.is-unavailable:not(.is-error) { opacity: 0.55; }
+
+.slot.is-target { border-color: var(--accent); border-style: solid; }
+
+.slot.is-over { background: rgba(227, 193, 73, 0.14); box-shadow: 0 0 0 2px var(--accent); }
+
+/* ===================== 7. Inspector ===================== */
+.inspector-status { color: var(--text-dim); font-size: 0.85rem !important; margin-bottom: 0.5rem; }
+
+.inspector-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+.inspector-tip { margin-top: 0.6rem; font-size: 0.85rem !important; color: var(--accent); }
+
+.spec-table { margin: 0; border-top: 1px solid var(--line); font-size: 0.88rem; }
+
+.spec-table > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.spec-table dt { color: var(--text-dim); }
+
+.spec-table dd { margin: 0; text-align: right; font-weight: 500; }
+
+/* ===================== 8. Results ===================== */
+.power-row { display: flex; align-items: center; gap: 0.75rem; }
+
+.power-button { cursor: pointer; }
+
+.power-button:disabled { opacity: 0.6; cursor: progress; }
+
+.boot-verdict { font-size: 1.2rem; }
+.boot-verdict.is-good { color: var(--good); }
+.boot-verdict.is-bad { color: var(--bad); }
+
+.boot-log {
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+  font: 0.78rem/1.55 var(--font-mono);
+  color: var(--text-dim);
+}
+
+.boot-log:not(:empty) { padding: 0.7rem; background: #08090a; border: 1px solid var(--line); }
+
+.boot-log .is-ok { color: var(--good); }
+.boot-log .is-warn { color: var(--accent); }
+.boot-log .is-fail, .boot-log .is-error { color: var(--bad); }
+.boot-log .is-sub { padding-left: 1.2em; text-indent: -1.2em; white-space: pre-wrap; }
+.boot-log .is-final { margin-top: 0.3rem; font-weight: 700; }
+
+.sim-report h3 {
+  margin: 1.3rem 0 0.5rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.issue-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.35rem; }
+
+.issue-button {
+  display: grid;
+  gap: 0.15rem;
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  font: 0.85rem/1.4 var(--font-body);
+  color: var(--text);
+  background: var(--surface-2);
+  border: 0;
+  border-left: 3px solid var(--line-strong);
+  cursor: pointer;
+}
+
+.issue-button:hover { background: #202226; }
+
+.issue-level {
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.issue.is-error .issue-button { border-left-color: var(--bad); }
+.issue.is-error .issue-level { color: var(--bad); }
+.issue.is-warn .issue-button { border-left-color: var(--accent); }
+.issue.is-warn .issue-level { color: var(--accent); }
+
+.metrics { border-top: 1px solid var(--line); }
+
+.metric { border-bottom: 1px solid var(--line); }
+
+.metric summary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.15rem 0.75rem;
+  padding: 0.5rem 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.metric summary::-webkit-details-marker { display: none; }
+
+.metric-label { font-size: 0.85rem; color: var(--text-dim); }
+
+.metric-label::after { content: " ⓘ"; font-size: 0.75em; opacity: 0.6; }
+
+.metric-value { font-size: 0.85rem; font-weight: 600; text-align: right; }
+
+.metric.is-unknown .metric-value { color: var(--text-dim); font-weight: 400; }
+
+.metric p { margin: 0 0 0.6rem; font-size: 0.85rem !important; color: var(--text-dim); }
+
+.meter { grid-column: 1 / -1; height: 4px; background: var(--line); }
+
+.meter.is-none { background: transparent; height: 0; }
+
+.meter span { display: block; height: 100%; background: var(--text-dim); transition: width 0.3s; }
+
+.meter.is-good span { background: var(--good); }
+.meter.is-ok span { background: var(--accent); }
+.meter.is-bad span { background: var(--bad); }
+
+/* ===================== 9. Deep dive: VRAM ===================== */
+.panel-tabs:not(:empty) { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; }
+
+.panel-body p { color: var(--text-dim); max-width: 60rem; }
+
+.panel-body strong { color: var(--text); }
+
+.panel-body .is-bad { color: var(--bad); }
+
+.vram-source { font-size: 0.95rem; }
+
+.vram-toggles { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1rem 0; }
+
+.vram-toggle {
+  display: inline-flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  padding: 0.35rem 0.7rem;
+  font: 500 0.82rem/1.3 var(--font-body);
+  color: var(--text-dim);
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  cursor: pointer;
+}
+
+.vram-toggle:hover { color: var(--text); }
+
+.vram-toggle[aria-pressed="true"] { color: var(--text); border-color: var(--text); background: var(--surface-2); }
+
+.vram-toggle-size { font-size: 0.75rem; color: var(--text-dim); }
+
+.vram-map {
+  display: grid;
+  grid-template-columns: repeat(16, minmax(0, 1fr));
+  gap: 3px;
+  padding: 0.6rem;
+  background: #08090a;
+  border: 1px solid var(--line-strong);
+}
+
+@media (max-width: 560px) {
+  .vram-map { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+}
+
+.vram-map--spill { border-color: var(--bad); border-style: dashed; }
+
+.vram-spill-label { margin: 0.8rem 0 0.3rem; font-size: 0.8rem; color: var(--bad) !important; }
+
+.vram-block { aspect-ratio: 2 / 1; background: var(--line); }
+
+.vram-block.is-new { animation: vram-fill 0.35s both; animation-delay: calc(var(--i) * 6ms); }
+
+@keyframes vram-fill {
+  from { opacity: 0; transform: scale(0.6); }
+}
+
+/* colours per kind of data; keep in sync with HW.VRAM_KINDS in data/workloads.js */
+[data-kind="system"] { background: #6b6e73; }
+[data-kind="framebuffer"] { background: #e3c149; }
+[data-kind="textures"] { background: #5b8bd0; }
+[data-kind="geometry"] { background: #7fb069; }
+[data-kind="shaders"] { background: #a88ac4; }
+[data-kind="raytracing"] { background: #de8a5a; }
+[data-kind="video"] { background: #4fb3a9; }
+[data-kind="weights"] { background: #d0605e; }
+[data-kind="activations"] { background: #e6a3a0; }
+
+.vram-legend {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: 0.8rem 1.5rem;
+  margin: 1.2rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.85rem;
+}
+
+.vram-legend li { display: flex; gap: 0.6rem; align-items: flex-start; }
+
+.vram-swatch { flex: none; width: 0.9rem; height: 0.9rem; margin-top: 0.2rem; }
+
+/* ===================== 10. Dragging ===================== */
+.drag-ghost {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  pointer-events: none;
+  opacity: 0.92;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  padding: 0.5rem 0.6rem;
+  background: var(--surface-2);
+  border: 1px solid var(--accent) !important;
+  list-style: none;
+}
+
+body.is-dragging,
+body.is-dragging * { cursor: grabbing !important; }
+
+body.is-dragging .slot:not(.is-target) { opacity: 0.45; }
+
+.is-drag-source { opacity: 0.4; }
+
+/* dragging an installed part back to the drawer removes it */
+body.is-dragging-installed .drawer-remove-hint { display: block; }
+
+body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12); }
+
+@media (prefers-reduced-motion: reduce) {
+  .vram-block.is-new { animation: none; }
+}

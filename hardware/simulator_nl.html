@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hardwaresimulator · EngineNoir</title>
+    <meta name="description" content="Bouw een computer uit onderdelen en zie hoe elk onderdeel de prestaties, stroom, warmte en het geluid verandert." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="alternate" hreflang="en" href="simulator.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/hardware/simulator.css" />
+  </head>
+
+  <!--
+    Hardware simulator (Dutch version). The other language: simulator.html
+    This page only holds the layout. Everything inside the empty containers
+    (hw-presets, hw-drawer, …) is drawn by js/hardware/ui/simulator.js.
+    Parts, slots and text live in js/hardware/data/ — see README.md, "Hardware simulator".
+  -->
+  <body>
+    <a class="skip-link" href="#main">Naar de inhoud</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">
+          EngineNoir
+        </a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="simulator.html" hreflang="en" lang="en">English</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section">
+        <div class="container sim-intro">
+          <p class="label">Interactief</p>
+          <h1>Hardwaresimulator</h1>
+          <p>
+            Bouw een computer uit onderdelen en ontdek wat elk onderdeel doet. Elke keuze verandert
+            de prestaties, het stroomverbruik, de temperatuur, het geluid en de prijs van het hele systeem.
+          </p>
+          <ol>
+            <li>Kies een categorie bij <strong>Onderdelen</strong> en sleep een onderdeel naar zijn slot (of druk op Installeren).</li>
+            <li>Klik op een onderdeel of slot om in de <strong>Inspector</strong> te lezen wat het doet.</li>
+            <li>Druk op <strong>Aanzetten</strong> om te zien of je computer opstart, en open een resultaat om te leren waarom het zo scoort.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container" id="hw-app">
+          <div class="sim-toolbar" id="hw-presets"></div>
+
+          <div class="sim-layout">
+            <div class="sim-side">
+              <section class="card" aria-labelledby="hw-drawer-title" data-drop-remove>
+                <h2 id="hw-drawer-title">Onderdelen</h2>
+                <div id="hw-drawer"></div>
+              </section>
+              <section class="card" aria-labelledby="hw-inspector-title">
+                <h2 id="hw-inspector-title">Inspector</h2>
+                <div id="hw-inspector"></div>
+              </section>
+            </div>
+
+            <div class="sim-build">
+              <section class="card" aria-labelledby="hw-case-title">
+                <h2 id="hw-case-title">In de kast</h2>
+                <div id="hw-case"></div>
+              </section>
+              <section class="card" aria-labelledby="hw-desk-title">
+                <h2 id="hw-desk-title">Bureau</h2>
+                <div class="desk" id="hw-desk"></div>
+              </section>
+            </div>
+
+            <section class="card sim-report" aria-labelledby="hw-report-title">
+              <h2 id="hw-report-title">Resultaten</h2>
+              <div id="hw-report"></div>
+            </section>
+          </div>
+
+          <section class="card sim-panels" aria-labelledby="hw-panels-title">
+            <h2 id="hw-panels-title">Verdieping</h2>
+            <div id="hw-panels"></div>
+          </section>
+
+          <p class="visually-hidden" id="hw-status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <span>EngineNoir</span>
+        <a href="../index.html">Terug naar home</a>
+      </div>
+    </footer>
+
+    <!-- Order matters: core first, then data, engine, panels, and the UI last. -->
+    <script src="../js/hardware/core.js"></script>
+    <script src="../js/hardware/data/components.js"></script>
+    <script src="../js/hardware/data/slots.js"></script>
+    <script src="../js/hardware/data/workloads.js"></script>
+    <script src="../js/hardware/data/presets.js"></script>
+    <script src="../js/hardware/engine/evaluate.js"></script>
+    <script src="../js/hardware/engine/metrics.js"></script>
+    <script src="../js/hardware/engine/boot.js"></script>
+    <script src="../js/hardware/panels/registry.js"></script>
+    <script src="../js/hardware/panels/vram.js"></script>
+    <script src="../js/hardware/ui/drag-drop.js"></script>
+    <script src="../js/hardware/ui/simulator.js"></script>
+  </body>
+</html>
