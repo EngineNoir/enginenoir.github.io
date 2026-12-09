@@ -9,6 +9,7 @@ index.html                 home page
 misc/videos.html           video recommendations
 content/content_template.html   template for new pages on the main site
 hardware/simulator(_nl).html     hardware simulator (English / Dutch), see "Hardware simulator" below
+escaperoom/escape_room(_nl).html escape room "Operation Deep Freeze" (English / Dutch), see "Escape room" below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
 css/site.css               look of the main site (home, videos, template)
@@ -133,3 +134,40 @@ hard drives were updated in December 2026 (the memory shortage made RAM about 4Ã
 storage about 2Ã— as expensive); update the `price` fields when the market changes.
 
 The build is saved in `localStorage` (`hw_build_v1`) so a refresh keeps it.
+
+## Escape room
+
+`escaperoom/escape_room.html` (English) and `escaperoom/escape_room_nl.html` (Dutch) are a
+guided hacker escape room for 1st and 2nd year students: 13 layers plus a final code. Every
+layer has a short story, a lesson ("What you need to know"), a task, often an interactive tool,
+three hints and a debrief that explains how the skill is used in real life. Each cracked layer
+unlocks one letter of the escape code that opens the final layer.
+
+```
+escaperoom/escape_room(_nl).html  the pages (only the language texts differ)
+escaperoom/files/                 photos, the hidden "notes" pages and the broken file used by layers
+css/escaperoom/escape-room.css    extra styles on top of css/ctf/ctf.css
+js/escaperoom/core.js             shared helpers: language, answer checking, saving progress
+js/escaperoom/levels.js           every layer: texts, hints, tool and answer checks
+js/escaperoom/tools/*.js          the tools: image viewer, Caesar and Base64 decoders, practice inbox,
+                                  PIN vault with script runner, hex editor
+js/escaperoom/room.js             draws the page, checks answers, hints, progress, certificate
+tools/hash-escape.js              makes the answer checks for levels.js
+```
+
+Answers are not stored in the pages. Like the CTF flags, `levels.js` only holds one-way checks,
+and each layer's code letter can only be unlocked with a correct answer. Answers are compared
+without capitals, spaces or accents, and a layer can accept several answers (English and Dutch).
+Progress is saved in the browser's localStorage, shared by both languages.
+
+Common changes:
+
+- **Change an answer:** run `node tools/hash-escape.js <layer id> <letter> "<answer>" ["<other answer>"]`
+  and replace the `answers` of that layer in `levels.js` with the printed lines.
+- **Change texts or hints:** edit the `{ en, nl }` texts in `levels.js`.
+- **New layer:** copy a layer in `levels.js`, give it a new `id` and letter, and make its answers
+  with the tool. Remember that the final layer's code is made of all the letters.
+- **New tool:** add `js/escaperoom/tools/my-tool.js` that calls `ER.registerTool("my-tool", { render(container, level) {...} })`,
+  add its `<script>` tag to both pages, and set `tool: { name: "my-tool" }` on a layer.
+- **Online sources:** layers 7 (a GitHub profile), 9 (lazarus.day) and 10 (this site's `server`
+  header) depend on other websites. If one of them changes, update that layer's answer.
