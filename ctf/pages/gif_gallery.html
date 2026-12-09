@@ -1,33 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>CTF: Gif Gallery</title>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link href="../../css/style.css" rel="stylesheet" />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Exo+2:400,700&display=swap">
-    </head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GIF Gallery · ZCC CTF</title>
+    <link rel="icon" href="../../images/ctf/emblem.svg" type="image/svg+xml" />
 
-    <div class="grid-container">
-        <div class="header">
-            <h1 style="color: #dcd7ba;">EngineNoir</h1>
-        </div>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" />
+    <link rel="stylesheet" href="../../css/ctf/ctf.css" />
+    <link rel="stylesheet" href="../../css/ctf/devtools-demo.css" />
 
-        <div class="middle">
-            <h2>Gif Gallery</h2>
-            <p>
-                Check out these cool gifs! There's more than meets the eye!
-            </p>
+    <script src="../../js/ctf/flag-data.js" defer></script>
+    <script src="../../js/ctf/progress.js" defer></script>
+    <script src="../../js/ctf/hud.js" defer></script>
+    <script src="../../js/ctf/devtools-demo.js" defer></script>
+  </head>
 
-            <img src="../../images/mtg_rotating_mountain.gif">
-            <img src="../../images/mtg_rotating_island.gif">
-            <img src="../../images/mtg_rotating_forest.gif">
-            <img src="../../images/mtg_rotating_swamp.gif">
-            <img src="../../images/flag.png"> <!-- still need to change it to .gif-->
-            <img src="../../images/mtg_rotating_plains.gif">
-        </div>
-    
-    </div>
-</body>
+  <body class="ctf">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="ctf-topbar">
+      <a class="ctf-brand" href="../flag_submit.html">
+        <img src="../../images/ctf/emblem.svg" alt="" width="28" height="28" />
+        EngineNoir <span>// zcc ctf</span>
+      </a>
+      <nav aria-label="CTF">
+        <a href="../flag_submit.html">← Mission control</a>
+        <span class="hud-counter" data-hud-count>flags</span>
+      </nav>
+    </header>
+
+    <main id="main" class="lesson">
+      <header class="lesson-head">
+        <p class="eyebrow">Mission 05 · 2 flags</p>
+        <h1 class="cursor-blink">GIF Gallery</h1>
+      </header>
+
+      <div class="prose">
+        <p>Check out these cool gifs! There's more than meets the eye!</p>
+      </div>
+
+      <ul class="gallery">
+        <li><img src="../../images/mtg_rotating_mountain.gif" alt="Spinning card: mountain" /></li>
+        <li><img src="../../images/mtg_rotating_island.gif" alt="Spinning card: island" /></li>
+        <li><img src="../../images/mtg_rotating_forest.gif" alt="Spinning card: forest" /></li>
+        <li><img src="../../images/mtg_rotating_swamp.gif" alt="Spinning card: swamp" /></li>
+        <li><img src="../../images/flag.png" alt="flag" /></li> <!-- still need to change it to .gif-->
+        <li><img src="../../images/mtg_rotating_plains.gif" alt="Spinning card: plains" /></li>
+      </ul>
+
+      <div class="prose">
+        <h2>Field guide</h2>
+        <p>Something not quite right with one of the images? The Inspector shows you the HTML behind every element.</p>
+      </div>
+
+      <figure class="devtools-demo" data-feature="inspector"></figure>
+    </main>
+
+    <footer class="ctf-footer">ZCC web CTF · made by EngineNoir for students learning web technology</footer>
+  </body>
 </html>

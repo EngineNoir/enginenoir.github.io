@@ -1,62 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>CTF: What is HTML?</title>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link href="../../css/style.css" rel="stylesheet" />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Exo+2:400,700&display=swap">
-    </head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What is HTML? · ZCC CTF</title>
+    <link rel="icon" href="../../images/ctf/emblem.svg" type="image/svg+xml" />
 
-    <div class="grid-container">
-        <div class="header">
-            <h1 style="color: #dcd7ba;">EngineNoir</h1>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" />
+    <link rel="stylesheet" href="../../css/ctf/ctf.css" />
+    <link rel="stylesheet" href="../../css/ctf/devtools-demo.css" />
+
+    <script src="../../js/ctf/flag-data.js" defer></script>
+    <script src="../../js/ctf/progress.js" defer></script>
+    <script src="../../js/ctf/hud.js" defer></script>
+    <script src="../../js/ctf/devtools-demo.js" defer></script>
+  </head>
+
+  <body class="ctf">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="ctf-topbar">
+      <a class="ctf-brand" href="../flag_submit.html">
+        <img src="../../images/ctf/emblem.svg" alt="" width="28" height="28" />
+        EngineNoir <span>// zcc ctf</span>
+      </a>
+      <nav aria-label="CTF">
+        <a href="../flag_submit.html">← Mission control</a>
+        <span class="hud-counter" data-hud-count>flags</span>
+      </nav>
+    </header>
+
+    <main id="main" class="lesson">
+      <header class="lesson-head">
+        <p class="eyebrow">Mission 01 · 1 flag</p>
+        <h1 class="cursor-blink">What is HTML?</h1>
+      </header>
+
+      <div class="prose">
+        <p>
+          HTML, or <strong>HyperText Markup Language</strong>, is a type of script that
+          can be used to create the layout and contents of a website.
+        </p>
+
+        <h2>Tags and elements</h2>
+        <p>
+          It consists of <em>tags</em> and <em>elements</em>. A tag indicates the styling or
+          function of something, while an element is a named component of the HTML file,
+          like a section.
+        </p>
+        <p>
+          For example: to make text <strong>bold</strong> it needs to be placed inside the
+          <code>&lt;strong&gt;</code> tag. Whenever tags are opened, they need to be closed too,
+          with a <code>&lt;/strong&gt;</code> tag, for example.
+        </p>
+        <p>Additional options can be placed inside the tags, for example:</p>
+        <pre><code><span class="tok-tag">&lt;div</span> <span class="tok-attr">style</span>=<span class="tok-val">"font-size: 5;"</span><span class="tok-tag">&gt;</span>This text has font size 5!<span class="tok-tag">&lt;/div&gt;</span></code></pre>
+
+        <h2>Inspecting a page</h2>
+        <p>This page has very simple and readable HTML, and a hidden flag!</p>
+        <p>
+          You can inspect it via the <em>Web Developer Tools</em>, which you can select from
+          your browser's application menu. Usually it's located at
+          <code>application menu → more tools → web developer tools</code>,
+          but it can also generally be accessed by pressing <kbd>F12</kbd>!
+        </p>
+        <p>
+          From here you can select the <em>Inspector</em> tool to view HTML
+          (Chrome, Edge and Safari call it <em>Elements</em>).
+          Pick your browser below to see where to find it.
+        </p>
+      </div>
+
+      <figure class="devtools-demo" data-feature="inspector"></figure>
+
+      <div class="prose">
+        <h2>View source</h2>
+        <p>Alternatively you can write <code>view-source:</code> in front of the URL.</p>
+      </div>
+
+      <figure class="devtools-demo" data-feature="source"></figure>
+
+      <div class="prose">
+        <p>
+          To learn more about HTML, check out
+          <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">W3Schools: HTML</a>.
+        </p>
+        <div class="callout">
+          <p class="callout-title">Happy flag hunting!</p>
+          <p>Found something that looks like <code>zcc{...}</code>? Submit it in <a href="../flag_submit.html">mission control</a>.</p>
         </div>
 
-        <div class="middle">
-            <h2>What is HTML</h2>
-            <p>
-                HTML, or HyperText Markup Language is a type of script that
-                can be used to create the layout and contents of a website.<br><br>
-                
-                It consists of <em>tags</em> and <em>elements</em>. A tag 
-                indicates the styling or function of something, while an element
-                is a named component of the HTML file, like a section.<br><br>
+        <p style="font-size: 0;">zcc{in53ct_f0nt_5iz3}</p>
+      </div>
+    </main>
 
-                For example: to make text <strong>bold</strong> it needs to be placed
-                inside the "&lt;strong&gt;" tag. Whenever tags are opened, they need to
-                be closed too, with a "&lt;/strong&gt;" tag, for example.<br><br>
-
-                Additional options can be placed inside the tags, for example:<br><br>
-
-                <img src="../../images/html.png"><br><br>
-
-                This page has very simple and readable HTML, and a hidden flag!<br><br>
-
-                You can inspect it via the <em>Web Developer Tools</em>, which you
-                can select from your browser's application menu.
-                
-                Usually it's located at:<br><br>
-                application menu -> tools -> web developer tools<br><br>
-                but it can also generally be accessed by pressing F12!<br><br>
-
-                From here you can select the <em>Inspector</em> tool to view HTML.<br><br>
-
-                <img src="../../images/inspector.png"><br><br>
-
-                Alternatively you can write "view-source:" in front of the URL.<br><br>
-                
-                To learn more about HTML, check out 
-                <a href="https://www.w3schools.com/html/" target="_blank"><u>here</u></a>.<br><br>
-
-                Happy flag hunting!
-            
-            </p>
-
-            <p style="font-size: 0;">zcc{in53ct_f0nt_5iz3}</p>
-
-        </div>
-    </div>
-</body>
+    <footer class="ctf-footer">ZCC web CTF · made by EngineNoir for students learning web technology</footer>
+  </body>
 </html>

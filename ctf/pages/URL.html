@@ -1,42 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>CTF: URL</title>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link href="../../css/style_flag.css" rel="stylesheet" />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Exo+2:400,700&display=swap">
-        <script src="../../js/ctf_scripts.js"></script>
-    </head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>URL · ZCC CTF</title>
+    <link rel="icon" href="../../images/ctf/emblem.svg" type="image/svg+xml" />
 
-    <div class="grid-container">
-        <div class="header">
-            <h1 style="color: #dcd7ba;">EngineNoir</h1>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" />
+    <link rel="stylesheet" href="../../css/ctf/ctf.css" />
+    <link rel="stylesheet" href="../../css/ctf/devtools-demo.css" />
+
+    <script src="../../js/ctf/flag-data.js" defer></script>
+    <script src="../../js/ctf/progress.js" defer></script>
+    <script src="../../js/ctf/hud.js" defer></script>
+    <script src="../../js/ctf/devtools-demo.js" defer></script>
+  </head>
+
+  <body class="ctf">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="ctf-topbar">
+      <a class="ctf-brand" href="../flag_submit.html">
+        <img src="../../images/ctf/emblem.svg" alt="" width="28" height="28" />
+        EngineNoir <span>// zcc ctf</span>
+      </a>
+      <nav aria-label="CTF">
+        <a href="../flag_submit.html">← Mission control</a>
+        <span class="hud-counter" data-hud-count>flags</span>
+      </nav>
+    </header>
+
+    <main id="main" class="lesson">
+      <header class="lesson-head">
+        <p class="eyebrow">Mission 04 · 1 flag</p>
+        <h1 class="cursor-blink">URL</h1>
+      </header>
+
+      <div class="prose">
+        <p>
+          A URL, <strong>Uniform Resource Locator</strong>, is the link to a given website.
+          More than that, it navigates to specific webpages of a given website.
+          A URL consists of a few specific parts. Let us consider the following:
+        </p>
+
+        <p class="url-anatomy" aria-label="https://en.wikipedia.org/wiki/Main_Page">
+          <span class="u-protocol">https://</span><span class="u-sub">en</span><span>.</span><span class="u-domain">wikipedia.org</span><span class="u-folder">/wiki/</span><span class="u-page">Main_Page</span>
+        </p>
+
+        <p>The components of a URL are as follows:</p>
+        <ul class="legend">
+          <li class="u-protocol"><b>Protocol</b><span>https://</span></li>
+          <li class="u-sub"><b>Subdomain</b><span>en</span></li>
+          <li class="u-domain"><b>Domain</b><span>wikipedia.org</span></li>
+          <li class="u-folder"><b>Folder</b><span>/wiki/</span></li>
+          <li class="u-page"><b>Page</b><span>Main_Page</span></li>
+        </ul>
+
+        <div class="callout">
+          <p class="callout-title">Take note</p>
+          <p><em>wiki</em> is the folder within which <em>Main_Page</em> resides!</p>
         </div>
 
-        <div class="middle">
-            <h2>URL</h2>
-            <p>
-                A URL, Uniform Resource Locator, is the link to a given website. Moreso it navigates to 
-                specific webpages of a given website. A URL consists of a few specific parts. Let us consider the following:<br><br>
+        <h2>Your objective</h2>
+        <p>To find the flag, please navigate to <code>super_secret_url_page.html</code></p>
+      </div>
 
-                https://en.wikipedia.org/wiki/Main_Page <br><br>
+      <figure class="devtools-demo" data-feature="url"></figure>
+    </main>
 
-                The components of a URL are as follows:<br>
-                <ul>
-                    <li>Protocol: https://</li>
-                    <li>Subdomain: en</li>
-                    <li>Domain: wikipedia.org</li>
-                    <li>Page: /wiki/Main_Page</li>
-                </ul>
-                <br>
-                Take note: <em>wiki</em> is the folder within which Main_Page resides!<br><br>
-
-                To find the flag, please navigate to<br>super_secret_url_page.html
-            </p>
-        </div>
-    </div>
-</body>
-
+    <footer class="ctf-footer">ZCC web CTF · made by EngineNoir for students learning web technology</footer>
+  </body>
 </html>

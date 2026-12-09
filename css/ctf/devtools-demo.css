@@ -1,0 +1,690 @@
+/*
+ * devtools-demo.css — the animated browser clips (js/ctf/devtools-demo.js).
+ *
+ * The mock browser (.dd-stage) scales with its width: all sizes inside it
+ * are in "em", and its font-size is a percentage of its width (cqw units).
+ *
+ * Sections:
+ *   1. Player frame (title, browser toggle, caption, controls)
+ *   2. Stage + browser window
+ *   3. Per-browser looks
+ *   4. Menus, dialog, cursor, keycap
+ *   5. Developer tools panels
+ */
+
+/* ===================== 1. Player frame ===================== */
+.dd {
+  margin: 2rem auto;
+  max-width: 960px;
+  background: var(--panel);
+  border: 1px solid var(--panel-edge);
+  border-radius: var(--radius);
+  overflow: hidden;
+  font-family: var(--font-mono);
+}
+
+.dd-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-raised);
+}
+
+.dd-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--green);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* red "recording" dot, blinks while playing */
+.dd-rec {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--text-dim);
+}
+
+.dd.is-playing .dd-rec {
+  background: var(--red);
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+.dd-browsers {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0.2rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.dd-browser {
+  padding: 0.3rem 0.75rem;
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  background: transparent;
+  border: 0;
+  border-radius: 4px;
+}
+
+.dd-browser:hover {
+  color: var(--text);
+  background: var(--panel);
+  box-shadow: none;
+}
+
+.dd-browser[aria-selected="true"] {
+  color: var(--bg);
+  background: var(--green);
+}
+
+.dd-screen {
+  padding: clamp(0.5rem, 2vw, 1.25rem);
+  background:
+    radial-gradient(ellipse at center, rgba(61, 255, 143, 0.06), transparent 70%),
+    var(--bg);
+}
+
+.dd-caption {
+  display: flex;
+  gap: 0.9rem;
+  align-items: baseline;
+  min-height: 4.2rem;
+  padding: 0.8rem 1rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-sans);
+}
+
+.dd-caption p {
+  margin: 0;
+  color: var(--text);
+}
+
+.dd-stepnum {
+  flex: none;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--green);
+}
+
+.dd-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+  padding: 0.6rem 1rem;
+  border-top: 1px solid var(--line);
+  background: var(--bg-raised);
+}
+
+.dd-btn {
+  min-width: 2.4rem;
+  justify-content: center;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.85rem;
+  color: var(--green);
+  background: transparent;
+  border-color: var(--line);
+}
+
+.dd-btn:hover {
+  color: var(--bg);
+  background: var(--green);
+}
+
+.dd-progress {
+  display: flex;
+  flex: 1 1 8rem;
+  gap: 4px;
+  margin: 0 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.dd-progress li { flex: 1; }
+
+.dd-progress button {
+  display: block;
+  width: 100%;
+  height: 8px;
+  padding: 0;
+  background: var(--line);
+  border: 0;
+  border-radius: 2px;
+}
+
+.dd-progress button:hover { background: var(--green-dim); box-shadow: none; }
+.dd-progress .is-done button { background: var(--green-dim); }
+.dd-progress .is-current button { background: var(--green); box-shadow: var(--glow); }
+
+.dd-shortcut {
+  font-size: 0.8rem;
+  color: var(--text);
+}
+
+.dd-shortcut span { color: var(--amber); }
+
+.dd-transcript {
+  padding: 0.6rem 1rem;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+}
+
+.dd-transcript summary {
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+.dd-transcript ol { margin: 0.6rem 0 0.2rem; }
+
+/* ===================== 2. Stage + browser window ===================== */
+.dd-stage {
+  --chrome-bg: #202124;
+  --chrome-tab: #35363a;
+  --chrome-text: #e8eaed;
+  --chrome-field: #2b2c2f;
+  --accent: #8ab4f8;
+
+  position: relative;
+  container-type: inline-size;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.3;
+  color: var(--chrome-text);
+  user-select: none;
+}
+
+/* everything inside scales with the stage width */
+@supports (font-size: 1cqw) {
+  .dd-stage > * { font-size: 1.45cqw; }
+}
+
+@media (max-width: 560px) {
+  .dd-stage { aspect-ratio: 4 / 3; }
+  @supports (font-size: 1cqw) {
+    .dd-stage > * { font-size: 2.6cqw; }
+  }
+}
+
+.dd-stage p { margin: 0; }
+.dd-stage ul { margin: 0; padding: 0; list-style: none; }
+.dd-stage li::marker { content: none; }
+
+.dd-window {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--chrome-bg);
+}
+
+.dd-tabstrip {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.6em;
+  height: 2.6em;
+  padding: 0 0.8em;
+}
+
+.dd-tab {
+  max-width: 40%;
+  padding: 0.55em 1.2em;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  background: var(--chrome-tab);
+  border-radius: 0.6em 0.6em 0 0;
+}
+
+.dd-plus { padding-bottom: 0.5em; opacity: 0.7; }
+.dd-winctl { margin-left: auto; padding-bottom: 0.6em; opacity: 0.7; letter-spacing: 0.1em; }
+
+.dd-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.9em;
+  height: 2.8em;
+  padding: 0 0.9em;
+  background: var(--chrome-tab);
+}
+
+.dd-navbtns { opacity: 0.75; letter-spacing: 0.5em; }
+
+.dd-address {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  height: 1.9em;
+  padding: 0 0.9em;
+  background: var(--chrome-field);
+  border: 2px solid transparent;
+  border-radius: 1em;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.dd-address.is-focused { border-color: var(--accent); }
+.dd-lock { opacity: 0.6; }
+.dd-url { overflow: hidden; text-overflow: ellipsis; }
+.dd-typed { color: var(--accent); font-weight: 600; }
+
+.dd-menubtn {
+  display: grid;
+  place-items: center;
+  width: 1.9em;
+  height: 1.9em;
+  font-size: 1.2em;
+  border-radius: 50%;
+}
+
+.dd-body {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  background: #0d1117;
+}
+
+/* the mock web page */
+.dd-page {
+  position: absolute;
+  inset: 0;
+  padding: 1.6em 2.4em;
+  background: var(--bg);
+}
+
+.dd-page-title {
+  margin-bottom: 1em !important;
+  font-family: var(--font-mono);
+  font-size: 1.5em;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.dd-line {
+  height: 0.7em;
+  margin-bottom: 0.9em !important;
+  border-radius: 0.35em;
+  background: #2a3a33;
+}
+
+.dd-line.is-highlighted {
+  background: #3d6b8f;
+  outline: 0.25em solid rgba(92, 216, 255, 0.45);
+}
+
+.dd-page-button {
+  display: inline-block;
+  margin-top: 0.4em;
+  padding: 0.5em 1em;
+  font-family: var(--font-mono);
+  color: var(--bg);
+  background: var(--green);
+  border-radius: 0.3em;
+  transition: transform 0.1s;
+}
+
+.dd-source-view,
+.dd-loaded {
+  position: absolute;
+  inset: 0;
+  padding: 1.2em 1.6em;
+  background: #fff;
+  color: #222;
+  font-family: var(--font-mono);
+  font-size: 1.05em;
+  line-height: 1.6;
+}
+
+.dd-loaded {
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  color: var(--green);
+}
+
+.dd-hidden { display: none !important; }
+
+.is-pressed { transform: scale(0.94); filter: brightness(1.3); }
+
+/* ===================== 3. Per-browser looks ===================== */
+.dd-stage[data-browser="firefox"] {
+  --chrome-bg: #1c1b22;
+  --chrome-tab: #42414d;
+  --chrome-text: #fbfbfe;
+  --chrome-field: #1c1b22;
+  --accent: #00ddff;
+}
+
+.dd-stage[data-browser="firefox"] .dd-tab {
+  border-radius: 0.4em;
+  margin-bottom: 0.3em;
+  box-shadow: inset 0 0.15em 0 #00ddff;
+}
+
+.dd-stage[data-browser="firefox"] .dd-address { border-radius: 0.4em; }
+
+.dd-stage[data-browser="edge"] {
+  --chrome-bg: #1b1a19;
+  --chrome-tab: #2b2b2b;
+  --chrome-text: #f3f2f1;
+  --chrome-field: #3b3a39;
+  --accent: #4cc2ff;
+}
+
+.dd-stage[data-browser="edge"] .dd-tab { border-radius: 0.5em 0.5em 0 0; border-top: 0.15em solid #4cc2ff; }
+
+/* Safari: macOS menu bar on top, unified toolbar, centred address */
+.dd-stage[data-browser="safari"] {
+  --chrome-bg: #2c2c2e;
+  --chrome-tab: #3a3a3c;
+  --chrome-text: #f5f5f7;
+  --chrome-field: #48484a;
+  --accent: #0a84ff;
+}
+
+.dd-stage[data-browser="safari"] .dd-window { top: 1.9em; }
+
+.dd-osbar {
+  position: absolute;
+  inset: 0 0 auto 0;
+  z-index: 3;
+  display: flex;
+  gap: 1.4em;
+  height: 1.9em;
+  align-items: center;
+  padding: 0 1em;
+  background: rgba(30, 30, 30, 0.95);
+}
+
+.dd-osbar span:first-child::before { content: "●"; opacity: 0.8; }
+.dd-osbar span { padding: 0.1em 0.4em; border-radius: 0.3em; }
+
+.dd-lights { display: inline-flex; gap: 0.45em; padding-bottom: 0.8em; }
+.dd-lights i { width: 0.8em; height: 0.8em; border-radius: 50%; background: #ff5f57; }
+.dd-lights i:nth-child(2) { background: #febc2e; }
+.dd-lights i:nth-child(3) { background: #28c840; }
+
+.dd-stage[data-browser="safari"] .dd-address {
+  flex: 0 1 55%;
+  margin: 0 auto;
+  justify-content: center;
+  border-radius: 0.5em;
+}
+
+/* ===================== 4. Menus, dialog, cursor, keycap ===================== */
+.dd-menu {
+  position: absolute;
+  z-index: 5;
+  min-width: 13em;
+  padding: 0.4em 0;
+  background: #2d2e31;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.5em;
+  box-shadow: 0 0.8em 2em rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-0.4em);
+  transition: opacity 0.15s, transform 0.15s, visibility 0.15s;
+}
+
+.dd-menu.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.dd-menu li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.35em 1.1em;
+}
+
+.dd-menu li[data-id] { color: #fff; }
+
+.dd-menu li.is-pressed,
+.dd-menu.is-open li[data-id]:hover {
+  background: var(--accent);
+  color: #000;
+  transform: none;
+}
+
+.dd-dialog {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  top: 50%;
+  width: 46%;
+  padding: 1.2em 1.4em;
+  transform: translate(-50%, -50%);
+  background: #323234;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 0.8em;
+  box-shadow: 0 1em 3em rgba(0, 0, 0, 0.7);
+}
+
+.dd-dialog-title {
+  margin-bottom: 1em !important;
+  font-weight: 700;
+  font-size: 1.1em;
+}
+
+.dd-check {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.dd-box {
+  width: 1em;
+  height: 1em;
+  border: 0.12em solid #aaa;
+  border-radius: 0.25em;
+}
+
+.dd-check.is-checked .dd-box {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 0.15em #323234;
+}
+
+.dd-cursor {
+  position: absolute;
+  z-index: 10;
+  width: 1.6em;
+  height: 2.4em;
+  margin: -0.15em 0 0 -0.15em;
+  transition: left 0.7s cubic-bezier(0.5, 0, 0.2, 1), top 0.7s cubic-bezier(0.5, 0, 0.2, 1);
+  filter: drop-shadow(0 0.2em 0.3em rgba(0, 0, 0, 0.6));
+  pointer-events: none;
+}
+
+.dd-cursor.is-clicking { transform: scale(0.85); }
+
+.dd-key {
+  position: absolute;
+  z-index: 9;
+  left: 50%;
+  bottom: 12%;
+  padding: 0.5em 1.2em;
+  font-family: var(--font-mono);
+  font-size: 2.3cqw !important;
+  color: #000;
+  background: var(--amber);
+  border-bottom: 0.25em solid #b8862a;
+  border-radius: 0.3em;
+  transform: translateX(-50%) scale(0.6);
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.dd-key.is-visible {
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
+}
+
+/* ===================== 5. Developer tools panels ===================== */
+.dd-devtools {
+  position: absolute;
+  inset: auto 0 0 0;
+  z-index: 2;
+  height: 62%;
+  display: flex;
+  flex-direction: column;
+  background: #1e1f22;
+  border-top: 0.15em solid #3c3f44;
+  transform: translateY(105%);
+  transition: transform 0.45s ease;
+}
+
+.dd-devtools.is-visible { transform: none; }
+
+.dd-dt-tabs {
+  display: flex;
+  gap: 0.2em;
+  padding: 0 0.6em;
+  background: #292a2d;
+  border-bottom: 1px solid #3c3f44;
+}
+
+.dd-dt-tabs li {
+  padding: 0.5em 0.9em;
+  color: #bdc1c6;
+  border-bottom: 0.15em solid transparent;
+}
+
+.dd-dt-tabs li.is-active {
+  color: #fff;
+  border-bottom-color: var(--accent);
+}
+
+.dd-panel {
+  display: none;
+  flex: 1;
+  min-height: 0;
+  font-family: var(--font-mono);
+  font-size: 0.95em;
+}
+
+.dd-panel.is-active { display: flex; }
+
+.dd-dom,
+.dd-file,
+.dd-console {
+  flex: 1;
+  padding: 0.6em 1em;
+  overflow: hidden;
+  line-height: 1.55;
+}
+
+.dd-dom .i1 { padding-left: 1.2em; }
+.dd-dom .i2 { padding-left: 1.6em; }
+
+.dd-node > .dd-children { display: none; }
+.dd-node.is-open > .dd-children { display: block; }
+.dd-node.is-open .dd-twisty { display: inline-block; transform: rotate(90deg); }
+.dd-node .dd-close { display: none; }
+.dd-node.is-open .dd-close { display: block; }
+
+.dd-dom .is-selected,
+.dd-sidebar .is-selected {
+  background: rgba(138, 180, 248, 0.25);
+}
+
+.dd-styles {
+  width: 38%;
+  padding: 0.6em 1em;
+  border-left: 1px solid #3c3f44;
+  line-height: 1.55;
+}
+
+.dd-styles .i1 { padding-left: 1.2em; }
+
+.dd-styles-title {
+  margin: -0.6em -1em 0.5em !important;
+  padding: 0.35em 1em;
+  background: #292a2d;
+  color: #bdc1c6;
+}
+
+.dd-styles a {
+  float: right;
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.dd-file-tab {
+  display: inline-block;
+  margin: -0.6em 0 0.6em -1em !important;
+  padding: 0.35em 1em;
+  background: #292a2d;
+  border-bottom: 0.15em solid var(--accent);
+}
+
+.dd-file .tok-comment { background: rgba(255, 194, 74, 0.15); }
+
+.dd-split { display: none; }
+.dd-split.is-active { display: flex; }
+
+.dd-sidebar {
+  width: 32%;
+  padding: 0.5em 0 !important;
+  border-right: 1px solid #3c3f44;
+  line-height: 1.7;
+}
+
+.dd-sidebar > li,
+.dd-sidebar .dd-children li { padding: 0 1em; }
+.dd-sidebar .dd-children li { padding-left: 2.2em; }
+
+.dd-table {
+  flex: 1;
+  align-self: flex-start;
+  margin: 0.5em;
+  border-collapse: collapse;
+}
+
+.dd-table th,
+.dd-table td {
+  padding: 0.3em 0.8em;
+  text-align: left;
+  border: 1px solid #3c3f44;
+}
+
+.dd-table th { background: #292a2d; font-weight: 500; }
+
+.dd-console .dd-log {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.25em 0;
+  border-bottom: 1px solid #3c3f44;
+  color: var(--green);
+}
+
+.dd-src { color: #9aa0a6; text-decoration: underline; }
+
+.dd-prompt { color: var(--accent); padding-top: 0.25em; }
+
+.dd-caret {
+  display: inline-block;
+  width: 0.5em;
+  height: 1em;
+  margin-left: 0.3em;
+  vertical-align: middle;
+  background: var(--accent);
+  animation: blink 1s steps(1) infinite;
+}

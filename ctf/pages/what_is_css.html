@@ -1,45 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>CTF: What is CSS?</title>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link href="../../css/style_flag.css" rel="stylesheet" />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Exo+2:400,700&display=swap">
-        <script src="../../js/ctf_scripts.js"></script>
-    </head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What is CSS? · ZCC CTF</title>
+    <link rel="icon" href="../../images/ctf/emblem.svg" type="image/svg+xml" />
 
-    <div class="grid-container">
-        <div class="header">
-            <h1 style="color: #dcd7ba;">EngineNoir</h1>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" />
+    <link rel="stylesheet" href="../../css/ctf/ctf.css" />
+    <link rel="stylesheet" href="../../css/ctf/devtools-demo.css" />
+    <link rel="stylesheet" href="../../css/style_flag.css" />
+
+    <script src="../../js/ctf/flag-data.js" defer></script>
+    <script src="../../js/ctf/progress.js" defer></script>
+    <script src="../../js/ctf/hud.js" defer></script>
+    <script src="../../js/ctf/devtools-demo.js" defer></script>
+    <script src="../../js/ctf/challenges/css_challenge.js" defer></script>
+  </head>
+
+  <body class="ctf">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="ctf-topbar">
+      <a class="ctf-brand" href="../flag_submit.html">
+        <img src="../../images/ctf/emblem.svg" alt="" width="28" height="28" />
+        EngineNoir <span>// zcc ctf</span>
+      </a>
+      <nav aria-label="CTF">
+        <a href="../flag_submit.html">← Mission control</a>
+        <span class="hud-counter" data-hud-count>flags</span>
+      </nav>
+    </header>
+
+    <main id="main" class="lesson">
+      <header class="lesson-head">
+        <p class="eyebrow">Mission 02 · 2 flags</p>
+        <h1 class="cursor-blink">What is CSS?</h1>
+      </header>
+
+      <div class="prose">
+        <p>
+          CSS, or <strong>Cascading Style Sheets</strong>, is a language that determines the design
+          of a webpage. The font style, background colour, font size, etc. are all determined by CSS.
+        </p>
+
+        <h2>Viewing the CSS</h2>
+        <p>
+          You can view the CSS of a website via the Web Developer Tools (<kbd>F12</kbd>).
+          In Firefox, select the <em>Style Editor</em> tool. In Chrome, Edge and Safari, select an
+          element in the <em>Elements</em> tab: its CSS is shown in the <em>Styles</em> pane, and clicking
+          the file name opens the whole stylesheet.
+        </p>
+      </div>
+
+      <figure class="devtools-demo" data-feature="styles"></figure>
+
+      <div class="prose">
+        <p>While there you can also edit the CSS! Your changes only exist in your own browser, until you reload the page.</p>
+
+        <div class="callout">
+          <p class="callout-title">Hidden button</p>
+          <p>Somewhere on this page is a button. Can you find it?</p>
+          <button id="flagButton" class="hidden-button">Get the Flag!</button>
         </div>
 
-        <div class="left">
-            <h3>Hidden Button</h3>
-            <button id="flagButton" class="hidden-button">Get the Flag!</button>
-        </div>
+        <p>
+          To learn more about CSS, check out
+          <a href="https://www.w3schools.com/css/default.asp" target="_blank" rel="noopener">W3Schools: CSS</a>.
+        </p>
+      </div>
+    </main>
 
-        <div class="middle">
-            <h2>What is CSS?</h2>
-            <p>
-                CSS, or Cascading Style Sheets, is a scripting language that determines 
-                the design of a webpage. The font-style, background colour, font-size, etc. 
-                are all determined by CSS. You can view the CSS of a website via the 
-                Web Developer Tools (F12) by selecting the <em>Style Editor</em> tool.<br><br>
-            
-                <img src="../../images/style_editor.png"><br><br>
-
-                While there you can also edit the CSS!<br><br>
-
-                Alternatively, you can access the CSS file through the inspector tool as such:<br><br>
-
-                <img src="../../images/CSS-diff-way.png"><br><br>
-
-                To learn more about CSS, check out <a href="https://www.w3schools.com/css/default.asp"><u>here</u></a>.
-            </p>
-        </div>
-    </div>
-</body>
-
+    <footer class="ctf-footer">ZCC web CTF · made by EngineNoir for students learning web technology</footer>
+  </body>
 </html>
