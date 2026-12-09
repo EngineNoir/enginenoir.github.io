@@ -44,7 +44,68 @@
           <p class="secret-flag">zcc{c4n_it_b3_brut3_f0rc3d}</p>
         </div>
 
+        <h2>What is brute force?</h2>
+        <p>
+          A <strong>brute-force attack</strong> means guessing a password by simply trying possibilities,
+          one after another, until one of them works. No clever trick, just a lot of attempts.
+          A computer can try millions or even billions of guesses per second, so short and simple
+          passwords are found very quickly.
+        </p>
+        <p>There are two common flavours:</p>
+        <ul>
+          <li>
+            <strong>Pure brute force</strong> tries every possible combination:
+            <code>aaaa</code>, <code>aaab</code>, <code>aaac</code>, … It always works in the end,
+            but every extra character makes the number of combinations explode.
+          </li>
+          <li>
+            A <strong>dictionary attack</strong> only tries a list of likely passwords, called a
+            <em>wordlist</em>: common passwords, leaked passwords and default logins. It is much faster,
+            and it works surprisingly often, because many people (and admins!) use simple passwords.
+          </li>
+        </ul>
+
+        <table class="data-table">
+          <caption>How long does it take to try every combination, at 1 billion guesses per second?</caption>
+          <thead>
+            <tr><th scope="col">Password</th><th scope="col">Combinations</th><th scope="col">Time to try all</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>4-digit PIN</td><td>10,000</td><td>instantly</td></tr>
+            <tr><td>8 lowercase letters</td><td>209 billion</td><td>about 3.5 minutes</td></tr>
+            <tr><td>8 letters and digits (a–z, A–Z, 0–9)</td><td>218 trillion</td><td>about 2.5 days</td></tr>
+            <tr><td>12 characters, any keyboard symbol</td><td>4.8 × 10<sup>23</sup></td><td>about 15 million years</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Default credentials</h2>
+        <p>
+          Lots of software and devices (routers, webcams, databases) come with a ready-made
+          <em>default account</em>, like <code>admin</code> with the password <code>admin</code>.
+          The manual tells you to change it, but not everyone does. Attackers know this, so default
+          logins are always the first thing in their wordlists.
+        </p>
+
+        <h2>How to defend against it</h2>
+        <ul>
+          <li>Always change default usernames and passwords.</li>
+          <li>Use long passwords or passphrases: length beats complexity.</li>
+          <li>Limit login attempts: lock the account or slow down after a few wrong guesses.</li>
+          <li>Turn on two-factor authentication, so a password alone is not enough.</li>
+        </ul>
+
+        <div class="callout">
+          <p class="callout-title">Intel: wordlist</p>
+          <p>
+            Our team found a short list of default logins. Every line is <code>username:password</code>;
+            when there is nothing after the colon, the password is empty. Try the entries in the login
+            below: that's a dictionary attack, by hand!
+          </p>
+          <p><a class="btn btn-ghost" href="../wordlists/default_credentials.txt" target="_blank" rel="noopener">Open default_credentials.txt ↗</a></p>
+        </div>
+
         <!-- TODO: change name and password!
+            This login still uses the default account from when we installed phpMyAdmin (XAMPP).
             Default option is unsafe! -->
 
         <form id="loginForm" class="panel login">
@@ -59,6 +120,7 @@
           </div>
           <button type="submit">View Data</button>
 
+          <p class="login-status" id="loginStatus" role="status" aria-live="polite"></p>
           <div id="linkContainer">
           </div>
         </form>

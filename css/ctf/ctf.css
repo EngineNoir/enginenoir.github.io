@@ -973,3 +973,49 @@ body.ctf::after {
 }
 
 .mc-terminal .fine-print { margin: 0.75rem 0 0; }
+
+/* admin page: login feedback + brute-force table */
+.login-status {
+  min-height: 1.5em;
+  margin: 1rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.login-status.is-error { color: var(--red); }
+.login-status.is-ok { color: var(--green); }
+
+.data-table {
+  width: 100%;
+  margin: 1.5em 0;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.data-table caption {
+  margin-bottom: 0.6rem;
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.55rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+
+.data-table th {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--green);
+  border-bottom-color: var(--green-dim);
+}
+
+.data-table td:last-child { color: var(--amber); white-space: nowrap; }
