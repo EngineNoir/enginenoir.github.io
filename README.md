@@ -19,6 +19,7 @@ ctf/flag_submit.html       mission control (English)  ── flags are submitted
 ctf/pages/*.html           English challenge pages
 ctf_nl/flag_submit_nl.html mission control (Dutch)
 ctf_nl/pages/*.html        Dutch challenge pages
+ctf/wordlists/, ctf_nl/wordlists/   short default-login wordlists linked from the admin page
 
 js/ctf/flag-data.js        missions, hints and flag verifiers (no plaintext flags)
 js/ctf/progress.js         checks flags, saves progress in a cookie
@@ -27,7 +28,7 @@ js/ctf/hud.js              "x/13 flags" counter in the top bar of challenge page
 js/ctf/devtools-demo.js    animated "where do I find it?" clips with browser toggle
 js/ctf/challenges/*.js     the (deliberately obfuscated) challenge scripts
 
-images/brand, images/ctf   logo, favicon, hero and icons (SVG)
+images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
 tools/hash-flags.js        generates verifiers for new flags
 ```
 

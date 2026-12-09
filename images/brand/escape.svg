@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Escape room icon">
-  <rect x="3" y="3" width="58" height="58" rx="8" fill="#0b0d17" stroke="#ff3cac" stroke-width="3"/>
-  <!-- door -->
-  <path d="M18 54V12h24v42" fill="none" stroke="#29f0ff" stroke-width="3"/>
-  <path d="M18 12l14 5v41l-14-4z" fill="#1a1035" stroke="#29f0ff" stroke-width="2"/>
-  <circle cx="28" cy="36" r="2.5" fill="#f5e663"/>
-  <!-- exit arrow -->
-  <path d="M44 33h12m-5-5 5 5-5 5" fill="none" stroke="#f5e663" stroke-width="3" stroke-linecap="square"/>
-</svg>

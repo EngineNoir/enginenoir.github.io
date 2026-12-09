@@ -1,0 +1,35 @@
+# standaard_inloggegevens.txt
+# Een korte woordenlijst met standaard inloggegevens, gemaakt voor de ZCC web-CTF.
+# Echte aanvallers gebruiken lijsten zoals deze met duizenden regels.
+#
+# Vorm:   gebruikersnaam:wachtwoord
+# Staat er niets na de dubbele punt, dan is het wachtwoord LEEG: laat het veld leeg.
+# Regels die beginnen met # zijn commentaar.
+
+# --- algemene webapplicaties ---
+admin:admin
+admin:password
+admin:1234
+admin:
+administrator:administrator
+user:user
+guest:guest
+test:test
+demo:demo
+
+# --- routers en webcams ---
+admin:admin123
+admin:12345
+support:support
+
+# --- databases ---
+root:root
+root:
+root:mysql
+sa:
+postgres:postgres
+
+# --- Linux en kleine computers ---
+root:toor
+pi:raspberry
+ubuntu:ubuntu

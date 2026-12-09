@@ -44,7 +44,70 @@
           <p class="secret-flag">zcc{c4n_it_b3_brut3_f0rc3d}</p>
         </div>
 
+        <h2>Wat is brute force?</h2>
+        <p>
+          Bij een <strong>brute-force-aanval</strong> raad je een wachtwoord door simpelweg
+          mogelijkheden te proberen, de een na de ander, totdat er een werkt. Geen slimme truc,
+          gewoon heel veel pogingen. Een computer kan miljoenen of zelfs miljarden keren per seconde
+          raden, dus korte en simpele wachtwoorden zijn heel snel gevonden.
+        </p>
+        <p>Er zijn twee bekende soorten:</p>
+        <ul>
+          <li>
+            <strong>Pure brute force</strong> probeert elke mogelijke combinatie:
+            <code>aaaa</code>, <code>aaab</code>, <code>aaac</code>, … Uiteindelijk werkt het altijd,
+            maar met elk extra teken groeit het aantal combinaties explosief.
+          </li>
+          <li>
+            Een <strong>woordenboekaanval</strong> probeert alleen een lijst met waarschijnlijke
+            wachtwoorden, een <em>woordenlijst</em> (wordlist): veelgebruikte wachtwoorden, gelekte
+            wachtwoorden en standaard inloggegevens. Dat is veel sneller, en het werkt verrassend vaak,
+            omdat veel mensen (en admins!) simpele wachtwoorden gebruiken.
+          </li>
+        </ul>
+
+        <table class="data-table">
+          <caption>Hoe lang duurt het om elke combinatie te proberen, met 1 miljard pogingen per seconde?</caption>
+          <thead>
+            <tr><th scope="col">Wachtwoord</th><th scope="col">Combinaties</th><th scope="col">Tijd om alles te proberen</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Pincode van 4 cijfers</td><td>10.000</td><td>meteen</td></tr>
+            <tr><td>8 kleine letters</td><td>209 miljard</td><td>ongeveer 3,5 minuut</td></tr>
+            <tr><td>8 letters en cijfers (a–z, A–Z, 0–9)</td><td>218 biljoen</td><td>ongeveer 2,5 dag</td></tr>
+            <tr><td>12 tekens, elk toetsenbordsymbool</td><td>4,8 × 10<sup>23</sup></td><td>ongeveer 15 miljoen jaar</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Standaard inloggegevens</h2>
+        <p>
+          Veel software en apparaten (routers, webcams, databases) worden geleverd met een kant-en-klaar
+          <em>standaardaccount</em>, zoals <code>admin</code> met het wachtwoord <code>admin</code>.
+          In de handleiding staat dat je dat moet veranderen, maar niet iedereen doet dat. Aanvallers
+          weten dit, dus standaard inloggegevens staan altijd bovenaan hun woordenlijsten.
+        </p>
+
+        <h2>Hoe bescherm je je ertegen?</h2>
+        <ul>
+          <li>Verander altijd standaard gebruikersnamen en wachtwoorden.</li>
+          <li>Gebruik lange wachtwoorden of wachtzinnen: lengte wint van ingewikkeldheid.</li>
+          <li>Beperk het aantal inlogpogingen: blokkeer het account of vertraag na een paar foute pogingen.</li>
+          <li>Zet tweestapsverificatie aan, zodat een wachtwoord alleen niet genoeg is.</li>
+        </ul>
+
+        <div class="callout">
+          <p class="callout-title">Info: woordenlijst</p>
+          <p>
+            Ons team heeft een korte lijst met standaard inloggegevens gevonden. Elke regel is
+            <code>gebruikersnaam:wachtwoord</code>; staat er niets na de dubbele punt, dan is het
+            wachtwoord leeg. Probeer de regels uit in het inlogscherm hieronder: dat is een
+            woordenboekaanval, met de hand!
+          </p>
+          <p><a class="btn btn-ghost" href="../wordlists/standaard_inloggegevens.txt" target="_blank" rel="noopener">Open standaard_inloggegevens.txt ↗</a></p>
+        </div>
+
         <!-- TODO: verander naam en wachtwoord!
+            Deze login gebruikt nog steeds het standaardaccount van toen we phpMyAdmin (XAMPP) installeerden.
             Standaard opties zijn onveilig! -->
 
         <form id="loginForm" class="panel login">
@@ -59,6 +122,7 @@
           </div>
           <button type="submit">Vertoon Data</button>
 
+          <p class="login-status" id="loginStatus" role="status" aria-live="polite"></p>
           <div id="linkContainer">
           </div>
         </form>

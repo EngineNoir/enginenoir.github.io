@@ -107,8 +107,8 @@ window.CTF_DATA = {
       name: { en: "Admin", nl: "Admin" },
       url: null, // link removed for safety reasons!
       hint: {
-        en: "There is no link, but pages in the same folder often have predictable names. And default passwords are never safe.",
-        nl: "Er is geen link, maar pagina's in dezelfde map hebben vaak voorspelbare namen. En standaardwachtwoorden zijn nooit veilig.",
+        en: "There is no link, but pages in the same folder often have predictable names. Once inside: this is the laziest admin on the planet, who never changed the default account.",
+        nl: "Er is geen link, maar pagina's in dezelfde map hebben vaak voorspelbare namen. Eenmaal binnen: dit is de luiste admin ter wereld, die het standaardaccount nooit heeft veranderd.",
       },
     },
   ],
