@@ -688,3 +688,13 @@
   background: var(--accent);
   animation: blink 1s steps(1) infinite;
 }
+
+/* "edit a CSS value" step */
+.dd-stage .is-editing {
+  outline: 0.12em solid var(--accent);
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.dd-stage .tok-val.is-edited { color: #ff6b6b; }
+
+.dd-line.is-edited { background: #ff6b6b; }

@@ -69,9 +69,11 @@
       sourceEnter: "Press Enter. You now see the raw HTML of the page.",
       safariSourceDone: "The raw HTML of the page opens in the developer tools.",
       stylesPane: "Select an element. The “Styles” pane shows its CSS rules, with the file name on the right.",
-      stylesLink: "Click the file name to open the whole stylesheet. You can even edit it to try things out!",
+      stylesEdit: "Click a value, type a new one and press Enter. The page changes immediately: only in your own browser, until you reload.",
+      stylesLink: "Click the file name to open the whole stylesheet.",
       ffStyleEditor: (tab) => `Click the “${tab}” tab. On the left is a list of all the page's stylesheets.`,
-      ffStyleSheet: "Click a stylesheet to read it. You can edit it here and see the changes live.",
+      ffStyleSheet: "Click a stylesheet to read it.",
+      ffStyleEdit: "Click in the code and change a value. The page changes immediately: only in your own browser, until you reload.",
       consoleButton: "Now press the button on the page.",
       consoleLog: "Whatever the script prints with console.log() appears in the Console.",
       storageCookies: "Unfold “Cookies” in the list on the left.",
@@ -119,9 +121,11 @@
       sourceEnter: "Druk op Enter. Je ziet nu de pure HTML van de pagina.",
       safariSourceDone: "De pure HTML van de pagina opent in de ontwikkelaarstools.",
       stylesPane: "Selecteer een element. Het paneel “Styles” toont de CSS-regels, met rechts de bestandsnaam.",
-      stylesLink: "Klik op de bestandsnaam om de hele stylesheet te openen. Je kunt hem zelfs aanpassen om dingen uit te proberen!",
+      stylesEdit: "Klik op een waarde, typ een nieuwe en druk op Enter. De pagina verandert meteen: alleen in je eigen browser, totdat je herlaadt.",
+      stylesLink: "Klik op de bestandsnaam om de hele stylesheet te openen.",
       ffStyleEditor: (tab) => `Klik op het tabblad “${tab}”. Links staat een lijst met alle stylesheets van de pagina.`,
-      ffStyleSheet: "Klik op een stylesheet om hem te lezen. Je kunt hem hier aanpassen en direct het resultaat zien.",
+      ffStyleSheet: "Klik op een stylesheet om hem te lezen.",
+      ffStyleEdit: "Klik in de code en verander een waarde. De pagina verandert meteen: alleen in je eigen browser, totdat je herlaadt.",
       consoleButton: "Druk nu op de knop op de pagina.",
       consoleLog: "Alles wat het script met console.log() print, verschijnt in de Console.",
       storageCookies: "Klap “Cookies” open in de lijst aan de linkerkant.",
@@ -264,12 +268,20 @@
           ...openDevtoolsSteps(b),
           { caption: TEXT.ffStyleEditor(b.tabs.styleEditor), actions: [["click", "tab-styleEditor"], ["tab", "styleEditor"]] },
           { caption: TEXT.ffStyleSheet, actions: [["click", "sheet-2"], ["add", "sheet-2", "is-selected"], ["show", "sheet-code"]] },
+          {
+            caption: TEXT.ffStyleEdit,
+            actions: [["click", "sheet-value"], ["retype", "sheet-value", "#ff6b6b"], ["add", "page-text", "is-edited"]],
+          },
         ];
       }
       return [
         ...openDevtoolsSteps(b),
         { caption: TEXT.clickTab(b.tabs.elements), actions: [["click", "tab-elements"], ["tab", "elements"]] },
         { caption: TEXT.stylesPane, actions: [["add", "node-body", "is-open"], ["click", "node-p"], ["add", "node-p", "is-selected"], ["show", "styles-pane"]] },
+        {
+          caption: TEXT.stylesEdit,
+          actions: [["click", "style-value"], ["retype", "style-value", "#ff6b6b"], ["key", "Enter"], ["add", "page-text", "is-edited"]],
+        },
         { caption: TEXT.stylesLink, actions: [["click", "style-link"], ["tab", "sources"]] },
       ];
     },
@@ -368,7 +380,7 @@
         <div class="dd-styles dd-hidden" data-id="styles-pane">
           <p class="dd-styles-title">Styles</p>
           <p>p { <a data-id="style-link">style.css:1</a></p>
-          <p class="i1"><span class="tok-attr">color</span>: <span class="tok-val">#d3ddd8</span>;</p>
+          <p class="i1"><span class="tok-attr">color</span>: <span class="tok-val" data-id="style-value">#d3ddd8</span>;</p>
           <p class="i1"><span class="tok-attr">margin</span>: <span class="tok-val">0 0 1em</span>;</p>
           <p>}</p>
         </div>
@@ -394,7 +406,7 @@
           <li>fonts.css</li>
         </ul>
         <div class="dd-file dd-hidden" data-id="sheet-code">
-          <p>1 <span class="tok-tag">body</span> {</p><p>2 &nbsp;&nbsp;<span class="tok-attr">background</span>: <span class="tok-val">#07090b</span>;</p><p>3 }</p><p>4 <span class="tok-comment">/* comments live here too */</span></p>
+          <p>1 <span class="tok-tag">body</span> {</p><p>2 &nbsp;&nbsp;<span class="tok-attr">background</span>: <span class="tok-val">#07090b</span>;</p><p>3 }</p><p>4 <span class="tok-comment">/* comments live here too */</span></p><p>5 <span class="tok-tag">p</span> { <span class="tok-attr">color</span>: <span class="tok-val" data-id="sheet-value">#d3ddd8</span>; }</p>
         </div>
       </div>`;
 
@@ -776,7 +788,29 @@
         case "wait":
           if (animate) await this.sleep(args[0], run);
           return;
+        case "retype":
+          return this.retype(el, args[1], animate, run);
       }
+    }
+
+    /** Replaces an element's text as if someone deleted it and typed a new value. */
+    async retype(el, text, animate, run) {
+      if (!el) return;
+      el.classList.add("is-editing");
+      if (animate) {
+        while (el.textContent.length) {
+          el.textContent = el.textContent.slice(0, -1);
+          await this.sleep(60, run);
+        }
+        for (let i = 1; i <= text.length; i++) {
+          el.textContent = text.slice(0, i);
+          await this.sleep(90, run);
+        }
+        await this.sleep(300, run);
+      }
+      el.textContent = text;
+      el.classList.remove("is-editing");
+      el.classList.add("is-edited");
     }
 
     async typeInAddress(mode, el, text, animate, run) {
