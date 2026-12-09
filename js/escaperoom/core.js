@@ -27,7 +27,7 @@ ER.L = function (obj) {
   return obj[ER.lang] ?? obj.en ?? "";
 };
 
-/* Lower case, no accents, no spaces or quotes: "1033 WB" = "1033wb", "San Francisco" = "sanfrancisco". */
+/* Lower case, no accents, no spaces or quotes: "1234 AB" = "1234ab", "New York" = "newyork". */
 ER.normalize = function (text) {
   return String(text)
     .normalize("NFKD")
