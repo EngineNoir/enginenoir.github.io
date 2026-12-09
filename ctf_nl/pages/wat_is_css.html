@@ -63,8 +63,20 @@
 
         <div class="callout">
           <p class="callout-title">Verstopt knopje</p>
-          <p>Ergens op deze pagina staat een knop. Kun jij hem vinden?</p>
-          <button id="flagButton" class="hidden-button">Vlag Ophalen!</button>
+          <p>
+            Op deze pagina staat een knop met een vlag erachter, maar door te scrollen vind je hem niet.
+            De CSS duwt hem ver voorbij de linkerrand van het scherm <em>en</em> maakt hem onzichtbaar.
+          </p>
+          <p>
+            Je missie: zoek de CSS-regel van de knop op in de ontwikkelaarstools en verander de waarden
+            die zijn <strong>positie</strong> en zijn <strong>zichtbaarheid</strong> bepalen, totdat hij
+            op het scherm verschijnt. Klik er dan op!
+          </p>
+          <p>
+            Tip: de knop staat in de HTML direct onder deze tekst. Selecteer hem in het tabblad
+            <em>Inspector</em> / <em>Elements</em> om zijn CSS-regels te zien.
+          </p>
+          <button id="flagButton" class="hidden-button" tabindex="-1">Vlag Ophalen!</button>
         </div>
 
         <p>

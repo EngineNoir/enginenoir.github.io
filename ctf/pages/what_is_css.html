@@ -62,8 +62,20 @@
 
         <div class="callout">
           <p class="callout-title">Hidden button</p>
-          <p>Somewhere on this page is a button. Can you find it?</p>
-          <button id="flagButton" class="hidden-button">Get the Flag!</button>
+          <p>
+            There is a button on this page with a flag behind it, but you won't see it by scrolling.
+            Its CSS pushes it far off the left edge of the screen <em>and</em> makes it invisible.
+          </p>
+          <p>
+            Your mission: find the button's CSS rule in the developer tools and change the values that
+            control its <strong>position</strong> and its <strong>visibility</strong>, until it shows up
+            on screen. Then click it!
+          </p>
+          <p>
+            Tip: the button is in the HTML right below this text. Select it in the
+            <em>Inspector</em> / <em>Elements</em> tab to see its CSS rules.
+          </p>
+          <button id="flagButton" class="hidden-button" tabindex="-1">Get the Flag!</button>
         </div>
 
         <p>
