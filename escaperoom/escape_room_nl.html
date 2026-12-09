@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Operatie Diepvries · Escaperoom</title>
+    <meta name="description" content="Een hackers-escaperoom voor de eerste en tweede klas: OSINT, cryptografie, phishing, brute force en bestandsforensisch onderzoek." />
+    <link rel="icon" href="../images/ctf/emblem.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" />
+    <!-- The CTF's terminal theme, plus the escape room's own styles -->
+    <link rel="stylesheet" href="../css/ctf/ctf.css" />
+    <link rel="stylesheet" href="../css/escaperoom/escape-room.css" />
+
+    <!-- Order matters: core first, then the levels and tools, then room.js draws the page. -->
+    <script src="../js/escaperoom/core.js" defer></script>
+    <script src="../js/escaperoom/levels.js" defer></script>
+    <script src="../js/escaperoom/tools/image.js" defer></script>
+    <script src="../js/escaperoom/tools/caesar.js" defer></script>
+    <script src="../js/escaperoom/tools/base64.js" defer></script>
+    <script src="../js/escaperoom/tools/inbox.js" defer></script>
+    <script src="../js/escaperoom/tools/vault.js" defer></script>
+    <script src="../js/escaperoom/tools/hex.js" defer></script>
+    <script src="../js/escaperoom/room.js" defer></script>
+  </head>
+
+  <body class="ctf er-page">
+    <a class="skip-link" href="#er-level">Ga naar de huidige laag</a>
+
+    <header class="ctf-topbar">
+      <a class="ctf-brand" href="../index.html" title="EngineNoir home">
+        <img src="../images/ctf/emblem.svg" alt="" width="28" height="28" />
+        EngineNoir <span>// escape room</span>
+      </a>
+      <nav aria-label="Language / Taal">
+        <span class="hud-counter" id="er-timer" role="timer">Tijd 00:00</span>
+        <span class="lang-switch">
+          <a href="escape_room.html" hreflang="en" lang="en">EN</a>
+          <a href="escape_room_nl.html" hreflang="nl" lang="nl" aria-current="page">NL</a>
+        </span>
+      </nav>
+    </header>
+
+    <main class="er">
+      <section class="panel er-code" id="er-code" aria-live="polite"></section>
+      <div class="er-layout">
+        <nav class="panel er-map" id="er-map" aria-label="Lagen"></nav>
+        <article class="panel er-level" id="er-level"></article>
+      </div>
+      <noscript><p class="panel">Deze escaperoom heeft JavaScript nodig.</p></noscript>
+    </main>
+
+    <footer class="ctf-footer">
+      <p>Operatie Diepvries · een escaperoom van EngineNoir · je voortgang wordt alleen op deze computer bewaard</p>
+      <button type="button" class="btn-ghost btn-small" id="er-reset">Mijn voortgang wissen</button>
+    </footer>
+  </body>
+</html>
