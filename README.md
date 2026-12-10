@@ -12,6 +12,7 @@ content/content_template.html   template for new pages on the main site
 hardware/simulator(_nl).html     hardware simulator (English / Dutch), see "Hardware simulator" below
 escaperoom/escape_room(_nl).html escape room "Operation Deep Freeze" (English / Dutch), see "Escape room" below
 python/learn(_nl).html     "Learn Python" course next to the Jupyter notebooks (English / Dutch), see "Learn Python" below
+ai/learn(_nl).html         "How AI learns": interactive course on neural networks and AI (English / Dutch), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
 css/site.css               look of the main site (home, videos, template)
@@ -281,3 +282,44 @@ Common changes:
 - **New project:** add an object to `PY.projects` in `content/projects.js`.
 - **Notebook guide or its videos:** edit `js/python/content/notebooks.js`. A video link is
   `{ title, by, url, kind: "video" }`; the file explains the other kinds.
+
+## How AI learns
+
+`ai/learn.html` (English) and `ai/learn_nl.html` (Dutch) are an interactive course about neural
+networks, training data, kinds of learning, language models, transformers, and the risks and
+controversies of AI. Every demo runs in the browser (the networks are small and really train, with
+backpropagation in `js/ai/nn.js`); nothing is sent anywhere, and the pages load nothing from other
+sites except the fonts. One page with a hash router: `#/` (start), `#/chapter/<id>`, `#/sources`.
+
+```
+ai/learn(_nl).html          the pages (only the language texts and lang="…" differ)
+css/ai/ai.css               all styles (classes start with ai-); chart colours are the --ai-* variables
+js/ai/core.js               helpers: language ({ en, nl }), DOM building, mini-markup with [@source]
+                            citations, seeded random numbers, softmax, canvas, sliders and buttons
+js/ai/text.js               interface texts (widgets keep their own texts at the top of their file)
+js/ai/sources.js            every source: authors, year, title, venue, link, kind, optional note
+js/ai/nn.js                 a small neural network with backpropagation
+js/ai/datasets.js           2D practice data (blobs, XOR, circle, moons, spiral), with noise, wrong
+                            labels, a gap and imbalance
+js/ai/figures.js            drawings made of HTML (AI ⊃ ML ⊃ DL ⊃ LLM, the training loop)
+js/ai/widgets/*.js          the demos: neuron, gradient descent, network trainer with inside view,
+                            bias lab, k-means, Q-learning, adversarial example, GAN, tokenizer (BPE),
+                            sampling (temperature, top-k, top-p), word-chain model, attention,
+                            positional encoding, transformer diagram, quiz
+js/ai/content/home.js       the start page
+js/ai/content/NN-*.js       the chapters, in order (the order of the <script> tags in the pages)
+js/ai/app.js                menu, routing, chapter rendering, source lists, the sources page
+```
+
+**Writing a chapter.** A chapter is `{ id, title, summary, minutes, intro, blocks }`, all texts
+`{ en, nl }`. The block types are listed at the top of `js/ai/app.js` (paragraphs, headings, lists,
+notes, tables, cards, a timeline, figures, a widget with "things to try", a quiz). In texts,
+`**bold**`, `*italic*`, `` `code` `` and `[label](https://…)` work, and `[@id]` or `[@id1; @id2]`
+cites a source from `js/ai/sources.js`: it becomes a numbered link, and the source is listed under
+the chapter. The sources page shows in which chapters each source is used. A quiz explanation may
+only cite a source the chapter already cites (it is drawn later, when the question is answered).
+
+**Sources.** Prefer the original paper. Court cases and other news change: the note of such a
+source says when its status was last checked; update it when you check again. Some demos use
+made-up numbers (sampling scores, attention vectors) to show an idea clearly; they say so on the page.
+
