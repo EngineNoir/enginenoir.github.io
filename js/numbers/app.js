@@ -12,6 +12,7 @@
  *   { h: text }                         a section heading (listed under "In this topic")
  *   { h3: text }                        a smaller heading
  *   { p: text }                         a paragraph (see NB.rich for the markup)
+ *   { formula: text }                   a calculation on a line of its own (2^10 for powers)
  *   { list: [text, ...], ordered }      a list
  *   { note: text, kind, title }         a box; kind: key | careful | example | think
  *   { widget: name, title, options, tryThis: [text, ...] }   an interactive widget (js/numbers/widgets/)
@@ -46,6 +47,7 @@ window.NB = window.NB || {};
     if (b.h) return NB.el("h2", { class: "nb-h2", attrs: { id: slug(b.h), tabindex: "-1" } }, NB.rich(b.h));
     if (b.h3) return NB.el("h3", { class: "nb-h3" }, NB.rich(b.h3));
     if (b.p) return NB.el("p", null, NB.rich(b.p));
+    if (b.formula) return NB.el("p", { class: "nb-formula" }, NB.rich(b.formula));
     if (b.list) return NB.el(b.ordered ? "ol" : "ul", { class: "nb-list" }, b.list.map((x) => NB.el("li", null, NB.rich(x))));
     if (b.note) {
       const kind = b.kind || "key";

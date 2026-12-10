@@ -8,7 +8,8 @@
  *   NB.el(tag, props, ...children)   make an element; text is always text, never HTML
  *   NB.fill(node, ...children)       replace the children
  *   NB.rich(text)           `code`  **bold**  *italic*  [label](https://… or #…)  newlines;
- *                           1011_2 becomes 1011₂ (a number with its base as subscript, in <sub>)
+ *                           1011_2 becomes 1011₂ (a number with its base as subscript, in <sub>);
+ *                           2^10 and 2^{n−1} are powers (the exponent in <sup>)
  *   NB.sub(base)            "₂", "₁₆": the base as subscript digits
  *   NB.rng(seed)            a seeded random generator, with .int(lo, hi) and .pick(list)
  *   NB.slider / NB.select / NB.button / NB.toggle / NB.panel   small controls
@@ -70,18 +71,19 @@ NB.sub = (base) => String(base).replace(/\d/g, (d) => SUB[d]);
 NB.rich = function (text) {
   const fragment = document.createDocumentFragment();
   const source = String(NB.L(text));
-  const pattern = /`([^`]+)`|\*\*([^*]+)\*\*|\*([^*\s][^*]*)\*|\[([^\]]+)\]\((https?:\/\/[^)\s]+|#[^)\s]*)\)|\b([0-9A-Z]+)_(\d{1,2})\b|\n/g;
+  const pattern = /`([^`]+)`|\*\*([^*]+)\*\*|\*([^*\s][^*]*)\*|\[([^\]]+)\]\((https?:\/\/[^)\s]+|#[^)\s]*)\)|\b([0-9A-Z]+)_(\d{1,2})\b|\^(?:\{([^}]+)\}|([0-9a-z]+))|\n/g;
   let last = 0;
   let m;
   while ((m = pattern.exec(source))) {
     if (m.index > last) fragment.append(source.slice(last, m.index));
     if (m[1] != null) fragment.append(NB.el("code", { text: m[1].replace(/\b([0-9A-Z]+)_(\d{1,2})\b/g, (x, n, b) => n + NB.sub(b)) }));
-    else if (m[2] != null) fragment.append(NB.el("strong", { text: m[2] }));
-    else if (m[3] != null) fragment.append(NB.el("em", { text: m[3] }));
+    else if (m[2] != null) fragment.append(NB.el("strong", null, NB.rich(m[2]))); // bold and italic may hold 2^n or 1011_2
+    else if (m[3] != null) fragment.append(NB.el("em", null, NB.rich(m[3])));
     else if (m[4] != null) {
       const external = /^https?:/.test(m[5]);
       fragment.append(NB.el("a", { href: m[5], text: m[4], attrs: external ? { target: "_blank", rel: "noopener" } : null }));
     } else if (m[6] != null) fragment.append(NB.el("span", { class: "nb-num" }, m[6], NB.el("sub", { text: m[7] })));
+    else if (m[8] != null || m[9] != null) fragment.append(NB.el("sup", { text: m[8] != null ? m[8] : m[9] }));
     else fragment.append(NB.el("br"));
     last = pattern.lastIndex;
   }

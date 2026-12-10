@@ -7,6 +7,7 @@
  *     level: 1 (easy), 2 (medium), 3 (hard)
  *     opts for "convert": { from, to } bases (2–36) or "any" / "common" (2, 8, 10, 16)
  *     opts for "add"/"sub"/"mul": { base }
+ *     opts for "bits": { kinds: ["values", "max", "min", "bytes", "kib", "hexDigits"] }
  *   NB.exercises.set({ types, level, count, seed, options }) → a list of exercises
  *     The same seed and settings always give the same exercises (so a teacher can share a set).
  *
@@ -42,6 +43,7 @@ NB.addText({
   hintDecimal: { en: "Answer in decimal.", nl: "Antwoord in het decimaal." },
   hintBitsValues: { en: "Every extra bit doubles the number of possibilities.", nl: "Elk extra bit verdubbelt het aantal mogelijkheden." },
   hintAscii: { en: "Convert the code to decimal first, then look it up: A = 65, a = 97, 0 = 48.", nl: "Reken de code eerst om naar decimaal en zoek hem dan op: A = 65, a = 97, 0 = 48." },
+  hintBitsMin: { en: "In two's complement the first bit counts negative, and the other bits positive.", nl: "In two's complement telt het eerste bit negatief, en de andere bits positief." },
   hintKib: { en: "1 KiB = 1024 bytes (1 kB = 1000 bytes).", nl: "1 KiB = 1024 bytes (1 kB = 1000 bytes)." },
   hintHexDigits: { en: "One hex digit holds exactly 4 bits.", nl: "Eén hexcijfer bevat precies 4 bits." },
   solBitsValues: { en: "{n} bits: 2 × 2 × … × 2 ({n} times) = 2^{n} = {answer}.", nl: "{n} bits: 2 × 2 × … × 2 ({n} keer) = 2^{n} = {answer}." },
@@ -51,8 +53,9 @@ NB.addText({
   solBitsKib: { en: "1 KiB = 2^10 = 1024 bytes, so {n} × 1024 = {answer}.", nl: "1 KiB = 2^10 = 1024 bytes, dus {n} × 1024 = {answer}." },
   solBitsHexDigits: { en: "4 bits per hex digit: {n} ÷ 4 = {answer}.", nl: "4 bits per hexcijfer: {n} ÷ 4 = {answer}." },
   solCharToCode: { en: "Look up `{ch}` in the ASCII table: {dec} in decimal = {hex} in hex = {bin} in binary.", nl: "Zoek `{ch}` op in de ASCII-tabel: {dec} decimaal = {hex} hex = {bin} binair." },
+  solCodeToCharDec: { en: "In the ASCII table, {dec} is `{ch}`.", nl: "In de ASCII-tabel is {dec} het teken `{ch}`." },
   solCodeToChar: { en: "{code} is {dec} in decimal; in the ASCII table that is `{ch}`.", nl: "{code} is {dec} decimaal; in de ASCII-tabel is dat `{ch}`." },
-  solUtf8Count: { en: "{cp} is at most {max}: UTF-8 uses {n} byte(s). Up to U+007F: 1, up to U+07FF: 2, up to U+FFFF: 3, beyond: 4.", nl: "{cp} is hoogstens {max}: UTF-8 gebruikt {n} byte(s). Tot en met U+007F: 1, tot en met U+07FF: 2, tot en met U+FFFF: 3, daarboven: 4." },
+  solUtf8Count: { en: "{cp} is at most {max}, so UTF-8 uses {n}. The rule: up to U+007F 1 byte, up to U+07FF 2 bytes, up to U+FFFF 3 bytes, above that 4 bytes.", nl: "{cp} is hoogstens {max}, dus UTF-8 gebruikt {n}. De regel: tot en met U+007F 1 byte, tot en met U+07FF 2 bytes, tot en met U+FFFF 3 bytes, daarboven 4 bytes." },
 });
 
 (function () {
@@ -85,6 +88,7 @@ NB.addText({
     return [from, to];
   }
 
+  const baseHint = (base) => (base === 10 ? NB.t("hintDecimal") : NB.t("hintBase", { base }));
   const baseCheck = (value, base) => (input) => N.parse(input, base) === value;
 
   const TYPES = {
@@ -92,14 +96,17 @@ NB.addText({
       group: "conversions",
       make(rng, level, opts) {
         const [from, to] = pickBases(rng, opts || {});
-        const value = randomValue(rng, from === 10 ? to : from, level);
+        let value = randomValue(rng, from === 10 ? to : from, level);
+        // at least two digits in both bases, so that there is something to convert
+        const least = BigInt(Math.max(from, to));
+        if (value < least) value += least;
         const text = N.format(value, from);
         return {
           prompt: NB.t("exConvert", { n: numText(value, from), to }),
           answer: N.format(value, to),
           answerBase: to,
           check: baseCheck(value, to),
-          hint: NB.t("hintBase", { base: to }),
+          hint: baseHint(to),
           solution: () => N.convert(text, from, to),
         };
       },
@@ -142,7 +149,7 @@ NB.addText({
         if (rng() < 0.75 && value > 0) value = -value; // mostly negative numbers: those are the interesting ones
         const s = N.twosEncode(value, bits);
         return {
-          prompt: NB.t("exTwosEncode", { value, bits }),
+          prompt: NB.t("exTwosEncode", { value: String(value).replace("-", "−"), bits }),
           answer: s.answer,
           check: (input) => N.clean(input) === s.answer,
           hint: NB.t("hintBits", { bits }),
@@ -162,19 +169,20 @@ NB.addText({
     },
     bits: {
       group: "bits",
-      make(rng, level) {
-        const kind = rng.pick(["values", "max", "min", "bytes", "kib", "hexDigits"]);
-        const n = { values: rng.int(1, [8, 16, 32][level - 1]), max: rng.pick([4, 8, 10, 12, 16, 24, 32].slice(0, 3 + level * 1)), min: rng.pick([4, 8, 16, 32].slice(0, level + 1)), bytes: rng.int(2, [8, 64, 1024][level - 1]), kib: rng.int(1, [4, 16, 64][level - 1]), hexDigits: 4 * rng.int(1, [4, 8, 16][level - 1]) }[kind];
+      make(rng, level, opts) {
+        // opts.kinds limits the questions (the bits topic comes before two's complement, so it leaves out "min")
+        const kind = rng.pick((opts && opts.kinds) || ["values", "max", "min", "bytes", "kib", "hexDigits"]);
+        const n = { values: rng.int(2, [8, 16, 32][level - 1]), max: rng.pick([4, 8, 10, 12, 16, 24, 32].slice(0, 3 + level * 1)), min: rng.pick([4, 8, 16, 32].slice(0, level + 1)), bytes: rng.int(2, [8, 64, 1024][level - 1]), kib: rng.int(1, [4, 16, 64][level - 1]), hexDigits: 4 * rng.int(1, [4, 8, 16][level - 1]) }[kind];
         const answers = { values: () => 2n ** big(n), max: () => 2n ** big(n) - 1n, min: () => -(2n ** big(n - 1)), bytes: () => big(n * 8), kib: () => big(n * 1024), hexDigits: () => big(n / 4) };
         const answer = answers[kind]();
         const key = { values: "BitsValues", max: "BitsMax", min: "BitsMin", bytes: "BitsBytes", kib: "BitsKib", hexDigits: "BitsHexDigits" }[kind];
-        const hints = { values: "hintBitsValues", max: "hintBitsValues", min: "hintBitsValues", bytes: "hintDecimal", kib: "hintKib", hexDigits: "hintHexDigits" };
+        const hints = { values: "hintBitsValues", max: "hintBitsValues", min: "hintBitsMin", bytes: "hintDecimal", kib: "hintKib", hexDigits: "hintHexDigits" };
         return {
           prompt: NB.t("ex" + key, { n }),
           answer: String(answer),
           check: (input) => N.parse(String(input).replace(/[.,](?=\d{3}\b)/g, ""), 10) === answer,
           hint: NB.t(hints[kind]),
-          solution: () => NB.el("p", null, NB.rich(NB.t("sol" + key, { n, m: n - 1, answer: String(answer) }).replace(/\^(\d+)/g, "^$1"))),
+          solution: () => NB.el("p", null, NB.rich(NB.t("sol" + key, { n, m: n - 1, answer: String(answer).replace(/^-/, "−") }))),
         };
       },
     },
@@ -230,7 +238,7 @@ NB.addText({
             answer: ch,
             check: (input) => String(input).trim() === ch,
             hint: NB.t("hintAscii"),
-            solution: () => NB.el("p", null, NB.rich(NB.t("solCodeToChar", { code: numText(code, base), dec: code, ch }))),
+            solution: () => NB.el("p", null, NB.rich(NB.t(base === 10 ? "solCodeToCharDec" : "solCodeToChar", { code: numText(code, base), dec: code, ch }))),
           };
         }
         const base = level === 1 ? 10 : rng.pick([10, 16, 2]);
@@ -239,7 +247,7 @@ NB.addText({
           answer: N.format(code, base),
           answerBase: base,
           check: baseCheck(big(code), base),
-          hint: NB.t("hintBase", { base }),
+          hint: baseHint(base),
           solution: () => NB.el("p", null, NB.rich(NB.t("solCharToCode", { ch, dec: code, hex: N.format(code, 16), bin: N.format(code, 2, { width: 8 }) }))),
         };
       },
@@ -261,7 +269,7 @@ NB.addText({
             answer: String(s.range.bytes),
             check: (input) => N.parse(input, 10) === big(s.range.bytes),
             hint: NB.t("hintDecimal"),
-            solution: () => NB.el("p", null, NB.t("solUtf8Count", { cp: N.hexCode(cp), max: N.hexCode(s.range.max), n: s.range.bytes })),
+            solution: () => NB.el("p", null, NB.t("solUtf8Count", { cp: N.hexCode(cp), max: N.hexCode(s.range.max), n: s.range.bytes === 1 ? NB.t("stOneByte") : NB.t("stBytes", { n: s.range.bytes }) })),
           };
         }
         return { prompt: NB.t("exUtf8Bytes", { ch, cp: N.hexCode(cp) }), answer: s.answer, check: (input) => N.clean(input) === s.answer.replace(/ /g, ""), hint: NB.t("hintBase", { base: 16 }), solution: () => s };

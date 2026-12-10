@@ -15,8 +15,8 @@ NB.topics.push({
     { h: { en: "Code points", nl: "Codepunten" } },
     {
       p: {
-        en: "The number of a character is its **code point**, written as `U+` and at least four hex digits. `A` is U+0041 (65, the same as in ASCII), `é` is U+00E9, `€` is U+20AC, and 😀 is U+1F600. Code points go from U+0000 to U+10FFFF: room for 1 114 112 characters.",
-        nl: "Het nummer van een teken is zijn **codepunt**, geschreven als `U+` en minstens vier hexcijfers. `A` is U+0041 (65, hetzelfde als in ASCII), `é` is U+00E9, `€` is U+20AC en 😀 is U+1F600. Codepunten lopen van U+0000 tot en met U+10FFFF: ruimte voor 1 114 112 tekens.",
+        en: "The number of a character is its **code point**, written as `U+` and at least four hex digits. `A` is U+0041 (65, the same as in ASCII), `é` is U+00E9, `€` is U+20AC, and 😀 is U+1F600. Code points go from U+0000 to U+10FFFF: room for 1 114 112 code points.",
+        nl: "Het nummer van een teken is zijn **codepunt**, geschreven als `U+` en minstens vier hexcijfers. `A` is U+0041 (65, hetzelfde als in ASCII), `é` is U+00E9, `€` is U+20AC en 😀 is U+1F600. Codepunten lopen van U+0000 tot en met U+10FFFF: ruimte voor 1 114 112 codepunten.",
       },
     },
     {
@@ -85,7 +85,7 @@ NB.topics.push({
       tryThis: [
         { en: "Type your name. How many bytes does it take in UTF-8, UTF-16 and UTF-32?", nl: "Typ je naam. Hoeveel bytes kost die in UTF-8, UTF-16 en UTF-32?" },
         { en: "Type `你好` (Chinese for hello). Which encoding is smallest now?", nl: "Typ `你好` (Chinees voor hallo). Welke codering is nu het kleinst?" },
-        { en: "Type 👍🏽. How many characters does the table show? (A skin colour is an extra code point.)", nl: "Typ 👍🏽. Hoeveel tekens laat de tabel zien? (Een huidskleur is een extra codepunt.)" },
+        { en: "Type 👍🏽. You see one thumb, but how many rows does the table show? (A skin colour is an extra code point.)", nl: "Typ 👍🏽. Je ziet één duim, maar hoeveel rijen laat de tabel zien? (Een huidskleur is een extra codepunt.)" },
       ],
     },
     { h: { en: "UTF-16 and surrogate pairs", nl: "UTF-16 en surrogaatparen" } },

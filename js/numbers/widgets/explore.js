@@ -42,6 +42,7 @@ NB.addText({
 (function () {
   const N = NB.num;
   const digitList = (base) => N.DIGITS.slice(0, base).split("").join(" ");
+  const minus = (v) => String(v).replace("-", "−"); // a real minus sign, not a hyphen
 
   NB.widgets.counter = function (options) {
     const state = { base: (options && options.base) || 2, value: 0n, rolled: null };
@@ -66,7 +67,7 @@ NB.addText({
             "span",
             { class: "nb-wheel" + (state.rolled && state.rolled[i] ? " is-changed" : "") },
             NB.el("span", { class: "nb-wheel-digit", text: d }),
-            NB.el("span", { class: "nb-wheel-place", text: `${state.base}${superscript(5 - i)}` })
+            NB.el("span", { class: "nb-wheel-place" }, String(state.base), NB.el("sup", { text: String(5 - i) }))
           )
         ),
         NB.el("span", { class: "nb-wheel-base" }, NB.el("sub", { text: String(state.base) }))
@@ -91,10 +92,6 @@ NB.addText({
       )
     );
   };
-
-  const SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹";
-  const superscript = (n) => String(n).replace(/\d/g, (d) => SUP[d]);
-  NB.superscript = superscript;
 
   NB.widgets.places = function (options) {
     const state = { base: (options && options.base) || 16, text: (options && options.value) || "2A7" };
@@ -136,6 +133,8 @@ NB.addText({
       return state.bits[0] ? u - 2n ** BigInt(state.width) : u;
     }
     function draw() {
+      // Every bit gets the same width: room for the longest weight (e.g. −32768 with 16 bits).
+      row.style.setProperty("--nb-bit-chars", String(String(2n ** BigInt(state.width - 1)).length + (state.signed ? 1 : 0)));
       NB.fill(
         row,
         state.bits.map((b, i) => {
@@ -145,12 +144,12 @@ NB.addText({
             "button",
             {
               type: "button",
-              class: "nb-bit" + (b ? " is-on" : "") + (state.signed && i === 0 ? " is-sign" : "") + (power % 4 === 3 && i ? " is-nibble" : ""),
+              class: "nb-bit" + (b ? " is-on" : "") + (state.signed && i === 0 ? " is-sign" : "") + (power % 4 === 0 && power > 0 ? " is-nibble" : ""),
               attrs: { "aria-pressed": String(Boolean(b)), "aria-label": NB.t("bitLabel", { n: power, weight, state: b ? NB.t("bitOn") : NB.t("bitOff") }) },
               on: { click: () => ((state.bits[i] = 1 - state.bits[i]), (state.overflow = false), draw()) },
             },
             NB.el("span", { class: "nb-bit-value", text: String(b) }),
-            NB.el("span", { class: "nb-bit-weight", text: String(weight) })
+            NB.el("span", { class: "nb-bit-weight", text: minus(weight) })
           );
         })
       );
@@ -159,13 +158,13 @@ NB.addText({
       NB.fill(
         values,
         pair(NB.t("unsigned"), String(u)),
-        state.signed ? pair(NB.t("signed"), String(signedValue())) : null,
+        state.signed ? pair(NB.t("signed"), minus(signedValue())) : null,
         pair(NB.t("hex"), "0x" + N.format(u, 16, { width: state.width / 4 })),
         pair(NB.t("bitsBinary"), N.format(u, 2, { width: state.width, group: 4 }))
       );
       note.textContent = state.overflow ? NB.t("bitsOverflow", { width: state.width }) : "";
       const w = BigInt(state.width);
-      range.textContent = NB.t("bitsRange", { width: state.width, umax: 2n ** w - 1n, smin: -(2n ** (w - 1n)), smax: 2n ** (w - 1n) - 1n, count: 2n ** w });
+      range.textContent = NB.t("bitsRange", { width: state.width, umax: 2n ** w - 1n, smin: minus(-(2n ** (w - 1n))), smax: 2n ** (w - 1n) - 1n, count: 2n ** w });
     }
     function op(fn) {
       const before = unsigned();

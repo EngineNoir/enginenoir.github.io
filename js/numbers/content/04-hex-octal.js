@@ -15,13 +15,13 @@ NB.topics.push({
     { h: { en: "One hex digit = four bits", nl: "Eén hexcijfer = vier bits" } },
     {
       p: {
-        en: "16 = 2⁴. So one hex digit holds exactly the same information as four bits, and every group of four bits is exactly one hex digit. A byte (8 bits) is always two hex digits: from `00` to `FF`. In the same way, 8 = 2³, so one octal digit is three bits.",
-        nl: "16 = 2⁴. Eén hexcijfer bevat dus precies evenveel informatie als vier bits, en elk groepje van vier bits is precies één hexcijfer. Een byte (8 bits) is altijd twee hexcijfers: van `00` tot `FF`. Op dezelfde manier is 8 = 2³, dus één octaal cijfer is drie bits.",
+        en: "16 = 2^4. So one hex digit holds exactly the same information as four bits, and every group of four bits is exactly one hex digit. A byte (8 bits) is always two hex digits: from `00` to `FF`. In the same way, 8 = 2^3, so one octal digit is three bits.",
+        nl: "16 = 2^4. Eén hexcijfer bevat dus precies evenveel informatie als vier bits, en elk groepje van vier bits is precies één hexcijfer. Een byte (8 bits) is altijd twee hexcijfers: van `00` tot `FF`. Op dezelfde manier is 8 = 2^3, dus één octaalcijfer is drie bits.",
       },
     },
     {
       table: {
-        caption: { en: "Learn this table: it is all you need", nl: "Leer deze tabel: meer heb je niet nodig" },
+        caption: { en: "Learn this table by heart: it is all you need for these conversions", nl: "Leer deze tabel uit je hoofd: meer heb je niet nodig voor deze omrekeningen" },
         head: [{ en: "Decimal", nl: "Decimaal" }, { en: "Binary", nl: "Binair" }, "Hex", { en: "Octal", nl: "Octaal" }],
         rows: Array.from({ length: 16 }, (_, i) => [String(i), "`" + i.toString(2).padStart(4, "0") + "`", "`" + i.toString(16).toUpperCase() + "`", "`" + i.toString(8) + "`"]),
       },
@@ -36,8 +36,8 @@ NB.topics.push({
     { steps: () => NB.num.convert("1011011110", 2, 16), title: { en: "1011011110_2 to hex", nl: "1011011110_2 naar hex" } },
     {
       note: {
-        en: "Always start grouping at the right. `101 1011 110` from the left would give a different (wrong) number: the place values belong to the right end.",
-        nl: "Begin altijd rechts met groeperen. Van links af groeperen geeft een ander (fout) getal: de plaatswaarden horen bij de rechterkant.",
+        en: "Always start grouping at the right. Grouping 1011011110 from the left gives `1011 0111 10`, with a short group at the end. Filling that up to `1000` gives B78_16, which is wrong: the right answer is 2DE_16. The place values start at the right end, so the extra zeros belong at the front, where they do not change the value.",
+        nl: "Begin altijd rechts met groeperen. Als je 1011011110 van links af groepeert, krijg je `1011 0111 10`, met een te kort groepje aan het eind. Vul je dat aan tot `1000`, dan krijg je B78_16, en dat is fout: het goede antwoord is 2DE_16. De plaatswaarden beginnen aan de rechterkant, dus de extra nullen horen vooraan, waar ze de waarde niet veranderen.",
       },
       kind: "careful",
     },
@@ -78,7 +78,7 @@ NB.topics.push({
     {
       p: {
         en: "In `chmod 755` each octal digit is three bits: **r**ead (4), **w**rite (2), e**x**ecute (1), for the owner, the group and everyone else. 7 = `111` = rwx, 5 = `101` = r-x. So 755 means: the owner may do everything, the others may read and run the file but not change it.",
-        nl: "In `chmod 755` is elk octaal cijfer drie bits: **r**ead (lezen, 4), **w**rite (schrijven, 2), e**x**ecute (uitvoeren, 1), voor de eigenaar, de groep en alle anderen. 7 = `111` = rwx, 5 = `101` = r-x. 755 betekent dus: de eigenaar mag alles, de anderen mogen het bestand lezen en uitvoeren maar niet veranderen.",
+        nl: "In `chmod 755` is elk octaalcijfer drie bits: **r**ead (lezen, 4), **w**rite (schrijven, 2), e**x**ecute (uitvoeren, 1), voor de eigenaar, de groep en alle anderen. 7 = `111` = rwx, 5 = `101` = r-x. 755 betekent dus: de eigenaar mag alles, de anderen mogen het bestand lezen en uitvoeren maar niet veranderen.",
       },
     },
     {

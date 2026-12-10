@@ -57,7 +57,7 @@ NB.topics.push({
     },
     {
       table: {
-        caption: { en: "Range of n-bit two's complement: from −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1", nl: "Bereik van n-bits two's complement: van −2ⁿ⁻¹ tot en met 2ⁿ⁻¹ − 1" },
+        caption: { en: "Range of n-bit two's complement: from −2^{n−1} to 2^{n−1} − 1", nl: "Bereik van n-bits two's complement: van −2^{n−1} tot en met 2^{n−1} − 1" },
         head: [{ en: "Bits", nl: "Bits" }, { en: "Smallest", nl: "Kleinste" }, { en: "Largest", nl: "Grootste" }],
         rows: [
           ["4", "−8", "7"],
@@ -78,8 +78,8 @@ NB.topics.push({
     { steps: () => NB.num.twosDecode("11010110"), title: { en: "11010110 back to decimal", nl: "11010110 terug naar decimaal" } },
     {
       note: {
-        en: "Why does this work? Inverting all bits of x gives (2ⁿ − 1) − x: every 1 becomes 0 and every 0 becomes 1, which is the same as subtracting from `11111111`. Adding 1 gives 2ⁿ − x. And with n bits, 2ⁿ is the same as 0 (it is one bit too many and falls off), so 2ⁿ − x behaves exactly like −x.",
-        nl: "Waarom werkt dit? Alle bits van x omkeren geeft (2ⁿ − 1) − x: elke 1 wordt 0 en elke 0 wordt 1, en dat is hetzelfde als aftrekken van `11111111`. Er 1 bij optellen geeft 2ⁿ − x. En met n bits is 2ⁿ hetzelfde als 0 (het is één bit te veel en valt eraf), dus 2ⁿ − x gedraagt zich precies als −x.",
+        en: "Why does this work? Inverting all bits of x gives (2^n − 1) − x: every 1 becomes 0 and every 0 becomes 1, which is the same as subtracting x from a row of n 1s (with 8 bits: `11111111` = 255 = 2^8 − 1). Adding 1 gives 2^n − x. And with n bits, 2^n is the same as 0 (it is one bit too many and falls off), so 2^n − x behaves exactly like −x.",
+        nl: "Waarom werkt dit? Alle bits van x omkeren geeft (2^n − 1) − x: elke 1 wordt 0 en elke 0 wordt 1, en dat is hetzelfde als x aftrekken van een rij van n enen (met 8 bits: `11111111` = 255 = 2^8 − 1). Er 1 bij optellen geeft 2^n − x. En met n bits is 2^n hetzelfde als 0 (het is één bit te veel en valt eraf), dus 2^n − x gedraagt zich precies als −x.",
       },
       kind: "think",
       title: { en: "Why it works", nl: "Waarom het werkt" },
@@ -96,8 +96,8 @@ NB.topics.push({
     { steps: () => NB.num.add(0b1101n, 0b0101n, 2), title: { en: "1101_2 + 0101_2 (4 bits)", nl: "1101_2 + 0101_2 (4 bits)" } },
     {
       p: {
-        en: "The answer has 5 bits: `10010`. Only 4 fit, so the leftmost 1 falls off, and we keep `0010` = 2. Indeed −3 + 5 = 2. Subtracting is the same: a − b = a + (−b), so the processor only needs an adder and an inverter.",
-        nl: "De uitkomst heeft 5 bits: `10010`. Er passen er maar 4, dus de linker 1 valt eraf, en we houden `0010` = 2. Inderdaad: −3 + 5 = 2. Aftrekken gaat net zo: a − b = a + (−b), dus de processor heeft alleen een opteller en een omkeerder nodig.",
+        en: "The answer has 5 bits: `10010`. Only 4 fit, so the leftmost 1 falls off, and we keep `0010` = 2. Indeed −3 + 5 = 2. Subtracting is the same: a − b = a + (−b), so the processor only needs to be able to add and to invert bits.",
+        nl: "De uitkomst heeft 5 bits: `10010`. Er passen er maar 4, dus de meest linkse 1 valt eraf, en we houden `0010` = 2. Inderdaad: −3 + 5 = 2. Aftrekken gaat net zo: a − b = a + (−b), dus de processor hoeft alleen te kunnen optellen en bits om te keren.",
       },
     },
     {
@@ -121,7 +121,7 @@ NB.topics.push({
       tryThis: [
         { en: "Write −1 with 4, 8 and 16 bits. What do you see?", nl: "Schrijf −1 met 4, 8 en 16 bits. Wat zie je?" },
         { en: "Try to write 200 with 8 bits. Why does it not work?", nl: "Probeer 200 te schrijven met 8 bits. Waarom lukt dat niet?" },
-        { en: "Decode `1000` and `10000000`. Which number is the smallest for each width?", nl: "Ontcijfer `1000` en `10000000`. Welk getal is het kleinste bij elke breedte?" },
+        { en: "Decode `1000` (4 bits) and `10000000` (8 bits). Compare the answers with the table of ranges above.", nl: "Ontcijfer `1000` (4 bits) en `10000000` (8 bits). Vergelijk de antwoorden met de tabel met bereiken hierboven." },
       ],
     },
     { exercises: { types: ["twosEncode", "twosDecode"], count: 4, level: 2 }, title: { en: "Mixed", nl: "Gemengd" } },

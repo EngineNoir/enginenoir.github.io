@@ -48,7 +48,7 @@ NB.widgets = NB.widgets || {};
       solution.dataset.ready = "1";
       const s = ex.solution();
       // Worked steps end with the answer themselves; a short explanation gets the answer on top.
-      if (s instanceof Node) solution.append(NB.el("p", { class: "nb-step-answer" }, NB.t("theAnswer", { answer: "" }), NB.el("code", { text: ex.answer })), s);
+      if (s instanceof Node) solution.append(NB.el("p", { class: "nb-step-answer" }, NB.t("theAnswer", { answer: "" }), NB.el("code", { text: String(ex.answer).replace(/^-/, "−") })), s);
       else solution.append(NB.steps(s));
     });
 
@@ -150,7 +150,7 @@ NB.widgets = NB.widgets || {};
     const options = { convert: { from: p.from, to: p.to }, add: { base: p.base }, sub: { base: p.base }, mul: { base: p.base } };
     const list = NB.exercises.set({ types: p.types, level: p.level, count: p.count, seed: p.seed, options });
     const score = scoreBoard(list.length);
-    const keyBox = NB.el("details", { class: "nb-details nb-key" }, NB.el("summary", { text: NB.t("showKey") }), NB.el("h2", { class: "nb-h2", text: NB.t("answerKey") }), NB.el("ol", { class: "nb-key-list" }, list.map((ex) => NB.el("li", null, NB.el("code", { text: ex.answer })))));
+    const keyBox = NB.el("details", { class: "nb-details nb-key" }, NB.el("summary", { text: NB.t("showKey") }), NB.el("h2", { class: "nb-h2", text: NB.t("answerKey") }), NB.el("ol", { class: "nb-key-list" }, list.map((ex) => NB.el("li", null, NB.el("code", { text: String(ex.answer).replace(/^-/, "−") })))));
 
     NB.fill(
       view,
