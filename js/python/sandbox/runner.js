@@ -1,5 +1,5 @@
 /*
- * runner.js: the page's side of the Python sandbox (see worker.js and _sandbox.py).
+ * runner.js: the page's side of the Python sandbox (see worker.js and py_sandbox.py).
  *
  *   PY.runner.run(code, request, handlers) → Promise<result>
  *     request:  { mode: "run" | "trace" | "test", stdin: [...], interactive, files: {...}, seed, tests }
@@ -48,15 +48,26 @@ window.PY = window.PY || {};
     const boot = `self.PY_CONFIG = ${config};\nimportScripts(self.PY_CONFIG.base + "worker.js");\n`;
     const url = URL.createObjectURL(new Blob([boot], { type: "text/javascript" }));
     worker = new Worker(url);
-    URL.revokeObjectURL(url);
-    worker.onmessage = onMessage;
-    worker.onerror = () => {
-      if (state === "loading") fail();
+    // Free the blob URL once the worker is running (revoking it at once breaks some browsers).
+    let revoked = false;
+    const revoke = () => {
+      if (!revoked) URL.revokeObjectURL(url);
+      revoked = true;
+    };
+    worker.onmessage = (event) => {
+      revoke();
+      onMessage(event);
+    };
+    worker.onerror = (event) => {
+      revoke();
+      if (state === "loading") fail((event && event.message) || "the worker could not start");
     };
     setState("loading", "download");
   }
 
-  function fail() {
+  function fail(reason) {
+    // The page only says "Python cannot start"; the real reason is in the browser console.
+    console.error("Python sandbox could not start:", reason || "unknown reason");
     setState("error");
     if (worker) worker.terminate();
     worker = null;
@@ -76,7 +87,7 @@ window.PY = window.PY || {};
         if (!current) next();
         break;
       case "fatal":
-        fail();
+        fail(String(msg.message));
         break;
       case "started":
         if (current && msg.id === current.id) {

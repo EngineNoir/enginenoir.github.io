@@ -5,6 +5,7 @@ The repository for a personal blog, plus a small web CTF for students (English +
 ## Structure
 
 ```
+.nojekyll                  tells GitHub Pages to publish every file as it is (no Jekyll)
 index.html                 home page
 misc/videos.html           video recommendations
 content/content_template.html   template for new pages on the main site
@@ -177,8 +178,8 @@ Common changes:
 
 `python/learn.html` (English) and `python/learn_nl.html` (Dutch) are a companion to chapter 11
 "Python". Students use it next to their Jupyter notebooks for extra explanations and practice.
-It is one page with a hash router (`#/lesson/loops`, `#/playground`, `#/projects`, `#/review`,
-`#/progress`); everything is drawn by JavaScript from the content files.
+It is one page with a hash router (`#/lesson/loops`, `#/notebooks`, `#/playground`, `#/projects`,
+`#/review`, `#/progress`); everything is drawn by JavaScript from the content files.
 
 ```
 python/learn(_nl).html          the pages (only the language texts and lang="…" differ)
@@ -191,13 +192,16 @@ js/python/editor.js             code editor (Tab, auto-indent, Ctrl+Enter runs, 
 js/python/errors.js             friendly explanations of Python errors, and the list of misconceptions
 js/python/sandbox/runner.js     starts and talks to the Python worker (timeouts, restarts)
 js/python/sandbox/worker.js     the Web Worker that loads Pyodide
-js/python/sandbox/_sandbox.py   runs student code: input(), files, tracer, tests, output limits
+js/python/sandbox/py_sandbox.py  runs student code: input(), files, tracer, tests, output limits
+                                (no "_" at the start of file names: GitHub Pages would leave them out)
 js/python/widgets/*.js          console, runnable example, step-by-step tracer, predict, quiz,
-                                Parsons puzzle, exercise
+                                Parsons puzzle, exercise, practice notebook (cells and a kernel)
 js/python/views/*.js            the pages: home, lesson, playground, projects, review, progress
 js/python/export.js             download a lesson or program as a Jupyter notebook (.ipynb)
 js/python/content/lessons-*.js  the 16 lessons (basics, intermediate, advanced)
 js/python/content/projects.js   project ideas and the playground examples
+js/python/content/notebooks.js  the guide "Your own notebook": cells in VS Code, Colab and Jupyter,
+                                with links to videos (edit the links there)
 ```
 
 **Teaching approach.** Every lesson follows *predict, run, investigate, modify, make*: students
@@ -228,4 +232,6 @@ Common changes:
 - **New exercise test:** the test types (`io`, `call`, `expr`, `static`, `source`) are explained at the
   top of `js/python/widgets/exercise.js`. Check that the solution passes and the starter fails.
 - **New project:** add an object to `PY.projects` in `content/projects.js`.
+- **Notebook guide or its videos:** edit `js/python/content/notebooks.js`. A video link is
+  `{ title, by, url, kind: "video" }`; the file explains the other kinds.
 - **Pyodide version:** `PYODIDE_URL` in `js/python/sandbox/runner.js`.

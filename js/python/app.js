@@ -4,6 +4,7 @@
  *
  *   #/                  home
  *   #/lesson/<id>       a lesson
+ *   #/notebooks         guide: cells in VS Code, Colab and Jupyter
  *   #/playground        free editor
  *   #/projects          project ideas, #/project/<id> one project
  *   #/review            spaced review of quiz questions
@@ -60,6 +61,7 @@ window.PY = window.PY || {};
         "ul",
         { class: "py-nav-main" },
         PY.el("li", null, link("#/", PY.t("navHome"))),
+        PY.el("li", null, link("#/notebooks", PY.t("navNotebooks"))),
         PY.el("li", null, link("#/playground", PY.t("navPlayground"))),
         PY.el("li", null, link("#/projects", PY.t("navProjects"))),
         PY.el("li", null, link("#/review", [PY.t("navReview"), due ? PY.el("span", { class: "py-count", text: String(due) }) : null])),
@@ -93,6 +95,9 @@ window.PY = window.PY || {};
         break;
       case "lesson":
         PY.views.lesson(view, id);
+        break;
+      case "notebooks":
+        PY.views.guide(view, PY.guides.notebooks, PY.t("guideLabel"));
         break;
       case "playground":
         PY.views.playground(view);

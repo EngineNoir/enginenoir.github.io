@@ -53,6 +53,7 @@ PY.views.home = function (view) {
           ? PY.el("a", { class: "btn", href: `#/lesson/${lastLesson.id}` }, PY.t("continueWith") + " ", PY.rich(lastLesson.title))
           : PY.el("a", { class: "btn", href: `#/lesson/${PY.lessons[0].id}`, text: PY.t("startFirst") }),
         due ? PY.el("a", { class: "btn btn-outline", href: "#/review", text: PY.t("reviewDue", { n: due }) }) : null,
+        PY.el("a", { class: "btn btn-outline", href: "#/notebooks", text: PY.t("navNotebooks") }),
         PY.el("a", { class: "btn btn-outline", href: "#/playground", text: PY.t("navPlayground") })
       )
     ),

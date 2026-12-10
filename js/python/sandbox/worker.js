@@ -13,7 +13,7 @@
  *   { type: "started", id }                        the program itself starts now (the page starts its timer)
  *   { type: "out", id, kind, text }                output while the program runs (kind: out, err, prompt, echo)
  *   { type: "img", id, data }                      a matplotlib figure as base64 PNG
- *   { type: "done", id, result }                   result: the JSON text from _sandbox.run()
+ *   { type: "done", id, result }                   result: the JSON text from py_sandbox.run()
  */
 "use strict";
 
@@ -35,12 +35,12 @@ const ready = (async () => {
   pyodide = await self.loadPyodide({ indexURL: CONFIG.pyodide, stdout: () => {}, stderr: () => {} });
 
   post({ type: "status", text: "start" });
-  const response = await fetch(CONFIG.base + "_sandbox.py");
-  if (!response.ok) throw new Error("Could not load _sandbox.py");
+  const response = await fetch(CONFIG.base + "py_sandbox.py");
+  if (!response.ok) throw new Error("Could not load py_sandbox.py");
   pyodide.FS.mkdirTree("/home/pyodide/lib");
-  pyodide.FS.writeFile("/home/pyodide/lib/_sandbox.py", await response.text());
+  pyodide.FS.writeFile("/home/pyodide/lib/py_sandbox.py", await response.text());
   pyodide.runPython("import sys\nsys.path.insert(0, '/home/pyodide/lib')");
-  sandbox = pyodide.pyimport("_sandbox");
+  sandbox = pyodide.pyimport("py_sandbox");
   sandbox.setup((kind, text) => {
     if (kind === "img") post({ type: "img", id: currentId, data: String(text) });
     else post({ type: "out", id: currentId, kind: String(kind), text: String(text) });

@@ -3,7 +3,7 @@
  * of common misconceptions that the progress page tracks.
  *
  *   PY.explainError(error, code) → { title, text, tips: [], tag, suggestion }
- *     error = { type, message, line, traceback } as _sandbox.py sends it.
+ *     error = { type, message, line, traceback } as py_sandbox.py sends it.
  *   PY.MISCONCEPTIONS[tag] = { title, text, lesson }   (shown on the progress page)
  *
  * To add an explanation: add a rule to RULES. The first rule whose type and pattern match wins.

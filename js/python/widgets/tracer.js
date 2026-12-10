@@ -4,7 +4,7 @@
  *
  *   PY.widgets.tracer({ code, editor, files, stdin }) → element
  *
- * The program is run once in "trace" mode; _sandbox.py records every step (the line that is
+ * The program is run once in "trace" mode; py_sandbox.py records every step (the line that is
  * about to run, all variables of every active function, the output so far). This widget only
  * plays those steps back. In the editor the line about to run is marked, and the line that
  * just ran is marked more faintly. When the program asks for input, the tracer asks for it

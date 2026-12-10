@@ -12,6 +12,18 @@ PY.TEXT = {
   // Menu
   navHome: { en: "Start", nl: "Start" },
   navPlayground: { en: "Playground", nl: "Speeltuin" },
+  navNotebooks: { en: "Your own notebook", nl: "Je eigen notebook" },
+  guideLabel: { en: "Guide", nl: "Gids" },
+  // Practice notebook (widgets/notebook.js)
+  nbKernel: { en: "Kernel: remembers {n} cell(s)", nl: "Kernel: onthoudt {n} cel(len)" },
+  nbCell: { en: "Cell {n}", nl: "Cel {n}" },
+  nbRunCell: { en: "Run cell {n}", nl: "Cel {n} uitvoeren" },
+  nbRunAll: { en: "Run all", nl: "Alles uitvoeren" },
+  nbRestart: { en: "Restart kernel", nl: "Kernel herstarten" },
+  // Kinds of links in a videos block
+  link_video: { en: "Video", nl: "Video" },
+  link_search: { en: "YouTube search", nl: "Zoeken op YouTube" },
+  link_docs: { en: "Guide / documentation", nl: "Handleiding / documentatie" },
   navProjects: { en: "Projects", nl: "Projecten" },
   navReview: { en: "Review", nl: "Herhalen" },
   navProgress: { en: "My progress", nl: "Mijn voortgang" },
@@ -31,7 +43,7 @@ PY.TEXT = {
   engine_loading_packages: { en: "Loading numpy / matplotlib…", nl: "numpy / matplotlib laden…" },
   engine_ready: { en: "Python is ready", nl: "Python is klaar" },
   engine_busy: { en: "Running…", nl: "Bezig…" },
-  engine_error: { en: "Python could not be loaded (offline?)", nl: "Python kon niet geladen worden (offline?)" },
+  engine_error: { en: "Python could not be loaded", nl: "Python kon niet geladen worden" },
   stop: { en: "Stop", nl: "Stop" },
 
   // Home
@@ -102,7 +114,7 @@ PY.TEXT = {
     nl: "Gestopt: het programma liep te lang. Is er een loop die nooit eindigt? Controleer of de voorwaarde van je while-loop False kan worden.",
   },
   stopped: { en: "Stopped.", nl: "Gestopt." },
-  unavailable: { en: "Python couldn't be started. Check your internet connection and reload the page.", nl: "Python kon niet starten. Controleer je internetverbinding en laad de pagina opnieuw." },
+  unavailable: { en: "Python couldn't be started. Reload the page. If that doesn't help, a network filter (school, ad blocker) may be blocking cdn.jsdelivr.net.", nl: "Python kon niet starten. Laad de pagina opnieuw. Helpt dat niet, dan blokkeert een netwerkfilter (school, adblocker) misschien cdn.jsdelivr.net." },
   outputLimit: { en: "Stopped: the program printed far too much. Probably a loop that never ends.", nl: "Gestopt: het programma printte veel te veel. Waarschijnlijk een loop die nooit eindigt." },
   stepLimit: { en: "The tracer stopped after 1500 steps. Try it with a smaller example.", nl: "De tracer stopte na 1500 stappen. Probeer het met een kleiner voorbeeld." },
   onLine: { en: "line {n}", nl: "regel {n}" },

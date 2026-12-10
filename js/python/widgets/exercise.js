@@ -11,7 +11,7 @@
  *     files,              practice files in the program's folder
  *   }
  *
- * Tests (run by _sandbox.py):
+ * Tests (run by py_sandbox.py):
  *   { type: "io", stdin: [...], expect: "exact output" }              compares what print() wrote
  *   { type: "io", stdin: [...], contains: ["..."], ignore_case }      output must contain these
  *   { type: "call", call: "add(2, 3)", expect: "5" }                  calls a function, compares the value
