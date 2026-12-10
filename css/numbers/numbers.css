@@ -189,23 +189,6 @@ code {
 .nb-table thead th { font-family: var(--font-display); color: var(--text-dim); border-bottom-color: var(--line-strong); }
 .nb-table tbody th { font-weight: 600; }
 
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
-  gap: 1rem;
-}
-
-
-
-
-  display: inline-block;
-  padding: 0 0.35rem;
-  font: 600 0.68rem var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-dim);
-  border: 1px solid var(--line-strong);
-}
-
 /* Home: topic cards */
 .nb-topic-cards {
   list-style: none;
