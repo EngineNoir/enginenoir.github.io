@@ -3,7 +3,7 @@
  * of common misconceptions that the progress page tracks.
  *
  *   PY.explainError(error, code) → { title, text, tips: [], tag, suggestion }
- *     error = { type, message, line, traceback } as py_sandbox.py sends it.
+ *     error = { type, message, line, traceback } as tools/python/recorder.py records it, or PY.parseTraceback reads it.
  *   PY.MISCONCEPTIONS[tag] = { title, text, lesson }   (shown on the progress page)
  *
  * To add an explanation: add a rule to RULES. The first rule whose type and pattern match wins.
@@ -547,8 +547,8 @@ PY.MISCONCEPTIONS = {
     },
     {
       type: "ModuleNotFoundError",
-      title: L("That module isn't available here", "Die module is hier niet beschikbaar"),
-      text: L("This sandbox has Python's standard library (`random`, `math`, `time`, ...) plus `numpy` and `matplotlib`. Other modules have to be installed with `pip` in your own Python.", "Deze sandbox heeft de standaardbibliotheek van Python (`random`, `math`, `time`, ...) plus `numpy` en `matplotlib`. Andere modules moet je met `pip` installeren in je eigen Python."),
+      title: L("That module isn't installed", "Die module is niet geïnstalleerd"),
+      text: L("Python's standard library (`random`, `math`, `time`, ...) is always there, but modules like `numpy` and `matplotlib` have to be installed first: in a notebook cell, run `%pip install numpy` and restart the kernel. Also check the spelling of the name.", "De standaardbibliotheek van Python (`random`, `math`, `time`, ...) is er altijd, maar modules zoals `numpy` en `matplotlib` moet je eerst installeren: voer in een notebookcel `%pip install numpy` uit en herstart de kernel. Controleer ook de spelling van de naam."),
     },
     {
       type: "RecursionError",

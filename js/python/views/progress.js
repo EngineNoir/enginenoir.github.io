@@ -47,23 +47,21 @@ PY.views.progress = function (view) {
   const solved = exercises.filter((a) => a.done).length;
   const weak = PY.store.misconceptions();
 
-  const fileInput = PY.el("input", {
-    type: "file",
-    accept: "application/json,.json",
-    class: "visually-hidden",
-    on: {
-      change: async () => {
-        const file = fileInput.files[0];
-        if (!file) return;
-        try {
-          PY.store.importText(await file.text());
-          PY.route(true);
-        } catch (e) {
-          alert(PY.t("importFailed"));
-        }
-      },
-    },
-  });
+  /* Load by pasting the code (when a file can't be opened, e.g. it was e-mailed as text). */
+  const pasteField = PY.el("textarea", { class: "py-predict-field", rows: 3, spellcheck: false, attrs: { "aria-label": PY.t("pfPasteLabel"), placeholder: "PYP1Z-…" } });
+  const pasteResult = PY.el("p", { attrs: { "aria-live": "polite" } });
+  const loadPasted = async () => {
+    const result = await PY.progressFile.load(pasteField.value);
+    if (result.ok) PY.progressFile.announce(result);
+    else {
+      pasteResult.className = "py-bad";
+      pasteResult.textContent = result.message;
+    }
+  };
+  const showCode = async (event) => {
+    const code = await PY.progressFile.code();
+    event.currentTarget.replaceWith(PY.el("pre", { class: "py-code py-progress-code", text: code }));
+  };
 
   PY.fill(view,
     PY.el("p", { class: "label", text: PY.t("navProgress") }),
@@ -97,8 +95,22 @@ PY.views.progress = function (view) {
     PY.el(
       "div",
       { class: "py-actions" },
-      PY.el("button", { class: "btn", type: "button", text: PY.t("exportProgress"), on: { click: () => PY.download("python-progress.json", PY.store.exportText(), "application/json") } }),
-      PY.el("button", { class: "btn btn-outline", type: "button", text: PY.t("importProgress"), on: { click: () => fileInput.click() } }),
+      PY.el("button", { class: "btn", type: "button", text: PY.t("pfSave"), on: { click: () => PY.progressFile.save() } }),
+      PY.el("button", { class: "btn btn-outline", type: "button", text: PY.t("pfLoad"), on: { click: () => PY.progressFile.pick() } })
+    ),
+    PY.el(
+      "details",
+      { class: "py-details" },
+      PY.el("summary", { text: PY.t("pfPasteTitle") }),
+      PY.el("p", { class: "py-muted", text: PY.t("pfPasteIntro") }),
+      pasteField,
+      PY.el("div", { class: "py-actions" }, PY.el("button", { class: "btn btn-outline", type: "button", text: PY.t("pfPasteLoad"), on: { click: loadPasted } }), PY.el("button", { class: "btn btn-outline", type: "button", text: PY.t("pfShowCode"), on: { click: showCode } })),
+      pasteResult
+    ),
+    PY.el("h2", { text: PY.t("resetTitle") }),
+    PY.el(
+      "div",
+      { class: "py-actions" },
       PY.el(
         "button",
         {
@@ -114,8 +126,7 @@ PY.views.progress = function (view) {
             },
           },
         }
-      ),
-      fileInput
+      )
     )
   );
 };

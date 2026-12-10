@@ -121,6 +121,35 @@ PY.code = function (text, className) {
   return pre;
 };
 
+/* Copy text to the clipboard (to paste into a notebook); the button briefly says "Copied". */
+PY.copyText = async function (text, button) {
+  let ok = false;
+  try {
+    await navigator.clipboard.writeText(text);
+    ok = true;
+  } catch (e) {
+    // Older browsers or a blocked clipboard: copy through a hidden text field.
+    const area = PY.el("textarea", { value: text, attrs: { readonly: "", "aria-hidden": "true" } });
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.append(area);
+    area.select();
+    try {
+      ok = document.execCommand("copy");
+    } catch (e2) {
+      ok = false;
+    }
+    area.remove();
+  }
+  if (button) {
+    const label = button.dataset.label || button.textContent;
+    button.dataset.label = label;
+    button.textContent = ok ? PY.t("copied") : PY.t("copyFailed");
+    setTimeout(() => (button.textContent = label), 1600);
+  }
+  return ok;
+};
+
 PY.download = function (name, text, type) {
   const url = URL.createObjectURL(new Blob([text], { type: type || "text/plain" }));
   const link = PY.el("a", { href: url, download: name });

@@ -6,7 +6,7 @@
  * Block types:
  *   p, h (section heading), h3, list, olist, note (kind: tip | warn | jupyter | deeper), table,
  *   static (code that isn't run), code (runnable example), predict, quiz, parsons, exercise,
- *   notebook (practice cells, widgets/notebook.js), videos (links to videos and docs),
+ *   videos (links to videos and docs),
  *   tabs (a block list per tab, e.g. one per program)
  *
  *   PY.views.guide(view, doc, label)   a page from blocks without progress (content/notebooks.js)
@@ -46,7 +46,6 @@ PY.views = PY.views || {};
     quiz: (b) => PY.widgets.quiz(b),
     parsons: (b, lesson) => PY.widgets.parsons(b, { key: `${lesson.id}/${b.id}` }),
     exercise: (b, lesson) => PY.widgets.exercise(b, { key: `${lesson.id}/${b.id}` }),
-    notebook: (b) => PY.widgets.notebook(b),
     videos: (b) => renderVideos(b),
     tabs: (b, lesson, i) => renderTabs(b, lesson, i),
   };

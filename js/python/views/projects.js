@@ -65,13 +65,6 @@ PY.views.project = function (view, id) {
       )
     : null;
 
-  const openStarter = () => {
-    const current = PY.store.draft("playground");
-    if (current && current.trim() && !confirm(PY.t("confirmReplace"))) return;
-    PY.store.setDraft("playground", PY.L(p.starter));
-    location.hash = "#/playground";
-  };
-
   PY.fill(view,
     PY.el("p", { class: "label" }, PY.el("a", { href: "#/projects", text: PY.t("navProjects") }), " · ", PY.t("difficulty_" + p.difficulty)),
     PY.el("h1", null, PY.rich(p.title)),
@@ -93,7 +86,20 @@ PY.views.project = function (view, id) {
     PY.el("h2", { text: PY.t("milestones") }),
     PY.el("p", { class: "py-muted", text: PY.t("milestonesHelp") }),
     PY.el("ol", { class: "py-milestones" }, milestones),
-    p.starter ? PY.el("div", { class: "py-actions" }, PY.el("button", { class: "btn", type: "button", text: PY.t("openStarter"), on: { click: openStarter } })) : null,
+    p.starter
+      ? PY.el(
+          "div",
+          { class: "py-starter" },
+          PY.el("p", { class: "py-panel-title", text: PY.t("starterCode") }),
+          PY.code(p.starter),
+          PY.el(
+            "div",
+            { class: "py-actions" },
+            PY.el("button", { class: "btn", type: "button", text: PY.t("downloadStarter"), on: { click: () => PY.exportCode(PY.L(p.starter), `${p.id}.ipynb`) } }),
+            PY.el("button", { class: "btn btn-outline", type: "button", text: PY.t("copyCode"), on: { click: (event) => PY.copyText(PY.L(p.starter), event.currentTarget) } })
+          )
+        )
+      : null,
     rubric ? PY.el("h2", { text: PY.t("rubric") }) : null,
     rubric,
     p.extensions ? PY.el("h2", { text: PY.t("extensions") }) : null,

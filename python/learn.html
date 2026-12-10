@@ -3,18 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <!--
-      Content-Security-Policy: the page (and the Python worker, which inherits this policy)
-      may only run scripts from this site and the Pyodide CDN, and only download from there.
-      'wasm-unsafe-eval' lets the browser compile Python's WebAssembly; plain JavaScript eval stays off.
+      Content-Security-Policy: this page runs no Python and loads nothing from other sites except
+      the fonts. Scripts only come from this site; no workers, no connections, no plugins.
     -->
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; worker-src blob:; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"
     />
     <meta name="referrer" content="no-referrer" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Learn Python · EngineNoir</title>
-    <meta name="description" content="Learn Python step by step: explanations, runnable examples, a step-by-step tracer, quizzes, exercises with instant feedback and project ideas." />
+    <meta name="description" content="Learn Python step by step, next to your Jupyter notebook: explanations, examples with their output, a step-by-step tracer, quizzes, exercises with feedback, review and project ideas." />
     <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
     <link rel="alternate" hreflang="nl" href="learn_nl.html" />
 
@@ -48,29 +47,29 @@
 
     <main id="main" class="py-app">
       <aside class="py-side" aria-label="Lessons">
+        <div class="py-save" id="py-save"></div>
         <button class="py-menu-toggle btn btn-outline" type="button" aria-expanded="false" aria-controls="py-nav">Menu</button>
         <nav id="py-nav" class="py-nav"></nav>
-        <p class="py-engine" id="py-engine" role="status" aria-live="polite"></p>
       </aside>
 
       <div id="py-view" class="py-view" tabindex="-1">
-        <noscript><p>This page needs JavaScript to run Python in your browser.</p></noscript>
+        <noscript><p>This page needs JavaScript.</p></noscript>
       </div>
     </main>
 
     <footer class="site-footer">
       <div class="container">
-        <p>Python runs in your own browser with <a href="https://pyodide.org" target="_blank" rel="noopener">Pyodide</a>. Your progress is only saved on this device.</p>
+        <p>You run the code in your own Jupyter notebook. Your progress stays on this device: save it as a file with <strong>Save progress</strong> in the menu.</p>
       </div>
     </footer>
 
     <script src="../js/python/core.js" defer></script>
     <script src="../js/python/text.js" defer></script>
     <script src="../js/python/store.js" defer></script>
+    <script src="../js/python/progressfile.js" defer></script>
     <script src="../js/python/highlight.js" defer></script>
     <script src="../js/python/editor.js" defer></script>
     <script src="../js/python/errors.js" defer></script>
-    <script src="../js/python/sandbox/runner.js" defer></script>
     <script src="../js/python/widgets/console.js" defer></script>
     <script src="../js/python/widgets/runnable.js" defer></script>
     <script src="../js/python/widgets/tracer.js" defer></script>
@@ -78,16 +77,16 @@
     <script src="../js/python/widgets/quiz.js" defer></script>
     <script src="../js/python/widgets/parsons.js" defer></script>
     <script src="../js/python/widgets/exercise.js" defer></script>
-    <script src="../js/python/widgets/notebook.js" defer></script>
     <script src="../js/python/content/lessons-basics.js" defer></script>
     <script src="../js/python/content/lessons-intermediate.js" defer></script>
     <script src="../js/python/content/lessons-advanced.js" defer></script>
     <script src="../js/python/content/projects.js" defer></script>
     <script src="../js/python/content/notebooks.js" defer></script>
+    <script src="../js/python/content/recorded.js" defer></script>
     <script src="../js/python/export.js" defer></script>
     <script src="../js/python/views/home.js" defer></script>
     <script src="../js/python/views/lesson.js" defer></script>
-    <script src="../js/python/views/playground.js" defer></script>
+    <script src="../js/python/views/errorhelp.js" defer></script>
     <script src="../js/python/views/projects.js" defer></script>
     <script src="../js/python/views/review.js" defer></script>
     <script src="../js/python/views/progress.js" defer></script>

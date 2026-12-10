@@ -9,7 +9,9 @@
  *   PY.store.noteMisconception(tag) / PY.store.clearMisconception(tag)
  *   PY.store.draft(key) / PY.store.setDraft(key, code)     code typed in editors
  *   PY.store.mastery(lesson)             → { score 0..1, level, done, total }
- *   PY.store.exportText() / PY.store.importText(text) / PY.store.reset()
+ *   PY.store.snapshot() / PY.store.merge(data) / PY.store.isEmpty() / PY.store.reset()
+ *   PY.store.dirty() / PY.store.savedAt() / PY.store.markSaved()   unsaved changes since the last progress file
+ *   (progressfile.js turns a snapshot into a progress file and back)
  *
  * Review boxes (Leitner system): a question answered wrong goes back to box 1 and returns
  * the next day; each right answer moves it up one box and doubles the wait.
@@ -31,6 +33,22 @@ window.PY = window.PY || {};
     if (saved && typeof saved === "object") data = Object.assign(empty(), saved);
   } catch (e) {
     data = empty();
+  }
+
+  /* "meta": whether there are changes that aren't in a progress file yet (kept separately). */
+  const META = KEY + "-meta";
+  let meta = { dirty: false, savedAt: 0 };
+  try {
+    meta = Object.assign(meta, JSON.parse(localStorage.getItem(META) || "null"));
+  } catch (e) {
+    /* no meta yet */
+  }
+  function writeMeta() {
+    try {
+      localStorage.setItem(META, JSON.stringify(meta));
+    } catch (e) {
+      /* storage blocked */
+    }
   }
 
   let timer = null;
@@ -58,6 +76,10 @@ window.PY = window.PY || {};
 
   const listeners = new Set();
   function changed() {
+    if (!meta.dirty) {
+      meta.dirty = true;
+      writeMeta();
+    }
     save();
     listeners.forEach((fn) => fn());
   }
@@ -195,20 +217,52 @@ window.PY = window.PY || {};
       return { score, level, done, total: parts };
     },
 
-    exportText() {
-      return JSON.stringify({ app: "py-learn", version: 1, data }, null, 1);
+    /* A copy of all progress, for a progress file. */
+    snapshot() {
+      return JSON.parse(JSON.stringify(data));
     },
 
-    importText(text) {
-      const parsed = JSON.parse(text);
-      if (!parsed || parsed.app !== "py-learn" || typeof parsed.data !== "object") throw new Error("not a progress file");
-      data = Object.assign(empty(), parsed.data);
+    isEmpty() {
+      return !Object.keys(data.activities).length && !Object.keys(data.questions).length && !Object.keys(data.projects).length;
+    },
+
+    /*
+     * Add progress from a file to the progress on this page. For every exercise, question and
+     * misconception the most recent version wins, so loading an older file loses nothing.
+     */
+    merge(incoming) {
+      const newer = (a, b) => (!a ? b : !b ? a : (b.at || 0) > (a.at || 0) ? b : a);
+      for (const part of ["activities", "questions", "misconceptions"]) {
+        const into = data[part];
+        for (const [k, v] of Object.entries(incoming[part] || {})) if (v && typeof v === "object") into[k] = newer(into[k], v);
+      }
+      for (const [k, v] of Object.entries(incoming.visited || {})) if (typeof v === "number") data.visited[k] = Math.max(data.visited[k] || 0, v);
+      for (const [k, v] of Object.entries(incoming.projects || {})) if (v && typeof v === "object") data.projects[k] = Object.assign({}, data.projects[k], v);
+      for (const [k, v] of Object.entries(incoming.drafts || {})) if (typeof v === "string" && !(k in data.drafts)) data.drafts[k] = v;
       changed();
+    },
+
+    dirty() {
+      return meta.dirty && !this.isEmpty();
+    },
+
+    savedAt() {
+      return meta.savedAt;
+    },
+
+    markSaved() {
+      meta = { dirty: false, savedAt: Date.now() };
+      writeMeta();
+      listeners.forEach((fn) => fn());
     },
 
     reset() {
       data = empty();
+      meta = { dirty: false, savedAt: 0 };
+      writeMeta();
       changed();
+      meta.dirty = false;
+      writeMeta();
     },
   };
 })();

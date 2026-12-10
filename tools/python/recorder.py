@@ -1,32 +1,22 @@
 """
-py_sandbox.py: the Python half of the Python sandbox.
+recorder.py: runs the Python of the lessons with normal Python (CPython), for
+tools/python-record.js. Nothing here runs in the browser: the website only shows what this
+file recorded (the output of every example and every step of the step-by-step tracer).
 
-worker.js loads this file once into Pyodide (CPython compiled to WebAssembly) inside
-a Web Worker, then calls run() for every program a student runs. Nothing here runs
-on a server: Python only exists inside the student's own browser tab.
-
-(The name must not start with "_": GitHub Pages leaves such files out of the published site.)
+How it is used: python-record.js writes a list of jobs as JSON to this program's input:
+  [{ "id": ..., "code": ..., "mode": "run" | "trace" | "test", "stdin": [...], "files": {...},
+     "tests": [...] }, ...]
+and reads one JSON list of results back: run() of every job (see run() below).
 
 What run() does for one program:
-  1. Gives the program a fresh, empty working folder (plus the practice files the page sends).
-  2. Replaces input() so it reads the lines typed on the page. When the lines run out
-     in "interactive" mode it stops with NeedInput, the page asks for one more line and
-     simply runs the program again from the start with that extra line.
-  3. Sends print() output to the page in small batches, and stops a program that prints
-     far too much.
-  4. Optionally records every step (sys.settrace) for the step-by-step tracer, or runs
-     a list of tests for an exercise.
-  5. Returns one JSON text with the result: ok / error / need_input / limit, the friendly
-     error data, the files in the folder, and the steps or test results.
+  1. Gives the program a fresh, empty working folder (plus the practice files of the example).
+  2. Replaces input() so it reads the lines given in "stdin".
+  3. Collects what print() wrote, and stops a program that prints far too much.
+  4. "trace" records every step (sys.settrace) for the tracer; "test" runs the exercise tests.
+  5. Returns JSON with the result: ok / error / limit, the error details, the files in the
+     folder, the output, and the steps or test results.
 
-Safety, in layers (the real walls are the browser's, this file only adds the last one):
-  - WebAssembly cannot touch the computer: no files, programs or network outside the tab.
-  - The worker has no page, no cookies and no localStorage, and it inherits the page's
-    Content-Security-Policy, so it can only download from this site and the Pyodide CDN.
-  - The page shows everything the worker sends as plain text (never as HTML).
-  - While student code runs, the modules that bridge Python to JavaScript (js, pyodide, ...)
-    can't be imported. This only keeps students from wandering out of plain Python by accident.
-  - Endless loops are stopped by the page: it ends the whole worker and starts a new one.
+Only run it on the course's own content: it runs that code on your computer.
 """
 
 import ast
@@ -37,19 +27,18 @@ import json
 import os
 import random
 import shutil
+import tempfile
 import sys
 import time
 import types
 
 STUDENT_FILE = "<code>"           # the file name students see in error messages
-WORKDIR = "/home/pyodide/work"    # the program's (virtual) folder, emptied before every run
+WORKDIR = os.path.join(tempfile.gettempdir(), "py-learn-recorder")   # emptied before every run
 MAX_OUTPUT = 100_000              # characters of output before a program is stopped
 MAX_STEPS = 1500                  # steps the tracer records before it stops
 MAX_FILE = 50_000                 # characters per file sent back to the page
 REPR_LIMIT = 120                  # longest value shown in the tracer
 
-# Bridges from Python to JavaScript. Blocked while student code runs.
-BLOCKED_MODULES = {"js", "pyodide", "pyodide_js", "_pyodide", "_pyodide_core", "micropip", "pyodide_http", "py_sandbox"}
 
 
 # ---------------------------------------------------------------- stop signals
@@ -133,7 +122,7 @@ class _Stream(io.TextIOBase):
         return len(text)
 
 
-_emit = None        # a JavaScript function (kind, text), set by setup()
+_emit = None        # a function (kind, text) that receives the output, set by setup()
 _current = None     # the _Run of the program that is running
 _real_input = builtins.input
 
@@ -149,34 +138,6 @@ def _input(prompt=""):
     if _current.interactive:
         raise NeedInput()
     raise EOFError("input() wanted another line, but there is no more input")
-
-
-# ---------------------------------------------------------------- import guard
-class _ImportGuard:
-    active = False
-
-    def find_spec(self, name, path=None, target=None):
-        if self.active and name.split(".")[0] in BLOCKED_MODULES:
-            raise ModuleNotFoundError(f"No module named '{name}' (not available in this sandbox)", name=name)
-        return None
-
-
-_guard = _ImportGuard()
-
-
-class _Guarded:
-    """Hide the bridge modules while the block runs, put them back afterwards."""
-
-    def __enter__(self):
-        self.saved = {k: v for k, v in sys.modules.items() if k.split(".")[0] in BLOCKED_MODULES}
-        for k in self.saved:
-            del sys.modules[k]
-        _guard.active = True
-
-    def __exit__(self, *exc):
-        _guard.active = False
-        sys.modules.update(self.saved)
-        return False
 
 
 # ---------------------------------------------------------------- files
@@ -515,10 +476,9 @@ def _run_test(code, compiled, tree, test):
 
 # ---------------------------------------------------------------- run
 def setup(emit):
-    """Called once by worker.js. emit(kind, text) sends output to the page."""
+    """Called once. emit(kind, text) receives the output of "run" mode."""
     global _emit
     _emit = emit
-    sys.meta_path.insert(0, _guard)
     sys.stdout = _Stream("out")
     sys.stderr = _Stream("err")
     os.environ["MPLBACKEND"] = "Agg"
@@ -574,13 +534,12 @@ def run(code, request_json):
 
     if mode == "test":
         tests = []
-        with _Guarded():
-            for test in request.get("tests", []):
-                try:
-                    tests.append(_run_test(code, compiled, tree, test))
-                except SandboxStop as stop:
-                    tests.append({"ok": False, "error": {"type": type(stop).__name__, "message": "", "line": None, "traceback": ""}})
-                _reset_folder(request.get("files", {}))
+        for test in request.get("tests", []):
+            try:
+                tests.append(_run_test(code, compiled, tree, test))
+            except SandboxStop as stop:
+                tests.append({"ok": False, "error": {"type": type(stop).__name__, "message": "", "line": None, "traceback": ""}})
+            _reset_folder(request.get("files", {}))
         builtins.input = _real_input
         result["tests"] = tests
         result["status"] = "ok"
@@ -591,20 +550,19 @@ def run(code, request_json):
     tracer = _Tracer(run_state) if mode == "trace" else None
     namespace = {"__name__": "__main__", "__builtins__": builtins}
     try:
-        with _Guarded():
-            if tracer:
-                sys.settrace(tracer)
-            try:
-                exec(compiled, namespace)
-                if last_line is not None:
-                    value = eval(last_line, namespace)
-                    if value is not None:
-                        run_state.write("value", repr(value)[:MAX_FILE])
-                        run_state.write("value", "\n")
-            finally:
-                sys.settrace(None)
-            if _uses_matplotlib(code) and "matplotlib.pyplot" in sys.modules:
-                _show_figures()
+        if tracer:
+            sys.settrace(tracer)
+        try:
+            exec(compiled, namespace)
+            if last_line is not None:
+                value = eval(last_line, namespace)
+                if value is not None:
+                    run_state.write("value", repr(value)[:MAX_FILE])
+                    run_state.write("value", "\n")
+        finally:
+            sys.settrace(None)
+        if _uses_matplotlib(code) and "matplotlib.pyplot" in sys.modules:
+            _show_figures()
     except SystemExit:
         pass
     except NeedInput:
@@ -629,3 +587,28 @@ def run(code, request_json):
     if tracer:
         result["steps"] = tracer.steps
     return json.dumps(result)
+
+
+# ---------------------------------------------------------------- command line
+def main():
+    jobs = json.load(sys.stdin)
+    results_out = sys.stdout
+    collected = []
+    setup(lambda kind, text: collected.append([kind, text]))
+    results = []
+    for job in jobs:
+        collected.clear()
+        request = {k: job.get(k) for k in ("mode", "stdin", "files", "tests") if job.get(k) is not None}
+        request["seed"] = 1
+        result = json.loads(run(job["code"], json.dumps(request)))
+        if request.get("mode", "run") == "run":
+            result["segments"] = _merge(collected)
+        result["id"] = job["id"]
+        results.append(result)
+    os.chdir(tempfile.gettempdir())
+    shutil.rmtree(WORKDIR, ignore_errors=True)
+    results_out.write(json.dumps(results))
+
+
+if __name__ == "__main__":
+    main()

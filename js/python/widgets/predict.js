@@ -1,6 +1,7 @@
 /*
- * predict.js: "Predict, then run" (PRIMM). Students first write down what they think the
- * program prints, then run it and compare. Thinking first makes the result stick, and a
+ * predict.js: "Predict, then check" (PRIMM). Students first write down what they think the
+ * program prints, then compare it with what Python really printed (recorded with real Python
+ * by tools/python-record.js; nothing runs in the browser). Thinking first makes the result stick, and a
  * wrong prediction shows exactly which idea needs fixing.
  *
  *   PY.widgets.predict(block, { key }) → element
@@ -40,24 +41,18 @@ PY.widgets.predict = function (block, context = {}) {
   }
 
   const feedback = PY.el("div", { class: "py-predict-feedback", attrs: { "aria-live": "polite" } });
-  const check = PY.el("button", { class: "btn py-run", type: "button", text: PY.t("runToCheck"), disabled: true, on: { click: runIt } });
+  const check = PY.el("button", { class: "btn py-run", type: "button", text: PY.t("checkPrediction"), disabled: true, on: { click: compare } });
 
-  async function runIt() {
-    check.disabled = true;
-    PY.fill(feedback, PY.el("p", { class: "py-muted", text: PY.t("running") }));
-    let output = "";
-    const result = await PY.runner.run(code, { mode: "run", stdin: PY.loc(block.stdin || []), interactive: false, seed: 1 }, { onOutput: (kind, text) => (output += text) });
+  function compare() {
     PY.clear(feedback);
-    check.disabled = false;
-    if (result.status !== "ok") {
+    const result = PY.recorded(code, PY.loc(block.stdin || []), PY.loc(block.files || {}));
+    if (!result || result.status !== "ok") {
       const con = PY.widgets.console();
       feedback.append(con.node);
-      if (result.status === "error") {
-        con.writeSegments([["out", output]]);
-        con.error(result.error, code);
-      } else con.result(result);
+      con.recording(result, code);
       return;
     }
+    const output = result.out.map(([, text]) => text).join("");
     const actual = PY.normalizeOutput(output);
     const predicted = options ? PY.normalizeOutput(options[choice]) : PY.normalizeOutput(answerField.value);
     const right = actual === predicted || (!options && actual.replace(/\s+/g, " ") === predicted.replace(/\s+/g, " "));

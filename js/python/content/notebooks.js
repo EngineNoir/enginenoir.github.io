@@ -5,7 +5,6 @@
  * Same block format as the lessons (see lessons-basics.js), plus:
  *   { t: "tabs", tabs: [{ id, label, blocks: [...] }] }       one tab per program
  *   { t: "videos", items: [{ title, by, url, length, kind }] } links; kind: video | search | docs
- *   { t: "notebook", cells: [...] }                            practice cells (widgets/notebook.js)
  *
  * Video links: only the VS Code video is linked directly (it is the one the VS Code
  * documentation itself links to). The others are YouTube searches, so they never break.
@@ -51,15 +50,66 @@ PY.guides = PY.guides || {};
         ),
       },
       {
-        t: "notebook",
-        title: L("Try it: a practice notebook", "Probeer het: een oefennotebook"),
-        text: L(
-          "Do these three experiments. Before each one, predict what cell 3 will print.\n1. Run cell 1, 2 and 3 in order (▶ or click in a cell and press Shift+Enter).\n2. Run cell 2 **twice**, then cell 3. Why did the score change?\n3. Press *Restart kernel*, then run cell 3 first. What does the error mean?",
-          "Doe deze drie experimenten. Voorspel vóór elk experiment wat cel 3 print.\n1. Voer cel 1, 2 en 3 op volgorde uit (▶ of klik in een cel en druk op Shift+Enter).\n2. Voer cel 2 **twee keer** uit, en dan cel 3. Waarom veranderde de score?\n3. Druk op *Kernel herstarten*, en voer dan eerst cel 3 uit. Wat betekent de fout?"
+        t: "static",
+        title: L("Three cells in a notebook", "Drie cellen in een notebook"),
+        code: L(
+          `# cell 1
+name = "Ada"
+score = 10
+
+# cell 2
+score = score + 5
+score
+
+# cell 3
+print(f"{name} has {score} points")`,
+          `# cel 1
+naam = "Ada"
+score = 10
+
+# cel 2
+score = score + 5
+score
+
+# cel 3
+print(f"{naam} heeft {score} punten")`
         ),
-        cells: L(
-          [`name = "Ada"\nscore = 10`, `score = score + 5\nscore`, `print(f"{name} has {score} points")`],
-          [`naam = "Ada"\nscore = 10`, `score = score + 5\nscore`, `print(f"{naam} heeft {score} punten")`]
+      },
+      {
+        t: "quiz",
+        title: L("What does cell 3 print?", "Wat print cel 3?"),
+        questions: [
+          {
+            id: "nb-order-1",
+            q: L("You run cell 1, cell 2 and cell 3, in that order. What does cell 3 print?", "Je voert cel 1, cel 2 en cel 3 uit, in die volgorde. Wat print cel 3?"),
+            options: [
+              { text: L("`Ada has 15 points`", "`Ada heeft 15 punten`"), correct: true, why: L("Cell 2 added 5 to the 10 from cell 1.", "Cel 2 telde 5 op bij de 10 uit cel 1.") },
+              { text: L("`Ada has 10 points`", "`Ada heeft 10 punten`"), why: L("Cell 2 ran before cell 3 and changed `score` in the kernel.", "Cel 2 draaide vóór cel 3 en veranderde `score` in de kernel.") },
+            ],
+          },
+          {
+            id: "nb-order-2",
+            q: L("Then you run cell 2 **again**, and cell 3 again. What does cell 3 print now?", "Daarna voer je cel 2 **nog een keer** uit, en cel 3 opnieuw. Wat print cel 3 nu?"),
+            options: [
+              { text: L("`Ada has 20 points`", "`Ada heeft 20 punten`"), correct: true, why: L("Every run of cell 2 adds 5 to the `score` the kernel remembers: 10 → 15 → 20. The page looks the same, but the kernel doesn't.", "Elke keer dat cel 2 draait telt hij 5 op bij de `score` die de kernel onthoudt: 10 → 15 → 20. De pagina ziet er hetzelfde uit, de kernel niet.") },
+              { text: L("`Ada has 15 points`", "`Ada heeft 15 punten`"), why: L("The kernel doesn't start over when you run a cell again: `score` was already 15, so it becomes 20.", "De kernel begint niet opnieuw als je een cel nog eens uitvoert: `score` was al 15, dus het wordt 20."), tag: "variable-overwrite" },
+            ],
+          },
+          {
+            id: "nb-order-3",
+            q: L("You **restart** the kernel and run cell 3 first. What happens?", "Je **herstart** de kernel en voert eerst cel 3 uit. Wat gebeurt er?"),
+            options: [
+              { text: L("`NameError: name 'name' is not defined`", "`NameError: name 'naam' is not defined`"), correct: true, why: L("After a restart the kernel knows no variables at all. Cell 1 must run first.", "Na een herstart kent de kernel helemaal geen variabelen. Cel 1 moet eerst draaien.") },
+              { text: L("`Ada has 20 points`, from before the restart", "`Ada heeft 20 punten`, van vóór de herstart"), why: L("A restart empties the kernel's memory; the old values are gone.", "Een herstart maakt het geheugen van de kernel leeg; de oude waardes zijn weg.") },
+            ],
+          },
+        ],
+      },
+      {
+        t: "p",
+        text: L(
+          "**Try it yourself:** put these three cells in your own notebook and do the same experiments. Watch the `[n]` numbers next to the cells change.",
+          "**Probeer het zelf:** zet deze drie cellen in je eigen notebook en doe dezelfde experimenten. Let op hoe de `[n]`-nummers naast de cellen veranderen."
         ),
       },
       {
@@ -304,8 +354,8 @@ Dit programma vraagt om cijfers en print het **gemiddelde**.
       {
         t: "p",
         text: L(
-          "At the bottom of every lesson is the button **Download as notebook**. It gives you an `.ipynb` file with the explanations, examples and exercises. Open it in VS Code (*File → Open File…*), in Colab (*File → Upload notebook*) or in Jupyter (put it in your folder and click it in the file list). The **Playground** on this site is handy for quickly trying something without opening your notebook.",
-          "Onderaan elke les staat de knop **Download als notebook**. Die geeft je een `.ipynb`-bestand met de uitleg, voorbeelden en opdrachten. Open het in VS Code (*File → Open File…*), in Colab (*Bestand → Notebook uploaden*) of in Jupyter (zet het in je map en klik erop in de bestandenlijst). De **Speeltuin** op deze site is handig om snel iets te proberen zonder je notebook te openen."
+          "At the bottom of every lesson is the button **Download as notebook**. It gives you an `.ipynb` file with the explanations, examples and exercises. Every exercise also has its own download, with test cells that check your code. Open it in VS Code (*File → Open File…*), in Colab (*File → Upload notebook*) or in Jupyter (put it in your folder and click it in the file list).",
+          "Onderaan elke les staat de knop **Download als notebook**. Die geeft je een `.ipynb`-bestand met de uitleg, voorbeelden en opdrachten. Elke opdracht heeft ook een eigen download, met testcellen die je code controleren. Open het in VS Code (*File → Open File…*), in Colab (*Bestand → Notebook uploaden*) of in Jupyter (zet het in je map en klik erop in de bestandenlijst)."
         ),
       },
 

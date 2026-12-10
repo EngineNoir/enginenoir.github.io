@@ -781,8 +781,8 @@ print(a, b)`),
         kind: "fix",
         title: L("The braintwister", "De braintwister"),
         task: L(
-          "`multiply(100, 33)` should give 3300, but gives 0. Use **Step through** (with Run first, then add `print(multiply(3, 4))` at the bottom) to find out why, and fix it. Keep using `add`.",
-          "`vermenigvuldigen(100, 33)` zou 3300 moeten geven, maar geeft 0. Gebruik **Stap voor stap** (zet eerst `print(vermenigvuldigen(3, 4))` onderaan) om uit te zoeken waarom, en los het op. Blijf `optellen` gebruiken."
+          "`multiply(100, 33)` should give 3300, but gives 0. Press **What happens** to see the broken program run, add `print(multiply(3, 4))` at the bottom in your notebook and follow it with extra prints to find out why, then fix it. Keep using `add`.",
+          "`vermenigvuldigen(100, 33)` zou 3300 moeten geven, maar geeft 0. Druk op **Wat gebeurt er** om het kapotte programma te zien draaien, zet in je notebook `print(vermenigvuldigen(3, 4))` onderaan en volg het met extra prints om uit te zoeken waarom, en los het dan op. Blijf `optellen` gebruiken."
         ),
         starter: L(`def add(a, b):
     c = a + b
@@ -1008,7 +1008,7 @@ print(random.choice(kleuren))   # één willekeurig element
 random.shuffle(kleuren)          # husselt de lijst zelf
 print(kleuren)`
         ),
-        tryThis: [L("Run it a few times. What changes?", "Voer het een paar keer uit. Wat verandert er?")],
+        tryThis: [L("Run it a few times in your notebook. What changes?", "Voer het een paar keer uit in je notebook. Wat verandert er?")],
       },
       {
         t: "note",
@@ -1048,14 +1048,15 @@ print(sqrt(2))            # ...dan hoef je geen "math." te schrijven`
         t: "note",
         kind: "jupyter",
         text: L(
-          "Modules like `numpy` and `matplotlib` don't come with Python: you install them with `pip install numpy matplotlib` (preferably in a *venv*, see the chapter). In the Playground here they work straight away: try the example *3D plot from the chapter*.",
-          "Modules zoals `numpy` en `matplotlib` zitten niet standaard in Python: je installeert ze met `pip install numpy matplotlib` (het liefst in een *venv*, zie het hoofdstuk). In de Speeltuin werken ze meteen: probeer het voorbeeld *3D-grafiek uit het hoofdstuk*."
+          "Modules like `numpy` and `matplotlib` don't come with Python: you install them with `pip install numpy matplotlib` (preferably in a *venv*, see the chapter). Google Colab has them already installed.",
+          "Modules zoals `numpy` en `matplotlib` zitten niet standaard in Python: je installeert ze met `pip install numpy matplotlib` (het liefst in een *venv*, zie het hoofdstuk). In Google Colab zijn ze al geïnstalleerd."
         ),
       },
       {
         t: "code",
         id: "game",
         title: L("Example 3: guess the number", "Voorbeeld 3: raad het getal"),
+        runs: [["10", "3", "5"]],
         code: L(
           `import random
 

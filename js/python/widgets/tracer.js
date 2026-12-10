@@ -2,69 +2,40 @@
  * tracer.js: step through a program line by line and watch the variables change
  * (like tracing a program on paper, or Python Tutor).
  *
- *   PY.widgets.tracer({ code, editor, files, stdin }) → element
+ *   PY.widgets.tracer({ code, editor, recording }) → element
+ *     recording   the "trace" part of a recording in recorded.js: { status, steps, out, error }
  *
- * The program is run once in "trace" mode; py_sandbox.py records every step (the line that is
- * about to run, all variables of every active function, the output so far). This widget only
- * plays those steps back. In the editor the line about to run is marked, and the line that
- * just ran is marked more faintly. When the program asks for input, the tracer asks for it
- * and records again.
+ * tools/python-record.js ran the program once with real Python and recorded every step (the
+ * line that is about to run, all variables of every active function, the output so far). This
+ * widget only plays those steps back. In the code the line about to run is marked, and the
+ * line that just ran is marked more faintly.
  *
  * "Guess the next line" mode: before each step the student types which line runs next.
  */
 window.PY = window.PY || {};
 PY.widgets = PY.widgets || {};
 
-PY.widgets.tracer = function ({ code, editor, files, stdin }) {
+PY.widgets.tracer = function ({ code, editor, recording }) {
   const node = PY.el("div", { class: "py-tracer", tabindex: "-1", attrs: { "aria-label": PY.t("tracer") } });
-  const input = (stdin || []).slice();
   let steps = [];
   let segments = [];
   let index = 0;
   let guessing = false;
 
-  node.append(PY.el("p", { class: "py-muted", text: PY.t("tracerLoading") }));
-  record();
-
-  async function record() {
-    const result = await PY.runner.run(code, { mode: "trace", stdin: input, interactive: true, files: files || {}, seed: 7 }, { timeout: 15000 });
-    PY.clear(node);
-    if (result.status === "need_input") {
-      const field = PY.el("input", { type: "text", class: "py-console-input", attrs: { "aria-label": PY.t("inputLabel") } });
-      const form = PY.el(
-        "form",
-        { class: "py-console-ask" },
-        PY.el("span", { class: "py-console-ask-label", text: PY.t("tracerNeedsInput", { n: input.length + 1 }) }),
-        field,
-        PY.el("button", { class: "btn", type: "submit", text: PY.t("inputSend") })
-      );
-      form.addEventListener("submit", (event) => {
-        event.preventDefault();
-        input.push(field.value);
-        PY.fill(node, PY.el("p", { class: "py-muted", text: PY.t("tracerLoading") }));
-        record();
-      });
-      node.append(form);
-      field.focus();
-      return;
-    }
-    if (result.status === "error" && !(result.steps && result.steps.length)) {
-      const con = PY.widgets.console();
-      node.append(con.node);
-      con.error(result.error, code, editor);
-      return;
-    }
-    if (!result.steps || !result.steps.length) {
-      const con = PY.widgets.console();
-      node.append(con.node);
-      con.result(result);
-      if (result.status === "ok") con.status("info", PY.t("tracerEmpty"));
-      return;
-    }
-    steps = result.steps;
-    segments = result.segments || [];
-    build(result);
+  if (!recording) {
+    node.append(PY.el("p", { class: "py-console-status is-error", text: PY.t("noRecording") }));
+    return node;
   }
+  if (!recording.steps || !recording.steps.length) {
+    const con = PY.widgets.console();
+    node.append(con.node);
+    con.recording(recording, code, editor);
+    if (recording.status === "ok") con.status("info", PY.t("tracerEmpty"));
+    return node;
+  }
+  steps = recording.steps;
+  segments = recording.out || [];
+  build(recording);
 
   function build(result) {
     const counter = PY.el("span", { class: "py-tracer-count" });

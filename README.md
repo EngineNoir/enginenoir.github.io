@@ -11,7 +11,7 @@ misc/videos.html           video recommendations
 content/content_template.html   template for new pages on the main site
 hardware/simulator(_nl).html     hardware simulator (English / Dutch), see "Hardware simulator" below
 escaperoom/escape_room(_nl).html escape room "Operation Deep Freeze" (English / Dutch), see "Escape room" below
-python/learn(_nl).html     "Learn Python" course with an in-browser sandbox (English / Dutch), see "Learn Python" below
+python/learn(_nl).html     "Learn Python" course next to the Jupyter notebooks (English / Dutch), see "Learn Python" below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
 css/site.css               look of the main site (home, videos, template)
@@ -177,50 +177,73 @@ Common changes:
 ## Learn Python
 
 `python/learn.html` (English) and `python/learn_nl.html` (Dutch) are a companion to chapter 11
-"Python". Students use it next to their Jupyter notebooks for extra explanations and practice.
-It is one page with a hash router (`#/lesson/loops`, `#/notebooks`, `#/playground`, `#/projects`,
+"Python". Students write and run their code in their own Jupyter notebooks; this site explains,
+shows examples, quizzes, checks their work and helps them review. **The site runs no code at all**:
+it needs no CDN or server, and works on school networks that block them.
+It is one page with a hash router (`#/lesson/loops`, `#/notebooks`, `#/error-helper`, `#/projects`,
 `#/review`, `#/progress`); everything is drawn by JavaScript from the content files.
 
 ```
 python/learn(_nl).html          the pages (only the language texts and lang="…" differ)
 css/python/python.css           all styles (classes start with py-)
-js/python/core.js               helpers: language ({ en, nl }), DOM building, mini-markup, downloads
+js/python/core.js               helpers: language ({ en, nl }), DOM building, mini-markup, downloads, copy
 js/python/text.js               every interface text, in both languages
 js/python/store.js              progress in localStorage: activities, mastery, review boxes, misconceptions
+js/python/progressfile.js       save / load progress as a .txt file with a progress code
 js/python/highlight.js          Python syntax highlighting
-js/python/editor.js             code editor (Tab, auto-indent, Ctrl+Enter runs, line marks)
+js/python/editor.js             read-only code view with highlighting and line marks
 js/python/errors.js             friendly explanations of Python errors, and the list of misconceptions
-js/python/sandbox/runner.js     starts and talks to the Python worker (timeouts, restarts)
-js/python/sandbox/worker.js     the Web Worker that loads Pyodide
-js/python/sandbox/py_sandbox.py  runs student code: input(), files, tracer, tests, output limits
-                                (no "_" at the start of file names: GitHub Pages would leave them out)
-js/python/widgets/*.js          console, runnable example, step-by-step tracer, predict, quiz,
-                                Parsons puzzle, exercise, practice notebook (cells and a kernel)
-js/python/views/*.js            the pages: home, lesson, playground, projects, review, progress
-js/python/export.js             download a lesson or program as a Jupyter notebook (.ipynb)
+js/python/widgets/*.js          recorded output, step-by-step tracer, predict, quiz, Parsons puzzle,
+                                exercise (done in the notebook, with checks and an output comparison)
+js/python/views/*.js            the pages: home, lesson, error helper, projects, review, progress
+js/python/export.js             download a lesson, exercise or program as a Jupyter notebook (.ipynb)
 js/python/content/lessons-*.js  the 16 lessons (basics, intermediate, advanced)
-js/python/content/projects.js   project ideas and the playground examples
+js/python/content/projects.js   project ideas
 js/python/content/notebooks.js  the guide "Your own notebook": cells in VS Code, Colab and Jupyter,
                                 with links to videos (edit the links there)
+js/python/content/recorded.js   GENERATED: the output and step-by-step traces of every example
+tools/python-record.js          makes recorded.js with real Python, and checks every exercise
+tools/python/recorder.py        the Python side of that tool (runs on the teacher's computer only)
 ```
 
-**Teaching approach.** Every lesson follows *predict, run, investigate, modify, make*: students
-predict output before running it, step through code line by line (with the variables shown, and
-an optional "guess the next line" mode), change examples ("Try this"), then write code themselves.
-Exercises give per-test feedback, explain errors in plain language, offer hints step by step and
-show the model solution only after a solved attempt or on request. Wrong quiz answers explain the
-misconception behind them; these misconceptions are counted on *My progress* and link back to the
-right lesson. Students rate their confidence, so the progress page can show over- and
-under-confidence. Quiz questions come back for review after 1, 3, 7 and 16 days. Projects have
-milestones and a rubric for self-assessment. Progress stays on the device and can be exported.
+**Recorded output.** "Show output", "Step through", predictions and "What happens" (for fix
+exercises) show output that was recorded beforehand with real Python. After changing an example or
+an exercise, run (needs Node.js and Python 3):
 
-**Safety of the sandbox.** Python runs in the student's browser (Pyodide, WebAssembly), never on a
-server, so there is no server to attack. Student code runs in a Web Worker, which has no access to
-the page. The page's Content-Security-Policy (inherited by the worker) only allows scripts from
-this site and the Pyodide CDN, and blocks JavaScript `eval`. While student code runs, the modules
-that bridge to JavaScript (`js`, `pyodide`, `micropip`, …) cannot be imported. Output is shown as
-plain text, never as HTML. Endless loops are stopped after a timeout by throwing the worker away.
-Code is never taken from the URL, so a link cannot run code for someone else.
+```bash
+node tools/python-record.js
+```
+
+It records every example (for each list of input lines in its `runs`, or its `stdin`), checks that
+every model solution passes its tests and that every "fix"/"modify" starter fails at least one,
+writes `js/python/content/recorded.js` and lists any problem (for example an example that calls
+`input()` without `runs`). Commit the new `recorded.js`. An example without a recording shows
+"run it in your notebook" instead.
+
+**Saving progress.** Progress is kept in the browser's localStorage, which school computers often
+wipe. *Save progress* (in the menu and on *My progress*) downloads `python-progress-DATE.txt` with
+a short summary and a progress code: `PYP1Z-<compressed JSON, base64url>-<checksum>` (`PYP1J` when
+the browser cannot compress). *Load progress* accepts the file or the pasted code, rejects damaged
+codes (checksum), and merges: for every activity and question the newest entry wins, so loading
+never loses work. The menu shows whether there are unsaved changes, and the browser warns before
+closing the page with unsaved progress. The code is not encrypted: it is for convenience, not a
+grade record.
+
+**Teaching approach.** Every lesson follows *predict, run, investigate, modify, make* (PRIMM):
+students predict output before seeing it, step through code line by line (with the variables
+shown, and an optional "guess the next line" mode), change examples in their notebook ("Try this"),
+then write code themselves. Exercises list exactly when the program is right, give test cells for
+the notebook, compare pasted output with the expected output, offer hints step by step and show
+the model solution only on request. Students then say how it went (myself / with help / not yet).
+The *Error helper* explains a pasted error message from the notebook in plain language and links
+to the right lesson. Wrong quiz answers explain the misconception behind them; these
+misconceptions are counted on *My progress* and link back to the right lesson. Students rate their
+confidence, so the progress page can show over- and under-confidence. Quiz questions come back for
+review after 1, 3, 7 and 16 days. Projects have milestones and a rubric for self-assessment.
+
+**Safety.** No code runs in the browser or on a server. The page's Content-Security-Policy only
+allows scripts and styles from this site (plus Google Fonts) and blocks JavaScript `eval`; text
+students paste (output, errors, progress codes) is only ever shown as plain text.
 
 Common changes:
 
@@ -228,10 +251,11 @@ Common changes:
   Every text is `{ en: "...", nl: "..." }`.
 - **New lesson:** copy a lesson object in a `lessons-*.js` file and give it a new `id`. The block
   format is explained at the top of `lessons-basics.js`; each block type's options are at the top
-  of its widget file in `js/python/widgets/`. Quiz question ids must be unique: they are used to save progress.
+  of its widget file in `js/python/widgets/`. Quiz question ids must be unique: they are used to save
+  progress. Then run `node tools/python-record.js`.
 - **New exercise test:** the test types (`io`, `call`, `expr`, `static`, `source`) are explained at the
-  top of `js/python/widgets/exercise.js`. Check that the solution passes and the starter fails.
+  top of `js/python/widgets/exercise.js`. `tools/python-record.js` checks that the solution passes
+  and the starter fails.
 - **New project:** add an object to `PY.projects` in `content/projects.js`.
 - **Notebook guide or its videos:** edit `js/python/content/notebooks.js`. A video link is
   `{ title, by, url, kind: "video" }`; the file explains the other kinds.
-- **Pyodide version:** `PYODIDE_URL` in `js/python/sandbox/runner.js`.

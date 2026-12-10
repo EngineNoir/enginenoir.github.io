@@ -1,6 +1,5 @@
 /*
- * projects.js: coding project ideas that combine the lessons, and the examples for the
- * playground's "Load an example" menu.
+ * projects.js: coding project ideas that combine the lessons.
  *
  * A project:
  *   id, difficulty (1–3), title, summary, story (optional),
@@ -8,7 +7,7 @@
  *   milestones: [{ title, text, check (optional: "done when…"), hint (optional) }]
  *   rubric:     [[criterion, level 1, level 2, level 3], ...]  for self-assessment
  *   extensions: ideas for students who want more
- *   starter:    code that is put in the playground ("Open the starter")
+ *   starter:    code to start from (shown, copied or downloaded as a notebook)
  * Every text is { en, nl }.
  */
 window.PY = window.PY || {};
@@ -347,7 +346,7 @@ held.aanvallen(rat)
       starter: L(
         `import matplotlib.pyplot as plt
 
-# Add a file temperatures.txt in the file list first, with lines like:
+# First make a file temperatures.txt next to your notebook, with lines like:
 # monday;14.5
 days = []
 values = []
@@ -357,170 +356,12 @@ plt.show()
 `,
         `import matplotlib.pyplot as plt
 
-# Voeg eerst een bestand temperaturen.txt toe in de bestandenlijst, met regels als:
+# Maak eerst een bestand temperaturen.txt naast je notebook, met regels als:
 # maandag;14.5
 dagen = []
 waardes = []
 
 plt.plot(dagen, waardes)
-plt.show()
-`
-      ),
-    },
-  ];
-
-  /* ---------------------------------------------------------------- playground examples */
-  PY.samples = [
-    {
-      title: L("Hello", "Hallo"),
-      code: L(
-        `# Write Python here and press Run (or Ctrl+Enter).
-name = input("What is your name? ")
-print(f"Hello {name}!")
-`,
-        `# Schrijf hier Python en druk op Uitvoeren (of Ctrl+Enter).
-naam = input("Hoe heet je? ")
-print(f"Hallo {naam}!")
-`
-      ),
-    },
-    {
-      title: L("Guessing game", "Raadspel"),
-      code: L(
-        `import random
-
-secret = random.randint(1, 20)
-tries = 0
-guess = 0
-while guess != secret:
-    guess = int(input("Guess (1-20): "))
-    tries += 1
-    if guess < secret:
-        print("Higher!")
-    elif guess > secret:
-        print("Lower!")
-print(f"Correct in {tries} tries.")
-`,
-        `import random
-
-geheim = random.randint(1, 20)
-pogingen = 0
-gok = 0
-while gok != geheim:
-    gok = int(input("Gok (1-20): "))
-    pogingen += 1
-    if gok < geheim:
-        print("Hoger!")
-    elif gok > geheim:
-        print("Lager!")
-print(f"Goed in {pogingen} pogingen.")
-`
-      ),
-    },
-    {
-      title: L("Files", "Bestanden"),
-      files: { "test.txt": L("Line one\nLine two\nLine three\n", "Regel één\nRegel twee\nRegel drie\n") },
-      code: L(
-        `with open("test.txt") as file:
-    for number, line in enumerate(file, start=1):
-        print(number, line.strip())
-
-with open("test.txt", "a") as file:
-    file.write("One more line\\n")
-# Look at the file list below: test.txt has changed.
-`,
-        `with open("test.txt") as bestand:
-    for nummer, regel in enumerate(bestand, start=1):
-        print(nummer, regel.strip())
-
-with open("test.txt", "a") as bestand:
-    bestand.write("Nog een regel\\n")
-# Kijk in de bestandenlijst hieronder: test.txt is veranderd.
-`
-      ),
-    },
-    {
-      title: L("Mini battle (OOP)", "Mini-gevecht (OOP)"),
-      code: L(
-        `import random
-
-class Character:
-    def __init__(self, name, lives, strength):
-        self.name = name
-        self.lives = lives
-        self.strength = strength
-
-    def attack(self, target):
-        damage = random.randint(1, self.strength)
-        target.lives -= damage
-        print(f"{self.name} hits {target.name}: -{damage} (left: {target.lives})")
-
-hero = Character("Van Helsing", 15, 5)
-vampire = Character("Dracula", 15, 4)
-
-while hero.lives > 0 and vampire.lives > 0:
-    hero.attack(vampire)
-    if vampire.lives > 0:
-        vampire.attack(hero)
-
-winner = hero if hero.lives > 0 else vampire
-print(f"{winner.name} wins!")
-`,
-        `import random
-
-class Personage:
-    def __init__(self, naam, levens, kracht):
-        self.naam = naam
-        self.levens = levens
-        self.kracht = kracht
-
-    def aanvallen(self, doelwit):
-        schade = random.randint(1, self.kracht)
-        doelwit.levens -= schade
-        print(f"{self.naam} raakt {doelwit.naam}: -{schade} (over: {doelwit.levens})")
-
-held = Personage("Van Helsing", 15, 5)
-vampier = Personage("Dracula", 15, 4)
-
-while held.levens > 0 and vampier.levens > 0:
-    held.aanvallen(vampier)
-    if vampier.levens > 0:
-        vampier.aanvallen(held)
-
-winnaar = held if held.levens > 0 else vampier
-print(f"{winnaar.naam} wint!")
-`
-      ),
-    },
-    {
-      title: L("3D plot (matplotlib)", "3D-plot (matplotlib)"),
-      code: L(
-        `# The 3D example from the chapter. Loading numpy and matplotlib takes a moment the first time.
-from mpl_toolkits import mplot3d
-import numpy as np
-import matplotlib.pyplot as plt
-
-fig = plt.figure()
-ax = plt.axes(projection="3d")
-
-z = np.linspace(0, 15, 1000)
-x = np.sin(z)
-y = np.cos(z)
-ax.plot3D(x, y, z, "gray")
-plt.show()
-`,
-        `# Het 3D-voorbeeld uit het hoofdstuk. numpy en matplotlib laden duurt de eerste keer even.
-from mpl_toolkits import mplot3d
-import numpy as np
-import matplotlib.pyplot as plt
-
-fig = plt.figure()
-ax = plt.axes(projection="3d")
-
-z = np.linspace(0, 15, 1000)
-x = np.sin(z)
-y = np.cos(z)
-ax.plot3D(x, y, z, "gray")
 plt.show()
 `
       ),
