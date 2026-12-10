@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: scripts only come from this site; nothing is loaded from other
+      sites except the fonts; no connections, no plugins. The demos run entirely in the browser.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hoe AI leert · EngineNoir</title>
+    <meta name="description" content="Een interactieve cursus over neurale netwerken, trainingsdata, soorten leren, taalmodellen, transformers, en de risico's en controverses van AI. Met bronnen." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="alternate" hreflang="en" href="learn.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/ai/ai.css" />
+  </head>
+
+  <!--
+    Hoe AI leert (nl). The other language: learn.html
+    This page only holds the frame. Everything inside #ai-view is drawn by js/ai/app.js from the
+    chapters in js/ai/content/. See README.md, "How AI learns".
+  -->
+  <body>
+    <a class="skip-link" href="#ai-view">Naar de inhoud</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">EngineNoir</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="learn.html" hreflang="en" lang="en" data-keep-hash>English</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="ai-app">
+      <aside class="ai-side" aria-label="Hoofdstukken">
+        <button class="ai-menu-toggle btn btn-outline" type="button" aria-expanded="false" aria-controls="ai-nav">Menu</button>
+        <nav id="ai-nav" class="ai-nav"></nav>
+      </aside>
+
+      <div id="ai-view" class="ai-view" tabindex="-1">
+        <noscript><p>Deze pagina heeft JavaScript nodig.</p></noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Alles draait in je browser: de netwerken op deze pagina zijn klein en trainen op je eigen apparaat. Er wordt niets verstuurd.</p>
+        <p>Gemaakt voor de les. Bronnen staan onder elk hoofdstuk en op de <a href="#/sources">bronnenpagina</a>.</p>
+      </div>
+    </footer>
+
+    <script src="../js/ai/core.js" defer></script>
+    <script src="../js/ai/text.js" defer></script>
+    <script src="../js/ai/sources.js" defer></script>
+    <script src="../js/ai/nn.js" defer></script>
+    <script src="../js/ai/datasets.js" defer></script>
+    <script src="../js/ai/figures.js" defer></script>
+    <script src="../js/ai/widgets/plot.js" defer></script>
+    <script src="../js/ai/widgets/neuron.js" defer></script>
+    <script src="../js/ai/widgets/gradient.js" defer></script>
+    <script src="../js/ai/widgets/trainer.js" defer></script>
+    <script src="../js/ai/widgets/biaslab.js" defer></script>
+    <script src="../js/ai/widgets/kmeans.js" defer></script>
+    <script src="../js/ai/widgets/qlearn.js" defer></script>
+    <script src="../js/ai/widgets/fgsm.js" defer></script>
+    <script src="../js/ai/widgets/gan.js" defer></script>
+    <script src="../js/ai/widgets/bpe.js" defer></script>
+    <script src="../js/ai/widgets/sampling.js" defer></script>
+    <script src="../js/ai/widgets/ngram.js" defer></script>
+    <script src="../js/ai/widgets/attention.js" defer></script>
+    <script src="../js/ai/widgets/posenc.js" defer></script>
+    <script src="../js/ai/widgets/architecture.js" defer></script>
+    <script src="../js/ai/widgets/quiz.js" defer></script>
+    <script src="../js/ai/content/home.js" defer></script>
+    <script src="../js/ai/content/01-start.js" defer></script>
+    <script src="../js/ai/content/02-neuron.js" defer></script>
+    <script src="../js/ai/content/03-training.js" defer></script>
+    <script src="../js/ai/content/04-data.js" defer></script>
+    <script src="../js/ai/content/05-learning.js" defer></script>
+    <script src="../js/ai/content/06-language.js" defer></script>
+    <script src="../js/ai/content/07-transformers.js" defer></script>
+    <script src="../js/ai/content/08-ml-vs-llm.js" defer></script>
+    <script src="../js/ai/content/09-risks.js" defer></script>
+    <script src="../js/ai/app.js" defer></script>
+  </body>
+</html>
