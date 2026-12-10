@@ -368,3 +368,50 @@ same exercises (useful for a whole class). The practice page keeps its settings 
 e.g. `#/practice?t=convert,add&l=2&n=10&s=4821`, so a set can be shared as a link. Answers are
 checked by value: `0xFF`, `ff` and `1111 1111` (in base 2) are all accepted.
 
+
+## Operating systems
+
+`os/learn.html` (English) and `os/learn_nl.html` (Dutch) are a course about operating systems.
+It starts with three simulated desktops (Linux, Windows, macOS) that can be used on their own or
+side by side, and then looks inside: user space and kernel space, system calls, task management,
+device management, memory management, file management, and virtual machines compared with
+containers. Everything is simulated in the browser: no real commands run and nothing is sent
+anywhere. The pages load nothing from other sites except the fonts. Routes: `#/` (start),
+`#/topic/<id>`, `#/desktop/<linux|windows|macos>` (one computer with missions, full width) and
+`#/compare/<left>/<right>` (two computers side by side).
+
+```
+os/learn(_nl).html          the pages (only the language texts and lang="…" differ)
+css/os/os.css               course frame: menu, notes, tables, quizzes, command exercises
+css/os/desktop.css          the simulated screens (bars, windows, programs, crash screens, missions)
+css/os/widgets.css          the deep-dive widgets
+js/os/core.js               helpers: language ({ en, nl }), DOM building, mini-markup, controls,
+                            the step player (OS.stepper) and OS.onLeave for timers
+js/os/text.js               interface texts (other files keep their own texts with OS.addText)
+js/os/sim/profiles.js       one profile per system: names, kernel, shell, paths, processes,
+                            devices, starting files. Most differences between the systems live here
+js/os/sim/fs.js             an in-memory file system (paths per system, case rules, rights, hidden)
+js/os/sim/machine.js        a simulated computer: process table, kill rules (panic, blue screen,
+                            log out, restart of explorer.exe / Finder), events for the missions
+js/os/sim/shell.js          bash/zsh and PowerShell: commands, aliases, real error messages
+js/os/sim/desktop.js        the screen per system: top bar/taskbar/Dock, menus, windows, crashes
+js/os/sim/apps.js           file manager, terminal, task manager, text editor, settings
+js/os/sim/missions.js       small tasks that tick themselves off from machine events
+js/os/sim/workspace.js      puts one or two computers (and the missions) on a page
+js/os/widgets/*.js          quiz and command exercises, system calls, scheduler, devices
+                            (interrupt and driver tables), memory (page tables), files, virtual
+js/os/content/home.js       the start page
+js/os/content/NN-*.js       the topics, in order (the order of the <script> tags in the pages)
+js/os/app.js                menu, routing, block rendering
+```
+
+**Writing a topic.** A topic is `{ id, title, summary, minutes, intro, blocks }`, all texts
+`{ en, nl }`. The block types are listed at the top of `js/os/app.js`. `{ desktop: "linux",
+missions: ["kill", "kernel"] }` puts a simulated computer on the page (`missions: true` for all of
+them; the ids are in `js/os/sim/missions.js`). `{ commands: [{ task, linux: [...], windows: [...],
+macos: [...] }] }` is a "type the command on each system" exercise: the first answer is shown as
+the model answer, all are accepted; on Windows capitals do not matter.
+
+**Adding a command to a simulated shell.** Unix commands are in `unixShell` and PowerShell cmdlets
+in `PS_CMDLETS` (with aliases and parameters) in `js/os/sim/shell.js`. Change the files, processes
+or devices of a system in `js/os/sim/profiles.js`.
