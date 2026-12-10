@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: scripts only come from this site; nothing is loaded from other
+      sites except the fonts; no connections, no plugins. Everything runs in the browser.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SQL murder mysteries · EngineNoir</title>
+    <meta name="description" content="Learn SQL by solving two murder cases: download the police files as CSV tables, write queries and check your answers. SELECT, WHERE, LIKE, JOIN, GROUP BY." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="alternate" hreflang="nl" href="mystery_nl.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/sql/mystery.css" />
+  </head>
+
+  <!--
+    SQL murder mysteries (en). The other language: mystery_nl.html
+    This page only holds the frame. Everything inside #sq-view is drawn by js/sql/app.js from
+    js/sql/content/. The data files are in sql/data/. See README.md, "SQL murder mysteries".
+  -->
+  <body data-site="EngineNoir">
+    <a class="skip-link" href="#sq-view">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">EngineNoir</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="mystery_nl.html" hreflang="nl" lang="nl" data-keep-hash>Nederlands</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="sq-app container">
+      <nav id="sq-nav" class="sq-nav" aria-label="Case menu"></nav>
+      <div id="sq-view" class="sq-view" tabindex="-1">
+        <noscript><p>This page needs JavaScript.</p></noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Everything runs in your browser. Your answers are checked on this page and never sent anywhere.</p>
+      </div>
+    </footer>
+
+    <script src="../js/sql/core.js" defer></script>
+    <script src="../js/sql/text.js" defer></script>
+    <script src="../js/sql/check.js" defer></script>
+    <script src="../js/sql/answers.js" defer></script>
+    <script src="../js/sql/data-info.js" defer></script>
+    <script src="../js/sql/content/home.js" defer></script>
+    <script src="../js/sql/content/guide.js" defer></script>
+    <script src="../js/sql/content/case1.js" defer></script>
+    <script src="../js/sql/content/case2.js" defer></script>
+    <script src="../js/sql/app.js" defer></script>
+  </body>
+</html>

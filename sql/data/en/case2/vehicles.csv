@@ -1,0 +1,5001 @@
+plate,owner_id,brand,model,colour
+K-827-RK,37320,Volkswagen,Passat,white
+26-XDK-8,24408,Fiat,Tipo,silver
+JTR-08-T,11230,Hyundai,i20,silver
+KZ-969-J,89049,Volvo,V40,blue
+66-DTK-7,93316,Peugeot,208,grey
+83-XFK-1,87904,Renault,Captur,green
+H-283-XG,11927,Renault,Clio,blue
+ZBF-18-X,72482,Tesla,Model Y,blue
+LRK-87-S,95068,Volvo,V40,grey
+TZ-403-B,88925,Fiat,Tipo,black
+V-171-KL,39253,Skoda,Octavia,silver
+67-VRH-9,56138,BMW,X1,green
+79-ZHK-4,63303,Tesla,Model Y,white
+LKN-19-K,68843,Hyundai,Kona,white
+92-FLH-3,70674,Hyundai,i10,silver
+21-PXX-2,39049,Hyundai,i10,grey
+GDL-53-X,37969,Ford,Focus,blue
+P-915-NX,43337,Fiat,Tipo,orange
+N-343-LG,17588,Tesla,Model 3,grey
+K-612-FH,38663,Ford,Kuga,blue
+HGL-24-J,78281,Hyundai,Kona,white
+X-957-GZ,20249,Audi,Q3,red
+LG-614-G,38137,Renault,Clio,silver
+RB-545-R,55920,Kia,Ceed,silver
+F-312-KG,59120,Tesla,Model 3,black
+P-892-FX,50790,Audi,Q3,yellow
+J-634-VF,60318,Toyota,Aygo,black
+RN-640-K,56580,Tesla,Model Y,black
+69-VVJ-8,63577,Opel,Corsa,blue
+59-PGN-1,96259,Ford,Kuga,grey
+TD-935-J,15975,Skoda,Kodiaq,white
+Z-113-KX,37160,Mercedes-Benz,GLA,silver
+06-DRX-4,25031,Audi,A1,blue
+70-GGN-3,99261,Kia,Ceed,blue
+LD-489-H,42485,Volvo,XC60,grey
+LV-456-T,99228,BMW,3 Series,green
+VN-120-G,65394,Tesla,Model Y,grey
+68-HGF-9,57352,Toyota,Aygo,red
+82-XPP-0,80773,Opel,Astra,orange
+07-JRL-9,22491,Toyota,Corolla,white
+PP-551-S,40089,Skoda,Fabia,blue
+KD-449-H,48119,Renault,Clio,grey
+LG-362-Z,35673,Peugeot,2008,black
+GZX-70-D,93509,Volkswagen,Golf,orange
+X-721-PR,14974,Audi,A3,grey
+VXD-91-L,59316,Skoda,Octavia,blue
+LL-990-P,70456,Ford,Focus,black
+PR-937-K,30254,Kia,Sportage,red
+THZ-60-K,14393,Volvo,V40,blue
+XBR-31-T,19979,Skoda,Kodiaq,silver
+VNR-19-J,86909,Kia,Ceed,red
+61-KVN-3,19223,Renault,Twingo,silver
+V-215-GN,36569,Hyundai,i20,red
+96-PTR-0,82570,Audi,A3,silver
+VB-547-V,66711,Peugeot,208,blue
+67-SZK-1,58968,Toyota,RAV4,grey
+H-809-DV,45470,Volvo,XC60,white
+63-LKH-2,70924,Mercedes-Benz,A-Class,blue
+HHV-35-P,61395,Kia,Ceed,green
+PV-470-N,37009,Mercedes-Benz,A-Class,yellow
+G-202-HX,11138,Kia,Picanto,blue
+NVD-09-F,81423,Skoda,Octavia,blue
+FZ-487-X,14679,Audi,A4,grey
+KFL-50-T,28441,Peugeot,3008,silver
+TX-738-S,15982,BMW,3 Series,black
+45-TZG-3,15437,Volvo,V40,blue
+SK-240-N,35386,Mercedes-Benz,GLA,silver
+27-XTH-8,22710,Volvo,V40,grey
+LN-993-Z,81740,Skoda,Fabia,black
+KGZ-66-T,59162,Renault,Clio,red
+85-HJH-6,82126,Skoda,Fabia,grey
+05-VRJ-3,24739,Ford,Focus,grey
+JN-957-T,43927,Skoda,Fabia,grey
+FT-066-Z,59156,Tesla,Model Y,black
+VN-272-H,16610,BMW,3 Series,blue
+DJK-89-J,82678,Skoda,Fabia,white
+30-GPT-0,32128,BMW,1 Series,black
+HK-226-R,37434,Skoda,Fabia,grey
+RBD-12-X,70066,BMW,3 Series,red
+PD-878-P,19696,Renault,Twingo,grey
+DD-680-N,95153,Volkswagen,Golf,silver
+P-815-JK,74211,Renault,Captur,grey
+XXP-31-V,25660,Volvo,XC40,black
+D-784-FX,43476,Hyundai,Kona,silver
+72-JTH-5,48103,Volkswagen,ID.3,grey
+FKB-98-D,67154,Volvo,V40,blue
+40-SSZ-8,40491,Ford,Focus,silver
+47-KKP-1,46414,Mercedes-Benz,C-Class,red
+BG-754-X,52930,Fiat,Tipo,blue
+VPD-52-K,64798,Renault,Clio,red
+P-264-PT,16978,Volkswagen,Polo,black
+F-889-SZ,66277,Mercedes-Benz,GLA,blue
+BH-876-B,98409,Ford,Fiesta,black
+HFP-71-P,83656,Audi,A3,blue
+HT-958-H,69660,Tesla,Model 3,green
+DHX-29-K,35394,Peugeot,3008,grey
+KH-923-N,17081,Skoda,Kodiaq,blue
+65-JBT-9,11368,Mercedes-Benz,A-Class,black
+NKB-89-P,14563,Peugeot,2008,white
+JSH-01-H,16186,Volkswagen,Polo,grey
+TN-275-X,20545,Opel,Astra,silver
+GVB-11-S,67538,Volvo,XC40,grey
+V-306-LD,39388,Skoda,Kodiaq,white
+B-833-NF,39544,Kia,Picanto,orange
+RPZ-77-N,69457,Audi,A1,blue
+L-094-ZT,97469,Audi,A3,black
+F-920-HF,63250,BMW,1 Series,silver
+FLR-44-S,17171,Fiat,500,grey
+K-460-TH,52576,Fiat,500,white
+T-530-XG,19755,Ford,Fiesta,black
+RGB-59-N,63454,Volvo,V40,blue
+TGZ-68-X,25647,Toyota,Corolla,silver
+HZ-444-N,33064,Toyota,Corolla,blue
+02-GZH-2,85703,Hyundai,Kona,brown
+14-KRS-7,15139,Volkswagen,Polo,silver
+21-RZG-4,10262,Ford,Focus,black
+08-LDP-7,95896,Volvo,XC60,grey
+ZJ-872-P,46850,Renault,Megane,grey
+JST-81-J,70046,Fiat,Tipo,green
+20-XNS-2,39711,Fiat,Tipo,black
+KH-396-H,94701,Ford,Fiesta,silver
+94-FRG-2,73595,BMW,X1,blue
+P-571-GR,21086,Opel,Corsa,black
+T-061-BH,89458,Skoda,Kodiaq,white
+LJ-121-R,31022,BMW,1 Series,yellow
+72-ZRF-8,22994,Renault,Clio,blue
+NJ-987-P,87157,Volvo,XC60,silver
+T-775-LP,78714,Kia,Picanto,silver
+DXH-51-N,76329,Volkswagen,ID.3,white
+18-ZVF-8,83442,Ford,Fiesta,green
+H-447-FK,74181,Renault,Captur,blue
+GB-417-V,17702,Tesla,Model Y,green
+SBF-37-L,17525,Renault,Captur,blue
+PBR-78-T,72495,Mercedes-Benz,C-Class,red
+V-892-FV,53391,Kia,Ceed,blue
+92-LXD-5,73306,Ford,Kuga,grey
+N-251-GP,94662,Volvo,XC40,silver
+67-PLS-1,29501,Fiat,Tipo,blue
+PBN-86-K,42011,Fiat,Tipo,brown
+80-PDG-0,83899,Mercedes-Benz,A-Class,black
+G-513-ZK,99489,Toyota,Prius,grey
+TJR-52-Z,54257,Audi,Q3,grey
+D-413-JX,17674,Audi,Q3,grey
+89-SNN-6,66120,BMW,1 Series,silver
+THZ-31-F,68881,Renault,Captur,silver
+68-LZS-3,49107,BMW,1 Series,brown
+93-VTG-9,82884,Tesla,Model Y,grey
+94-VLD-0,55663,Fiat,Panda,white
+PNZ-39-P,68828,BMW,X1,red
+XB-856-D,14034,Fiat,Tipo,silver
+TJB-34-X,88432,Tesla,Model 3,white
+41-JJH-4,99553,Renault,Clio,silver
+85-FTH-3,43600,Tesla,Model 3,blue
+HN-647-V,90023,Opel,Mokka,black
+P-021-TL,20331,Opel,Mokka,white
+JB-731-Z,41495,Hyundai,Kona,silver
+VDL-98-T,82857,Hyundai,i20,white
+LSD-92-V,50734,Opel,Astra,black
+F-107-BR,82942,Hyundai,Tucson,grey
+FD-831-K,52977,Kia,Picanto,grey
+J-142-LL,67429,Mercedes-Benz,C-Class,black
+R-185-RG,55812,Peugeot,308,white
+KHN-83-N,90726,Ford,Kuga,yellow
+HK-985-K,38916,Volkswagen,Passat,silver
+VJ-961-H,73979,Volkswagen,Golf,red
+18-DPV-0,99143,Toyota,Yaris,blue
+VTP-02-K,72448,Audi,A3,brown
+FZ-120-R,23219,Opel,Astra,blue
+GVS-43-N,79128,Skoda,Kodiaq,grey
+31-TRP-8,35915,BMW,X1,white
+48-ZFV-2,59063,Volvo,XC60,blue
+TVF-65-F,71554,Toyota,Aygo,black
+SRV-46-S,99604,Volkswagen,Golf,red
+GBT-60-T,61140,Peugeot,2008,white
+N-418-KL,73967,Hyundai,Tucson,blue
+H-321-LB,96379,BMW,3 Series,black
+58-BGP-0,59671,Audi,A3,orange
+FZH-07-P,50939,Hyundai,Tucson,brown
+00-RGD-0,41428,Peugeot,308,blue
+55-LJK-8,50175,Hyundai,i20,grey
+FRR-66-T,33958,Kia,Picanto,black
+PRF-46-Z,16675,Fiat,Panda,black
+JS-711-R,51228,Peugeot,3008,grey
+JZ-051-D,86238,Ford,Kuga,blue
+ZXK-98-S,60857,Mercedes-Benz,GLA,silver
+LJ-930-X,57927,Volkswagen,Up,black
+NBK-06-G,96812,Peugeot,208,white
+N-002-TK,69807,Ford,Kuga,green
+25-HSR-3,72980,Fiat,Tipo,black
+67-DTV-3,53161,Skoda,Octavia,grey
+LX-068-P,72754,Renault,Twingo,brown
+HPL-35-X,83830,Hyundai,Tucson,grey
+HX-528-H,93821,Skoda,Octavia,red
+SHG-19-P,71455,Volvo,V60,green
+VKF-48-J,31759,Fiat,500,black
+NGG-31-D,60003,Kia,Ceed,blue
+ZF-094-D,11663,Volkswagen,ID.3,green
+14-ZTX-4,74159,Volkswagen,Polo,brown
+PSN-34-Z,70249,Toyota,Prius,green
+96-VTT-1,12018,Tesla,Model 3,white
+62-JRD-6,15459,Hyundai,i10,black
+ZD-436-P,56059,Toyota,Prius,black
+RF-830-J,78392,Toyota,Corolla,yellow
+82-PNL-0,91232,Kia,Niro,grey
+19-TJP-5,61826,Tesla,Model Y,black
+24-XTJ-4,80797,BMW,1 Series,silver
+75-BDN-1,23083,Fiat,500,silver
+K-188-HS,85933,Mercedes-Benz,A-Class,silver
+BFN-76-J,95052,Volkswagen,ID.3,red
+48-GDS-8,65311,Volvo,V60,white
+GZV-85-S,88895,Peugeot,2008,grey
+T-214-KH,39656,Renault,Megane,black
+PPZ-81-T,38786,BMW,3 Series,black
+23-KTP-9,80991,Ford,Kuga,grey
+T-061-VP,42100,Tesla,Model Y,silver
+B-355-TF,67833,Peugeot,3008,grey
+TH-100-X,43897,Audi,A4,white
+X-250-NK,45187,Tesla,Model 3,red
+X-738-BR,23169,Volvo,V60,grey
+86-NHX-8,66685,Volvo,XC60,grey
+19-ZNN-6,92056,Peugeot,3008,grey
+BXS-50-X,85687,Kia,Niro,blue
+RL-802-Z,30467,Hyundai,Tucson,grey
+TJ-657-P,39959,Hyundai,Tucson,white
+G-289-XB,75092,Toyota,Corolla,brown
+Z-946-ZG,93509,Fiat,Tipo,grey
+RX-758-X,59598,Tesla,Model Y,grey
+TR-992-K,55923,BMW,X1,grey
+G-196-RH,26555,Fiat,Tipo,silver
+N-314-LZ,61967,BMW,X1,black
+XN-935-N,99530,Kia,Niro,green
+NHX-29-B,18732,Volkswagen,Polo,black
+VZ-913-B,85671,Mercedes-Benz,C-Class,brown
+FLK-24-H,96716,Kia,Sportage,white
+G-478-KX,20277,Fiat,Tipo,red
+L-746-XB,47521,BMW,X1,silver
+16-JLV-7,84344,Opel,Mokka,white
+41-SNN-2,82919,Fiat,Panda,black
+L-229-PF,79198,Fiat,Panda,green
+15-JHN-2,83698,Volkswagen,Golf,black
+SHB-96-G,44290,Kia,Sportage,green
+40-BTN-0,31499,Skoda,Kodiaq,white
+ZPH-58-J,73737,BMW,3 Series,silver
+59-RGJ-7,93704,Kia,Picanto,brown
+ZN-297-H,41411,Kia,Niro,grey
+N-773-JD,79750,Volvo,V40,white
+B-395-DV,29977,Skoda,Kodiaq,silver
+RDP-98-B,91728,Audi,Q3,grey
+JXB-22-K,87787,Renault,Captur,white
+77-JSB-1,44655,Audi,A3,white
+R-010-DZ,85056,BMW,X1,grey
+K-476-XB,56365,Fiat,Panda,red
+PSJ-43-X,29567,Renault,Captur,blue
+V-335-GJ,42859,Ford,Focus,silver
+B-967-HS,68870,Peugeot,208,grey
+STG-58-V,53213,BMW,1 Series,grey
+K-941-HG,82549,Volkswagen,Passat,white
+X-479-LJ,17552,Kia,Sportage,orange
+R-200-RP,22891,Renault,Clio,black
+N-408-GF,11247,Toyota,Corolla,orange
+BK-627-V,70325,Fiat,500,grey
+ZJ-674-G,10980,Volvo,XC40,white
+75-SVV-4,30288,Skoda,Fabia,grey
+HTN-45-S,49206,Fiat,Tipo,white
+H-637-FD,76307,Kia,Ceed,black
+65-GDF-5,16006,BMW,X1,orange
+74-PTD-1,95098,BMW,X1,grey
+71-JRR-7,32347,Peugeot,3008,silver
+H-797-GN,91859,Volkswagen,ID.3,grey
+KJB-48-Z,58052,Volkswagen,Polo,black
+51-DBL-0,34444,Fiat,Panda,silver
+86-KTL-7,96174,Opel,Corsa,black
+VS-439-B,23113,Peugeot,2008,silver
+S-446-LS,61844,Renault,Clio,grey
+98-ZJT-6,75631,BMW,X1,green
+ZNV-06-V,39505,BMW,3 Series,black
+XD-952-L,29925,Renault,Megane,white
+71-RDL-8,69010,Fiat,Tipo,red
+FJ-538-D,26333,Skoda,Kodiaq,white
+Z-688-PR,38227,BMW,3 Series,black
+J-755-KF,84595,Renault,Captur,black
+T-025-VV,18808,Volkswagen,Polo,white
+KB-848-P,39907,Renault,Twingo,white
+27-NSJ-1,32750,Hyundai,Kona,red
+09-KRD-5,10369,Audi,A3,white
+69-NND-2,59572,Peugeot,208,silver
+81-NZD-4,92875,Audi,A1,silver
+RBV-84-F,51282,Peugeot,308,brown
+DTZ-40-R,93005,Skoda,Octavia,grey
+XFX-51-L,53705,Audi,A3,green
+VZ-724-V,48300,Audi,A3,black
+TJX-91-T,54806,Fiat,500,black
+N-862-FN,95333,Mercedes-Benz,GLA,red
+BHT-97-H,92178,Toyota,Corolla,blue
+36-RVD-7,53862,Skoda,Fabia,red
+68-GZV-8,57188,Kia,Picanto,silver
+VD-673-J,45433,Volvo,XC60,black
+SH-927-F,88899,Volkswagen,Up,red
+HNG-79-T,60788,Fiat,Panda,grey
+KX-061-D,92959,Toyota,RAV4,grey
+72-PFB-8,28037,Ford,Fiesta,black
+VPS-00-F,40316,Hyundai,i10,grey
+FVZ-94-Z,56947,Tesla,Model 3,black
+JF-608-V,74066,Tesla,Model 3,grey
+P-025-RD,11160,Audi,A4,red
+GT-653-Z,55165,Opel,Mokka,black
+SB-706-Z,70650,Kia,Ceed,white
+30-GFD-4,54555,Volvo,XC60,white
+JL-746-Z,58077,Hyundai,Tucson,grey
+J-221-BP,22385,Skoda,Kodiaq,black
+LJT-24-F,19553,Ford,Kuga,silver
+BN-285-S,43614,Kia,Niro,grey
+XK-689-D,81734,Volvo,V40,blue
+FG-185-P,55821,Mercedes-Benz,GLA,silver
+K-049-DV,64519,Audi,Q3,blue
+53-ZXF-0,29795,Mercedes-Benz,GLA,blue
+TKH-14-R,90610,Hyundai,i20,grey
+B-468-VS,40476,Kia,Ceed,blue
+40-JZX-1,10846,Opel,Corsa,black
+R-327-FZ,79972,Fiat,Panda,white
+VPH-79-Z,33853,Renault,Twingo,white
+S-868-TZ,67105,Kia,Ceed,white
+99-RKS-8,34246,Renault,Twingo,blue
+B-468-VT,60817,Toyota,RAV4,white
+RB-083-R,65796,Renault,Megane,blue
+DT-590-L,25681,Tesla,Model 3,red
+PT-193-R,58913,BMW,3 Series,silver
+38-FJN-3,62665,Peugeot,208,orange
+L-035-JR,55315,Mercedes-Benz,C-Class,white
+SZ-578-S,69369,Skoda,Octavia,blue
+09-RZZ-7,68115,Toyota,Aygo,black
+53-BPV-2,87208,Volvo,XC60,silver
+B-979-HT,20248,Volkswagen,Polo,grey
+HT-323-Z,21237,Mercedes-Benz,A-Class,grey
+45-TFV-7,46868,Audi,A3,blue
+VGT-63-S,43714,Ford,Kuga,white
+Z-702-XL,74587,Volkswagen,ID.3,grey
+N-568-ZV,86852,BMW,X1,black
+JS-917-X,64210,Opel,Astra,grey
+GD-494-L,51418,Tesla,Model 3,blue
+DP-356-L,40569,Audi,A4,blue
+49-VNV-0,90843,Mercedes-Benz,GLA,red
+BG-009-K,38456,Mercedes-Benz,C-Class,black
+NZ-576-S,60191,Volkswagen,Golf,grey
+D-487-RX,23761,Toyota,Prius,grey
+GN-101-G,18461,Opel,Mokka,white
+VP-063-X,28483,Hyundai,i10,white
+80-ZZF-7,99827,Tesla,Model Y,grey
+GX-733-B,85632,Ford,Fiesta,black
+ZG-502-S,21149,Tesla,Model 3,grey
+74-VDS-7,26679,Volvo,XC60,orange
+LS-453-S,86647,Fiat,Tipo,grey
+38-LVF-1,70311,Opel,Astra,white
+R-284-PF,21515,Renault,Twingo,grey
+39-NXK-0,31593,Hyundai,i10,silver
+JZ-482-J,53472,Ford,Fiesta,black
+96-FBT-4,97987,Mercedes-Benz,C-Class,blue
+T-726-LZ,56403,Volvo,XC40,white
+TFH-59-V,53273,Skoda,Fabia,white
+NSL-90-V,72667,Hyundai,Kona,grey
+LF-575-V,89042,Audi,A3,blue
+R-396-ZF,10190,Ford,Kuga,green
+T-413-KZ,21145,Opel,Astra,blue
+02-ZPJ-7,48574,Opel,Astra,white
+31-DTD-9,38722,Volkswagen,ID.3,green
+83-LFL-5,85775,Fiat,Tipo,black
+G-611-GK,47142,Skoda,Kodiaq,grey
+HH-243-B,72615,Mercedes-Benz,A-Class,green
+ZR-949-F,49449,Skoda,Octavia,silver
+L-954-GN,54363,Fiat,Tipo,green
+S-290-RF,15919,Hyundai,Tucson,grey
+02-LRJ-8,88120,Volkswagen,Polo,red
+51-FHP-4,52261,Renault,Megane,grey
+BR-509-T,26580,Audi,A1,silver
+D-331-NP,39904,Hyundai,Kona,silver
+D-961-PX,93278,Peugeot,208,grey
+V-738-SN,86133,Opel,Astra,grey
+74-PFH-8,37484,BMW,1 Series,green
+F-524-XH,25271,Kia,Sportage,white
+95-PNP-0,41621,Hyundai,i10,black
+HXF-98-Z,99101,Hyundai,i20,silver
+T-950-RD,52406,Tesla,Model Y,white
+R-556-RS,89619,Renault,Captur,silver
+BZJ-20-T,77552,Toyota,Aygo,white
+H-896-HS,38372,Peugeot,2008,grey
+P-727-DN,79216,Opel,Astra,black
+S-845-GL,13355,Volkswagen,Passat,grey
+ZX-477-Z,53724,Opel,Mokka,silver
+13-HVR-3,47358,Skoda,Fabia,grey
+T-775-PG,27452,Tesla,Model Y,black
+67-LRR-9,55630,BMW,3 Series,blue
+XG-969-K,38767,Audi,A3,white
+T-348-TK,60510,Hyundai,i10,white
+K-638-HJ,31646,Fiat,500,grey
+S-261-PK,77342,Volkswagen,Polo,red
+J-572-XF,41213,Skoda,Octavia,black
+T-004-NZ,57956,Ford,Kuga,grey
+S-302-TK,74891,Opel,Mokka,white
+B-669-HT,69360,Renault,Captur,blue
+J-262-ND,40633,Mercedes-Benz,C-Class,blue
+H-701-BD,93502,Peugeot,3008,black
+90-LSR-2,23299,Renault,Captur,black
+DJZ-79-N,40385,BMW,X1,grey
+ZK-039-D,95791,Peugeot,208,white
+B-511-GK,28815,Toyota,Yaris,grey
+SR-854-G,53418,Renault,Captur,red
+BXF-52-V,27522,Kia,Picanto,white
+KF-884-X,63433,Opel,Corsa,orange
+KN-953-V,32840,Mercedes-Benz,GLA,silver
+N-278-ZF,53720,Ford,Kuga,black
+JL-025-P,69932,Volkswagen,Golf,grey
+GX-292-K,66669,Ford,Kuga,white
+FVT-13-L,84385,Toyota,Corolla,grey
+BSV-44-R,11193,BMW,1 Series,grey
+XVX-79-V,25796,Skoda,Fabia,white
+F-840-JD,14900,Audi,A1,green
+P-680-ZX,42943,Renault,Clio,blue
+ZK-842-G,10630,Ford,Fiesta,blue
+BG-316-J,19293,Volkswagen,Polo,blue
+T-262-KX,28515,Audi,A4,blue
+86-GPJ-9,48410,Skoda,Octavia,grey
+X-159-LK,24224,Tesla,Model Y,red
+B-195-SH,98663,Volvo,XC40,green
+38-FRT-4,33123,BMW,1 Series,silver
+PB-664-D,49250,Fiat,500,black
+92-GGR-0,20693,BMW,1 Series,silver
+B-450-GG,84023,Skoda,Fabia,blue
+JPD-99-N,60478,BMW,X1,silver
+RDN-50-L,18112,Volkswagen,ID.3,green
+HNL-78-P,55665,Volvo,V40,silver
+38-ZFN-7,49291,Skoda,Octavia,grey
+VS-847-V,31604,Fiat,Tipo,white
+S-844-GR,35263,Tesla,Model 3,black
+SV-476-N,97906,Ford,Kuga,yellow
+SX-836-B,59179,Renault,Twingo,red
+KXV-51-P,37071,Mercedes-Benz,GLA,blue
+Z-217-FT,91359,Volvo,XC60,white
+Z-004-BR,49575,Audi,A1,black
+HGB-73-K,70009,Hyundai,i10,grey
+51-FVK-6,55719,Audi,A3,black
+Z-645-LD,64742,Ford,Focus,brown
+KN-471-G,92844,Hyundai,i20,grey
+35-PSH-2,58842,Ford,Fiesta,blue
+T-111-JP,80040,Opel,Mokka,brown
+92-TGP-3,28827,Skoda,Octavia,white
+H-866-RJ,79852,Volkswagen,Golf,grey
+73-FRK-2,77659,Skoda,Fabia,green
+22-PJD-4,14607,Kia,Niro,black
+BS-109-N,68706,Fiat,Panda,white
+22-GXB-3,39071,Kia,Niro,silver
+B-773-DK,79078,Skoda,Kodiaq,black
+08-FHX-9,56576,Mercedes-Benz,C-Class,white
+X-570-KS,21863,Ford,Focus,black
+TRZ-28-P,64436,Mercedes-Benz,GLA,grey
+R-305-BZ,66367,Toyota,Aygo,green
+40-JTT-3,45985,Toyota,Corolla,silver
+26-HSK-9,69843,Mercedes-Benz,A-Class,black
+BKK-50-B,19217,Peugeot,308,red
+BD-824-L,78033,Opel,Corsa,silver
+KKL-13-D,76264,Audi,A4,grey
+JX-531-S,20496,Peugeot,2008,silver
+FN-020-Z,63948,Peugeot,2008,black
+14-SRZ-8,40762,Skoda,Fabia,black
+03-BVB-6,61176,Tesla,Model 3,black
+PZ-588-H,20550,Opel,Corsa,black
+JVS-04-K,37316,Ford,Kuga,white
+49-XVL-8,38436,Audi,A4,white
+33-TKB-0,72073,Ford,Kuga,white
+ZJS-43-Z,67318,Kia,Picanto,green
+K-948-TV,33177,Peugeot,308,blue
+J-011-FF,30333,Audi,Q3,grey
+RR-775-X,19231,Ford,Kuga,blue
+86-LRT-4,34983,Renault,Clio,yellow
+50-TFB-4,88361,Volvo,XC40,white
+41-TGN-9,52186,Toyota,Yaris,grey
+GV-934-V,31785,Volvo,V40,silver
+22-SSR-9,77893,Tesla,Model Y,black
+89-DFK-6,15992,Volkswagen,Up,black
+10-VRR-8,20528,Toyota,Yaris,blue
+55-JRB-6,10080,BMW,3 Series,blue
+K-937-RX,66665,Volvo,V40,white
+B-231-DJ,23472,Tesla,Model 3,grey
+N-037-JK,94674,Toyota,RAV4,silver
+JPB-18-P,94596,Audi,Q3,grey
+20-DBB-0,53853,Renault,Megane,brown
+VRJ-66-R,95975,Volvo,XC40,green
+LR-755-V,77440,Skoda,Octavia,silver
+V-240-SS,76463,Opel,Corsa,silver
+40-BBL-7,98477,BMW,X1,black
+FGF-66-J,95884,Skoda,Kodiaq,brown
+96-HLZ-8,85236,Volkswagen,ID.3,grey
+TJD-87-J,39811,Kia,Sportage,white
+GPS-61-K,91151,Ford,Focus,red
+80-NFT-6,91055,Toyota,Prius,brown
+22-HPH-9,55875,Kia,Sportage,black
+JBB-07-B,54054,Tesla,Model 3,green
+RZL-43-K,46467,Opel,Mokka,green
+RN-235-T,39812,Renault,Captur,blue
+39-DND-6,12473,Tesla,Model Y,brown
+T-038-PH,13548,Opel,Corsa,blue
+R-923-GV,86966,Kia,Ceed,white
+RP-622-K,66351,Fiat,Tipo,blue
+41-DRL-1,34504,Volkswagen,Polo,silver
+ZP-376-D,20312,Peugeot,2008,white
+42-ZXR-2,49857,Tesla,Model Y,brown
+F-792-LG,38451,Opel,Astra,red
+RH-734-G,83165,Renault,Captur,silver
+13-GNG-2,42077,Audi,A1,yellow
+L-512-HS,24790,Volkswagen,Golf,blue
+R-030-ZP,84125,Opel,Mokka,grey
+X-219-BS,38663,Volkswagen,Golf,grey
+14-PXG-6,50131,Toyota,Prius,brown
+GHR-37-G,71859,Fiat,Tipo,green
+N-487-HH,43011,Fiat,Tipo,red
+S-451-RD,46134,Kia,Niro,blue
+GT-304-B,49127,Toyota,Yaris,red
+08-KKL-1,80989,Opel,Mokka,black
+JBH-70-T,90311,Toyota,Corolla,black
+86-KZH-6,39151,Opel,Corsa,white
+G-996-PR,65085,Ford,Kuga,white
+L-773-NX,62949,Ford,Focus,black
+L-865-XH,99000,Fiat,Panda,red
+TDL-90-S,39525,Hyundai,Kona,black
+V-698-HP,16672,Peugeot,308,grey
+70-PTB-8,28940,Mercedes-Benz,GLA,blue
+D-045-BL,93933,Peugeot,3008,red
+07-HKR-5,65595,Kia,Picanto,blue
+G-459-HT,42386,Volvo,XC40,grey
+15-VKD-8,51440,Ford,Fiesta,brown
+NL-081-B,16453,Tesla,Model 3,white
+V-473-XF,33367,Volkswagen,Up,orange
+ZF-336-D,31984,Peugeot,208,grey
+B-139-RV,44971,Renault,Twingo,blue
+56-HZT-0,81969,Kia,Niro,white
+S-185-DF,67159,Hyundai,Tucson,black
+DPP-16-R,61841,Skoda,Fabia,brown
+KV-531-R,58625,Fiat,Panda,blue
+LV-392-N,18845,Ford,Fiesta,green
+N-897-TB,47145,Ford,Focus,red
+52-XVV-6,42935,Toyota,Yaris,green
+KJ-666-L,23519,Toyota,Prius,black
+N-976-VB,76704,Hyundai,i10,grey
+R-658-LZ,40133,Skoda,Octavia,black
+15-XST-1,99819,Renault,Twingo,black
+NS-337-L,33736,Volvo,XC60,red
+RRZ-42-G,41343,Tesla,Model 3,grey
+55-JLX-9,82931,Volvo,V40,white
+RLX-47-R,75204,Volkswagen,Up,grey
+61-NJN-6,65764,Opel,Corsa,green
+XT-445-K,36991,Opel,Astra,red
+74-GHS-2,11230,Toyota,RAV4,red
+S-227-NN,83708,Fiat,500,black
+FL-390-R,80448,Peugeot,3008,orange
+18-BKG-4,27362,Opel,Mokka,yellow
+VZH-60-R,33019,Skoda,Fabia,blue
+LV-626-L,78256,Volkswagen,Passat,silver
+DBG-91-K,80977,Renault,Twingo,brown
+DSG-18-L,33578,Volkswagen,Polo,grey
+G-959-NJ,62103,Volkswagen,Polo,blue
+69-RXN-9,87085,BMW,1 Series,red
+23-FXX-5,87155,Toyota,Aygo,red
+F-383-DF,69011,Hyundai,i10,blue
+05-VSR-1,58930,Opel,Astra,grey
+HN-923-T,59067,Volvo,XC60,white
+KJS-42-K,50065,Skoda,Kodiaq,green
+LHB-37-P,88636,Peugeot,2008,silver
+ZKH-41-H,88385,Volvo,V60,grey
+29-PRL-0,48855,Renault,Clio,white
+58-FHS-2,87350,BMW,X1,blue
+VTS-95-F,14181,Audi,A4,grey
+BK-225-G,97132,Ford,Kuga,grey
+35-RNT-1,90071,Tesla,Model 3,grey
+FN-358-H,27360,Opel,Astra,brown
+87-XXB-6,58370,Volkswagen,Golf,grey
+RJ-991-Z,75357,Toyota,Prius,blue
+00-NVF-8,97901,Renault,Captur,silver
+T-248-LP,90119,Mercedes-Benz,A-Class,blue
+FH-854-P,94969,Mercedes-Benz,GLA,grey
+PV-510-B,34723,Skoda,Fabia,grey
+LFS-62-S,31108,Mercedes-Benz,GLA,green
+JK-892-V,17167,Kia,Niro,brown
+JJ-647-V,25837,Toyota,Corolla,silver
+P-517-PR,87627,Volkswagen,Up,grey
+JPN-31-T,42095,Opel,Corsa,white
+BZ-608-B,91682,Opel,Mokka,grey
+P-348-GL,92191,Mercedes-Benz,C-Class,blue
+62-ZSB-1,85565,Renault,Megane,grey
+35-BDP-5,39127,BMW,X1,grey
+FH-726-R,34714,Volvo,V60,grey
+Z-465-GR,97835,Fiat,Tipo,red
+VX-623-J,35739,Toyota,Yaris,black
+NG-553-P,34768,Skoda,Octavia,red
+GXD-55-S,39651,Volkswagen,ID.3,grey
+L-624-BS,99158,Hyundai,Kona,green
+75-ZVP-0,33404,Hyundai,i20,yellow
+09-RHV-3,92042,Audi,Q3,black
+L-802-GG,48446,BMW,1 Series,grey
+NBT-91-S,90551,Ford,Fiesta,silver
+DZ-303-J,44956,BMW,X1,grey
+LF-789-D,51065,Mercedes-Benz,A-Class,silver
+JT-000-N,50595,Volvo,V60,grey
+D-937-DP,84972,Mercedes-Benz,C-Class,white
+TD-651-S,22830,Renault,Twingo,white
+KHX-71-B,36364,Skoda,Kodiaq,silver
+BTR-02-P,51860,Peugeot,208,black
+V-335-FG,69906,Hyundai,Tucson,blue
+43-JBT-8,53177,Renault,Clio,grey
+L-493-GV,85241,Skoda,Kodiaq,red
+Z-714-JG,91953,Skoda,Octavia,grey
+RHF-36-T,96722,Ford,Fiesta,grey
+ZG-837-F,75019,Volvo,V60,silver
+Z-110-LD,17515,Peugeot,308,white
+DGT-68-J,51041,Volvo,V40,brown
+05-XVF-5,63914,Tesla,Model Y,blue
+B-435-VV,14498,Fiat,Tipo,silver
+70-ZJG-6,76012,Fiat,Tipo,white
+VGK-93-T,69714,Peugeot,208,yellow
+95-FGD-2,44536,Tesla,Model 3,white
+L-203-KL,57174,Renault,Clio,grey
+SNR-77-F,85106,Fiat,500,blue
+GF-319-R,58093,Peugeot,208,black
+R-824-KZ,18586,Peugeot,308,red
+85-KDT-7,39574,Mercedes-Benz,A-Class,white
+HP-028-B,63983,Volkswagen,Passat,blue
+T-259-BB,75981,Kia,Ceed,green
+06-JRJ-1,69815,Volvo,V40,grey
+34-GGV-4,31839,Volvo,XC40,blue
+RLZ-45-K,88120,Tesla,Model 3,grey
+GTF-72-D,45475,Mercedes-Benz,GLA,white
+BS-384-G,51008,Renault,Megane,yellow
+JL-551-S,15588,Toyota,Yaris,blue
+NBT-66-L,67859,BMW,1 Series,black
+TR-071-N,40038,Audi,A1,grey
+47-LBB-9,17511,BMW,1 Series,red
+PGK-77-N,97058,Toyota,Aygo,black
+GLX-07-P,26001,Renault,Captur,black
+ND-590-F,76873,Volvo,V60,grey
+15-TZB-6,53672,Toyota,Corolla,black
+XP-676-B,53153,Volvo,XC60,blue
+27-DVG-7,72175,Skoda,Octavia,black
+XS-994-S,20986,Kia,Sportage,grey
+TB-371-S,31033,Fiat,Panda,white
+LXZ-92-N,44026,Opel,Mokka,blue
+F-855-XF,51496,Hyundai,i20,orange
+ZS-357-D,58525,Peugeot,208,white
+68-NZD-1,20004,Kia,Ceed,grey
+PLH-63-L,83165,Hyundai,i10,green
+PHD-13-T,83907,Opel,Astra,red
+65-JXL-8,56797,Peugeot,3008,blue
+V-949-DJ,27885,Mercedes-Benz,C-Class,grey
+63-TXG-5,87366,Toyota,Prius,red
+KXH-27-J,66258,BMW,1 Series,black
+JLJ-50-T,78472,Opel,Mokka,red
+96-PNG-3,41912,Skoda,Octavia,grey
+F-382-NZ,12169,Opel,Mokka,silver
+H-784-RD,60580,Tesla,Model Y,white
+PN-917-V,20134,Audi,A3,grey
+BFR-58-H,83935,BMW,1 Series,green
+SP-387-R,77632,Opel,Mokka,green
+G-085-SH,28457,Skoda,Fabia,silver
+JK-312-B,47194,Kia,Picanto,silver
+07-NZX-1,35926,Ford,Fiesta,white
+L-508-KR,64814,Kia,Picanto,white
+Z-426-KT,94843,BMW,1 Series,black
+KKG-47-F,20357,Kia,Sportage,silver
+TSN-78-D,30975,Volkswagen,ID.3,silver
+RKS-43-B,62464,Peugeot,208,white
+84-PBT-0,43318,Renault,Megane,white
+JZ-772-L,26853,Volvo,V40,yellow
+PHH-00-P,52670,Skoda,Kodiaq,silver
+02-GGD-9,38230,Kia,Picanto,white
+66-SLR-2,58587,Opel,Corsa,grey
+ZBH-00-L,36212,Audi,A4,silver
+B-773-RX,23305,Skoda,Octavia,blue
+GS-001-P,77050,Renault,Twingo,blue
+BHS-85-R,41242,Skoda,Fabia,red
+HH-724-S,33662,Opel,Astra,white
+LL-216-X,49751,Skoda,Fabia,silver
+RL-056-N,72818,BMW,3 Series,silver
+N-868-RR,40556,Audi,A3,orange
+BXG-76-Z,93294,Fiat,500,grey
+RZS-39-K,70694,Kia,Sportage,white
+DP-869-F,33903,Volvo,V40,white
+Z-107-GS,42670,Tesla,Model Y,white
+F-303-DF,27927,Ford,Fiesta,grey
+K-449-GF,50921,Mercedes-Benz,A-Class,orange
+32-PTZ-0,18093,Ford,Fiesta,black
+TJD-80-S,28977,Audi,A1,black
+LJ-152-S,37972,Peugeot,3008,blue
+DHS-29-J,88325,Tesla,Model 3,grey
+G-112-RR,16561,Tesla,Model 3,silver
+ZB-292-P,95957,Tesla,Model Y,black
+F-258-SV,99449,Fiat,500,grey
+BXV-94-T,45581,Volkswagen,Golf,black
+54-BFV-8,53038,Ford,Kuga,grey
+ZB-960-S,78421,Audi,Q3,black
+T-717-VV,15830,Peugeot,208,grey
+20-TNV-9,16130,Toyota,Yaris,blue
+RFK-46-L,55244,Toyota,Yaris,grey
+TR-079-G,36939,Mercedes-Benz,A-Class,white
+47-DKB-6,42800,Kia,Picanto,blue
+K-168-PH,46010,Mercedes-Benz,C-Class,grey
+99-VFV-6,68571,Hyundai,i10,grey
+HBR-86-D,90096,Toyota,Aygo,grey
+59-NFJ-6,24853,Mercedes-Benz,GLA,grey
+NTH-42-L,67798,Audi,A3,grey
+RN-220-T,74069,Ford,Focus,grey
+HFN-56-N,49059,Ford,Kuga,grey
+ZX-182-G,35035,Skoda,Octavia,grey
+SJ-135-S,50189,Tesla,Model Y,blue
+D-044-FB,39128,Volkswagen,Golf,grey
+R-541-ZN,75244,Volvo,XC60,grey
+FVD-09-B,87601,Skoda,Fabia,black
+XN-273-J,81876,Tesla,Model 3,white
+P-519-TH,36573,Mercedes-Benz,A-Class,black
+31-GBS-3,30128,Tesla,Model Y,black
+K-183-GK,32160,Renault,Captur,white
+NB-064-V,48633,Renault,Clio,grey
+K-906-HZ,82121,Kia,Ceed,grey
+DFH-72-D,90914,Toyota,Corolla,blue
+DL-447-V,61906,Toyota,Corolla,black
+51-XNS-1,98090,Tesla,Model Y,white
+LS-364-P,35510,BMW,X1,red
+KZG-08-G,38593,Volkswagen,Polo,blue
+H-679-JL,89236,Fiat,Tipo,white
+SFJ-28-Z,35416,Hyundai,i10,black
+56-HGF-0,71609,Volvo,V40,red
+85-TDB-1,46062,Peugeot,2008,silver
+F-698-FL,59405,Tesla,Model 3,white
+15-NRN-8,91040,BMW,3 Series,red
+DZX-03-L,38555,Volvo,XC60,silver
+RBK-43-V,71915,Fiat,Panda,blue
+HJJ-66-G,92173,Opel,Corsa,blue
+XNP-31-X,63629,Mercedes-Benz,C-Class,red
+08-TBB-7,18227,BMW,1 Series,black
+B-739-BD,34949,Volkswagen,Up,grey
+HLX-63-D,38551,Volvo,V40,silver
+T-493-RD,88713,Volvo,XC40,blue
+TN-140-B,53957,Opel,Corsa,grey
+RT-618-N,93205,Volvo,XC60,grey
+98-LKZ-5,92353,Peugeot,308,red
+77-HBX-9,66923,Hyundai,Tucson,grey
+D-693-VN,49509,Skoda,Octavia,black
+KG-507-H,52507,Toyota,RAV4,brown
+44-ZJF-0,32435,Peugeot,3008,grey
+K-963-RJ,29907,Hyundai,Kona,grey
+56-PKG-5,95931,Hyundai,i10,black
+BXZ-06-G,62256,Mercedes-Benz,A-Class,silver
+RSD-13-S,83916,Renault,Twingo,green
+HN-664-X,24866,Audi,Q3,grey
+58-GBX-2,18019,Toyota,Corolla,grey
+FR-380-J,96469,Renault,Twingo,red
+PF-838-J,67122,Ford,Fiesta,blue
+BGX-40-F,97417,Peugeot,208,silver
+BXP-48-K,91188,Opel,Corsa,black
+02-NFV-7,80880,Opel,Mokka,blue
+V-954-TV,70114,Renault,Captur,orange
+XL-438-R,18552,Tesla,Model Y,white
+P-806-NJ,11927,Renault,Twingo,silver
+F-118-NF,48081,Volvo,XC60,silver
+87-PSK-2,50990,Peugeot,2008,black
+49-FJT-5,52186,Mercedes-Benz,A-Class,green
+VTS-20-R,53536,Kia,Picanto,yellow
+56-TTG-7,79980,Opel,Corsa,grey
+T-524-TF,80260,Toyota,Prius,white
+RDS-04-H,63343,Tesla,Model Y,green
+TG-877-V,18501,Tesla,Model 3,grey
+LP-738-Z,83521,Ford,Kuga,orange
+25-VDG-3,95330,Kia,Ceed,white
+89-BZR-0,14994,Mercedes-Benz,GLA,white
+66-SJX-0,86189,Renault,Clio,red
+NRH-36-D,28758,Toyota,RAV4,white
+V-484-JD,11368,BMW,1 Series,black
+R-567-TH,34350,Skoda,Fabia,black
+DR-361-K,79451,Hyundai,Tucson,silver
+LZ-575-X,37598,Tesla,Model Y,blue
+JLN-80-T,50428,Kia,Sportage,black
+FB-141-G,87778,Skoda,Octavia,grey
+XSS-60-T,87253,Opel,Astra,brown
+38-HNT-7,57020,Fiat,Panda,blue
+PR-115-P,72468,Hyundai,Tucson,white
+JT-607-P,13852,Peugeot,208,red
+R-372-FF,87393,Toyota,Aygo,white
+XPV-01-L,13792,Toyota,Corolla,white
+Z-750-PJ,53686,Skoda,Octavia,blue
+XGZ-39-F,80989,Opel,Corsa,grey
+JTP-89-J,67683,Kia,Sportage,black
+FT-763-K,90527,Mercedes-Benz,C-Class,silver
+LPT-14-X,86177,Volkswagen,Polo,brown
+20-VRL-6,71025,Ford,Fiesta,white
+VK-665-P,91724,Peugeot,208,black
+LRP-21-F,48585,Hyundai,Kona,silver
+L-838-HS,12522,Audi,A3,blue
+BJZ-45-N,32035,Toyota,Aygo,blue
+GBH-82-F,23508,Fiat,Panda,red
+T-356-TV,56864,Mercedes-Benz,GLA,silver
+DT-415-D,18496,Audi,A4,grey
+24-RDP-6,57601,Peugeot,308,grey
+PGK-32-T,47420,Hyundai,Kona,blue
+FL-745-V,55527,Hyundai,Kona,white
+ZTP-24-N,77379,Toyota,RAV4,white
+XJ-843-X,81774,BMW,1 Series,white
+P-885-RK,90665,Toyota,Yaris,orange
+TP-756-V,90762,Renault,Megane,blue
+B-544-LP,70155,Mercedes-Benz,A-Class,white
+25-BGT-4,12086,BMW,3 Series,silver
+78-ZFZ-6,41977,Ford,Focus,orange
+XN-857-D,76012,Ford,Kuga,grey
+NRR-87-J,98600,Kia,Niro,blue
+G-066-RB,52101,Renault,Twingo,red
+LRP-03-V,97857,Opel,Mokka,grey
+15-ZDH-2,34235,Kia,Picanto,grey
+VD-643-P,54497,Toyota,Prius,brown
+V-552-VD,35333,Tesla,Model Y,grey
+52-GDN-6,92796,Tesla,Model Y,black
+L-598-XN,84942,Volkswagen,Golf,blue
+XJZ-88-R,55587,Skoda,Kodiaq,black
+RVH-77-V,96617,Tesla,Model Y,grey
+XHJ-58-N,40912,BMW,1 Series,grey
+BP-127-P,95176,Peugeot,208,black
+JT-488-F,66423,Kia,Niro,white
+NNZ-24-V,29382,Ford,Kuga,brown
+07-KBN-8,52787,Opel,Corsa,black
+H-332-JD,21435,Opel,Mokka,silver
+D-109-RN,55214,Volvo,V40,white
+BKR-00-D,29420,Fiat,Tipo,yellow
+P-128-SK,53178,Audi,A1,black
+P-503-FS,95908,Mercedes-Benz,C-Class,blue
+PLT-50-H,64659,Skoda,Fabia,grey
+GS-990-N,51337,Toyota,Prius,grey
+RX-337-G,86173,BMW,3 Series,red
+V-598-FX,29427,Hyundai,i20,red
+SR-407-F,62345,Ford,Kuga,blue
+N-361-DJ,17779,Ford,Fiesta,black
+RN-732-D,30485,Mercedes-Benz,A-Class,white
+07-JFV-9,38807,BMW,3 Series,blue
+69-PGS-7,63223,Volvo,XC60,black
+87-RHJ-6,88604,Audi,A1,grey
+G-618-ZR,36413,Hyundai,i20,green
+BPS-69-Z,23921,Opel,Corsa,orange
+X-015-NR,21898,Opel,Mokka,black
+06-NLT-8,93935,Skoda,Kodiaq,silver
+SV-843-G,40570,Ford,Fiesta,white
+Z-749-NB,16399,Ford,Kuga,silver
+99-HBT-2,84684,Opel,Corsa,blue
+ZH-648-T,61475,Renault,Megane,grey
+VLV-69-N,60149,Skoda,Kodiaq,grey
+R-237-SH,18604,Skoda,Octavia,grey
+RGJ-89-R,82114,Peugeot,308,white
+F-387-FX,15422,Tesla,Model Y,blue
+06-PSL-0,85706,Skoda,Octavia,red
+XF-006-H,39078,Ford,Kuga,black
+09-GJR-6,76344,Skoda,Fabia,white
+F-249-BF,85557,Fiat,Tipo,brown
+ZTL-17-G,41577,Opel,Mokka,black
+JTZ-75-S,66448,Ford,Kuga,blue
+DNH-04-N,51773,Fiat,500,silver
+RBZ-84-N,68758,Kia,Picanto,black
+HRB-26-J,12088,Volvo,XC60,black
+XX-408-H,37249,Audi,A1,red
+DH-242-Z,93671,Hyundai,Tucson,grey
+93-ZSL-4,21890,Mercedes-Benz,GLA,white
+49-XNG-6,19104,Toyota,Aygo,grey
+XLD-40-T,69751,Mercedes-Benz,C-Class,grey
+50-XHZ-6,51457,Mercedes-Benz,C-Class,grey
+SV-302-K,70944,Hyundai,Kona,red
+KB-197-G,26320,Mercedes-Benz,C-Class,green
+G-957-KK,23334,Ford,Fiesta,blue
+41-TKV-9,22281,Kia,Sportage,black
+KPP-71-B,95824,Toyota,Yaris,grey
+20-NBJ-7,99359,Hyundai,Tucson,grey
+00-VGV-4,30650,Volkswagen,Up,grey
+ZGV-45-J,62050,BMW,X1,grey
+GDX-64-B,13226,Volkswagen,ID.3,white
+FBG-77-J,24334,Audi,A3,blue
+P-842-TZ,32473,Fiat,500,blue
+GXX-25-G,64898,Fiat,500,grey
+RFN-83-N,30252,Tesla,Model 3,blue
+HKF-49-D,53536,Ford,Fiesta,white
+BX-367-R,21352,Toyota,Yaris,brown
+XVZ-77-R,30651,Ford,Focus,white
+SL-815-F,61193,Peugeot,308,white
+Z-169-FN,34905,Mercedes-Benz,C-Class,green
+JR-884-Z,30773,Opel,Astra,silver
+R-568-NP,73449,Ford,Fiesta,blue
+GPG-99-B,20144,Mercedes-Benz,C-Class,blue
+N-558-TK,47019,Volvo,V60,orange
+59-JLB-2,45775,Volkswagen,Golf,white
+63-GXH-8,81271,Tesla,Model 3,blue
+RRP-58-X,90548,Fiat,Panda,white
+L-317-ZN,98311,Peugeot,308,grey
+SZ-561-S,75844,Renault,Captur,blue
+ZFR-55-X,61694,Mercedes-Benz,A-Class,blue
+V-181-KT,74303,Renault,Twingo,green
+Z-474-JH,42078,Volkswagen,Polo,silver
+LKZ-79-N,87614,Kia,Ceed,green
+GDT-71-Z,56909,Peugeot,308,blue
+FXJ-61-P,40117,Ford,Fiesta,white
+PL-543-G,80072,BMW,1 Series,white
+R-870-HJ,30195,Peugeot,208,blue
+D-348-ZH,97370,Toyota,RAV4,grey
+BH-688-Z,98137,Ford,Kuga,white
+HJ-006-L,91223,Toyota,Yaris,blue
+GTD-46-Z,34812,BMW,3 Series,black
+HND-99-G,88184,Peugeot,208,black
+BHZ-27-G,29432,Hyundai,i10,blue
+TT-075-G,12708,Opel,Mokka,white
+ZV-903-S,77149,BMW,3 Series,white
+NBF-45-N,66992,Tesla,Model Y,brown
+TPK-74-J,97175,Renault,Twingo,yellow
+68-BKV-5,28938,Tesla,Model Y,white
+TTP-47-R,81695,Volkswagen,Up,white
+DH-380-R,68332,Toyota,Corolla,red
+NF-902-S,47540,BMW,X1,white
+HBP-54-K,93952,Fiat,500,silver
+JR-769-X,89380,Peugeot,208,grey
+94-GHZ-6,36578,Opel,Mokka,black
+ZL-368-V,94524,Skoda,Kodiaq,brown
+LB-808-D,57849,Toyota,Aygo,silver
+69-HHP-8,14631,Peugeot,308,black
+P-089-PN,72109,Volvo,V40,white
+73-HPK-7,29998,Tesla,Model 3,blue
+43-HGH-0,32026,Fiat,500,blue
+HX-259-S,62408,Volkswagen,Up,grey
+KL-941-L,59063,Peugeot,3008,grey
+67-ZVD-9,40588,Peugeot,208,blue
+GBK-30-L,16288,Renault,Megane,blue
+V-121-HX,27602,BMW,3 Series,grey
+N-030-ZH,25970,Peugeot,208,grey
+SG-134-B,69944,BMW,1 Series,blue
+G-039-LP,13940,Audi,Q3,blue
+N-378-RV,27135,Opel,Corsa,blue
+27-KBS-4,96859,Skoda,Fabia,brown
+TDZ-41-V,51579,Tesla,Model 3,black
+26-RLZ-4,78475,Toyota,Prius,black
+KZ-720-V,33925,Volkswagen,Up,grey
+NRS-01-G,81430,Skoda,Octavia,grey
+85-NSJ-0,39873,Ford,Focus,white
+NP-851-Z,50759,Skoda,Octavia,red
+99-LRH-6,20438,Audi,A3,silver
+VLD-61-S,92841,Renault,Megane,white
+98-NHJ-7,74584,Peugeot,208,black
+02-NHL-1,98095,Volkswagen,Polo,black
+G-197-FH,16404,Peugeot,2008,red
+18-VFB-6,99522,Volkswagen,Golf,green
+40-LBL-3,11255,Kia,Ceed,grey
+88-ZJS-3,47145,Volvo,V40,grey
+Z-412-GB,46143,Audi,A3,blue
+GDZ-40-R,74126,Peugeot,2008,black
+79-LNG-4,83442,Tesla,Model Y,blue
+NJZ-60-G,48665,Fiat,Tipo,blue
+03-TFG-2,57613,Renault,Captur,white
+JR-317-S,94868,Fiat,500,grey
+NS-187-J,92739,Skoda,Kodiaq,brown
+HKZ-40-V,26150,Tesla,Model Y,grey
+NSL-47-V,28064,Audi,Q3,blue
+RL-854-T,33493,Renault,Twingo,white
+SBH-11-Z,50273,Hyundai,i10,red
+H-013-BN,58068,Opel,Corsa,black
+B-460-NP,48985,Volvo,V60,black
+28-DFV-7,73970,Hyundai,i10,green
+RSG-91-G,68935,Opel,Astra,white
+LX-236-X,84826,Kia,Picanto,black
+S-464-FK,81270,Volvo,XC40,red
+66-JRR-7,69393,Audi,A3,white
+31-KXR-4,93760,Ford,Fiesta,green
+P-596-NF,89144,Volkswagen,Polo,silver
+09-VGN-7,63043,Hyundai,i20,brown
+FPT-38-P,81278,Renault,Twingo,grey
+63-HDZ-5,90071,Hyundai,i20,green
+NR-447-Z,96929,Volkswagen,Passat,green
+VXJ-94-L,41939,Mercedes-Benz,A-Class,silver
+HP-649-P,20170,BMW,1 Series,grey
+HR-832-S,25111,Fiat,Tipo,silver
+64-DKX-5,85053,Renault,Megane,silver
+SF-484-T,86086,Fiat,Tipo,silver
+KSJ-98-D,43138,Skoda,Kodiaq,white
+V-128-VZ,28865,Renault,Megane,black
+D-146-NS,41908,Opel,Corsa,black
+D-652-ST,47544,BMW,X1,white
+P-503-RX,69726,Opel,Mokka,grey
+06-SRK-9,79516,Volkswagen,Polo,grey
+P-349-HT,88502,Hyundai,i20,blue
+XSN-89-H,45897,Volvo,XC60,white
+JB-992-X,37461,BMW,3 Series,grey
+F-472-HN,83077,Renault,Twingo,blue
+31-TLP-4,93899,BMW,3 Series,black
+L-505-ZX,85836,Volvo,XC60,red
+F-092-GP,54947,Kia,Niro,grey
+79-PGF-3,46887,Toyota,RAV4,black
+KHH-49-P,72818,Kia,Picanto,black
+NJ-919-P,32955,Fiat,Tipo,brown
+95-FTH-4,61872,Toyota,Yaris,grey
+DD-712-V,11144,Ford,Focus,black
+TFK-71-S,12522,Skoda,Kodiaq,orange
+SZ-586-S,26478,Fiat,500,white
+PKG-88-P,28316,Peugeot,2008,blue
+PG-565-Z,36038,Skoda,Kodiaq,silver
+B-699-ZS,18080,BMW,1 Series,grey
+KLH-02-F,24861,BMW,3 Series,grey
+DRS-64-Z,17501,Kia,Ceed,brown
+D-038-NH,98677,Audi,Q3,grey
+KJZ-17-L,50055,Fiat,500,grey
+KG-753-G,50190,Opel,Corsa,grey
+PVD-11-G,19364,Kia,Ceed,grey
+NFB-18-S,15110,Volkswagen,Golf,silver
+JKK-56-G,69329,Peugeot,308,white
+SZ-156-J,88332,Kia,Niro,red
+BVR-30-S,81828,Peugeot,308,silver
+J-249-KN,94734,Ford,Fiesta,green
+R-124-ST,32779,Volkswagen,Polo,grey
+LNV-20-R,44961,Fiat,Tipo,grey
+LBK-44-J,84876,Kia,Niro,white
+SG-472-R,26073,Volkswagen,Golf,red
+ZHK-74-L,62102,Hyundai,Kona,grey
+83-ZRS-9,82292,Volkswagen,Up,silver
+X-581-BX,12919,Renault,Twingo,grey
+J-813-JR,59363,BMW,X1,black
+VJ-931-R,67534,Volvo,V60,green
+ZLK-57-J,14713,Toyota,Corolla,red
+GK-918-V,16188,Ford,Kuga,red
+NK-071-G,95377,Skoda,Fabia,blue
+52-RPL-8,31480,Kia,Niro,silver
+86-GZJ-4,19648,Opel,Corsa,white
+LBG-24-F,82180,Volkswagen,Golf,green
+S-523-RV,11540,Kia,Niro,white
+N-401-SD,37732,BMW,X1,black
+JPG-30-H,75613,Volvo,V40,silver
+FPK-15-K,67527,Volkswagen,ID.3,black
+G-901-FT,97112,Audi,Q3,black
+72-PPN-2,45593,Fiat,Panda,white
+P-441-TB,21898,Fiat,Tipo,grey
+JZR-14-K,59104,Opel,Astra,red
+ND-731-T,82884,Kia,Ceed,red
+V-399-DN,92817,Opel,Astra,blue
+V-262-JN,47785,Hyundai,Kona,black
+VNK-92-S,54720,BMW,3 Series,black
+F-364-XN,28523,Volkswagen,Golf,silver
+BPF-13-S,63737,Hyundai,i20,silver
+FZD-00-G,54985,Opel,Astra,blue
+KJV-69-X,40107,Audi,A3,white
+LK-540-V,81104,Renault,Twingo,grey
+89-RFS-3,42494,Mercedes-Benz,A-Class,grey
+SR-213-H,93706,Renault,Captur,white
+HPP-77-S,49103,Opel,Mokka,silver
+JPR-56-V,52626,Volvo,XC60,red
+B-541-SJ,77893,Mercedes-Benz,C-Class,silver
+LXR-71-R,69517,Ford,Fiesta,red
+77-VLK-8,94110,Mercedes-Benz,A-Class,red
+HLX-70-X,18244,Peugeot,2008,white
+K-659-SB,74863,Volvo,V60,brown
+NJ-498-J,47808,Peugeot,3008,silver
+B-211-ZJ,37224,Peugeot,2008,white
+55-PBT-1,76803,Volkswagen,ID.3,red
+LP-564-R,78514,Skoda,Octavia,red
+NV-845-H,78642,Opel,Corsa,white
+GLR-78-L,24843,BMW,1 Series,grey
+58-JRS-6,32624,Kia,Niro,red
+X-119-SR,92540,Fiat,500,brown
+DT-728-S,58186,Opel,Mokka,green
+XR-572-D,45524,Hyundai,Tucson,black
+GHG-06-K,66787,BMW,1 Series,blue
+TPR-39-D,47917,Opel,Astra,yellow
+F-475-SG,76801,Peugeot,208,black
+V-142-XT,80940,Ford,Focus,black
+ZPL-51-D,78110,Peugeot,208,red
+T-641-TK,60277,Kia,Picanto,black
+LLG-40-L,99549,Audi,A1,red
+HX-357-Z,42011,Tesla,Model Y,grey
+VBL-79-J,76278,Kia,Ceed,yellow
+06-RRR-2,83622,BMW,X1,white
+RJR-66-L,12828,Renault,Twingo,white
+Z-030-FZ,27454,Tesla,Model 3,silver
+RZ-975-Z,42444,Renault,Megane,red
+23-DJV-8,19652,Volkswagen,ID.3,black
+G-861-SH,67881,Opel,Corsa,black
+L-661-TN,87027,Peugeot,2008,red
+RJ-068-N,99093,Kia,Picanto,grey
+KXV-69-L,37746,Skoda,Fabia,grey
+35-DST-0,14977,Ford,Focus,black
+TZ-565-P,68029,Toyota,Corolla,red
+GF-913-F,11256,Opel,Astra,black
+JG-059-K,79134,Peugeot,3008,blue
+81-GTS-9,64574,Volvo,XC60,grey
+ZDT-53-T,65625,Audi,Q3,silver
+RK-194-T,33093,Fiat,500,blue
+P-526-VN,78473,Volkswagen,Golf,silver
+BTT-27-R,89846,Ford,Focus,blue
+BF-757-V,36316,Peugeot,2008,blue
+N-283-VF,54265,Hyundai,Kona,white
+48-ZKK-0,34990,Ford,Fiesta,blue
+09-FFR-9,56264,Skoda,Fabia,blue
+DP-019-P,47113,Volkswagen,Golf,blue
+RGS-92-Z,22765,Ford,Kuga,grey
+J-289-TH,83946,Audi,Q3,red
+VT-542-T,88265,Peugeot,2008,silver
+V-045-JB,95668,Peugeot,208,blue
+PVH-50-N,83622,Renault,Captur,red
+91-GDX-9,32396,Opel,Corsa,blue
+SLV-25-J,35124,Opel,Astra,green
+RX-354-B,26500,Renault,Megane,red
+J-085-HF,10987,Opel,Astra,red
+NG-180-T,40692,Kia,Picanto,blue
+NS-234-N,83494,BMW,1 Series,white
+STH-66-N,13405,Peugeot,2008,yellow
+HX-689-S,81519,Hyundai,i20,blue
+NR-444-P,90914,Mercedes-Benz,GLA,black
+82-HHN-8,19708,Hyundai,i10,silver
+FV-863-N,17178,Fiat,Panda,blue
+TZP-95-J,42776,Tesla,Model Y,blue
+KBT-47-K,96292,Peugeot,3008,grey
+BZZ-75-V,90101,Kia,Picanto,grey
+16-LDZ-9,26693,Kia,Sportage,black
+23-HFJ-9,92001,Volvo,XC60,grey
+JZ-108-X,83229,Volvo,V60,grey
+76-VLD-2,26222,Peugeot,308,silver
+02-ZJX-0,18951,Hyundai,Tucson,blue
+NS-014-L,69118,BMW,3 Series,white
+G-229-KZ,29756,Skoda,Fabia,grey
+VDJ-48-P,70389,Kia,Ceed,white
+R-445-XB,23359,Audi,A4,green
+BBD-01-G,10013,Peugeot,208,black
+Z-429-FJ,67222,Peugeot,3008,black
+LZ-212-N,83859,Peugeot,308,black
+LL-680-V,39544,BMW,3 Series,red
+VNV-98-X,36316,Toyota,Yaris,green
+PS-405-J,81520,Renault,Megane,grey
+B-325-NL,63497,Volvo,V40,blue
+GL-113-F,31556,Volkswagen,Polo,black
+NFG-17-J,50417,Fiat,500,black
+BD-969-D,52553,BMW,X1,white
+56-LVX-6,56778,Audi,Q3,green
+TK-577-X,16475,Toyota,RAV4,blue
+LSH-83-R,88237,Tesla,Model 3,white
+HBZ-70-T,70831,Ford,Kuga,orange
+BDB-96-F,23392,Mercedes-Benz,A-Class,blue
+PB-912-G,50619,Toyota,Corolla,black
+50-GGS-0,42025,Volvo,XC60,white
+31-FHB-2,71656,Audi,A3,silver
+JTD-62-V,40146,Opel,Corsa,red
+SNH-99-P,24334,Opel,Corsa,green
+HJG-00-K,87880,Fiat,500,blue
+H-524-HP,71784,Mercedes-Benz,GLA,white
+42-TGR-2,52872,Skoda,Kodiaq,silver
+P-756-DZ,76509,Fiat,Panda,grey
+16-VJN-5,29559,Volvo,XC60,black
+58-JPP-0,27580,Peugeot,3008,blue
+D-943-JB,19526,Renault,Captur,grey
+B-697-XR,24060,Fiat,500,black
+27-NGF-0,56549,Volvo,XC40,black
+SVB-08-F,90898,Kia,Picanto,white
+50-HFN-3,39883,BMW,1 Series,red
+JJK-74-V,80824,Mercedes-Benz,A-Class,white
+51-BTH-4,73132,BMW,1 Series,red
+V-563-FP,81737,Opel,Mokka,blue
+J-331-HF,33530,Opel,Corsa,black
+PJ-347-G,62923,BMW,3 Series,green
+T-577-VL,18300,Kia,Picanto,yellow
+19-VFT-4,79441,Opel,Corsa,brown
+F-372-VH,17501,Mercedes-Benz,C-Class,black
+R-720-HR,30993,Tesla,Model Y,black
+VX-001-V,74142,Kia,Ceed,brown
+H-966-XZ,72993,Opel,Astra,black
+T-696-HB,17373,Toyota,RAV4,black
+G-487-LN,59964,Opel,Corsa,white
+LV-599-P,62700,Kia,Ceed,brown
+JG-722-Z,73776,Audi,Q3,grey
+ZZG-36-B,23052,Fiat,Tipo,grey
+LTL-56-G,14596,Renault,Twingo,red
+87-LNJ-5,91100,Skoda,Octavia,grey
+DX-616-T,27996,Audi,A3,grey
+99-FST-7,23219,Volkswagen,Golf,black
+V-353-NB,51484,Volvo,XC60,silver
+XRK-21-G,28241,Renault,Clio,red
+RL-610-S,95715,Tesla,Model 3,black
+XLH-17-H,95101,Toyota,Corolla,black
+NN-988-K,19626,Ford,Fiesta,white
+TT-151-B,48125,Skoda,Octavia,black
+F-654-PV,42508,Mercedes-Benz,GLA,white
+X-346-ZH,88462,Ford,Kuga,white
+55-GXV-0,60704,Fiat,Tipo,red
+G-938-PS,45826,Fiat,Panda,black
+HVD-21-N,11238,Toyota,Corolla,white
+K-783-DB,14520,Renault,Megane,black
+DRK-40-J,92553,Hyundai,i10,red
+02-DZD-0,43077,Opel,Mokka,grey
+XFN-17-R,44290,Opel,Corsa,green
+GD-196-R,91542,Mercedes-Benz,A-Class,black
+SND-10-K,77102,Volkswagen,Polo,black
+P-253-ST,67711,Ford,Focus,silver
+H-025-BV,26352,Toyota,Corolla,black
+40-KHX-5,30394,Hyundai,Kona,black
+V-122-TZ,35523,Ford,Kuga,yellow
+ZD-715-S,33765,Volkswagen,Up,orange
+Z-094-DN,98016,BMW,3 Series,black
+07-XPD-4,35073,Peugeot,3008,silver
+JVL-03-G,91357,Tesla,Model 3,silver
+54-GXH-8,60212,Fiat,Panda,green
+G-815-KV,82118,Volvo,XC60,silver
+PH-365-Z,89042,Skoda,Octavia,green
+G-079-LF,63438,Hyundai,Tucson,orange
+93-XRG-3,94237,Renault,Captur,black
+D-155-BF,69082,Audi,A3,silver
+DVZ-05-H,26846,Opel,Mokka,white
+XD-139-R,59968,Volkswagen,ID.3,silver
+N-563-GB,52731,Volvo,V60,black
+RK-592-P,31580,Hyundai,Kona,black
+Z-411-FK,43459,Volkswagen,Polo,white
+BBP-42-D,11460,BMW,1 Series,grey
+BFN-80-G,64785,Skoda,Octavia,red
+Z-952-DL,95020,Toyota,RAV4,silver
+TRB-95-P,62750,Toyota,Yaris,blue
+LN-582-L,69108,Hyundai,i10,grey
+10-LHN-3,63062,Opel,Astra,black
+S-309-RZ,63938,Ford,Focus,grey
+FJF-68-X,43963,Skoda,Kodiaq,black
+BBJ-59-H,53027,Peugeot,2008,blue
+XJG-90-Z,75374,Renault,Captur,black
+TZZ-76-V,11696,Kia,Niro,grey
+11-SKZ-7,26133,Audi,Q3,yellow
+N-894-BK,59715,Opel,Astra,white
+53-FPN-0,34738,Skoda,Kodiaq,blue
+KF-951-V,58569,Fiat,500,silver
+N-157-GX,35268,Opel,Mokka,black
+GD-318-K,45897,Mercedes-Benz,A-Class,blue
+29-XHG-4,23083,Toyota,Yaris,grey
+V-513-XN,73718,Peugeot,3008,grey
+R-746-RD,12181,Fiat,Panda,black
+Z-668-LK,16649,Volvo,V40,white
+HV-830-Z,78862,Volkswagen,Golf,white
+62-XHG-8,95326,Toyota,Prius,white
+LB-198-L,41104,Skoda,Octavia,grey
+BZG-16-L,45398,Hyundai,i10,grey
+66-TKZ-3,83766,Audi,Q3,black
+H-603-KB,30016,Audi,A4,black
+P-743-XN,18429,Renault,Captur,black
+21-HLD-8,56125,Volvo,XC60,red
+ZDT-67-R,39904,Audi,Q3,orange
+RDZ-51-S,25456,Audi,A3,grey
+KKP-65-S,15476,Toyota,Yaris,black
+XG-001-L,69120,Hyundai,i20,grey
+KB-008-R,90510,Peugeot,3008,red
+VSJ-64-L,17086,Skoda,Fabia,white
+HP-302-K,63401,Hyundai,Tucson,black
+DZT-15-L,58658,Mercedes-Benz,A-Class,grey
+ZD-172-D,90105,Ford,Focus,silver
+RKN-66-J,64158,Mercedes-Benz,A-Class,black
+DD-230-R,68013,Opel,Astra,grey
+93-LLG-0,38408,Kia,Ceed,grey
+65-HLB-7,53902,Hyundai,Kona,silver
+NHS-74-Z,74191,Peugeot,3008,green
+NB-657-J,18067,Renault,Megane,grey
+RZ-727-H,92810,Opel,Astra,orange
+ZST-34-N,65226,BMW,X1,silver
+87-RRB-1,42779,Ford,Fiesta,grey
+SBT-88-H,23116,Toyota,Yaris,grey
+FJ-980-R,49995,Skoda,Kodiaq,green
+V-724-JR,81518,Mercedes-Benz,GLA,yellow
+L-833-HV,37204,Fiat,Panda,blue
+KV-604-S,93651,Volvo,XC40,grey
+91-DKX-0,73578,Fiat,Tipo,grey
+JHF-50-K,26241,Toyota,RAV4,white
+LNP-62-P,12379,Fiat,500,white
+TP-501-V,81104,Skoda,Fabia,brown
+KTF-56-F,78127,Toyota,Yaris,red
+NV-428-V,48303,Kia,Ceed,black
+DZ-953-L,67763,Mercedes-Benz,A-Class,blue
+89-JDN-1,87743,Fiat,Tipo,white
+P-479-HD,63416,Kia,Sportage,red
+46-GSV-6,62802,Ford,Kuga,black
+GZZ-87-V,42606,Volvo,V60,black
+VG-945-B,60800,Mercedes-Benz,C-Class,black
+PFF-47-B,98462,Volvo,V60,black
+R-426-ZG,61183,Volkswagen,Up,green
+DK-030-G,71274,Fiat,500,grey
+RNS-26-P,20659,Audi,A3,silver
+PF-538-J,35268,Volkswagen,Passat,grey
+N-859-RG,80865,Kia,Ceed,orange
+V-763-FR,65801,Volvo,XC60,grey
+56-JPF-2,39796,Volkswagen,Polo,yellow
+KPN-41-H,84652,Ford,Kuga,red
+NGZ-69-R,43305,BMW,3 Series,white
+S-694-RS,66779,Opel,Corsa,black
+L-756-SP,60015,Renault,Twingo,black
+SPR-04-J,51126,Fiat,500,grey
+VT-327-R,71436,Opel,Corsa,silver
+LH-206-F,20302,Opel,Astra,blue
+LS-818-V,12945,Kia,Niro,silver
+56-TVS-4,73421,Volvo,V40,silver
+J-255-VS,48461,Fiat,500,grey
+VX-796-X,21482,BMW,1 Series,grey
+58-KTK-0,45382,Volkswagen,Up,black
+H-927-TS,97357,Audi,A4,brown
+51-VVH-0,47449,Hyundai,i10,grey
+RXZ-29-Z,21479,Audi,A3,grey
+NL-778-F,20136,Hyundai,i10,grey
+L-791-TZ,28211,Hyundai,i20,silver
+HH-096-R,89117,Fiat,Tipo,white
+55-BFB-2,83221,Hyundai,i10,blue
+KVJ-63-R,50863,Fiat,500,grey
+V-641-XZ,66545,Skoda,Kodiaq,red
+R-856-XV,68642,Toyota,RAV4,blue
+96-RVT-6,81764,Toyota,Corolla,blue
+VP-234-S,21149,Tesla,Model Y,grey
+PJN-43-B,88785,Kia,Ceed,white
+79-ZZF-7,50939,Audi,A1,white
+NJZ-41-D,90213,Volvo,XC40,white
+H-155-DH,62372,Volkswagen,Up,red
+K-922-FB,67711,Opel,Corsa,grey
+X-101-TK,76509,Audi,A4,brown
+GTN-14-B,56789,Audi,A3,black
+G-856-NK,71322,Toyota,Corolla,silver
+H-561-RV,21001,Ford,Kuga,white
+ZS-224-L,77962,Mercedes-Benz,C-Class,silver
+80-DFS-3,90107,Toyota,RAV4,red
+B-768-TT,84091,Toyota,Yaris,white
+FBV-68-K,38245,Renault,Clio,blue
+54-TKN-2,90993,BMW,1 Series,silver
+BRJ-39-S,16831,BMW,1 Series,grey
+DZ-978-J,41584,Opel,Corsa,green
+NN-825-G,32370,Volvo,XC40,white
+SGJ-43-R,72074,Audi,Q3,white
+47-GDN-9,82942,Volvo,XC60,black
+PN-675-Z,46081,Volkswagen,ID.3,grey
+G-370-NB,21159,Kia,Niro,grey
+S-345-TV,27016,Audi,Q3,blue
+TH-575-K,13966,Fiat,Tipo,black
+LKL-14-X,13910,Renault,Captur,white
+20-PBS-1,43672,Skoda,Kodiaq,blue
+PX-695-N,95925,Fiat,Tipo,blue
+G-814-HR,84468,Hyundai,i20,green
+90-BZL-2,32193,Fiat,Tipo,black
+LD-998-P,98105,BMW,1 Series,red
+N-316-KG,73715,Mercedes-Benz,GLA,silver
+TRS-35-N,60237,BMW,3 Series,blue
+VJ-110-L,33286,Renault,Clio,white
+SG-038-N,60890,Audi,A4,yellow
+98-GTH-4,33567,Volvo,XC60,black
+JDH-59-L,55080,BMW,X1,grey
+L-241-SR,86726,Skoda,Kodiaq,white
+P-305-BD,50996,Volkswagen,ID.3,white
+95-ZDF-1,53363,Peugeot,2008,blue
+X-340-XJ,43781,Audi,A3,red
+28-SRS-7,52403,Hyundai,Kona,blue
+J-895-HD,57237,Toyota,Yaris,grey
+62-XNB-4,42419,Renault,Megane,grey
+45-JZL-5,53102,Renault,Megane,brown
+JP-197-S,92721,Fiat,Panda,grey
+H-723-NG,15176,Fiat,500,silver
+62-VKB-7,22600,Toyota,Corolla,grey
+ZKN-37-H,86670,Fiat,Panda,grey
+H-157-JH,88094,Volvo,V40,red
+ZP-982-H,85854,Renault,Captur,grey
+39-DRK-8,39622,Peugeot,3008,blue
+ZTJ-47-H,47174,Mercedes-Benz,GLA,red
+HH-343-K,90105,Hyundai,i20,black
+GD-614-Z,66430,Peugeot,308,white
+27-KKX-0,99053,Fiat,500,blue
+62-JPV-1,71915,Renault,Megane,grey
+L-742-FS,23905,Fiat,Panda,green
+65-FLP-7,87923,Volkswagen,Passat,grey
+S-483-GJ,91848,BMW,1 Series,red
+G-697-BK,57404,Kia,Ceed,silver
+F-212-XB,35745,Ford,Focus,silver
+72-GZN-8,15551,Audi,A1,grey
+P-000-VZ,53606,Hyundai,i20,grey
+F-773-ZT,57800,Renault,Clio,blue
+VZL-07-S,90490,Toyota,Corolla,silver
+VRD-39-H,33211,Toyota,Aygo,grey
+NH-458-G,85632,Mercedes-Benz,C-Class,blue
+S-711-NZ,53601,Tesla,Model 3,silver
+XN-629-L,86185,Toyota,Aygo,grey
+27-SXF-0,21803,Volkswagen,Polo,silver
+09-FRD-4,52366,Hyundai,i20,red
+PBF-72-L,98043,BMW,X1,silver
+T-911-BB,43880,Kia,Picanto,silver
+GHS-02-K,92916,Volkswagen,Passat,white
+ZN-043-N,54057,Fiat,Panda,blue
+KH-083-T,37636,Mercedes-Benz,GLA,black
+B-759-HB,40863,Kia,Ceed,red
+DFH-82-R,49916,Volvo,V40,white
+06-HNK-5,66904,Volvo,XC60,blue
+N-497-DF,95165,Hyundai,Tucson,red
+B-406-GS,73486,Tesla,Model Y,grey
+LB-099-V,67611,Skoda,Fabia,white
+02-FRG-6,90435,Volvo,V40,grey
+15-GFN-5,54509,Opel,Corsa,grey
+FPZ-86-J,10538,Renault,Twingo,white
+P-100-HK,59908,Fiat,500,orange
+L-468-BX,20528,Volvo,XC40,red
+GV-916-R,80458,Opel,Mokka,grey
+HBB-65-L,74069,Audi,Q3,green
+K-157-HZ,88016,Volkswagen,Polo,black
+D-588-ZG,96444,Kia,Niro,green
+90-RRT-1,97419,Fiat,Tipo,silver
+LPH-54-V,80040,Ford,Kuga,black
+NX-085-Z,72900,Fiat,500,blue
+B-285-HX,58273,Toyota,RAV4,white
+LXD-43-X,95668,BMW,X1,white
+R-175-RP,45731,Volkswagen,Polo,blue
+DD-627-F,12116,Peugeot,2008,grey
+44-JTF-3,42133,Mercedes-Benz,A-Class,black
+HRH-71-K,41543,Toyota,Yaris,grey
+PR-533-Z,90190,Ford,Focus,orange
+GR-471-K,31363,Tesla,Model Y,red
+VV-673-K,64813,Renault,Twingo,green
+17-XHX-7,26968,Toyota,Corolla,grey
+VH-915-H,47227,Opel,Mokka,red
+04-SKS-7,76799,Toyota,Prius,grey
+58-NHJ-3,81003,Opel,Astra,black
+B-942-DX,17059,Kia,Picanto,red
+DJK-79-V,54777,Ford,Focus,blue
+L-817-LD,83369,Hyundai,Tucson,black
+35-TRP-5,59128,Mercedes-Benz,A-Class,grey
+SKF-64-R,17287,BMW,3 Series,white
+X-873-TD,51095,Kia,Niro,black
+PF-435-T,71331,Mercedes-Benz,GLA,silver
+17-JFH-1,91056,Fiat,Panda,grey
+97-PRK-4,73894,Kia,Picanto,white
+KLN-02-H,74702,Renault,Clio,black
+T-740-ZT,47172,Tesla,Model Y,grey
+JD-757-D,91392,Renault,Twingo,white
+ZPT-75-V,82450,Renault,Captur,grey
+N-706-GF,78877,Fiat,Panda,grey
+NJB-52-D,85603,Toyota,Aygo,blue
+65-VPR-3,31443,Toyota,RAV4,white
+S-633-ZJ,24866,Ford,Kuga,brown
+10-DBP-1,80683,Ford,Kuga,black
+G-763-LD,82683,Peugeot,3008,black
+71-ZVN-0,35386,Audi,A1,grey
+PKN-17-Z,70126,Fiat,500,silver
+LZZ-93-D,85703,Volvo,XC60,grey
+59-RLR-5,94081,Ford,Fiesta,grey
+12-DGX-6,33487,Peugeot,3008,white
+34-BSN-5,10369,Ford,Focus,grey
+L-650-TX,67823,Skoda,Fabia,blue
+51-NJT-9,26473,Renault,Megane,silver
+44-NSR-0,35926,Hyundai,i20,green
+TR-740-D,97926,Volkswagen,Up,grey
+S-581-DN,71512,Kia,Picanto,black
+T-727-FH,11393,Toyota,Yaris,orange
+24-ZJS-8,40562,Kia,Ceed,white
+TK-860-S,41446,Audi,Q3,green
+SGF-40-G,97035,BMW,1 Series,grey
+HKK-35-J,52267,Audi,A3,silver
+TD-865-G,93451,BMW,X1,grey
+FKK-21-T,90507,Fiat,Tipo,blue
+LSR-79-F,89742,Volvo,XC60,grey
+FVJ-20-H,94921,Audi,A1,green
+G-723-XJ,90898,Kia,Picanto,yellow
+61-TZZ-0,70135,Renault,Megane,red
+X-415-NS,87627,Mercedes-Benz,C-Class,grey
+PND-89-N,91103,Renault,Megane,blue
+NL-872-F,19439,Volkswagen,Polo,silver
+DVV-33-T,93635,Volvo,V60,grey
+TX-637-J,14726,Toyota,Corolla,green
+61-DDN-3,21590,Mercedes-Benz,A-Class,white
+XJ-808-F,14874,Volkswagen,Polo,black
+D-840-LJ,57532,Volvo,V60,orange
+FP-144-N,51249,Peugeot,308,grey
+LD-017-N,13943,Volvo,V40,silver
+21-BZZ-3,62177,Skoda,Fabia,blue
+B-238-NN,78608,Volvo,XC40,grey
+XPT-16-T,18228,Renault,Clio,red
+66-TKZ-7,32817,Renault,Clio,black
+VFD-28-G,56712,Volkswagen,Polo,green
+SK-955-Z,16523,Volvo,XC40,brown
+DXZ-70-J,30795,BMW,X1,blue
+LDS-50-J,98857,Toyota,Prius,red
+09-LGB-9,99585,Volkswagen,Golf,brown
+NFF-94-V,98693,Opel,Mokka,white
+34-TZS-0,11717,Mercedes-Benz,C-Class,yellow
+L-743-XT,19858,Skoda,Octavia,black
+JXL-91-Z,77944,Renault,Megane,red
+86-ZZB-4,77276,Peugeot,208,grey
+JG-348-J,96107,Audi,Q3,silver
+PG-854-L,85052,Audi,A3,silver
+KNR-84-H,56368,Mercedes-Benz,GLA,grey
+BL-891-H,19195,Renault,Clio,red
+52-HTD-5,23946,Volkswagen,Polo,silver
+D-351-ZK,43502,Hyundai,Tucson,blue
+SPB-47-J,19083,Hyundai,Tucson,black
+D-759-VZ,77548,Renault,Captur,blue
+JDD-11-J,32542,Fiat,500,yellow
+42-BRT-4,40952,Audi,A1,silver
+35-ZFZ-8,91705,Volkswagen,Golf,grey
+P-991-XG,14290,Volkswagen,Passat,grey
+BDV-12-B,48897,Volvo,V40,white
+S-097-XR,42910,Hyundai,i20,blue
+25-FXS-9,22596,Renault,Megane,white
+95-KNT-7,16632,Skoda,Octavia,grey
+34-NKB-1,66679,Skoda,Kodiaq,orange
+KB-739-D,67920,Skoda,Octavia,green
+RGB-10-D,20239,Skoda,Kodiaq,grey
+T-048-DZ,68667,Skoda,Octavia,silver
+FRK-46-Z,89591,Tesla,Model Y,silver
+XN-921-V,27468,Mercedes-Benz,A-Class,black
+10-PRB-0,16998,Volvo,V60,white
+GPF-15-T,65304,Audi,Q3,white
+NG-658-Z,64467,Audi,A4,black
+FG-312-Z,78627,Toyota,Aygo,yellow
+10-BRN-1,79402,Toyota,Aygo,blue
+35-SBB-4,91238,Fiat,500,grey
+XG-302-J,37546,Toyota,Prius,silver
+BF-622-F,51353,Hyundai,i20,grey
+J-299-NZ,73703,Audi,A3,blue
+KB-450-D,24581,Volkswagen,Golf,green
+41-XRZ-1,70830,Fiat,Tipo,black
+21-HFR-1,82158,Mercedes-Benz,GLA,blue
+SFL-02-X,12614,Fiat,500,green
+NNV-08-B,12469,Tesla,Model Y,black
+92-RBN-5,67777,Kia,Sportage,blue
+BBP-65-K,50190,Mercedes-Benz,GLA,red
+X-294-GB,32474,Hyundai,Tucson,grey
+KXK-09-X,39068,Skoda,Kodiaq,white
+JGG-14-H,74606,Skoda,Kodiaq,black
+SKK-01-H,86599,Audi,A4,blue
+92-LBN-2,92753,Volvo,V40,silver
+15-GPP-9,80284,Kia,Niro,white
+36-LDX-4,44755,Toyota,RAV4,grey
+LVD-90-X,63258,BMW,1 Series,grey
+80-RBF-4,28580,Audi,A3,yellow
+28-XZJ-1,58263,Peugeot,3008,grey
+KK-193-J,33485,BMW,1 Series,white
+JS-411-D,20830,Volvo,XC60,grey
+84-VDX-6,93629,Tesla,Model 3,silver
+BX-443-S,29811,BMW,3 Series,green
+H-960-GK,55131,Skoda,Fabia,grey
+S-990-FH,61506,Skoda,Octavia,grey
+69-VXD-0,29298,Volvo,XC60,black
+T-718-RR,79574,Kia,Sportage,white
+76-TXB-7,20178,Mercedes-Benz,GLA,black
+95-RVB-5,18309,Tesla,Model 3,silver
+02-SXP-5,39253,Ford,Kuga,black
+42-PGF-8,77172,Audi,A4,blue
+ZT-941-D,84406,Ford,Focus,grey
+KDB-79-F,54542,Volkswagen,Passat,blue
+LK-698-V,22394,BMW,X1,blue
+SZ-226-N,78682,Volvo,XC40,red
+S-668-VP,13078,Kia,Ceed,black
+XS-979-V,58891,Tesla,Model 3,black
+TFN-49-S,81630,Toyota,Corolla,white
+JTX-59-V,62700,Audi,A1,yellow
+17-SDD-0,40663,Skoda,Octavia,grey
+NZD-09-R,36439,Skoda,Octavia,black
+G-615-LF,37852,Tesla,Model Y,white
+DB-918-H,31076,Kia,Ceed,red
+ZTT-28-G,85579,Volkswagen,Golf,black
+S-356-NN,44122,Volvo,XC40,silver
+96-NJJ-7,51490,Volkswagen,Polo,grey
+NNP-59-V,10716,Kia,Sportage,white
+ZL-466-T,81307,Toyota,Corolla,blue
+53-XLD-8,78421,Renault,Twingo,black
+Z-846-PH,69374,Renault,Megane,grey
+34-LBV-9,31865,Renault,Megane,white
+X-506-KD,38501,Ford,Fiesta,grey
+PTN-93-T,38343,Skoda,Kodiaq,grey
+VD-315-S,41529,BMW,1 Series,white
+F-661-GP,20387,Ford,Focus,green
+75-JKB-0,46094,Hyundai,i20,blue
+94-LKK-4,79347,Audi,A3,grey
+BR-960-K,42038,Hyundai,Kona,silver
+30-TKS-8,62319,Hyundai,i20,blue
+PZ-281-Z,50875,Volkswagen,Passat,black
+V-153-ZL,34793,BMW,X1,grey
+56-RGV-0,61058,Mercedes-Benz,A-Class,grey
+FVZ-35-T,65578,BMW,3 Series,grey
+NLK-49-V,75874,Ford,Fiesta,black
+V-837-LR,46982,Ford,Kuga,blue
+DZ-813-S,81678,Hyundai,i10,silver
+DN-477-K,98001,Volkswagen,Passat,yellow
+ZJ-368-B,78502,Skoda,Fabia,brown
+H-105-RP,66070,Peugeot,3008,brown
+R-884-NN,28580,BMW,3 Series,yellow
+RJ-055-S,73259,BMW,3 Series,blue
+J-571-HX,24410,Toyota,Aygo,blue
+TV-020-R,11465,Opel,Corsa,white
+30-BSX-1,94149,Toyota,RAV4,red
+KVP-02-D,73753,Audi,A4,blue
+HV-583-F,35590,Volkswagen,Passat,black
+FRF-72-T,47217,Peugeot,208,silver
+DZS-22-G,92205,Volkswagen,Passat,red
+D-568-SR,15494,Hyundai,i20,black
+D-082-JG,38444,Kia,Picanto,grey
+LT-439-R,83781,Renault,Twingo,white
+VVB-61-P,86724,Toyota,Aygo,silver
+L-080-NB,58294,Fiat,500,silver
+R-097-TD,73286,Hyundai,Kona,white
+71-ZHB-6,94524,Tesla,Model Y,green
+PP-474-K,39554,Volvo,XC60,blue
+HVP-63-R,65926,Peugeot,3008,white
+18-ZNB-4,99998,Volkswagen,Up,grey
+14-NPJ-3,35466,Skoda,Fabia,blue
+VB-353-X,22898,Ford,Fiesta,grey
+V-691-JJ,79465,Volkswagen,Passat,black
+75-NHG-8,86046,Tesla,Model Y,grey
+43-HBZ-1,72505,Ford,Fiesta,black
+GXL-65-Z,79795,Fiat,Tipo,red
+50-PHF-3,97077,Peugeot,208,white
+RGB-79-N,63889,Fiat,500,silver
+82-JZP-1,95829,Skoda,Kodiaq,silver
+21-SGX-9,28566,BMW,X1,white
+JVD-94-G,17067,Hyundai,Tucson,grey
+N-511-GD,61917,Peugeot,308,red
+KLV-65-D,29150,Skoda,Octavia,silver
+45-TGD-9,93760,BMW,X1,white
+D-985-PP,16427,Tesla,Model 3,red
+85-GXX-1,54656,Tesla,Model 3,black
+VD-554-T,40250,Toyota,RAV4,white
+KT-310-L,77821,Renault,Captur,grey
+42-PSH-8,27850,Toyota,Yaris,grey
+81-HNX-1,19272,Volvo,XC40,yellow
+21-JPZ-8,60836,Toyota,Aygo,black
+43-HFS-0,29389,Toyota,Aygo,white
+TG-748-K,80959,Skoda,Octavia,blue
+VJD-16-P,99992,Hyundai,i20,grey
+D-623-RD,13300,Opel,Astra,silver
+GPZ-82-H,93798,Volvo,V40,silver
+49-DRG-1,41922,Peugeot,3008,grey
+99-NDG-1,74863,BMW,X1,blue
+XZB-29-R,77716,Skoda,Fabia,silver
+FSG-88-F,30356,Audi,A4,black
+DK-102-H,60300,Audi,A4,white
+HJ-301-B,92675,Ford,Kuga,white
+BFP-05-L,96202,Kia,Ceed,silver
+J-070-TD,92934,Audi,A1,grey
+04-DSG-8,83918,Peugeot,3008,grey
+01-RNG-9,42297,BMW,3 Series,silver
+VBF-49-L,63401,Volvo,XC40,grey
+PFK-37-N,79214,Opel,Astra,black
+68-SVV-0,72682,Peugeot,3008,white
+76-PNS-2,24639,Toyota,Aygo,grey
+XNB-03-X,31108,Mercedes-Benz,A-Class,silver
+T-114-PN,22347,Ford,Kuga,white
+LX-321-S,45191,Volvo,XC60,grey
+T-914-LX,56589,Hyundai,i20,blue
+14-XXD-5,88805,Opel,Mokka,green
+G-777-TK,36751,Hyundai,i20,silver
+VJP-70-R,34564,Volkswagen,Up,black
+38-THR-1,59734,Mercedes-Benz,C-Class,orange
+LX-697-S,24042,Toyota,Prius,grey
+HP-239-V,49344,Opel,Astra,silver
+V-776-VK,41474,Audi,A4,grey
+DRT-40-Z,20338,Volvo,XC60,black
+HS-597-N,21477,Skoda,Kodiaq,blue
+B-502-HJ,26275,Hyundai,i10,silver
+ZH-179-X,48686,Audi,A1,green
+PXJ-56-J,49449,Renault,Captur,brown
+H-121-SD,36584,Mercedes-Benz,GLA,grey
+71-TKD-4,55517,Toyota,RAV4,blue
+ST-294-P,68010,Fiat,500,blue
+K-471-FG,67729,Ford,Fiesta,grey
+DTK-87-T,32516,Toyota,Corolla,black
+KBH-82-X,11457,BMW,3 Series,yellow
+L-434-LB,94320,Volvo,V60,grey
+N-324-TR,24382,Tesla,Model 3,white
+02-NPT-8,39479,Peugeot,208,white
+NSV-71-V,79431,Hyundai,Kona,silver
+D-171-KZ,33794,Toyota,Yaris,blue
+XL-453-P,67915,Opel,Astra,grey
+VK-015-V,48961,Ford,Focus,black
+Z-032-XD,56133,Peugeot,3008,white
+TDH-73-H,91869,Tesla,Model 3,black
+LKK-63-P,45063,Fiat,Panda,blue
+KRF-41-H,17771,Toyota,Yaris,silver
+78-DBG-2,24278,Renault,Megane,silver
+87-NZT-2,83313,Ford,Fiesta,silver
+93-PLV-0,62789,Skoda,Octavia,black
+95-RLZ-6,15860,Tesla,Model Y,silver
+F-043-ZS,13326,Hyundai,Tucson,blue
+25-HND-5,10030,Mercedes-Benz,A-Class,blue
+G-443-KJ,22549,Opel,Astra,white
+T-876-SP,92891,Peugeot,3008,grey
+VXV-35-K,94514,Kia,Ceed,green
+RR-264-G,66186,Tesla,Model Y,white
+67-FLB-3,51819,Kia,Ceed,blue
+78-BBV-3,96387,Fiat,500,red
+L-559-PS,54215,Volkswagen,Polo,black
+VXZ-85-X,96068,Volkswagen,Passat,black
+73-LKF-3,53970,Kia,Picanto,silver
+SL-139-L,71608,Volvo,V40,silver
+FLJ-65-D,40624,Renault,Megane,brown
+DPK-91-X,59147,Skoda,Fabia,white
+TLH-54-R,69761,Tesla,Model Y,grey
+X-337-XX,69945,BMW,1 Series,white
+46-NVJ-9,27130,Volkswagen,Polo,green
+VNV-28-R,15997,Volkswagen,Golf,blue
+NF-976-K,46390,Audi,A1,white
+LDD-17-J,68125,Renault,Twingo,silver
+Z-486-JX,25138,Volkswagen,Polo,black
+FPJ-72-H,37063,Kia,Ceed,black
+15-TPF-6,79065,Renault,Captur,blue
+T-311-GK,76079,Fiat,Tipo,blue
+BR-645-N,97801,Skoda,Kodiaq,brown
+JR-035-S,95223,Audi,Q3,silver
+ZSR-13-G,62288,Skoda,Fabia,blue
+ZJZ-53-Z,64399,Hyundai,i20,white
+LV-152-Z,96211,Volkswagen,Polo,red
+FDP-57-G,80206,Ford,Focus,white
+TS-288-D,31528,BMW,3 Series,silver
+N-891-VH,43133,Volvo,V60,black
+NR-707-X,18824,Tesla,Model 3,grey
+VB-892-N,33795,Opel,Astra,black
+96-XPV-4,93111,Tesla,Model 3,grey
+H-628-DZ,14648,BMW,3 Series,silver
+HS-024-P,36429,Opel,Mokka,blue
+XRX-17-P,17702,Hyundai,Kona,silver
+34-PDV-8,90623,Audi,Q3,grey
+21-NGV-9,37224,Opel,Astra,orange
+HSP-29-N,19465,BMW,X1,white
+RS-199-G,63806,Tesla,Model Y,blue
+00-RKK-3,35659,Fiat,500,red
+SK-597-D,36409,Tesla,Model Y,black
+41-PVB-9,44691,Audi,A4,red
+NNB-97-J,69339,Kia,Ceed,grey
+KSP-25-P,93846,Mercedes-Benz,A-Class,grey
+RPH-56-J,69206,Renault,Megane,silver
+DRD-04-S,64694,Mercedes-Benz,C-Class,blue
+SRB-23-V,87044,Renault,Twingo,grey
+RV-407-K,65311,Toyota,Aygo,white
+J-079-KJ,44636,Audi,A3,grey
+49-BHB-0,24022,Skoda,Fabia,blue
+K-538-DB,43096,Renault,Megane,silver
+90-TZX-5,75957,Opel,Astra,orange
+XZX-83-J,90422,Kia,Picanto,silver
+JR-065-J,44710,Skoda,Kodiaq,black
+74-DPX-5,64032,Fiat,500,grey
+G-976-SJ,30889,Kia,Ceed,grey
+83-HFL-8,74657,Fiat,Tipo,grey
+BRZ-10-K,68250,Kia,Ceed,yellow
+R-645-ZR,16855,Toyota,Aygo,white
+62-GRR-3,74535,Kia,Ceed,silver
+DFG-36-J,64813,Peugeot,308,red
+SP-407-S,94755,Volvo,XC60,green
+GN-069-G,30960,Peugeot,208,blue
+03-BHS-7,53147,Peugeot,308,blue
+JZ-833-X,91193,Volvo,V60,black
+S-224-GL,18981,Peugeot,2008,blue
+D-758-PP,49868,Audi,A1,grey
+R-339-HR,78834,Ford,Kuga,white
+DZ-002-F,87883,Ford,Kuga,orange
+LXS-94-S,68184,Kia,Niro,red
+40-ZLD-6,61912,Toyota,Aygo,grey
+D-154-TT,88867,Renault,Captur,brown
+B-073-DZ,88187,Fiat,500,grey
+B-944-TF,45340,Skoda,Kodiaq,black
+X-780-DR,63171,Peugeot,3008,red
+PD-089-N,47917,Ford,Fiesta,white
+ZPS-44-K,26868,Toyota,Prius,silver
+38-RKN-6,13852,Volvo,V40,grey
+JRH-37-V,89217,BMW,3 Series,black
+FXK-62-X,29714,Volvo,XC60,white
+N-419-BZ,30902,Skoda,Fabia,white
+VVT-85-T,91627,Volvo,V40,yellow
+S-782-GX,15134,BMW,3 Series,grey
+VGL-62-J,93932,Hyundai,i10,white
+ZZ-359-B,79869,Opel,Corsa,blue
+NN-738-L,33988,Kia,Ceed,grey
+S-588-JZ,98398,Audi,A4,silver
+64-RZG-1,39131,Renault,Clio,silver
+X-994-GT,68101,Kia,Sportage,grey
+76-PNV-1,48435,Renault,Captur,brown
+95-SSX-6,21394,Skoda,Fabia,silver
+96-FHH-7,11357,Opel,Corsa,grey
+F-688-ZR,53934,Audi,A1,blue
+L-065-XV,59866,Skoda,Fabia,red
+93-PBF-6,80124,BMW,X1,silver
+77-SJJ-0,66679,Renault,Captur,white
+GDD-38-B,80961,Opel,Astra,white
+GJP-87-N,31710,BMW,3 Series,grey
+42-HKN-4,62126,Fiat,Tipo,black
+ZBZ-73-F,92109,Tesla,Model 3,blue
+79-NGN-2,93609,Audi,Q3,silver
+16-VVH-0,32783,Skoda,Octavia,black
+R-297-GG,27196,BMW,X1,silver
+98-GTH-1,68881,Peugeot,208,brown
+T-035-TJ,48007,Ford,Focus,black
+27-BXV-7,62192,Ford,Fiesta,red
+G-813-XV,84994,Hyundai,Kona,blue
+24-KDG-5,36772,Opel,Corsa,black
+L-276-BL,54497,Tesla,Model Y,grey
+32-HKX-9,49951,Kia,Sportage,grey
+85-KNP-2,69329,Peugeot,308,orange
+LVH-55-T,20705,Skoda,Fabia,silver
+JF-027-T,39503,BMW,X1,red
+33-KKR-3,34125,Kia,Ceed,grey
+GT-628-L,18189,Fiat,Panda,grey
+LF-751-B,53786,Audi,Q3,black
+XZ-331-Z,18267,Opel,Corsa,blue
+NP-428-T,95874,Hyundai,i10,black
+99-TLP-5,25433,Kia,Picanto,blue
+JZ-942-T,26543,Toyota,Aygo,red
+H-394-PX,55920,Volvo,XC40,blue
+SR-882-L,89328,Audi,A3,silver
+KRN-39-H,11354,BMW,X1,grey
+G-475-RH,19156,Fiat,Tipo,black
+NZL-98-S,80341,Volvo,V40,grey
+VZ-834-Z,44253,Fiat,Tipo,grey
+XF-670-Z,59141,Renault,Captur,silver
+K-297-HF,65132,Hyundai,i10,orange
+NJ-026-V,64340,Toyota,RAV4,white
+TDD-52-J,44363,Fiat,Tipo,silver
+RP-410-B,64057,Ford,Kuga,blue
+K-594-TN,97361,Volvo,XC40,grey
+V-112-BG,12471,Peugeot,3008,grey
+XV-993-R,58071,BMW,1 Series,white
+VV-304-N,96898,Renault,Captur,grey
+XG-367-S,74398,Hyundai,i20,white
+16-GJG-6,58692,Opel,Corsa,silver
+VN-439-G,16905,BMW,1 Series,grey
+RPS-52-N,90101,Skoda,Kodiaq,green
+42-KKB-9,83303,Mercedes-Benz,GLA,white
+T-614-NV,82454,Opel,Mokka,blue
+FPJ-75-G,66812,BMW,X1,black
+LSK-72-X,59040,Toyota,Yaris,yellow
+X-343-HG,55270,Skoda,Fabia,silver
+SV-744-F,23186,Toyota,Prius,silver
+62-BNP-4,80560,Renault,Megane,green
+GRL-23-B,14115,Peugeot,308,blue
+XRF-80-Z,46669,Peugeot,3008,grey
+LKS-56-S,97035,Peugeot,308,orange
+JDV-50-K,78164,Volkswagen,ID.3,blue
+NBT-23-T,29360,Renault,Captur,red
+TH-470-H,68585,Volvo,XC60,grey
+72-PDP-7,38126,Mercedes-Benz,GLA,white
+DFB-66-S,79133,Mercedes-Benz,A-Class,silver
+44-GKN-7,16036,BMW,1 Series,grey
+J-126-RX,68373,Tesla,Model Y,silver
+X-107-ZN,85721,Audi,A3,red
+21-NLJ-6,81795,Fiat,Tipo,orange
+74-FDD-3,81270,Hyundai,i10,black
+KB-207-F,39807,Toyota,Prius,white
+ZLZ-93-K,86635,Toyota,Aygo,white
+02-RSP-1,29808,BMW,X1,blue
+K-744-PD,31529,BMW,X1,silver
+51-NBG-5,86503,BMW,3 Series,blue
+KXT-79-N,24978,Audi,Q3,black
+SZG-88-G,67001,Volvo,XC40,red
+G-670-SV,92015,Tesla,Model 3,blue
+TJN-78-J,50697,Kia,Ceed,grey
+DG-841-T,54839,Hyundai,i10,grey
+DK-977-Z,14286,Volkswagen,ID.3,black
+N-573-RX,94337,Volvo,V60,black
+X-983-BP,18156,Volkswagen,Passat,red
+X-749-XP,35370,Audi,Q3,black
+02-SSR-9,42259,Opel,Astra,blue
+FD-546-S,26565,BMW,1 Series,blue
+J-798-FN,21105,Peugeot,3008,black
+P-047-TJ,55309,Opel,Astra,blue
+N-491-NK,78333,Volkswagen,Up,silver
+RR-117-K,89004,Audi,A3,white
+TT-951-L,32056,Kia,Sportage,grey
+DS-080-R,35807,Mercedes-Benz,C-Class,silver
+BHR-41-H,68441,Peugeot,2008,grey
+JD-768-F,72921,Kia,Ceed,black
+DNJ-06-F,50314,Opel,Mokka,blue
+GDL-79-J,58414,Skoda,Fabia,black
+ZJD-58-B,62960,Ford,Kuga,blue
+58-PFS-3,72512,Fiat,Tipo,grey
+FX-274-K,29937,Audi,A3,white
+XK-326-X,88506,BMW,1 Series,grey
+BZK-26-V,36034,Skoda,Octavia,green
+GTL-57-H,87006,Tesla,Model 3,grey
+VJR-08-T,55210,Volvo,XC40,white
+29-ZDZ-3,48634,Tesla,Model Y,silver
+94-JSR-8,67848,Renault,Megane,grey
+28-PRX-1,27662,Tesla,Model 3,white
+61-NRB-7,96658,Opel,Corsa,black
+02-RBR-4,82229,Volvo,XC40,silver
+36-LFV-1,24703,Peugeot,208,yellow
+ZS-722-B,90960,Hyundai,i10,white
+VPL-25-Z,16848,Peugeot,308,black
+JL-764-X,97353,Renault,Megane,grey
+G-425-SR,30123,Toyota,Corolla,grey
+VJ-851-K,34087,BMW,3 Series,blue
+V-313-VV,95960,BMW,3 Series,black
+FBT-86-F,15209,Audi,Q3,black
+XX-593-K,52399,Hyundai,Tucson,white
+69-SLX-3,47019,Kia,Picanto,grey
+VSK-87-N,63738,Fiat,Panda,black
+78-GDN-2,84636,Hyundai,i10,grey
+T-414-VH,82998,Opel,Mokka,white
+05-JBX-0,32200,Audi,A3,blue
+V-442-DP,54736,Renault,Captur,black
+74-JBR-5,53164,Renault,Twingo,red
+JDS-05-F,75641,Toyota,Corolla,white
+HLB-03-T,57577,Audi,A4,red
+96-ZTD-7,96937,Kia,Niro,black
+KG-760-V,89813,Ford,Focus,black
+86-RXH-5,32291,Skoda,Fabia,black
+NS-097-G,56693,Skoda,Kodiaq,black
+Z-531-BH,14002,Tesla,Model Y,blue
+N-827-SJ,30464,Volvo,XC40,red
+LXS-53-B,96727,Kia,Ceed,white
+73-FGV-3,52389,Fiat,Tipo,black
+JTD-05-S,24968,Opel,Astra,white
+TS-235-Z,93771,Opel,Mokka,white
+JXF-27-P,25299,Audi,A1,orange
+37-DLR-6,92820,BMW,3 Series,red
+48-GNP-1,58917,Mercedes-Benz,A-Class,silver
+B-773-TV,54610,Tesla,Model Y,white
+J-066-SB,37102,Volkswagen,Golf,grey
+DL-530-H,96906,Audi,A4,white
+17-HFR-0,12200,Hyundai,Tucson,white
+H-624-NJ,98457,Renault,Megane,black
+HB-168-T,10493,Renault,Megane,black
+BJR-66-D,40592,Tesla,Model 3,silver
+08-XJB-3,32329,Kia,Sportage,silver
+ZPJ-46-P,65930,Tesla,Model Y,black
+HL-522-G,14496,Volvo,V60,orange
+96-SDK-3,49586,Tesla,Model Y,red
+14-XFD-2,29043,Renault,Megane,white
+G-463-ZP,47259,Tesla,Model 3,grey
+29-BTF-6,84039,Peugeot,308,black
+HTD-08-V,96787,Hyundai,Tucson,black
+NXP-29-L,53032,Peugeot,308,green
+XG-361-Z,67796,Peugeot,3008,blue
+BS-787-J,22709,Kia,Sportage,brown
+PH-214-K,16604,Audi,Q3,silver
+GPH-50-J,29313,Audi,A4,silver
+ZK-258-N,12776,Fiat,500,white
+G-779-RL,67622,Hyundai,Tucson,silver
+HX-742-V,61963,Fiat,500,grey
+FDD-23-H,86541,BMW,X1,brown
+B-981-VX,46397,Fiat,Panda,black
+JXZ-02-L,58056,Tesla,Model Y,grey
+NJT-87-G,68486,Toyota,Corolla,grey
+20-VVS-2,28899,Volkswagen,Golf,white
+RX-828-K,60011,Skoda,Fabia,black
+FPN-16-T,20569,Ford,Fiesta,blue
+T-695-LN,91027,Skoda,Kodiaq,red
+JH-645-L,32694,Volkswagen,Golf,brown
+ZRB-23-L,35652,Volvo,XC60,white
+BX-718-D,66009,Mercedes-Benz,A-Class,orange
+ZK-606-X,16685,Mercedes-Benz,GLA,grey
+RZB-79-D,61991,Tesla,Model Y,white
+T-068-ZZ,26392,Toyota,Aygo,red
+LZL-60-B,70491,Peugeot,208,red
+V-492-RT,36721,Tesla,Model 3,grey
+V-606-HG,36252,Kia,Niro,silver
+39-JGJ-4,38058,Hyundai,i20,blue
+NG-963-S,51084,Fiat,500,blue
+65-HFN-5,31853,Peugeot,3008,black
+B-166-BL,12802,Mercedes-Benz,GLA,black
+11-BSS-8,20288,Volkswagen,Passat,silver
+G-910-PZ,33439,BMW,1 Series,black
+PTV-22-V,97404,Fiat,500,black
+JK-892-D,41204,Ford,Fiesta,grey
+LJN-60-F,17994,Opel,Astra,orange
+TKT-63-Z,76418,Mercedes-Benz,C-Class,silver
+45-RZG-0,51244,BMW,1 Series,grey
+JKH-83-H,65263,Hyundai,Tucson,black
+JPX-57-X,95102,Audi,A1,grey
+80-FRP-0,95565,Ford,Focus,silver
+F-090-VH,89202,Volvo,V60,grey
+KT-532-T,15039,Volkswagen,Polo,grey
+S-138-LL,55587,Tesla,Model Y,grey
+KKG-33-N,41489,Peugeot,208,white
+91-LNL-8,23325,Kia,Sportage,red
+DSD-64-V,10091,Hyundai,i20,blue
+81-DVR-2,59855,Opel,Astra,black
+22-HPN-5,96693,Tesla,Model 3,silver
+ZF-775-X,40514,BMW,1 Series,green
+51-KNJ-4,21426,Kia,Picanto,grey
+82-LFV-0,45678,Tesla,Model Y,red
+R-161-DH,73188,Volkswagen,ID.3,green
+P-270-BL,13746,Volkswagen,Passat,blue
+L-432-PF,65135,Mercedes-Benz,A-Class,grey
+54-SHX-8,53545,Volvo,V40,grey
+Z-634-TN,68385,Opel,Astra,grey
+38-BRH-9,97680,Audi,A4,brown
+BH-015-S,61817,Renault,Megane,blue
+KV-135-Z,95100,Skoda,Octavia,brown
+PN-063-Z,89049,Toyota,Corolla,black
+T-940-TL,54072,Hyundai,i20,white
+79-GZD-9,35702,Toyota,Corolla,white
+Z-516-LZ,44638,Renault,Megane,red
+GH-710-J,97060,Opel,Corsa,blue
+ZTN-20-D,11974,Volvo,XC40,silver
+G-161-SZ,31692,Mercedes-Benz,C-Class,silver
+DJX-32-J,49072,Opel,Mokka,white
+FX-407-V,77757,Mercedes-Benz,A-Class,grey
+X-701-PD,29151,Skoda,Octavia,silver
+K-674-PT,15163,BMW,3 Series,silver
+SD-683-S,84559,Volvo,XC60,black
+F-190-GR,45993,Audi,A4,black
+BV-223-J,42967,Renault,Captur,white
+D-658-VK,81929,Hyundai,i20,black
+VSJ-02-T,31791,Renault,Clio,grey
+BF-237-D,21053,Hyundai,i10,blue
+L-935-KV,92855,Tesla,Model Y,blue
+DG-332-J,18876,Renault,Twingo,silver
+DT-073-P,77756,Kia,Ceed,yellow
+NLR-11-J,55256,Volvo,V60,blue
+52-TPR-1,31619,Volkswagen,Up,black
+95-TZS-9,74711,Kia,Ceed,black
+30-BBN-6,93592,Opel,Mokka,blue
+HLB-41-N,64435,BMW,1 Series,black
+FJB-76-H,40888,Ford,Fiesta,white
+ZT-557-X,63628,Mercedes-Benz,GLA,green
+SL-910-D,48618,Skoda,Octavia,black
+N-032-TR,94372,Kia,Niro,silver
+35-FFN-7,53150,Peugeot,208,grey
+01-HPD-4,43474,Peugeot,208,grey
+TPJ-23-T,17725,Renault,Clio,silver
+34-SFT-7,46408,Volvo,V60,silver
+01-FRJ-1,57767,Audi,A4,black
+XHJ-15-G,88385,Toyota,Aygo,brown
+V-079-XB,36162,Fiat,Tipo,white
+V-444-ZR,16406,Volkswagen,Golf,green
+S-612-JK,25175,Skoda,Octavia,white
+83-HBV-9,53862,Audi,A4,blue
+GG-658-T,79294,Renault,Megane,black
+GFV-19-L,62990,Fiat,Tipo,black
+FPG-47-L,22791,Volvo,V60,red
+G-965-BT,59339,Audi,A3,white
+D-787-FZ,11897,BMW,1 Series,blue
+95-KPL-1,73200,Peugeot,208,white
+ND-750-K,99928,BMW,X1,black
+R-486-XN,21800,Peugeot,3008,grey
+LLG-37-L,18051,Tesla,Model 3,black
+BF-254-B,83540,Mercedes-Benz,A-Class,brown
+DN-055-Z,72469,Fiat,500,white
+BLZ-13-L,47431,BMW,3 Series,green
+P-988-NV,83310,Ford,Fiesta,silver
+HV-922-Z,68845,Hyundai,Tucson,grey
+FB-294-L,11674,Skoda,Fabia,yellow
+29-RSP-5,88311,Fiat,Panda,black
+BBT-43-V,89435,Ford,Focus,blue
+SSB-48-B,92243,Skoda,Octavia,black
+24-PZK-1,90969,BMW,1 Series,silver
+V-574-SP,35902,Audi,Q3,green
+11-FDN-5,35006,Tesla,Model Y,green
+01-SBK-6,56028,Kia,Picanto,black
+21-DZJ-0,80270,Peugeot,208,brown
+S-329-DD,86640,Skoda,Octavia,green
+76-ZTZ-1,31796,Skoda,Octavia,blue
+R-314-NL,13966,Mercedes-Benz,GLA,red
+GFZ-86-B,16610,Opel,Astra,silver
+99-KZH-0,51002,Toyota,Corolla,brown
+77-BTD-9,15460,Skoda,Octavia,black
+GS-247-R,77827,Mercedes-Benz,C-Class,yellow
+GRZ-78-S,86820,Toyota,Yaris,black
+TFK-15-P,66456,Renault,Megane,silver
+VZD-36-R,46013,Kia,Niro,blue
+NT-967-H,97548,Kia,Picanto,grey
+VPP-57-K,43263,Hyundai,Tucson,yellow
+GZ-886-X,37636,Ford,Kuga,white
+F-279-ST,59566,Kia,Picanto,silver
+83-TBG-0,35012,Volkswagen,Up,silver
+T-846-BK,24148,Hyundai,Tucson,blue
+N-108-GX,30808,Renault,Megane,blue
+PHJ-95-L,28607,Hyundai,Kona,black
+BG-774-N,29560,Toyota,Yaris,silver
+HBD-85-Z,61270,Mercedes-Benz,GLA,grey
+RVT-48-L,97122,Ford,Kuga,blue
+PRT-02-X,39756,Kia,Sportage,blue
+ZF-788-Z,93874,Skoda,Fabia,black
+43-VTD-5,37074,Skoda,Kodiaq,white
+FGP-03-P,35948,Peugeot,3008,red
+21-PLJ-5,79065,Renault,Captur,red
+47-XPG-5,14146,Volkswagen,Up,white
+JZD-83-D,73564,Volvo,V40,black
+00-PFT-1,25619,Audi,A4,white
+75-FLN-1,70307,Tesla,Model 3,grey
+J-258-PR,59748,Renault,Captur,blue
+49-KVP-6,36548,Kia,Ceed,silver
+85-KLH-7,34957,Fiat,Panda,grey
+36-XKZ-7,29328,Toyota,RAV4,silver
+LRB-82-D,38378,Opel,Mokka,grey
+46-RKV-4,24450,Hyundai,i20,blue
+41-GGD-5,25574,Toyota,Prius,white
+NH-236-F,85758,Opel,Corsa,grey
+12-JVK-0,24602,Audi,A3,grey
+HHG-82-Z,24793,Peugeot,208,red
+16-DXK-9,45808,Ford,Focus,silver
+50-JXZ-8,59551,Hyundai,i10,silver
+99-KGP-9,49972,Mercedes-Benz,A-Class,black
+TSD-06-J,73021,Opel,Corsa,grey
+04-HTP-4,81256,BMW,X1,blue
+XJ-401-B,86074,BMW,3 Series,white
+H-627-JN,76642,Tesla,Model Y,silver
+GXR-16-X,74083,Volkswagen,Golf,blue
+51-GFH-7,56402,BMW,X1,white
+G-112-ST,19360,Tesla,Model 3,grey
+59-FVD-1,56116,Tesla,Model 3,yellow
+21-RVF-8,10503,BMW,X1,silver
+X-932-ZZ,44602,BMW,3 Series,blue
+45-RVL-1,57073,Volkswagen,Polo,blue
+G-681-HK,96231,Mercedes-Benz,C-Class,silver
+31-ZVL-3,88479,Hyundai,Tucson,grey
+GL-260-J,38240,Skoda,Fabia,blue
+DBS-90-H,33651,Volkswagen,Up,blue
+G-753-FD,66035,Mercedes-Benz,A-Class,white
+JRL-91-R,48098,Renault,Megane,grey
+G-468-ZT,60097,Renault,Megane,black
+56-PRH-5,82594,Tesla,Model 3,grey
+NPB-49-Z,33809,Ford,Fiesta,silver
+H-251-HT,69784,Tesla,Model 3,green
+D-071-BH,97615,Fiat,Panda,black
+VRR-85-R,40322,Peugeot,2008,black
+VJZ-72-L,40472,Tesla,Model Y,grey
+20-ZJB-7,40774,Renault,Twingo,white
+30-TXS-2,27717,Skoda,Kodiaq,red
+Z-537-KD,21206,Volvo,XC40,black
+SDZ-85-T,66035,Hyundai,Tucson,orange
+54-BPP-0,17695,Ford,Fiesta,silver
+J-354-ZJ,98441,Fiat,Panda,orange
+DV-204-H,10205,Renault,Twingo,blue
+KGV-89-K,24501,Ford,Fiesta,blue
+JZ-038-R,16235,Fiat,500,grey
+Z-010-BK,45130,Renault,Megane,silver
+N-552-KP,28340,Volkswagen,Passat,brown
+58-ZJJ-5,54235,Audi,Q3,grey
+51-VDR-4,10262,Peugeot,308,black
+N-500-PB,94432,Fiat,500,blue
+61-RNZ-6,51083,Ford,Fiesta,orange
+J-090-LL,37446,Toyota,Corolla,grey
+TPH-09-S,12650,Audi,A3,green
+66-PSP-8,66623,Peugeot,3008,blue
+48-BZG-7,42444,BMW,3 Series,black
+ZD-308-F,20927,Audi,A1,orange
+L-381-PG,96244,Fiat,Panda,white
+BZ-782-F,44068,Opel,Astra,silver
+87-SNH-0,39595,Opel,Astra,blue
+RV-826-P,62248,Renault,Clio,black
+DX-184-V,12321,Hyundai,i10,grey
+J-281-PF,87786,Volvo,V60,silver
+41-GKZ-6,82292,Tesla,Model 3,grey
+NGF-87-K,31356,Hyundai,i20,grey
+SR-140-D,75685,Hyundai,i20,grey
+BDN-42-H,85630,Renault,Captur,blue
+LNV-90-Z,44116,Hyundai,i10,blue
+98-TNL-8,41003,Volvo,XC60,grey
+KK-238-N,38771,Mercedes-Benz,C-Class,black
+H-616-ZJ,79353,Tesla,Model 3,white
+LF-695-F,12708,Skoda,Octavia,red
+X-549-TK,53669,Ford,Focus,black
+BP-388-P,46745,Hyundai,Kona,silver
+RPH-86-R,32424,Skoda,Octavia,black
+X-253-TP,62512,Tesla,Model 3,white
+49-GXS-5,37530,Hyundai,Tucson,orange
+06-GTH-6,92505,Peugeot,308,black
+73-FDJ-4,87516,Kia,Sportage,red
+VL-280-F,90148,Kia,Picanto,white
+LKV-86-S,36324,Ford,Focus,black
+TN-778-T,30049,Mercedes-Benz,C-Class,green
+BR-937-Z,54928,Mercedes-Benz,GLA,white
+PJF-29-V,41293,Tesla,Model 3,green
+77-DZZ-6,29579,Volkswagen,Passat,black
+SR-235-L,58940,Volvo,V60,white
+NFN-06-R,14665,Tesla,Model Y,yellow
+V-047-FK,82568,Peugeot,208,white
+72-SJN-5,71163,Mercedes-Benz,A-Class,blue
+L-282-GH,96339,Toyota,Prius,silver
+TPX-02-D,94202,Toyota,RAV4,silver
+90-KDK-2,90821,Renault,Twingo,grey
+80-KLN-0,33707,BMW,1 Series,grey
+LS-425-V,61694,Volvo,V60,grey
+FH-897-T,34129,Renault,Megane,red
+98-XRK-7,88392,Volkswagen,Golf,white
+H-926-LF,10890,Volvo,V60,grey
+FP-164-N,88506,Volkswagen,Golf,blue
+50-ZLR-8,57031,BMW,X1,green
+S-445-DG,34848,Hyundai,i10,silver
+NT-613-F,96562,Mercedes-Benz,C-Class,blue
+Z-387-GL,40149,Ford,Focus,silver
+G-196-PD,11293,Fiat,500,red
+HTK-19-G,28573,Tesla,Model 3,black
+ZVN-77-J,94883,Kia,Sportage,blue
+VG-109-X,90907,Skoda,Fabia,white
+05-BHP-7,30931,Ford,Focus,blue
+20-JKX-2,76428,Toyota,Aygo,white
+V-373-JF,77170,Volvo,V60,silver
+SDJ-64-R,96942,Hyundai,i20,brown
+BF-024-V,98252,Skoda,Octavia,silver
+KGS-15-P,73677,Volvo,XC60,grey
+N-996-TK,96991,Volkswagen,Passat,blue
+P-783-ZF,51831,Tesla,Model 3,blue
+34-NDS-8,52719,Ford,Kuga,blue
+N-272-ZN,16704,Volvo,XC60,silver
+SBD-72-S,77495,Tesla,Model 3,blue
+DS-614-S,76825,Ford,Kuga,green
+BHN-62-R,82580,Skoda,Kodiaq,white
+31-BDD-2,96387,Audi,A1,green
+V-395-PN,19112,Kia,Niro,white
+BPD-34-F,16790,Peugeot,208,white
+31-XGB-7,15612,Toyota,Prius,blue
+RB-649-B,46835,Renault,Captur,grey
+KHG-43-G,35990,Peugeot,3008,silver
+S-924-PZ,38137,Volvo,V60,silver
+XLZ-44-G,47811,Renault,Captur,blue
+R-384-KP,80799,Kia,Sportage,yellow
+38-KPH-8,54074,Toyota,Yaris,grey
+L-086-VB,27418,Ford,Focus,blue
+ZZD-49-Z,26531,Peugeot,208,blue
+58-VNN-8,33628,BMW,3 Series,blue
+T-186-FR,54947,Opel,Astra,yellow
+FJ-617-P,35464,Toyota,Corolla,yellow
+29-RBT-4,10582,Peugeot,2008,blue
+DF-744-G,59715,Skoda,Octavia,silver
+52-ZRH-1,86342,Kia,Niro,grey
+HK-015-R,35996,Renault,Captur,silver
+49-XJD-9,57922,Kia,Ceed,blue
+PN-147-H,97594,Toyota,Yaris,green
+T-817-KK,72010,Skoda,Fabia,grey
+BD-259-P,23520,Audi,A3,silver
+TT-305-Z,36253,Audi,A3,grey
+Z-781-GF,77360,Volvo,V60,white
+HL-602-J,98001,Volkswagen,Polo,grey
+DRZ-55-Z,57985,Toyota,RAV4,grey
+ZN-907-R,71609,Skoda,Fabia,black
+FL-507-H,30558,Fiat,Panda,red
+00-ZHS-9,45888,Volkswagen,Golf,white
+TX-740-G,54016,Ford,Kuga,white
+VZ-568-F,55212,Kia,Ceed,blue
+TXK-00-Z,72230,Hyundai,i10,white
+SB-840-G,78618,BMW,3 Series,red
+BJ-474-F,95122,Skoda,Octavia,white
+J-584-LJ,13225,Mercedes-Benz,C-Class,blue
+12-ZKH-4,94711,Tesla,Model 3,white
+S-959-FN,75865,Renault,Clio,orange
+RRL-85-J,28441,Opel,Mokka,white
+R-419-NT,42094,Volkswagen,Polo,blue
+HTG-02-N,10303,Hyundai,Tucson,black
+NH-269-V,73784,Volkswagen,Golf,white
+84-SLL-3,35225,Mercedes-Benz,C-Class,white
+F-456-NJ,23389,Volkswagen,Polo,green
+42-XRR-6,92601,Tesla,Model 3,blue
+28-BHX-7,30809,Fiat,500,grey
+VNZ-75-T,25213,Kia,Ceed,silver
+37-VFG-1,73377,Opel,Corsa,grey
+ZZ-477-D,76940,Skoda,Octavia,silver
+22-GGX-1,77982,BMW,3 Series,silver
+91-SXB-3,60696,Ford,Fiesta,blue
+HZ-858-P,46053,Kia,Niro,black
+B-221-ZG,90441,Skoda,Octavia,white
+34-XNZ-3,19813,Fiat,Tipo,green
+HS-926-F,34485,Peugeot,2008,grey
+K-593-PR,53432,Toyota,Corolla,grey
+63-PJX-9,90375,Hyundai,i20,silver
+RR-995-L,11236,Opel,Mokka,silver
+LXP-77-Z,76046,Skoda,Kodiaq,red
+SF-887-N,60171,Ford,Fiesta,blue
+35-KTL-4,59531,Tesla,Model 3,white
+42-XJK-8,82660,Mercedes-Benz,A-Class,orange
+H-812-JP,29346,Mercedes-Benz,C-Class,silver
+VJ-954-N,85031,Tesla,Model Y,grey
+XS-113-V,88254,Volkswagen,Golf,silver
+91-JHB-5,98163,Audi,A3,yellow
+Z-135-XR,57266,Renault,Twingo,yellow
+KK-313-X,89008,Fiat,Panda,white
+S-823-LX,84275,Skoda,Kodiaq,grey
+JDS-72-T,14386,Volkswagen,Polo,grey
+N-791-NX,46350,Mercedes-Benz,C-Class,green
+DJP-45-R,80880,Opel,Corsa,silver
+26-KRV-8,56116,Hyundai,i20,silver
+VT-757-D,98891,Ford,Fiesta,silver
+JD-364-P,57839,Volvo,V60,grey
+N-033-TD,46862,Kia,Ceed,grey
+RRR-88-G,31239,Ford,Kuga,white
+D-007-KL,43682,Toyota,RAV4,red
+V-594-RF,35884,Audi,A1,blue
+STH-31-F,54163,Hyundai,i10,grey
+B-843-PX,68120,Mercedes-Benz,GLA,white
+45-JPZ-0,24574,Mercedes-Benz,C-Class,blue
+SZ-847-J,13314,BMW,1 Series,white
+LZ-232-B,19205,Renault,Clio,red
+T-341-BL,58432,Opel,Mokka,white
+09-DPD-5,62878,Hyundai,i10,grey
+FH-917-V,55276,Renault,Twingo,grey
+D-205-XF,89037,Toyota,Corolla,silver
+Z-659-PR,88030,Fiat,Panda,orange
+Z-927-TJ,47730,Audi,A1,blue
+PN-508-S,89060,Ford,Fiesta,grey
+D-995-FJ,83192,Tesla,Model 3,brown
+FJN-15-R,69844,Fiat,Tipo,red
+PLS-24-G,66491,Volkswagen,Golf,black
+57-TPV-5,61352,Volkswagen,Golf,red
+R-020-DF,62440,Toyota,Aygo,blue
+R-708-BJ,80215,Mercedes-Benz,A-Class,silver
+DRL-63-J,83575,Peugeot,308,blue
+SBH-08-J,44758,Renault,Clio,grey
+DJ-071-P,91223,Skoda,Fabia,grey
+97-ZBJ-1,16704,Skoda,Kodiaq,blue
+63-KDJ-0,12533,Kia,Ceed,white
+FZF-62-F,19435,Volvo,V60,silver
+64-LJJ-7,76349,Skoda,Fabia,silver
+LR-659-P,67445,Tesla,Model 3,blue
+21-ZNH-0,11557,Mercedes-Benz,GLA,red
+T-854-RX,30171,Peugeot,2008,silver
+63-TNN-0,37267,Fiat,Tipo,brown
+J-317-GH,91237,Volkswagen,Up,grey
+TD-416-P,34366,BMW,3 Series,white
+ZX-836-G,64680,Volvo,V40,white
+BGS-13-V,67777,Opel,Corsa,white
+46-JBG-5,68111,Fiat,500,blue
+82-KLZ-8,78613,Audi,A1,black
+DP-451-D,28525,Skoda,Octavia,red
+S-212-DZ,47142,Ford,Focus,blue
+B-062-HX,55378,Peugeot,308,grey
+NBN-82-H,19524,Ford,Focus,grey
+23-GJH-3,87454,Opel,Corsa,red
+L-373-SN,13705,BMW,X1,white
+FJ-060-G,80149,Mercedes-Benz,C-Class,grey
+H-685-BZ,29707,Renault,Captur,black
+HKR-78-P,71531,Tesla,Model Y,blue
+R-581-HZ,67996,Audi,Q3,silver
+15-DJT-4,40739,Ford,Kuga,grey
+04-PJZ-5,22063,Audi,A3,black
+TH-080-H,47220,Audi,A4,red
+22-FFF-2,41966,Toyota,Yaris,grey
+HV-154-B,96701,Hyundai,Kona,silver
+82-VSK-1,89289,Skoda,Kodiaq,brown
+R-020-NL,23405,Toyota,RAV4,blue
+F-383-NF,89328,Opel,Mokka,orange
+R-255-RZ,63389,Ford,Kuga,silver
+V-660-BB,73538,Skoda,Fabia,grey
+RS-416-G,47015,Opel,Corsa,blue
+Z-730-XD,72042,Fiat,500,white
+H-258-SJ,62467,Toyota,Prius,silver
+61-KBZ-9,55769,Kia,Ceed,black
+GVN-24-G,20822,Renault,Captur,white
+FVL-00-K,42238,BMW,1 Series,blue
+XN-091-F,67086,Tesla,Model Y,black
+Z-011-BJ,32560,Volvo,XC40,white
+NHL-99-D,95968,BMW,X1,white
+DJ-149-J,19619,Mercedes-Benz,C-Class,white
+K-317-HG,41474,Tesla,Model 3,brown
+X-691-DP,40963,Renault,Megane,blue
+VF-489-J,97829,Fiat,Tipo,black
+J-090-HR,56771,Opel,Corsa,black
+30-XTF-6,93589,Fiat,Tipo,blue
+LTN-85-P,99489,BMW,1 Series,black
+HRX-24-S,57714,Ford,Kuga,red
+J-292-HB,68043,Volkswagen,Golf,red
+04-SNB-3,66618,Volvo,V40,brown
+08-HSR-0,43399,Mercedes-Benz,C-Class,white
+H-399-FD,54245,Renault,Clio,black
+D-602-NS,65905,Skoda,Octavia,blue
+LTK-07-F,94000,BMW,X1,grey
+T-904-JL,76122,Fiat,Tipo,blue
+S-287-RG,52810,Hyundai,Tucson,blue
+TZZ-10-K,71820,Mercedes-Benz,C-Class,black
+D-669-FB,93222,Hyundai,Kona,orange
+V-842-LG,21797,Peugeot,308,blue
+X-783-HF,21338,Audi,A4,red
+GFR-62-H,74965,Fiat,Tipo,black
+RZH-04-B,27079,Ford,Kuga,green
+B-829-PH,85840,Kia,Ceed,blue
+58-PJF-7,34526,Opel,Astra,white
+17-PRH-3,23492,Peugeot,2008,grey
+65-RTL-9,24902,Fiat,500,black
+ZXG-03-Z,87311,BMW,X1,black
+V-491-LR,15437,Audi,A4,grey
+N-257-VN,22038,Volkswagen,Up,blue
+FNL-97-L,79809,BMW,X1,grey
+PN-115-X,27196,Skoda,Kodiaq,black
+K-204-XJ,57034,Volkswagen,Golf,grey
+X-619-KJ,37061,Peugeot,208,black
+FH-624-S,96578,Ford,Fiesta,white
+RP-064-Z,31610,Opel,Corsa,blue
+LPG-49-P,30293,Renault,Twingo,blue
+G-862-DT,78167,Ford,Kuga,blue
+DK-003-N,47001,Audi,Q3,red
+JV-529-S,48015,Audi,Q3,silver
+XL-499-S,10320,Toyota,Prius,black
+F-673-KZ,70643,Renault,Captur,blue
+HH-802-X,64283,Opel,Mokka,blue
+JPD-45-L,77073,Fiat,Panda,blue
+ZN-990-D,21065,Kia,Picanto,black
+96-HNG-3,95781,Skoda,Fabia,grey
+SRB-57-N,15196,Tesla,Model Y,grey
+FD-025-V,23651,Hyundai,Tucson,blue
+XV-665-Z,71310,Ford,Kuga,grey
+VPZ-89-H,70891,Hyundai,i10,silver
+66-FPN-8,68692,Hyundai,i10,red
+RZ-112-H,68323,Ford,Kuga,orange
+87-BRD-1,30130,Peugeot,208,red
+L-555-TK,41121,Toyota,Yaris,black
+KDF-17-G,10615,Opel,Corsa,grey
+LG-694-V,40141,BMW,X1,silver
+TZ-964-K,42238,Ford,Fiesta,black
+DX-523-L,26959,Opel,Astra,blue
+P-567-JX,25646,Audi,A3,grey
+B-666-SG,75830,Kia,Niro,silver
+GJ-654-J,49916,BMW,3 Series,silver
+KTD-88-L,30236,Mercedes-Benz,GLA,red
+90-HHX-2,72085,Tesla,Model Y,black
+NL-404-S,15549,Peugeot,308,green
+ZZZ-55-X,50055,BMW,1 Series,red
+N-255-JD,47479,Fiat,500,white
+ZGV-17-Z,66337,Renault,Twingo,black
+ZPS-30-X,90614,Skoda,Fabia,grey
+ZD-469-T,67351,Hyundai,Tucson,silver
+TB-162-S,49951,Fiat,Panda,grey
+VDJ-16-N,74584,Renault,Megane,blue
+10-PND-0,36756,Mercedes-Benz,GLA,silver
+G-150-VS,82475,BMW,1 Series,blue
+V-360-HZ,62689,BMW,X1,grey
+LN-990-L,28965,Hyundai,i20,green
+76-JJT-0,94652,Opel,Astra,grey
+04-BLT-1,59163,Toyota,Yaris,grey
+R-288-GV,44367,Mercedes-Benz,C-Class,white
+TS-735-N,91692,Volvo,XC40,silver
+DVX-04-N,20620,BMW,X1,red
+LZ-387-H,31561,Hyundai,i20,black
+DT-562-B,44731,Tesla,Model 3,silver
+51-XXB-3,56573,BMW,3 Series,silver
+PR-395-H,53968,Mercedes-Benz,C-Class,black
+HFN-61-G,46467,Hyundai,Tucson,grey
+NB-733-V,10958,Fiat,Panda,grey
+74-XJJ-9,16424,Fiat,Panda,blue
+J-303-ZK,90726,Peugeot,3008,silver
+N-834-DN,43502,Toyota,Yaris,black
+P-146-ZK,57663,Tesla,Model Y,silver
+01-NXD-7,96032,Opel,Astra,red
+BTP-85-H,90651,Renault,Captur,black
+ZJH-18-K,94594,Ford,Focus,black
+XGT-83-P,28072,BMW,3 Series,grey
+NF-343-G,23412,Kia,Niro,black
+FG-471-S,50131,Mercedes-Benz,A-Class,grey
+77-VHH-6,12234,Ford,Kuga,black
+11-KFZ-0,62198,Fiat,Tipo,silver
+V-237-HJ,43269,Kia,Picanto,silver
+NKR-64-H,98398,Tesla,Model 3,blue
+S-043-DK,50621,Volkswagen,Passat,red
+N-937-PV,57372,BMW,1 Series,black
+31-BLK-6,39574,Audi,A4,orange
+FRK-29-L,32026,Audi,A1,green
+39-PPJ-7,57407,BMW,X1,black
+60-DLJ-6,30082,Mercedes-Benz,C-Class,grey
+HDP-26-P,33837,Peugeot,208,black
+NTJ-81-R,67054,Fiat,Tipo,grey
+18-HLB-7,15444,Tesla,Model Y,white
+S-554-LN,39205,Volkswagen,Polo,blue
+70-TRV-3,76297,Audi,Q3,silver
+BD-181-H,27658,Skoda,Kodiaq,red
+89-RSL-2,82336,Volkswagen,Polo,blue
+88-JFR-2,57772,Renault,Clio,grey
+JD-152-G,50361,Kia,Ceed,white
+H-335-PH,32950,Kia,Picanto,blue
+DX-597-F,83557,Peugeot,208,black
+03-BSN-9,67841,Skoda,Octavia,silver
+RLL-85-J,26724,Toyota,Aygo,yellow
+N-027-JV,30315,Volvo,XC40,white
+ZJ-848-F,37701,BMW,3 Series,red
+JDT-74-T,63937,Skoda,Fabia,blue
+BJN-79-J,38964,Skoda,Fabia,black
+S-692-GP,11481,Skoda,Octavia,silver
+BTV-50-Z,17004,Audi,A1,grey
+SKX-00-S,32945,Volvo,XC40,white
+ZZ-817-P,93651,Opel,Corsa,orange
+GL-854-H,69673,Tesla,Model 3,silver
+VBJ-06-H,90133,Mercedes-Benz,C-Class,silver
+ZP-022-F,80271,Peugeot,2008,black
+PF-354-V,10686,Tesla,Model Y,orange
+TXH-53-B,86142,Volvo,XC40,white
+DVF-90-N,57162,Fiat,Tipo,black
+HS-652-L,25370,Toyota,Aygo,grey
+61-LHR-0,20690,Renault,Captur,blue
+F-708-JG,42954,Toyota,Yaris,black
+12-VFN-6,74159,Tesla,Model 3,blue
+VR-275-D,88640,Volvo,XC40,white
+59-PHS-7,40964,Skoda,Octavia,black
+SLZ-30-G,79166,Opel,Mokka,silver
+97-VGS-0,19182,Toyota,Corolla,white
+NTV-01-S,21367,Kia,Picanto,grey
+01-LRG-8,33387,Toyota,Corolla,white
+BFV-30-F,38796,Opel,Astra,black
+76-DLK-5,19648,Volvo,V60,white
+RH-711-F,78607,Audi,A4,white
+DFJ-10-T,10899,BMW,3 Series,white
+FP-664-K,33210,Mercedes-Benz,A-Class,grey
+BPN-31-N,76499,Renault,Twingo,grey
+R-228-RR,48461,Ford,Kuga,black
+H-333-GH,63241,Toyota,RAV4,yellow
+D-907-JL,19458,Mercedes-Benz,GLA,grey
+KZD-64-X,92806,Kia,Ceed,red
+F-047-BH,20301,Hyundai,Kona,yellow
+T-772-XB,76105,Peugeot,2008,grey
+D-863-DJ,86927,Kia,Sportage,white
+SH-048-D,42477,Toyota,Yaris,white
+38-JFG-4,29993,Mercedes-Benz,GLA,grey
+HF-034-B,49106,Toyota,RAV4,silver
+ZLV-66-S,51371,Volvo,V60,blue
+PRF-89-P,73293,Hyundai,Tucson,blue
+V-591-VK,50441,Volvo,V60,white
+36-FKN-5,11889,Volvo,V60,blue
+LBD-51-K,35185,Skoda,Octavia,black
+HS-056-X,60377,Kia,Niro,grey
+G-231-JZ,77751,Opel,Astra,grey
+H-749-GK,79942,Fiat,Panda,blue
+H-929-XZ,21576,Tesla,Model 3,white
+BH-393-T,45487,Audi,A4,black
+P-278-NH,63456,Opel,Corsa,grey
+27-VBJ-8,72018,Renault,Megane,black
+K-758-FF,51280,Tesla,Model Y,grey
+PBB-25-N,74371,Toyota,Yaris,grey
+TLS-12-F,90131,Skoda,Kodiaq,black
+KHG-89-Z,29406,Volkswagen,Passat,white
+SZZ-52-F,11579,Peugeot,208,orange
+ZH-965-D,15800,Volkswagen,ID.3,silver
+55-LDF-8,81719,Fiat,Panda,blue
+LS-627-Z,76825,Mercedes-Benz,C-Class,orange
+X-021-XD,23138,Mercedes-Benz,GLA,grey
+ZNZ-05-R,41646,Volkswagen,Polo,white
+TFP-99-G,75977,Fiat,Panda,silver
+D-316-VP,46871,Skoda,Kodiaq,blue
+FT-123-F,90117,Opel,Astra,grey
+NNK-57-L,38857,Audi,A4,white
+LX-730-D,88175,Peugeot,208,black
+24-TNV-0,63810,Opel,Corsa,white
+58-LKV-8,60669,Mercedes-Benz,A-Class,black
+D-360-BZ,96562,Opel,Astra,black
+N-079-FH,42209,BMW,X1,black
+P-551-JZ,82169,Hyundai,i20,green
+00-SZK-8,31652,Fiat,500,grey
+GJR-58-J,93219,Skoda,Octavia,blue
+HVB-43-L,11145,Renault,Megane,red
+82-XRV-0,16427,Peugeot,3008,black
+JTG-53-D,13061,Opel,Corsa,black
+19-XFZ-4,53123,Skoda,Fabia,blue
+F-679-RT,14831,Kia,Ceed,blue
+VVB-91-B,68269,Volvo,XC40,blue
+ZKT-24-X,14408,Ford,Focus,green
+NR-130-T,29533,Volvo,XC40,black
+K-474-FD,68926,Ford,Kuga,black
+XD-588-H,72513,Volvo,XC40,blue
+JG-322-T,33415,Renault,Captur,yellow
+BFX-59-V,90361,Kia,Picanto,orange
+JD-292-F,53397,Audi,A4,white
+S-050-SJ,91297,Volkswagen,Polo,grey
+82-FNB-3,76714,Peugeot,308,white
+R-487-VF,10574,Skoda,Fabia,silver
+64-VLK-2,12916,Kia,Sportage,orange
+X-508-SP,31387,Opel,Astra,black
+ZV-129-X,85800,Peugeot,308,black
+JZV-37-B,76393,Kia,Ceed,white
+TH-426-P,73595,Volkswagen,ID.3,yellow
+19-NHB-0,43713,BMW,3 Series,white
+HDP-74-S,26435,Toyota,Aygo,green
+LGX-27-K,14292,Mercedes-Benz,A-Class,silver
+RBG-24-L,82243,Hyundai,Kona,orange
+ZDP-26-L,81795,Mercedes-Benz,C-Class,silver
+ZDX-95-H,44543,Kia,Picanto,silver
+55-HFN-8,38099,Tesla,Model 3,white
+H-300-HT,71961,Renault,Captur,grey
+P-714-BH,40649,Volkswagen,Up,black
+JB-442-K,74255,Skoda,Octavia,red
+GPR-51-X,73494,Opel,Astra,green
+GX-795-K,27248,Skoda,Octavia,yellow
+J-592-PZ,54903,Audi,A3,black
+J-616-ZN,22247,Hyundai,Tucson,black
+SSN-41-N,72656,BMW,X1,blue
+Z-125-PN,96589,Skoda,Fabia,black
+K-427-RL,28282,Volvo,V60,grey
+08-BXT-2,77847,Tesla,Model Y,yellow
+SZ-132-D,86888,Skoda,Octavia,grey
+VN-956-P,31469,Opel,Corsa,yellow
+36-PZX-4,99071,Toyota,Yaris,grey
+38-KFJ-8,52101,Kia,Niro,grey
+VBS-76-L,98483,Skoda,Fabia,grey
+S-664-HK,56267,Peugeot,3008,grey
+FKZ-50-F,42385,Ford,Fiesta,grey
+V-951-RB,44149,Hyundai,i10,white
+HPB-01-H,64089,Kia,Niro,white
+47-BHB-5,93111,Renault,Captur,red
+DRR-06-K,91001,BMW,3 Series,blue
+L-526-HV,42390,Peugeot,208,brown
+29-FPJ-8,40651,Opel,Astra,grey
+PS-501-S,12817,Peugeot,2008,grey
+26-NXK-5,25055,Renault,Captur,grey
+V-900-LF,72365,Volvo,V60,grey
+H-093-GB,40783,Peugeot,308,red
+S-587-TP,90042,Tesla,Model 3,brown
+DJ-433-Z,60230,Mercedes-Benz,A-Class,grey
+GD-332-T,60377,Mercedes-Benz,GLA,white
+88-VFK-3,33312,Opel,Astra,grey
+95-XKJ-6,67689,BMW,1 Series,silver
+53-SRR-7,42219,Opel,Corsa,silver
+42-LFF-6,63544,Kia,Picanto,red
+DRD-45-N,56403,Opel,Corsa,green
+JSN-05-T,94609,Peugeot,3008,black
+TPH-21-D,49250,Mercedes-Benz,A-Class,blue
+BXL-26-K,75972,Tesla,Model Y,white
+L-657-FZ,52003,Opel,Astra,silver
+X-388-ZX,51827,Fiat,500,red
+89-GXZ-2,82744,Ford,Fiesta,blue
+H-709-NL,22017,Audi,Q3,grey
+NJ-407-P,80889,Peugeot,2008,grey
+GK-543-J,50060,Fiat,Panda,grey
+TDK-77-R,67227,Peugeot,3008,blue
+SNK-14-G,13437,Volvo,XC60,silver
+DLX-49-H,70548,Ford,Fiesta,black
+83-ZKB-8,29241,Audi,Q3,silver
+11-TFD-2,85670,Opel,Mokka,grey
+ZS-148-R,22371,Opel,Mokka,grey
+SJJ-26-K,39281,Hyundai,Tucson,red
+27-DRV-4,63840,Hyundai,i20,green
+H-415-PL,57956,Hyundai,Kona,red
+BJ-093-V,82514,Fiat,Panda,blue
+F-304-BX,55938,Fiat,Panda,white
+DBJ-80-H,12317,Opel,Mokka,grey
+40-KPZ-3,79436,Tesla,Model Y,silver
+PN-195-R,95831,Fiat,Panda,silver
+JRX-90-H,30171,Skoda,Kodiaq,blue
+FRF-93-H,29029,BMW,1 Series,blue
+38-BFX-0,68865,Ford,Fiesta,silver
+70-STB-8,11219,Mercedes-Benz,GLA,black
+61-DNS-0,44304,Toyota,Corolla,silver
+PXZ-06-R,75468,Volkswagen,Passat,white
+31-LXT-4,34154,Peugeot,3008,blue
+Z-144-GF,56517,Ford,Focus,grey
+T-476-SJ,24306,Mercedes-Benz,A-Class,silver
+S-024-VK,84603,Skoda,Kodiaq,blue
+L-017-PK,73285,Peugeot,308,black
+X-504-DR,54580,Toyota,RAV4,grey
+P-446-ZN,93020,Tesla,Model Y,brown
+N-840-KG,99541,Volvo,V40,blue
+L-579-KZ,88551,Volkswagen,ID.3,black
+P-349-RG,77046,Kia,Picanto,blue
+R-688-VT,34154,BMW,3 Series,orange
+HSG-76-J,25818,Renault,Twingo,silver
+DS-877-P,37895,Opel,Astra,silver
+39-SBS-0,67875,Hyundai,Tucson,blue
+VVF-82-R,39624,Kia,Ceed,black
+53-XFX-6,19396,Renault,Captur,white
+VXG-88-V,89150,Renault,Clio,black
+30-XRF-5,88122,Volkswagen,Golf,black
+V-015-BZ,35448,Tesla,Model Y,grey
+29-LXX-4,59354,Opel,Mokka,grey
+05-JSG-8,63389,Skoda,Octavia,grey
+H-905-KR,17499,Ford,Kuga,blue
+RDF-63-T,14039,Tesla,Model Y,white
+30-VHS-0,22525,Kia,Niro,blue
+XG-267-R,70865,Fiat,500,silver
+DHJ-03-X,70247,BMW,3 Series,green
+HKJ-47-P,79368,Hyundai,i20,black
+19-KZX-2,10986,Skoda,Kodiaq,green
+10-PSJ-4,37993,Kia,Ceed,grey
+S-908-BK,80193,Toyota,Corolla,black
+NTZ-34-F,37993,Kia,Niro,green
+82-HZX-6,84408,Ford,Kuga,white
+LBF-47-K,91631,Volkswagen,Up,blue
+L-860-LH,97005,Audi,Q3,grey
+J-961-GK,56174,BMW,3 Series,yellow
+JBF-12-N,85103,Volkswagen,ID.3,blue
+ZZN-53-X,66400,Toyota,Aygo,blue
+R-341-ZR,95010,BMW,X1,red
+S-147-BS,14075,Peugeot,308,silver
+V-819-HN,28489,BMW,1 Series,silver
+52-PTN-2,31450,Skoda,Octavia,blue
+GTV-48-B,14707,BMW,3 Series,white
+06-GRP-2,60580,Volkswagen,Golf,black
+X-778-SV,63866,Renault,Clio,white
+KN-921-F,84344,Mercedes-Benz,C-Class,blue
+TR-286-L,63286,Mercedes-Benz,C-Class,green
+GD-744-H,88791,Opel,Astra,red
+69-SKF-8,97179,Volvo,XC40,red
+27-BTD-6,54978,Mercedes-Benz,C-Class,black
+R-708-FX,98691,Peugeot,208,white
+SBL-10-J,32762,Mercedes-Benz,A-Class,black
+LL-565-Z,95338,Audi,A4,yellow
+F-613-RG,80873,Skoda,Fabia,silver
+LL-366-L,58177,Tesla,Model Y,yellow
+X-343-DT,44788,Toyota,Yaris,black
+NFZ-53-G,63063,Hyundai,i20,silver
+HLG-48-K,48961,Mercedes-Benz,GLA,blue
+P-486-VS,51254,Hyundai,i20,white
+15-NNH-9,30707,Opel,Mokka,yellow
+VJF-04-Z,85920,Peugeot,208,silver
+06-TLS-5,28337,Volkswagen,ID.3,black
+21-ZKN-2,39151,BMW,3 Series,orange
+P-272-SV,13339,Kia,Sportage,blue
+FJX-54-H,16744,Skoda,Octavia,red
+N-079-BD,26759,Toyota,Corolla,white
+HN-650-N,19840,Ford,Focus,brown
+P-423-HF,12619,Kia,Ceed,red
+JRH-41-R,41551,Mercedes-Benz,GLA,grey
+99-BNP-2,36227,BMW,1 Series,blue
+JFP-05-S,25766,Hyundai,i20,white
+02-KDS-2,89933,Peugeot,2008,silver
+FKF-45-N,98365,Renault,Clio,blue
+ZG-440-J,43967,Skoda,Octavia,black
+HZG-58-T,67270,Renault,Captur,grey
+34-LHB-8,42209,Volvo,XC40,grey
+89-ZPZ-6,99012,BMW,3 Series,silver
+H-633-BN,21189,Peugeot,3008,black
+B-012-ZX,61009,Skoda,Octavia,grey
+PG-473-N,72513,Fiat,Panda,grey
+NPK-72-J,36698,BMW,1 Series,white
+66-KRB-0,38371,Hyundai,Tucson,blue
+VR-385-B,12707,Renault,Megane,grey
+BX-820-J,61419,Hyundai,i20,blue
+FL-181-X,37591,Audi,A3,silver
+XD-046-N,27921,Volkswagen,Up,grey
+V-977-LT,98891,Kia,Ceed,white
+ZP-300-V,34922,Fiat,Panda,white
+86-PDL-0,23960,Opel,Corsa,grey
+HFN-70-J,40884,BMW,X1,orange
+96-BHT-4,61064,Opel,Corsa,yellow
+49-ZXH-1,90146,Volvo,XC40,silver
+H-886-DN,40772,Volkswagen,Up,black
+KTN-24-K,74555,Volvo,XC40,orange
+72-NVT-0,10348,Kia,Picanto,yellow
+GNK-42-F,40242,Opel,Corsa,grey
+T-899-HK,97693,Tesla,Model Y,grey
+HZ-764-X,83196,Tesla,Model 3,green
+BNS-03-T,52171,Kia,Picanto,black
+HPJ-26-N,65814,Kia,Ceed,grey
+N-538-BJ,48917,Tesla,Model Y,silver
+PPJ-08-T,20618,Hyundai,Tucson,blue
+X-398-KV,35673,Hyundai,i20,black
+JZJ-80-B,23389,Skoda,Fabia,green
+BX-175-T,39800,Ford,Fiesta,grey
+L-653-ZD,88434,BMW,X1,black
+G-670-KN,65867,Ford,Fiesta,brown
+82-FNN-3,42586,Skoda,Octavia,silver
+29-RGH-9,46620,BMW,3 Series,blue
+RL-412-P,53454,Opel,Corsa,green
+B-680-FT,15805,Volvo,V60,red
+ZSN-97-R,50058,Fiat,Tipo,white
+22-VLD-4,56932,Opel,Astra,silver
+90-BLZ-2,44393,BMW,3 Series,orange
+BK-381-H,27094,Ford,Kuga,black
+NJ-164-F,32025,BMW,1 Series,blue
+GK-045-P,18488,Ford,Focus,blue
+20-GBH-2,25451,Fiat,Tipo,black
+N-362-TL,60814,Kia,Picanto,black
+27-FNJ-4,24650,Hyundai,Kona,blue
+VG-523-S,21875,Toyota,Corolla,silver
+HR-179-L,51677,Mercedes-Benz,GLA,black
+JK-988-D,16347,Kia,Ceed,blue
+V-049-XB,14888,Renault,Megane,brown
+GB-191-R,39231,Audi,A1,silver
+SP-661-T,45726,Fiat,Panda,grey
+N-492-RJ,12957,Kia,Niro,red
+H-047-DH,29232,Fiat,Tipo,white
+18-PRP-9,88034,Peugeot,3008,yellow
+XZT-51-T,87968,Opel,Astra,white
+Z-678-ND,52356,Fiat,Panda,grey
+JKV-89-P,72511,Renault,Megane,grey
+FST-42-B,87306,Volvo,XC60,black
+41-DHB-4,47200,Kia,Picanto,red
+V-563-DZ,13380,Kia,Ceed,blue
+39-KXV-7,49073,Fiat,Tipo,yellow
+PFV-22-P,40456,Volkswagen,Passat,white
+DS-165-K,49180,Audi,A1,black
+R-209-NP,30065,Volvo,V40,white
+Z-773-DX,20573,Renault,Captur,orange
+77-RFB-0,59989,Kia,Picanto,silver
+JD-629-N,21201,Opel,Astra,black
+DD-124-G,37616,Peugeot,308,black
+GLS-98-G,41164,Renault,Captur,black
+HK-025-D,85687,BMW,1 Series,white
+L-689-GD,61628,Renault,Twingo,silver
+42-XXN-9,76281,Mercedes-Benz,GLA,silver
+J-668-GL,45739,Fiat,500,silver
+30-KRF-7,13581,Peugeot,3008,white
+FB-232-N,83028,Volvo,XC40,orange
+GS-145-K,46580,Renault,Clio,silver
+SJ-173-L,55513,Volvo,V40,silver
+KDL-23-R,53010,Ford,Fiesta,grey
+GZ-877-J,85296,Volkswagen,Up,black
+BV-989-R,16445,Hyundai,i20,white
+48-XKB-5,94662,Skoda,Kodiaq,brown
+X-087-FV,93335,Hyundai,Tucson,black
+11-PGB-4,77828,Kia,Sportage,brown
+69-HTZ-4,44542,BMW,3 Series,grey
+67-HBJ-4,42129,Tesla,Model 3,brown
+98-TPS-2,85099,BMW,3 Series,black
+F-522-JP,77440,Volvo,XC60,red
+BJZ-24-F,32783,Ford,Fiesta,blue
+SZ-808-L,33293,Audi,A4,silver
+D-526-VF,42239,Opel,Mokka,blue
+JD-287-D,16620,Opel,Astra,silver
+B-432-BK,21841,Audi,A4,grey
+JN-616-T,41228,Volvo,V40,blue
+VD-339-R,67225,Toyota,Prius,silver
+V-645-TF,37892,Volvo,V60,black
+LVF-00-B,14976,Ford,Focus,silver
+K-300-VH,86043,Peugeot,308,grey
+26-GXJ-5,67067,Renault,Twingo,silver
+X-091-FS,83424,Mercedes-Benz,GLA,grey
+N-251-SK,95456,Hyundai,Tucson,grey
+H-507-JV,37464,Volkswagen,Up,silver
+HR-289-F,55110,Volkswagen,Golf,black
+44-FXR-3,60044,Fiat,Panda,silver
+GDX-49-X,43149,Mercedes-Benz,GLA,white
+59-BRB-7,42477,BMW,X1,red
+R-066-FT,49423,Volkswagen,Up,black
+VLH-11-T,32239,Hyundai,Kona,grey
+91-FJR-1,48856,Tesla,Model Y,silver
+DL-314-B,56945,Ford,Kuga,grey
+T-810-JN,79085,Kia,Sportage,blue
+G-744-LR,14021,Tesla,Model Y,white
+51-JGX-3,59227,Volkswagen,Up,grey
+T-375-VN,44932,Fiat,Tipo,white
+LVZ-72-S,33455,Kia,Niro,silver
+N-602-RV,37532,Volkswagen,Up,grey
+ZS-083-H,95717,Hyundai,Tucson,black
+16-LFV-0,34998,Fiat,Panda,green
+20-JZB-5,27535,Hyundai,Tucson,black
+LBX-35-G,94308,Kia,Niro,white
+73-GRZ-7,95641,Hyundai,Kona,grey
+G-365-GP,67630,Fiat,Panda,blue
+97-FPB-1,25644,Toyota,RAV4,black
+J-123-PZ,70942,Renault,Captur,white
+RBN-58-L,22004,Peugeot,3008,grey
+RTX-59-R,66248,Ford,Fiesta,white
+ZTG-42-H,25257,Renault,Megane,blue
+F-264-HK,10819,Mercedes-Benz,C-Class,green
+F-220-GT,50711,Peugeot,208,brown
+ZKV-26-P,64250,Volvo,V60,grey
+BB-333-R,43759,Audi,Q3,white
+J-342-PV,32630,Opel,Mokka,black
+N-089-LN,67360,Renault,Clio,silver
+SRD-62-R,77303,Renault,Megane,black
+RB-309-K,28416,Ford,Fiesta,grey
+L-067-LS,70895,Mercedes-Benz,A-Class,white
+BL-659-N,68168,Opel,Corsa,silver
+F-702-RV,61304,Toyota,Yaris,black
+NVX-22-N,35448,Mercedes-Benz,C-Class,brown
+ZZR-88-R,72871,Tesla,Model 3,grey
+95-HPR-0,10929,BMW,3 Series,brown
+64-HFV-5,13066,Renault,Captur,white
+TN-287-D,24343,Opel,Mokka,silver
+N-247-HX,72992,Toyota,Corolla,red
+RV-466-D,63470,Audi,A4,black
+L-290-RT,93771,Renault,Twingo,brown
+BK-927-J,58917,Mercedes-Benz,C-Class,yellow
+81-FFN-7,55725,Volvo,XC40,black
+JR-576-T,95213,Hyundai,Tucson,black
+68-ZGB-3,28126,Tesla,Model Y,yellow
+89-HNN-0,44903,Hyundai,i10,black
+K-673-LZ,54749,Mercedes-Benz,C-Class,blue
+R-556-PP,96189,Mercedes-Benz,A-Class,grey
+83-JHG-6,15551,Hyundai,Tucson,grey
+F-050-ZF,65330,Audi,A3,white
+P-873-KD,40192,Peugeot,208,black
+NDP-47-V,54222,Opel,Mokka,grey
+NTF-09-F,91627,Toyota,RAV4,brown
+84-JFP-9,73006,Audi,A1,grey
+N-456-XH,53644,Tesla,Model Y,grey
+LV-188-Z,29972,Ford,Fiesta,white
+ZXZ-73-P,51101,Kia,Picanto,grey
+83-JZH-0,46312,Mercedes-Benz,C-Class,silver
+VB-902-X,73842,Ford,Focus,brown
+LV-028-K,61360,Fiat,Panda,white
+26-DZL-1,49543,Tesla,Model Y,blue
+59-ZDV-0,80644,Volkswagen,Polo,silver
+VSR-05-J,24511,Renault,Clio,black
+KS-192-N,74601,Toyota,Yaris,yellow
+L-805-PB,81768,Peugeot,308,silver
+H-912-JS,56000,Audi,A3,red
+50-PPD-5,42259,Audi,A4,grey
+RS-263-K,63869,Tesla,Model 3,grey
+LRK-94-K,53937,Opel,Corsa,black
+98-KFZ-3,59531,Volkswagen,Up,brown
+33-PZS-8,48007,Skoda,Fabia,green
+KVT-07-J,10075,Ford,Fiesta,silver
+LSX-07-X,94059,Ford,Focus,silver
+GH-097-X,64343,Kia,Sportage,green
+N-255-TS,39747,Tesla,Model Y,blue
+30-TXX-7,98083,Kia,Sportage,red
+KZ-150-X,23587,Hyundai,Tucson,blue
+FTN-87-K,69622,Toyota,RAV4,grey
+Z-548-SD,70511,Fiat,Tipo,black
+99-SPJ-6,24077,Tesla,Model 3,white
+DN-685-T,80428,Fiat,Panda,silver
+VFK-87-J,84302,BMW,3 Series,grey
+HDD-99-V,12333,BMW,1 Series,silver
+29-TZR-1,21119,Volvo,V40,red
+L-128-ZG,58993,Audi,A4,green
+80-KGZ-8,52466,Skoda,Octavia,red
+LX-527-L,42358,Ford,Focus,black
+36-FKZ-7,69041,Ford,Fiesta,blue
+RJF-56-D,91774,Volvo,XC40,silver
+GL-522-L,86997,Volvo,V40,white
+41-JGV-7,99453,Fiat,500,silver
+JR-076-Z,59964,BMW,3 Series,silver
+LH-051-T,12156,Fiat,Tipo,black
+48-KSB-7,56285,Peugeot,3008,silver
+82-SZZ-3,31963,Kia,Sportage,silver
+SVB-42-F,60290,Peugeot,2008,blue
+FNV-74-D,46450,Toyota,Corolla,silver
+XR-900-G,79372,Renault,Megane,white
+D-361-LS,39073,Volkswagen,Passat,grey
+D-388-DB,54508,Kia,Ceed,grey
+G-757-DB,88026,Volkswagen,Up,silver
+57-BJJ-8,53239,Volvo,XC40,blue
+L-064-JF,32566,Opel,Corsa,silver
+57-RDR-8,35017,Tesla,Model Y,grey
+LZB-51-D,82545,Renault,Twingo,black
+H-987-VN,75557,Mercedes-Benz,GLA,grey
+S-077-DS,88347,Tesla,Model Y,grey
+ZR-970-N,35216,Fiat,500,white
+00-VXT-1,72140,Peugeot,208,blue
+T-504-SH,56580,BMW,1 Series,black
+08-NLL-7,62285,Kia,Sportage,black
+H-926-RL,61525,Kia,Niro,green
+J-048-RP,72643,Tesla,Model Y,blue
+HHH-94-G,40225,Skoda,Fabia,grey
+TNJ-66-N,90107,Mercedes-Benz,GLA,black
+39-XHN-0,88019,Tesla,Model Y,grey
+F-921-KK,79664,Volvo,V40,white
+90-XNT-8,28090,Volvo,V60,white
+LD-518-S,26321,Audi,A1,blue
+L-830-DD,51733,Hyundai,i20,white
+X-020-ND,87496,Ford,Kuga,red
+KGF-41-T,27381,Opel,Astra,black
+PL-086-J,25136,Skoda,Fabia,orange
+XVS-71-J,93923,Fiat,500,black
+TLB-06-N,10391,Renault,Megane,blue
+ZP-351-K,89386,BMW,1 Series,grey
+J-943-SH,25132,Tesla,Model Y,blue
+F-066-SJ,32071,Tesla,Model Y,grey
+KV-747-H,97754,Volkswagen,Polo,grey
+F-423-TS,31679,Volvo,XC40,blue
+30-HLP-1,20545,Ford,Kuga,blue
+P-686-GT,21417,Hyundai,i20,blue
+01-PZB-8,38831,Fiat,500,blue
+Z-650-BX,27184,Peugeot,2008,silver
+LP-605-S,82531,Peugeot,308,black
+BFD-19-F,19112,Skoda,Fabia,red
+GV-295-N,10986,Skoda,Octavia,yellow
+ND-838-V,97821,Volvo,XC40,red
+25-ZPD-3,29715,Audi,A4,green
+65-VVP-0,91485,Skoda,Fabia,white
+S-955-ZD,29433,Volkswagen,Up,red
+SV-110-F,78702,Volkswagen,ID.3,green
+RF-233-D,94069,Hyundai,Tucson,red
+SGV-11-F,28573,Volkswagen,Polo,silver
+HV-076-F,60011,Skoda,Kodiaq,grey
+G-257-HF,60861,Toyota,RAV4,red
+TRL-21-G,79323,Renault,Twingo,blue
+TS-108-V,15630,Volvo,V40,white
+XR-470-N,59907,Audi,A4,grey
+61-XDV-5,76175,Peugeot,308,orange
+J-859-GX,61403,Kia,Ceed,grey
+78-PXB-5,39721,Skoda,Kodiaq,green
+XPK-36-X,50414,Audi,A3,blue
+RX-939-G,57390,Renault,Clio,brown
+V-185-VH,63352,Volvo,XC40,white
+03-HZB-3,64480,Audi,A1,silver
+J-787-SL,15033,Fiat,500,grey
+BLJ-39-L,15590,BMW,1 Series,orange
+K-915-KD,44834,Volvo,V40,grey
+H-622-ZX,23099,Tesla,Model 3,red
+KP-490-V,99914,Kia,Niro,red
+DHR-12-P,62114,Mercedes-Benz,GLA,brown
+45-DKB-9,99936,Fiat,Panda,red
+Z-813-TV,30709,Volkswagen,Polo,red
+FSK-18-H,69189,Fiat,Tipo,white
+VP-057-H,52337,Mercedes-Benz,GLA,grey
+P-832-ZD,55347,Renault,Megane,silver
+NR-429-H,55430,BMW,1 Series,green
+X-628-PZ,36460,Fiat,500,grey
+Z-917-HH,87398,BMW,3 Series,grey
+FLK-57-N,46413,Ford,Kuga,grey
+B-190-JJ,10174,Peugeot,2008,white
+ZS-803-T,93442,Hyundai,i10,grey
+11-KXZ-9,63066,Fiat,Panda,grey
+11-RBG-5,77806,Hyundai,Kona,black
+ZT-312-P,17946,Mercedes-Benz,A-Class,silver
+33-SGX-3,26903,Toyota,Aygo,black
+48-KXN-7,86015,Audi,A1,white
+F-517-GZ,39339,Peugeot,208,grey
+JN-144-R,21716,Ford,Focus,white
+P-983-JR,91696,Fiat,500,black
+GX-550-X,36460,Volkswagen,Golf,silver
+86-PBB-6,74374,Renault,Twingo,red
+31-KVD-7,19426,Tesla,Model 3,grey
+TP-427-K,73062,Fiat,Panda,blue
+FTB-67-K,63330,Audi,A4,blue
+DVT-77-S,38647,Ford,Fiesta,green
+27-NTH-1,95942,Mercedes-Benz,A-Class,red
+THP-09-B,79926,Audi,A3,white
+B-367-ZT,83234,Ford,Fiesta,grey
+JGB-70-P,24913,Opel,Mokka,red
+XD-674-D,41796,Fiat,500,blue
+VJ-320-N,14663,Toyota,RAV4,blue
+66-FKG-1,69249,Hyundai,Tucson,red
+PDS-27-K,39825,Kia,Ceed,white
+K-835-LB,17467,Skoda,Octavia,black
+P-332-GN,81739,Audi,A4,black
+GJ-664-B,57013,Hyundai,i20,green
+TZS-69-Z,19629,BMW,1 Series,grey
+GD-183-H,41128,Volvo,V40,silver
+FV-191-J,64401,Tesla,Model Y,black
+VST-98-B,66091,Toyota,Aygo,grey
+HVB-66-P,28105,Opel,Astra,white
+92-LLB-6,51594,Volvo,V40,green
+82-RZG-3,29790,Kia,Niro,grey
+JX-729-K,73246,Renault,Megane,green
+BD-330-B,98308,Volkswagen,Polo,black
+G-249-KH,54285,Toyota,Aygo,white
+G-053-SP,49371,Hyundai,Tucson,silver
+K-660-RS,10408,BMW,3 Series,black
+HTD-13-J,78734,BMW,3 Series,red
+PJ-146-D,35065,Tesla,Model Y,black
+F-875-HH,27164,Opel,Astra,blue
+SDD-02-X,27186,Audi,Q3,blue
+97-NDZ-9,27139,Renault,Captur,green
+KV-816-L,92451,Ford,Fiesta,grey
+XV-459-N,94207,BMW,1 Series,grey
+SVF-02-Z,99444,Opel,Mokka,red
+GL-377-G,91365,Opel,Corsa,white
+D-735-NV,75204,Renault,Captur,green
+84-SPN-3,73415,Ford,Kuga,black
+31-VLL-5,91256,Skoda,Fabia,black
+RGP-77-L,22583,Kia,Ceed,silver
+TZ-457-G,18174,Mercedes-Benz,GLA,black
+ZT-613-J,62350,Volvo,XC40,grey
+N-081-LD,54374,Audi,A3,grey
+LBV-33-P,92824,Opel,Corsa,grey
+05-XJG-7,59399,Volvo,XC40,blue
+V-917-ZN,53450,Mercedes-Benz,C-Class,silver
+BDS-60-P,75769,Volkswagen,Polo,orange
+71-KFX-6,33490,Fiat,500,black
+87-BVN-1,58370,Kia,Sportage,white
+KS-214-J,95166,Volkswagen,Passat,black
+VT-384-K,70587,Fiat,Panda,grey
+58-VTV-3,74965,Kia,Picanto,orange
+32-NXL-8,54378,Toyota,Corolla,white
+FX-890-P,66367,Skoda,Fabia,green
+VS-597-S,48427,Peugeot,208,blue
+TRX-72-J,76091,Toyota,RAV4,black
+FNK-54-H,26348,Opel,Astra,brown
+XP-638-N,60352,Skoda,Octavia,blue
+FGR-92-J,54263,Toyota,Aygo,grey
+KHP-59-P,75245,Hyundai,Tucson,yellow
+L-209-BX,51363,Toyota,Yaris,grey
+RHN-34-X,77639,Volvo,XC40,red
+DHD-02-N,55386,Skoda,Kodiaq,grey
+37-LKL-9,24241,Mercedes-Benz,C-Class,silver
+41-XSK-6,34714,Ford,Focus,orange
+XFD-79-H,15585,Ford,Fiesta,black
+V-648-FB,37338,Volvo,V60,black
+72-TSK-8,10450,Toyota,RAV4,silver
+XGX-72-Z,56179,Audi,A1,silver
+SV-530-K,13131,Volvo,XC40,blue
+D-420-JP,48006,Fiat,500,white
+XXN-37-J,64009,Mercedes-Benz,C-Class,red
+06-PPP-1,63555,Toyota,Yaris,black
+VGJ-40-P,50599,Opel,Mokka,green
+Z-832-XX,47104,Opel,Corsa,blue
+03-SJH-6,22898,BMW,3 Series,grey
+11-NJR-2,95417,Kia,Picanto,silver
+FSD-09-D,33118,Tesla,Model Y,white
+G-693-VJ,15621,Tesla,Model Y,blue
+GR-227-H,78992,Skoda,Kodiaq,silver
+DV-538-H,84447,Toyota,Yaris,blue
+T-902-SF,58467,Fiat,Panda,blue
+B-438-SJ,66142,Volkswagen,Golf,blue
+XB-249-P,79645,BMW,3 Series,white
+94-HBD-0,66317,Volvo,V60,silver
+86-KTJ-0,42426,Skoda,Octavia,grey
+X-547-KS,29656,Ford,Kuga,black
+55-ZDS-8,24495,Peugeot,2008,grey
+SFJ-87-S,39278,Mercedes-Benz,C-Class,red
+HR-141-H,38853,Audi,A1,white
+VJ-802-V,82019,Fiat,500,white
+33-JXS-0,84832,Hyundai,Kona,silver
+X-614-LF,65917,Ford,Focus,grey
+79-ZTV-7,97891,Kia,Sportage,grey
+65-XVN-1,64907,BMW,1 Series,white
+XXH-03-B,41892,Fiat,Panda,orange
+JJ-674-J,71947,Mercedes-Benz,GLA,black
+TVR-18-P,62692,Opel,Astra,white
+N-430-RS,26637,Ford,Kuga,blue
+P-293-BT,23972,Ford,Fiesta,white
+TZ-250-S,10141,Skoda,Fabia,blue
+P-929-NR,79035,Peugeot,208,yellow
+N-313-LZ,37497,Volvo,V40,white
+ZR-514-P,79130,Skoda,Octavia,silver
+NHT-37-N,18116,Mercedes-Benz,A-Class,blue
+BX-465-L,18228,Fiat,Tipo,white
+JBP-46-G,43729,Fiat,500,silver
+DV-642-J,50058,Opel,Mokka,black
+K-192-XP,48098,Renault,Twingo,silver
+D-229-BH,19654,Ford,Kuga,green
+R-966-PH,23670,Opel,Corsa,white
+82-VPL-1,85053,Audi,Q3,white
+R-282-VV,31975,Ford,Kuga,brown
+TVX-40-R,76789,BMW,1 Series,white
+D-948-FR,49733,Hyundai,i10,white
+HTX-36-V,93741,Renault,Clio,white
+81-XSJ-0,47364,Audi,A1,grey
+HLH-80-K,84082,Ford,Fiesta,black
+FP-421-L,52628,Tesla,Model 3,white
+N-995-TK,99705,Peugeot,2008,black
+09-GBS-5,97076,Peugeot,208,grey
+PJ-998-V,36449,Hyundai,i20,grey
+PKN-96-S,49368,Skoda,Kodiaq,red
+96-SGH-2,39779,Volkswagen,ID.3,grey
+PD-646-T,31839,Volkswagen,Golf,orange
+N-007-GB,80954,BMW,3 Series,grey
+51-VFK-2,29493,Renault,Twingo,silver
+10-SDP-5,40394,BMW,1 Series,yellow
+H-981-JN,58915,Skoda,Octavia,white
+K-415-DS,78514,Toyota,RAV4,yellow
+JXG-24-J,69318,Volvo,XC60,black
+BR-659-B,68751,Fiat,Tipo,grey
+SHF-33-N,25907,Fiat,Tipo,silver
+PB-176-J,66968,BMW,X1,black
+K-685-JD,75245,Opel,Corsa,silver
+RL-849-N,61695,Toyota,Aygo,grey
+KBN-88-J,46744,Peugeot,3008,blue
+SZ-451-F,19572,BMW,3 Series,silver
+LR-352-G,41162,Fiat,Panda,grey
+BHZ-70-L,36591,Renault,Twingo,green
+F-419-NX,97680,Audi,Q3,grey
+TP-694-H,21931,Hyundai,Kona,green
+BHG-22-V,84376,Audi,A1,white
+BXT-71-Z,55225,Ford,Fiesta,silver
+PB-439-K,68221,Ford,Kuga,blue
+75-RFR-3,37352,Tesla,Model 3,silver
+GG-599-L,28541,BMW,3 Series,black
+Z-629-XB,42358,Mercedes-Benz,A-Class,grey
+47-SKB-9,28250,Toyota,Aygo,silver
+DXB-26-H,27362,Opel,Corsa,blue
+X-921-BT,47692,Toyota,Prius,blue
+PT-115-T,31865,Kia,Sportage,grey
+LN-712-Z,11646,Volvo,XC60,black
+P-140-LT,61383,Volvo,V60,white
+G-826-LS,37615,Volkswagen,Up,grey
+ZDS-91-P,68945,Renault,Clio,blue
+FNZ-27-J,93985,Volvo,V40,grey
+RH-135-Z,91525,Tesla,Model Y,white
+GTB-34-D,84338,Audi,Q3,yellow
+V-053-GB,65779,Ford,Focus,silver
+RPP-08-K,11536,Volkswagen,Up,silver
+B-831-FX,21333,Skoda,Fabia,yellow
+VJ-915-P,93014,Skoda,Octavia,grey
+TBK-52-Z,99091,Volkswagen,Golf,black
+TL-398-Z,82733,BMW,3 Series,black
+RXV-30-N,59489,Hyundai,Kona,silver
+RXN-75-G,47457,Fiat,Panda,white
+GL-801-T,79142,Opel,Corsa,green
+34-XHJ-1,13750,Ford,Fiesta,black
+F-920-PH,51057,Renault,Captur,blue
+SFJ-62-N,92088,Opel,Mokka,black
+RDR-18-S,50441,Tesla,Model 3,black
+VGR-24-J,85020,Renault,Twingo,black
+75-FBP-9,73035,Fiat,Tipo,silver
+DJ-091-N,47932,Opel,Corsa,silver
+V-919-JV,39180,Skoda,Kodiaq,grey
+68-JHS-6,18478,Toyota,Aygo,white
+HH-325-L,65838,Ford,Focus,black
+73-KBS-2,23589,Ford,Focus,grey
+DDR-60-Z,95868,Fiat,Panda,black
+HBP-99-L,10630,Skoda,Fabia,blue
+FF-333-K,90154,Toyota,Aygo,blue
+GDF-31-D,34926,Audi,A1,white
+H-060-GV,54370,Hyundai,i10,silver
+S-376-TS,40021,Peugeot,308,white
+49-BKD-1,56675,Skoda,Fabia,grey
+PS-152-T,89818,Tesla,Model 3,black
+RXJ-75-P,45775,Mercedes-Benz,A-Class,red
+G-935-TT,35965,Opel,Astra,silver
+G-907-LV,56255,Volkswagen,Golf,white
+FSJ-71-Z,82580,Renault,Clio,brown
+FZ-208-L,85760,Renault,Clio,yellow
+SG-652-J,71900,Ford,Fiesta,grey
+PR-310-Z,58090,BMW,1 Series,white
+FDX-84-D,36337,Renault,Twingo,black
+DBJ-77-H,96287,Hyundai,Tucson,black
+SZ-853-X,30275,Mercedes-Benz,A-Class,white
+LFT-36-F,72438,Tesla,Model 3,white
+49-DNZ-9,16964,Renault,Twingo,black
+51-VXX-7,67476,BMW,1 Series,brown
+T-583-SV,67933,Renault,Megane,blue
+G-547-GV,21201,Renault,Clio,red
+X-063-HZ,40089,Renault,Megane,grey
+SS-244-R,47362,Volkswagen,Golf,white
+DZ-399-L,93928,Hyundai,Tucson,brown
+B-248-NS,16122,Hyundai,Kona,grey
+HP-843-K,64519,Kia,Ceed,green
+NB-158-K,50645,Tesla,Model 3,white
+H-534-JF,42647,Volvo,XC40,black
+N-145-ZL,21442,Tesla,Model 3,blue
+FTN-08-X,65687,Skoda,Kodiaq,silver
+HN-091-H,77781,Volkswagen,Up,white
+G-996-JV,73196,Opel,Astra,blue
+LD-448-K,64017,Renault,Megane,blue
+BP-448-S,20374,Ford,Kuga,grey
+KN-565-N,60955,Skoda,Kodiaq,black
+J-585-VJ,95510,Mercedes-Benz,GLA,red
+HF-514-K,64158,Volvo,XC60,blue
+NNV-54-H,38310,Ford,Fiesta,silver
+XR-876-D,23067,Volvo,V60,silver
+F-175-NR,95735,Audi,Q3,white
+H-601-PH,78115,Peugeot,3008,silver
+67-BBG-2,75103,Peugeot,2008,grey
+90-VTJ-4,31959,Volkswagen,Polo,black
+41-DST-6,51204,Ford,Fiesta,blue
+KD-056-D,71757,Skoda,Octavia,red
+ZTR-06-G,86118,Volkswagen,Golf,black
+GB-127-P,24515,Audi,A3,white
+21-XTJ-4,20459,Opel,Astra,grey
+DKS-41-K,69520,BMW,3 Series,silver
+96-XLS-1,31847,Ford,Kuga,grey
+T-389-KH,88445,Opel,Mokka,blue
+GS-439-T,34687,Audi,A4,black
+X-382-XT,79988,BMW,X1,silver
+T-484-PB,20475,Ford,Focus,white
+GDJ-17-G,74094,Skoda,Fabia,red
+BGS-81-B,75313,Volvo,V60,white
+L-953-VX,88240,Volkswagen,Golf,blue
+22-KNP-6,87770,Toyota,Corolla,blue
+TJZ-93-H,61640,Volkswagen,ID.3,white
+PN-812-K,56154,Audi,A1,red
+FZN-72-D,66369,Kia,Picanto,white
+60-VHH-8,48279,Tesla,Model 3,blue
+N-738-GD,13840,Renault,Clio,white
+HDS-45-Z,39688,Tesla,Model 3,blue
+KP-835-X,48429,Skoda,Fabia,blue
+DHD-17-R,37210,Tesla,Model Y,white
+94-XXH-9,98254,Kia,Niro,yellow
+J-786-HX,26261,Renault,Captur,white
+XBX-19-S,78570,Toyota,RAV4,blue
+VRV-86-S,54459,Audi,A1,green
+RR-025-H,53103,Peugeot,3008,silver
+KGS-09-H,69223,Ford,Fiesta,black
+VX-393-T,43733,Tesla,Model 3,blue
+RV-104-G,97335,Renault,Twingo,yellow
+82-DLV-8,72164,Toyota,Aygo,red
+N-832-VJ,29259,Opel,Mokka,white
+HP-621-N,31607,Fiat,Tipo,white
+D-215-FK,55022,Volvo,XC40,white
+KV-703-H,12943,Renault,Megane,black
+T-004-DT,56145,Fiat,Tipo,white
+38-JPZ-4,87921,Skoda,Fabia,blue
+36-FTF-3,17934,Volvo,V40,grey
+90-PTH-8,31056,Ford,Fiesta,grey
+KP-445-D,95395,Volvo,V40,orange
+HXB-15-K,72349,Peugeot,308,grey
+63-GJN-7,13378,Opel,Astra,silver
+RH-779-G,84126,Mercedes-Benz,GLA,silver
+KVK-89-X,87515,Kia,Ceed,red
+JT-704-F,66863,Opel,Mokka,orange
+TZN-15-G,72459,Renault,Clio,red
+PXK-26-B,34059,Tesla,Model 3,blue
+P-175-HK,26776,Peugeot,2008,black
+VTR-93-T,91172,Opel,Corsa,grey
+81-SZB-2,12018,Skoda,Kodiaq,green
+HDB-68-B,79215,Peugeot,3008,silver
+DX-328-B,15696,Volvo,XC60,blue
+RJ-738-D,71982,Hyundai,Tucson,black
+S-635-NS,31654,Ford,Kuga,black
+XKJ-53-T,10832,Audi,Q3,white
+P-736-GK,87057,Hyundai,Kona,silver
+K-872-JV,32601,Renault,Twingo,black
+10-JNG-4,12774,Hyundai,i10,red
+J-587-VJ,34600,Fiat,Panda,red
+D-388-FR,11513,Peugeot,208,orange
+VF-926-H,46803,Hyundai,Tucson,blue
+LB-797-J,57523,Fiat,Tipo,black
+RD-602-J,48201,Ford,Kuga,grey
+66-KSF-4,82476,Toyota,Aygo,grey
+R-026-DK,78641,Audi,A4,grey
+KNJ-83-X,17552,Skoda,Octavia,grey
+98-SGF-2,35258,Fiat,Tipo,silver
+69-KLH-2,62648,Opel,Corsa,orange
+TBG-29-D,57497,Hyundai,Tucson,grey
+LTJ-18-Z,97179,Peugeot,3008,red
+L-158-LP,76040,Fiat,Panda,red
+97-FVR-3,96088,Skoda,Fabia,grey
+J-924-XG,67476,Audi,Q3,grey
+F-381-GT,36409,Volkswagen,Up,red
+LG-283-L,46390,Hyundai,i20,white
+HS-937-V,11182,Skoda,Octavia,white
+70-HNP-6,86927,Tesla,Model Y,orange
+92-RBN-9,95375,Ford,Focus,white
+FJJ-26-B,32999,Hyundai,i20,brown
+XF-109-L,94710,Skoda,Octavia,white
+J-636-TD,14977,Volkswagen,Up,green
+HSX-93-F,70313,Fiat,Panda,white
+V-356-TH,54735,Skoda,Octavia,silver
+66-JZL-5,23237,Peugeot,2008,blue
+Z-845-VF,31033,Volkswagen,Up,grey
+KZ-418-F,90267,Tesla,Model Y,red
+FS-949-D,75394,Fiat,Tipo,grey
+06-VFZ-8,24206,Hyundai,i20,grey
+R-549-SS,29974,Peugeot,2008,grey
+R-297-NZ,44376,Skoda,Fabia,grey
+50-PNZ-0,92365,Skoda,Kodiaq,blue
+74-BLF-9,67745,Peugeot,2008,grey
+RKN-50-D,97019,Volkswagen,Passat,blue
+ZK-648-Z,66400,Hyundai,Kona,green
+ZVK-73-T,31561,Peugeot,308,white
+04-TLX-0,17515,Skoda,Octavia,red
+10-LKP-1,30300,Opel,Mokka,silver
+PVD-00-N,80157,Skoda,Kodiaq,white
+70-RHJ-5,74930,Kia,Ceed,white
+BH-894-L,53165,Volvo,XC60,black
+J-408-BN,50337,Kia,Picanto,black
+30-GKX-2,96312,BMW,X1,black
+TF-670-X,74828,Tesla,Model Y,grey
+N-649-KN,96475,Kia,Niro,silver
+P-668-RT,66262,Mercedes-Benz,A-Class,green
+L-805-PD,81921,Skoda,Octavia,white
+00-GNB-0,42792,Ford,Focus,black
+VDT-17-V,82893,Mercedes-Benz,C-Class,white
+R-703-RB,37677,Volvo,V60,black
+84-TLH-8,51909,Kia,Niro,grey
+68-HKK-3,52963,Fiat,Panda,black
+45-ZTJ-7,36908,Toyota,Yaris,white
+ND-022-S,20801,Peugeot,3008,red
+20-PNV-2,45792,Skoda,Kodiaq,blue
+KLD-91-V,62177,Toyota,Aygo,blue
+HD-327-Z,74374,Mercedes-Benz,A-Class,white
+DHK-61-V,33543,Kia,Sportage,grey
+41-XJN-7,59622,Tesla,Model 3,grey
+DB-042-J,20944,Hyundai,i10,silver
+06-RBX-6,38252,Hyundai,i20,silver
+NR-986-S,86379,Kia,Ceed,black
+R-619-HJ,32246,Peugeot,208,white
+59-RRX-9,28511,Kia,Picanto,grey
+04-GHD-0,64236,Volvo,XC40,grey
+HKS-13-S,41115,BMW,X1,grey
+48-XKZ-0,32619,Volkswagen,Up,black
+KX-489-H,89882,Ford,Focus,black
+KG-500-F,15468,Skoda,Fabia,grey
+L-094-DF,76460,Peugeot,208,black
+65-XRV-8,66146,Kia,Sportage,white
+GT-681-Z,72992,Renault,Clio,silver
+L-333-VK,43219,Volkswagen,Polo,grey
+FT-829-R,10867,Fiat,Panda,silver
+28-DSB-0,95619,Renault,Captur,grey
+GR-824-H,84945,Skoda,Kodiaq,blue
+79-GJK-4,62123,Peugeot,308,white
+63-GBT-3,92197,Renault,Twingo,white
+N-968-SN,11637,Renault,Captur,red
+S-505-FX,99225,Volkswagen,ID.3,yellow
+14-VGV-8,64173,Volkswagen,ID.3,blue
+85-JST-1,70334,Hyundai,i10,silver
+F-124-FP,10924,Volvo,XC60,green
+V-710-FV,33897,Ford,Kuga,black
+78-KFN-8,55591,Volkswagen,Polo,grey
+B-375-NF,73066,Kia,Sportage,white
+SGT-23-J,47248,Mercedes-Benz,C-Class,black
+NHP-75-S,95837,Audi,Q3,white
+ZT-502-P,58975,Kia,Niro,black
+NH-505-F,79830,Fiat,Tipo,black
+39-FTP-7,99420,Volvo,V40,white
+PK-394-K,50385,Kia,Sportage,silver
+27-HSK-0,10606,Peugeot,3008,white
+BL-800-D,85142,BMW,X1,grey
+JPD-19-F,13528,Toyota,Prius,white
+PX-200-P,86311,Renault,Captur,red
+VV-967-T,66448,Audi,A1,silver
+15-TFZ-2,83557,Volvo,XC60,grey
+ZN-040-N,91365,Renault,Twingo,orange
+50-KNK-9,73736,Tesla,Model 3,blue
+PD-772-B,65578,Renault,Twingo,brown
+SG-030-R,52374,Hyundai,Tucson,silver
+ND-384-D,98051,Mercedes-Benz,A-Class,yellow
+VJ-852-T,95395,Opel,Astra,grey
+GKT-09-K,51613,Hyundai,Kona,white
+VHR-95-K,92085,Ford,Kuga,black
+BDH-40-L,84747,Tesla,Model 3,grey
+DLF-48-G,96787,Audi,A3,grey
+SXD-40-F,42618,Volvo,XC40,black
+R-497-GV,95233,Mercedes-Benz,A-Class,blue
+RGN-87-F,41163,Renault,Captur,red
+71-VHT-8,79606,Audi,A3,blue
+XV-305-X,94568,Mercedes-Benz,A-Class,grey
+58-NFG-2,74861,BMW,1 Series,white
+40-FJT-1,74215,BMW,X1,orange
+XLG-65-G,59360,Peugeot,208,grey
+ZF-847-T,80012,Ford,Focus,blue
+ND-166-J,14204,Hyundai,i20,grey
+JG-933-G,45557,Peugeot,2008,black
+14-JZF-2,80686,Skoda,Fabia,silver
+K-611-GJ,79526,Fiat,Panda,grey
+ZD-824-P,13929,Peugeot,208,grey
+R-204-TT,52584,Opel,Astra,green
+GXF-46-X,70114,Tesla,Model 3,white
+H-621-RZ,95841,Volkswagen,Up,white
+FP-424-B,64199,Kia,Sportage,white
+43-KRZ-6,47885,Toyota,Corolla,brown
+76-HHV-7,50782,Volvo,XC40,grey
+TKP-92-P,16271,Skoda,Octavia,green
+N-947-KD,66028,Audi,A1,green
+FPJ-62-V,25360,Renault,Megane,silver
+T-853-HR,54536,Skoda,Fabia,black
+DXL-61-B,26205,Mercedes-Benz,GLA,silver
+44-ZLG-8,61592,Audi,Q3,white
+R-318-FN,61209,Volvo,V40,black
+BN-250-D,44418,Peugeot,308,grey
+LKH-75-P,34140,Peugeot,308,grey
+KFB-78-D,16758,Fiat,Panda,green
+86-JJG-5,33474,Fiat,Tipo,silver
+60-JGV-3,11145,BMW,3 Series,white
+PNK-05-L,25890,Volvo,V60,blue
+FNX-21-F,42716,Tesla,Model Y,silver
+HVR-93-S,20300,Renault,Megane,yellow
+FKV-91-K,89665,Fiat,Panda,grey
+93-NBK-2,66172,Skoda,Kodiaq,white
+01-BZS-9,37302,Ford,Fiesta,blue
+RXZ-79-L,39129,Kia,Picanto,grey
+PSV-92-K,39836,Toyota,Corolla,yellow
+90-JJX-5,45069,Ford,Fiesta,grey
+J-695-BL,72094,Peugeot,2008,green
+17-HNV-7,28685,Opel,Corsa,silver
+37-NJT-9,35653,BMW,1 Series,black
+FL-481-L,68250,Mercedes-Benz,GLA,blue
+XH-352-S,61390,Opel,Mokka,black
+ZDT-07-X,13019,Audi,A4,white
+G-832-TJ,59092,Ford,Focus,black
+25-SGD-9,97944,Volkswagen,Golf,grey
+57-DZV-7,66132,Renault,Clio,white
+JRD-25-B,60956,Opel,Corsa,red
+48-JNV-6,38179,Volkswagen,Polo,green
+PG-763-V,39188,Mercedes-Benz,A-Class,silver
+DKX-43-R,22831,BMW,X1,blue
+KSF-65-D,92829,Renault,Captur,grey
+SJ-547-Z,74191,Ford,Kuga,black
+PHN-54-T,14502,Hyundai,i10,grey
+FD-269-H,47220,Tesla,Model Y,grey
+80-GRT-9,72855,Volvo,V40,blue
+97-BFP-3,99908,Renault,Clio,black
+LB-967-G,32858,Renault,Megane,yellow
+GN-190-X,26470,Hyundai,Kona,white
+BJ-488-T,66158,Ford,Focus,grey
+40-PKF-3,14002,BMW,1 Series,silver
+XD-467-N,25545,Volvo,V60,blue
+T-286-GX,68581,Peugeot,208,blue
+VDN-25-B,86940,Kia,Niro,white
+20-TFX-0,61367,Tesla,Model Y,grey
+NXK-87-F,32556,BMW,1 Series,white
+P-818-BG,94021,Skoda,Octavia,black
+HR-847-F,21591,BMW,3 Series,grey
+04-PVB-5,83404,Opel,Corsa,black
+ZJ-306-V,45035,Peugeot,2008,black
+41-JNS-3,92359,Ford,Fiesta,grey
+JKN-82-N,92209,Skoda,Fabia,silver
+89-LXV-8,83861,Peugeot,208,red
+59-DPH-6,99713,Skoda,Kodiaq,red
+HBS-27-D,52071,Ford,Focus,red
+BJX-37-Z,55411,Kia,Picanto,grey
+FP-585-F,89735,Fiat,500,silver
+DTD-17-F,18481,Mercedes-Benz,C-Class,white
+16-ZND-1,12479,Opel,Mokka,orange
+72-TNL-9,57025,Ford,Focus,green
+30-RXR-5,69845,Tesla,Model Y,white
+GHB-03-B,47432,Hyundai,i20,grey
+S-998-TH,12366,BMW,X1,black
+RBX-89-S,19840,Mercedes-Benz,C-Class,grey
+GB-747-D,36908,Skoda,Fabia,red
+VZ-250-D,26714,Toyota,Prius,white
+TD-956-N,12336,Toyota,Aygo,silver
+VP-262-N,43212,Volkswagen,Polo,silver
+T-761-PG,19451,Opel,Corsa,white
+Z-829-HK,97330,Skoda,Octavia,grey
+F-707-PD,64153,Ford,Kuga,grey
+H-644-VZ,74170,BMW,1 Series,black
+R-239-ZX,42161,Volkswagen,Golf,blue
+JBD-55-J,64986,Peugeot,208,silver
+DNK-55-L,50302,Hyundai,Tucson,black
+L-484-SL,32944,Volvo,V40,black
+VK-765-S,16918,Ford,Focus,white
+D-337-NS,33183,Hyundai,i20,white
+20-JPS-1,89320,Kia,Sportage,red
+BK-167-G,77145,Tesla,Model 3,grey
+N-897-PB,68013,Volkswagen,Golf,silver
+LXT-89-B,80773,Kia,Picanto,silver
+KL-474-L,30049,Kia,Picanto,black
+52-JHJ-7,76789,Renault,Megane,black
+FNR-95-G,67409,Hyundai,i10,blue
+70-DJK-1,37470,Mercedes-Benz,GLA,white
+47-RXN-2,68065,Skoda,Fabia,white
+RR-016-P,10677,Hyundai,Tucson,black
+95-RPP-7,38099,Toyota,RAV4,blue
+Z-887-TX,30064,Audi,Q3,brown
+18-FTL-8,95858,Volvo,XC40,black
+VJ-838-S,61051,Toyota,Aygo,grey
+ZNL-54-K,70428,Renault,Captur,silver
+LJ-347-K,42552,Volkswagen,Up,blue
+NGK-95-G,11653,Peugeot,2008,silver
+HGK-91-G,95604,Volkswagen,Polo,grey
+BTK-84-X,62834,Kia,Picanto,grey
+NVV-85-L,68831,Skoda,Fabia,grey
+69-NNX-2,60775,Toyota,Prius,black
+60-GVP-4,11513,Toyota,Corolla,black
+LBP-44-B,88762,Volvo,XC60,silver
+DFD-02-K,30709,Fiat,500,blue
+70-VVV-4,38965,BMW,1 Series,red
+Z-186-TG,50842,Tesla,Model Y,silver
+BTZ-36-D,51256,Ford,Kuga,black
+63-GGR-7,87534,Opel,Mokka,silver
+DT-474-V,94582,Toyota,Aygo,red
+22-XGR-5,68209,Opel,Corsa,black
+12-JJN-0,69243,BMW,1 Series,grey
+04-VJB-3,79270,Fiat,Panda,grey
+02-RJJ-4,70643,Tesla,Model Y,white
+15-KDL-0,77821,Toyota,RAV4,red
+93-KFF-7,39930,Volvo,XC60,grey
+VZ-271-Z,86521,Peugeot,2008,black
+X-144-DD,90116,Mercedes-Benz,C-Class,grey
+VRL-71-J,47612,Hyundai,i20,black
+KFL-92-V,79316,Hyundai,Tucson,silver
+D-417-GF,40563,Volvo,XC40,red
+H-744-TS,77017,Ford,Fiesta,blue
+B-277-GZ,43201,Toyota,Aygo,white
+HGX-40-F,95148,Kia,Niro,white
+JF-686-K,47550,Fiat,500,blue
+86-JKJ-9,56589,Peugeot,308,brown
+B-159-RS,82856,Peugeot,208,silver
+Z-408-RS,24997,Kia,Ceed,blue
+PR-842-V,38585,Ford,Focus,blue
+61-SJL-4,32474,Toyota,Prius,red
+TX-026-B,73886,Volkswagen,ID.3,white
+J-079-SF,71500,Renault,Megane,blue
+20-VNR-2,36652,Opel,Mokka,white
+96-TGZ-0,77344,Volkswagen,Polo,green
+70-TBP-5,22779,Hyundai,Kona,black
+88-LGT-8,59874,Hyundai,Kona,silver
+TXH-85-R,21897,Peugeot,2008,green
+JB-379-X,13047,Mercedes-Benz,C-Class,black
+NRV-03-H,21429,Mercedes-Benz,C-Class,silver
+94-TKN-6,78797,Volkswagen,Up,grey
+NH-353-K,82437,Opel,Astra,silver
+K-687-ZG,57613,BMW,X1,black
+G-374-KT,66644,Audi,A3,yellow
+D-014-NS,31400,Hyundai,Tucson,grey
+45-KRV-3,49453,Audi,A1,orange
+SP-677-H,89626,Kia,Ceed,blue
+GK-755-V,90431,Ford,Focus,black
+63-DHZ-7,61519,Opel,Astra,white
+PB-990-L,86826,Skoda,Fabia,grey
+RKG-85-S,20738,Skoda,Kodiaq,silver
+NHN-25-P,51613,BMW,X1,red
+XZ-187-K,69521,Audi,A1,silver
+BTD-53-B,39079,Renault,Clio,grey
+H-663-PP,32995,Fiat,Panda,orange
+65-SDS-4,24615,Renault,Clio,white
+N-516-RH,25689,Audi,A4,red
+FT-410-B,45018,Volkswagen,Up,blue
+Z-075-DL,25008,Fiat,Panda,orange
+PD-158-G,24581,Renault,Captur,grey
+BJK-21-F,77114,Volvo,XC40,black
+G-323-GL,70122,BMW,1 Series,grey
+DZ-340-T,67881,Renault,Clio,orange
+NK-256-D,68587,Ford,Kuga,black
+32-FXN-7,69850,Kia,Ceed,silver
+JP-985-T,92155,Hyundai,i20,blue
+HF-980-F,17107,Hyundai,Kona,grey
+L-764-FJ,73613,Hyundai,i20,grey
+Z-435-XR,80737,Kia,Picanto,blue
+RH-137-P,74894,Kia,Sportage,grey
+BD-812-N,72865,Ford,Fiesta,blue
+BN-302-D,73886,BMW,3 Series,silver
+62-JBT-0,97316,Opel,Astra,grey
+48-VNR-3,72750,Fiat,Tipo,black
+HDX-11-X,22131,Ford,Focus,grey
+12-JXR-9,67752,Peugeot,308,white
+X-138-RP,43459,Peugeot,2008,blue
+HS-451-V,40632,Peugeot,2008,silver
+HFT-62-Z,51060,Tesla,Model Y,blue
+BBV-57-X,41208,Hyundai,Tucson,grey
+KRL-66-D,57204,Skoda,Kodiaq,black
+S-492-LR,18759,Kia,Picanto,silver
+LDG-94-L,35759,Volkswagen,Up,black
+XNX-24-T,13867,Audi,A4,black
+PH-375-S,56573,Opel,Corsa,grey
+GS-917-L,47767,Renault,Megane,blue
+JD-084-P,51129,Mercedes-Benz,GLA,blue
+RTH-77-F,27647,Skoda,Kodiaq,red
+88-VVH-2,40345,Fiat,500,white
+04-RPT-7,35989,Audi,Q3,red
+R-249-JV,17176,Ford,Fiesta,white
+20-KHR-8,56143,Skoda,Fabia,blue
+RZX-46-P,88356,Mercedes-Benz,A-Class,blue
+GBR-84-G,14161,Hyundai,i10,silver
+SVV-95-H,11067,Audi,A3,white
+PD-459-N,37036,Fiat,Panda,silver
+LF-157-X,79942,Mercedes-Benz,GLA,black
+DDL-58-H,91258,Tesla,Model Y,blue
+V-959-RB,26476,Opel,Mokka,red
+VND-69-D,19121,Volvo,XC40,red
+Z-795-GZ,14427,Tesla,Model Y,yellow
+LL-953-F,42893,Volkswagen,Passat,black
+RL-920-F,34089,Volvo,XC60,silver
+S-288-BT,23145,BMW,3 Series,grey
+FHV-14-J,98885,Kia,Ceed,brown
+BS-099-S,46977,Peugeot,308,white
+SZF-50-Z,97412,Hyundai,Tucson,white
+D-012-VS,62761,Volkswagen,Passat,silver
+LL-802-L,43318,Toyota,Aygo,red
+R-356-NX,41439,Volkswagen,Up,silver
+FD-495-T,79766,Skoda,Fabia,grey
+ZG-496-P,40556,Kia,Sportage,white
+X-040-PK,70895,Mercedes-Benz,GLA,blue
+66-PXV-0,35829,Toyota,Yaris,black
+F-533-FB,54529,Volkswagen,Golf,silver
+ZGB-13-S,10005,Audi,Q3,grey
+JXB-33-R,94456,Opel,Mokka,blue
+HSF-15-D,63130,Hyundai,Kona,blue
+RL-512-V,75676,BMW,3 Series,brown
+NBF-66-X,17562,Opel,Mokka,black
+52-TBV-3,29974,Tesla,Model Y,white
+ZH-545-V,42372,Hyundai,Kona,red
+14-FLV-0,81621,Renault,Captur,grey
+X-897-TG,98051,Fiat,Tipo,white
+ZKP-93-B,76254,Ford,Fiesta,black
+Z-872-KR,98238,Opel,Astra,black
+85-JFX-3,90103,BMW,1 Series,silver
+03-DSG-0,99992,BMW,X1,white
+G-422-KK,92481,Mercedes-Benz,GLA,grey
+N-177-BB,25813,Fiat,Tipo,black
+98-ZKP-5,21887,Toyota,Prius,green
+HGP-54-B,63487,Volvo,XC60,black
+25-DTB-5,38040,Kia,Sportage,grey
+60-KST-3,29714,Mercedes-Benz,C-Class,white
+14-PPV-2,34619,Toyota,Corolla,red
+BH-800-H,59607,Tesla,Model Y,white
+V-967-RX,56172,Opel,Corsa,blue
+PS-714-T,67409,Tesla,Model 3,black
+SB-650-P,26868,Tesla,Model Y,black
+X-657-ZP,38587,Audi,A3,blue
+50-FBR-7,27116,Opel,Astra,white
+16-GPF-1,27302,Volvo,XC40,black
+LNF-92-T,35800,Volvo,V60,grey
+JHN-73-H,99230,Ford,Focus,white
+68-XXD-9,88487,Kia,Sportage,silver
+P-086-SL,78030,Audi,Q3,grey
+H-254-SF,54244,BMW,X1,silver
+T-439-LJ,62256,Tesla,Model 3,orange
+18-ZDK-9,57331,Opel,Mokka,silver
+60-KNH-8,74477,Tesla,Model 3,blue
+NST-96-J,83640,Peugeot,208,green
+DJK-20-L,30508,Toyota,Prius,silver
+JV-628-V,71319,Mercedes-Benz,C-Class,black
+G-210-NG,25829,Hyundai,Tucson,grey
+02-VGG-5,33160,BMW,X1,silver
+DZJ-13-T,21366,Audi,A1,green
+XTB-01-P,40254,BMW,3 Series,black
+71-XBJ-9,78256,Skoda,Kodiaq,grey
+TFB-61-L,66186,Volvo,V40,yellow
+L-210-PN,32009,Audi,A1,blue
+G-107-SF,71827,Ford,Kuga,white
+97-TZP-1,53113,BMW,3 Series,yellow
+FG-115-X,72811,BMW,3 Series,white
+F-378-BP,53079,Hyundai,Kona,black
+ZH-678-X,14838,Skoda,Octavia,grey
+63-GND-2,77667,Skoda,Octavia,silver
+GSZ-99-J,60160,Skoda,Fabia,grey
+S-544-TD,20302,Toyota,RAV4,blue
+43-KBS-0,22083,Peugeot,3008,blue
+N-040-BV,83196,Kia,Sportage,white
+KK-287-R,24401,Kia,Niro,blue
+54-GSL-6,50155,Peugeot,3008,black
+DB-181-Z,16111,Opel,Corsa,black
+ZS-405-V,72311,Hyundai,i20,grey
+PHG-69-R,42300,Hyundai,i10,red
+ZX-080-B,64301,Peugeot,2008,red
+X-010-VH,11138,Audi,A1,silver
+74-KFS-2,62283,Hyundai,Kona,silver
+39-XDN-5,34174,Peugeot,3008,grey
+G-504-PV,12160,Volkswagen,Up,silver
+S-327-JF,93029,BMW,X1,black
+PP-260-S,15510,Toyota,Yaris,silver
+VR-204-V,88416,Peugeot,208,silver
+BPN-82-H,32793,Audi,A1,grey
+HNV-85-N,12281,Toyota,Corolla,black
+88-GKD-6,93092,Volkswagen,Golf,white
+DHS-72-D,41119,BMW,3 Series,green
+57-FFP-2,53247,Ford,Kuga,blue
+SBN-21-P,11361,Toyota,Yaris,blue
+67-STP-6,97030,Skoda,Octavia,grey
+R-544-ST,27123,Fiat,Tipo,blue
+84-KFP-0,29021,Audi,A4,black
+D-438-TJ,67545,Skoda,Kodiaq,red
+SX-138-T,21683,Peugeot,208,white
+53-VSN-5,11816,Skoda,Fabia,black
+DN-113-F,34569,Mercedes-Benz,GLA,grey
+S-086-PD,67328,Audi,A1,black
+FL-326-K,42543,Hyundai,i20,blue
+85-FRZ-1,79416,Audi,Q3,white
+F-740-DD,22805,BMW,1 Series,yellow
+57-KPN-6,38807,Toyota,RAV4,brown
+J-266-RX,95376,Volkswagen,Polo,black
+11-NFJ-8,84416,Skoda,Kodiaq,white
+SZ-143-L,52460,Tesla,Model 3,brown
+H-820-HZ,99218,Skoda,Fabia,yellow
+N-286-RT,98813,Fiat,500,grey
+29-VSH-1,54932,BMW,X1,yellow
+NHT-86-J,87951,Kia,Ceed,blue
+R-922-XZ,82855,Toyota,Aygo,grey
+JGG-53-F,39538,Hyundai,i20,grey
+36-TKB-1,78742,Fiat,Panda,red
+N-346-ZT,42797,Skoda,Kodiaq,black
+G-061-VJ,84019,Peugeot,208,grey
+S-234-ND,66430,BMW,3 Series,red
+FD-259-D,20117,Hyundai,Kona,black
+76-LNR-1,71682,Opel,Astra,white
+V-482-PH,92265,Mercedes-Benz,GLA,black
+Z-536-KR,57073,Peugeot,208,grey
+DKR-11-X,16032,Kia,Ceed,grey
+PF-760-D,20253,Toyota,Corolla,grey
+D-265-XF,70098,Volvo,V60,grey
+N-748-SP,83904,Volkswagen,Up,black
+91-LKH-3,11275,Hyundai,i20,silver
+RG-566-G,49109,Volkswagen,Polo,grey
+NH-278-P,73530,Hyundai,i20,red
+TLL-33-X,59835,Ford,Focus,green
+N-113-KB,92513,BMW,X1,silver
+21-GRZ-2,78322,Peugeot,308,black
+16-FHK-3,52634,Mercedes-Benz,A-Class,blue
+N-875-FS,33712,Volkswagen,Golf,green
+FJF-04-L,44520,Mercedes-Benz,A-Class,white
+VT-428-X,89273,Mercedes-Benz,C-Class,black
+X-727-DB,63806,Skoda,Fabia,blue
+S-485-ND,83755,Volvo,V40,blue
+07-XKX-9,73486,Skoda,Fabia,white
+J-443-HT,17996,Audi,A3,red
+K-344-ZX,71996,Audi,A1,silver
+36-JDF-7,41942,Ford,Focus,black
+HVD-69-F,74339,Toyota,Aygo,brown
+ZDX-97-P,65324,Volvo,V40,black
+L-625-VT,14496,Renault,Clio,black
+L-277-RT,21738,Fiat,500,blue
+GT-606-S,62592,Ford,Focus,black
+RH-272-Z,34796,Volkswagen,ID.3,blue
+NN-711-N,29881,Peugeot,3008,orange
+XVP-34-T,63070,Toyota,RAV4,white
+61-XGK-7,22828,Hyundai,i10,black
+DT-024-V,77157,Opel,Astra,blue
+T-753-RF,84227,Volvo,V60,blue
+Z-099-TK,93656,Fiat,Tipo,silver
+ZZS-28-P,46199,Opel,Mokka,blue
+HV-241-G,93386,Mercedes-Benz,A-Class,grey
+K-739-VR,59700,Fiat,Tipo,green
+PF-644-H,30133,Opel,Astra,orange
+H-179-KV,85227,Opel,Corsa,red
+KR-581-L,81057,Kia,Niro,black
+NLF-37-R,14588,Volkswagen,Golf,red
+KV-218-Z,42751,Skoda,Fabia,orange
+32-THL-0,89015,Fiat,500,grey
+R-004-NF,36112,Volkswagen,ID.3,black
+97-DFL-8,42695,Fiat,500,grey
+DV-995-G,60770,Volkswagen,Golf,black
+63-XDS-8,83507,Kia,Ceed,white
+KXS-52-K,36319,Fiat,500,blue
+VKT-31-X,27094,Volvo,XC60,white
+NZX-61-F,94325,Peugeot,208,red
+ZV-236-T,70359,Volkswagen,Polo,silver
+B-005-TR,11300,Hyundai,i20,silver
+TN-068-P,63343,Volvo,XC60,grey
+91-VKP-4,26637,Peugeot,208,green
+KJZ-19-R,26261,Opel,Astra,white
+PHT-85-G,39477,Hyundai,Kona,silver
+SJ-824-H,99434,Peugeot,3008,red
+DZK-41-V,16918,Peugeot,3008,silver
+BJS-47-S,54803,Skoda,Kodiaq,silver
+VZ-404-G,54374,Volkswagen,Polo,yellow
+VBT-01-G,90962,Ford,Kuga,green
+R-195-FV,14393,BMW,1 Series,black
+XRL-45-Z,91841,Tesla,Model Y,black
+HJD-46-T,52341,Renault,Megane,grey
+45-XLV-4,31329,Renault,Captur,blue
+KBF-42-J,88889,Toyota,Corolla,silver
+SS-803-H,38645,Opel,Astra,grey
+XR-833-B,18764,Audi,A3,black
+94-SFZ-4,89529,Skoda,Octavia,grey
+01-SFD-6,95925,Volvo,V60,orange
+93-BTZ-1,40621,BMW,3 Series,grey
+GJ-358-X,73102,Tesla,Model Y,black
+77-SLG-2,57883,Renault,Megane,blue
+TV-200-N,68583,Kia,Niro,brown
+KV-990-P,43589,Hyundai,i10,white
+70-HDH-8,58516,Toyota,RAV4,grey
+82-ZDN-9,40705,Skoda,Fabia,grey
+42-PRB-6,35561,Kia,Sportage,blue
+GJ-564-T,98876,Audi,Q3,black
+65-JJN-2,72060,Tesla,Model Y,silver
+HFT-55-J,31711,Audi,A4,white
+BBZ-43-F,62138,Volkswagen,ID.3,grey
+G-796-TL,55251,Peugeot,308,black
+45-FRT-0,91163,Ford,Fiesta,grey
+73-SRS-9,85216,Fiat,500,grey
+44-TRT-8,52056,Opel,Corsa,grey
+96-LSZ-5,59671,Ford,Fiesta,black
+K-533-DR,85840,Fiat,Tipo,grey
+FPP-28-T,86892,Volkswagen,ID.3,black
+75-FNN-0,61991,Skoda,Fabia,grey
+DGH-66-K,66027,Mercedes-Benz,C-Class,blue
+TL-608-L,26922,Fiat,Tipo,blue
+HN-069-V,19178,Mercedes-Benz,GLA,blue
+GHV-31-N,24650,BMW,X1,brown
+SGJ-03-L,63132,BMW,X1,black
+ZFH-21-L,56327,Audi,A1,black
+VF-109-K,44902,Opel,Astra,grey
+S-696-HX,95048,Hyundai,Tucson,blue
+96-RFZ-1,70221,Audi,Q3,white
+VVN-54-N,50337,Volkswagen,Polo,blue
+BHD-70-X,19344,Volvo,XC60,green
+X-266-NK,40086,Toyota,Yaris,grey
+00-FXD-7,25315,Hyundai,Kona,grey
+V-248-FG,70603,Toyota,Prius,black
+06-NBF-9,12155,Mercedes-Benz,C-Class,grey
+82-PTT-6,90510,Tesla,Model 3,yellow
+98-JKB-8,36204,Skoda,Kodiaq,green
+HG-342-R,34271,Opel,Mokka,grey
+VTP-98-L,60807,Audi,Q3,red
+ZJ-872-H,98205,Kia,Niro,black
+NHT-99-S,81364,Ford,Fiesta,black
+K-549-BF,86503,Audi,A1,red
+JB-882-X,90144,Toyota,Yaris,blue
+KRL-86-V,97353,Renault,Clio,white
+BKK-19-X,41357,Volvo,XC40,green
+65-TTB-9,33177,Peugeot,3008,blue
+V-722-TX,29420,Peugeot,208,grey
+X-908-FR,97950,Hyundai,i10,blue
+PN-152-B,52864,Kia,Sportage,black
+JDT-34-S,53296,Fiat,Panda,silver
+PVV-86-V,51384,Toyota,Yaris,grey
+F-030-RD,15201,Hyundai,Kona,black
+S-795-KS,84776,Volvo,XC60,black
+V-939-TR,24849,Audi,A3,black
+T-580-BP,90234,Peugeot,208,black
+DG-338-N,31230,Volvo,XC40,yellow
+42-VGP-5,31449,Kia,Ceed,silver
+D-331-LT,50987,BMW,3 Series,blue
+GGS-89-B,94543,Renault,Captur,silver
+V-846-DT,34875,Skoda,Octavia,white
+04-KTB-0,19545,Peugeot,3008,white
+GK-926-K,78501,Ford,Focus,grey
+46-RHP-1,21945,Mercedes-Benz,A-Class,blue
+GSL-19-P,81737,Ford,Kuga,blue
+23-JRR-3,10688,BMW,X1,green
+HT-842-G,57435,Tesla,Model 3,blue
+B-636-ZL,38273,Hyundai,Tucson,black
+J-213-LP,60961,Peugeot,208,silver
+42-NJK-7,47429,Volkswagen,ID.3,white
+BGX-35-H,54208,Mercedes-Benz,GLA,black
+ZTK-67-B,97085,Ford,Focus,green
+J-115-XZ,71820,Volkswagen,Up,silver
+HF-214-P,91285,Toyota,Aygo,brown
+30-RVL-2,98259,Volkswagen,ID.3,black
+72-LRT-6,71328,Hyundai,Tucson,silver
+65-TBD-5,12879,Volvo,V40,silver
+HJ-998-K,16109,Ford,Fiesta,grey
+PKP-40-J,71720,Tesla,Model Y,black
+V-302-DN,84428,Peugeot,308,white
+BT-221-G,73836,BMW,3 Series,brown
+JF-497-P,10219,Skoda,Octavia,grey
+X-643-PJ,77862,Kia,Ceed,white
+BRG-40-N,93430,Tesla,Model 3,grey
+RKR-13-N,45218,Hyundai,i20,green
+JG-439-F,52839,Toyota,Prius,silver
+G-408-NP,83645,Skoda,Kodiaq,black
+ZG-084-V,39639,Toyota,Prius,orange
+V-018-LB,10030,BMW,1 Series,blue
+D-672-FK,25522,Fiat,Panda,yellow
+TJ-649-T,54946,BMW,1 Series,black
+FRR-20-G,23423,Hyundai,Kona,white
+STX-10-R,53460,Audi,A3,blue
+62-BTF-1,74079,Peugeot,308,red
+HR-269-X,31038,BMW,X1,silver
+20-BNP-0,26496,Toyota,Prius,yellow
+HHH-49-F,34291,Volvo,XC40,white
+PHH-95-B,32502,Audi,A4,black
+Z-157-BF,41770,Audi,A3,blue
+PH-674-Z,75061,Audi,A3,black
+KJ-271-J,69964,Tesla,Model Y,grey
+SPZ-80-G,61229,Fiat,Panda,grey
+P-762-XT,10406,Skoda,Kodiaq,blue
+R-530-FL,21957,Volkswagen,Polo,green
+GX-798-D,15778,Kia,Sportage,black
+FH-514-L,73165,Toyota,Corolla,black
+GNZ-16-X,74614,Opel,Astra,grey
+KX-578-P,81904,Skoda,Kodiaq,silver
+JNV-52-H,71041,Skoda,Octavia,blue
+X-958-JG,28552,Peugeot,3008,grey
+GS-911-G,93513,Ford,Kuga,brown
+17-TXT-9,35965,Volkswagen,Up,brown
+DXZ-52-Z,43958,Ford,Focus,white
+PGS-27-F,12611,Skoda,Kodiaq,blue
+BSX-88-V,40295,Fiat,Panda,red
+ZZ-477-S,90040,Tesla,Model 3,silver
+LFP-85-P,35464,Hyundai,i10,white
+93-LJF-8,63659,Renault,Clio,green
+11-GXL-1,51066,Audi,A1,silver
+SN-443-T,10175,Volkswagen,Golf,silver
+04-TKS-2,32353,Tesla,Model 3,white
+GL-740-G,79851,Volvo,XC60,orange
+LGH-36-P,67768,Volkswagen,Passat,red
+V-827-BR,71209,Hyundai,i10,silver
+VZ-842-Z,84852,Volkswagen,Passat,grey
+15-PKX-0,11699,Opel,Corsa,black
+04-KNH-0,43591,Volkswagen,ID.3,grey
+LVV-84-G,37931,Skoda,Kodiaq,silver
+XH-057-N,54063,Skoda,Octavia,black
+05-NJX-2,70202,Toyota,RAV4,white
+04-FTD-1,34595,Volvo,XC40,grey
+V-877-KN,42799,Opel,Corsa,red
+31-SST-7,18814,Toyota,Prius,red
+RST-02-F,45084,Toyota,Corolla,white
+H-487-PF,98047,Tesla,Model 3,grey
+JDV-01-N,78358,Mercedes-Benz,A-Class,white
+JF-459-V,58061,Toyota,Yaris,blue
+NJS-70-S,69085,Mercedes-Benz,A-Class,silver
+NPL-85-P,53977,Peugeot,208,red
+97-NPD-0,70418,Skoda,Kodiaq,green
+V-533-VG,46383,Volvo,XC60,grey
+05-VRG-1,95854,Tesla,Model 3,white
+KX-393-D,41444,BMW,X1,black
+93-GKL-2,32301,Tesla,Model Y,grey
+TLN-07-G,23642,Kia,Niro,silver
+GFF-25-T,32561,Volvo,XC60,black
+Z-843-RD,32153,Skoda,Fabia,black
+02-FPH-2,50440,Hyundai,Kona,black
+DV-216-F,13906,Skoda,Fabia,black
+26-KDG-4,12338,Volkswagen,ID.3,orange
+KSN-34-D,95078,Volvo,XC40,orange
+G-343-JN,82842,Opel,Astra,silver
+KDF-08-J,99951,Peugeot,308,blue
+FTG-25-G,68200,Ford,Kuga,black
+BXR-26-S,51344,Opel,Corsa,grey
+BTD-67-P,80939,Volvo,XC40,white
+92-TVR-2,93967,Toyota,RAV4,red
+GXG-23-G,96639,Ford,Kuga,red
+33-TGZ-3,60887,Mercedes-Benz,C-Class,grey
+P-970-KP,36764,Opel,Corsa,silver
+HNG-40-P,69399,Skoda,Octavia,black
+ZH-677-J,23079,Volkswagen,Polo,grey
+33-XLJ-2,62438,Volvo,XC40,blue
+T-558-DN,47158,Fiat,Tipo,grey
+RJX-78-G,32057,Peugeot,2008,grey
+PX-514-J,77463,Toyota,Yaris,brown
+KZS-81-P,79459,Hyundai,i20,yellow
+54-VJL-5,34818,BMW,3 Series,black
+R-866-TV,79701,Mercedes-Benz,C-Class,blue
+VJ-530-J,50059,Volvo,V40,silver
+HZJ-45-H,11689,Skoda,Kodiaq,silver
+GZL-94-L,76758,Renault,Megane,blue
+DJS-51-K,20249,Ford,Kuga,blue
+G-284-LP,59422,Tesla,Model 3,grey
+88-NXT-1,92810,Kia,Ceed,black
+VXL-03-L,48140,Skoda,Octavia,white
+Z-651-JX,12470,Mercedes-Benz,C-Class,grey
+48-FJR-1,60617,Fiat,Tipo,yellow
+KJZ-01-S,59573,Kia,Picanto,blue
+HX-078-B,81205,Ford,Fiesta,red
+ZLZ-04-L,66765,Peugeot,2008,black
+HDV-22-B,32420,Tesla,Model 3,silver
+BJL-26-S,66604,Peugeot,208,black
+HG-765-H,63629,Toyota,Yaris,black
+KB-181-G,63839,Ford,Kuga,black
+P-285-BK,52221,Opel,Mokka,black
+33-TDS-3,28304,Peugeot,2008,blue
+DG-325-V,40063,Mercedes-Benz,A-Class,grey
+NH-749-Z,77360,Toyota,Yaris,red
+FTV-97-B,72236,Volvo,XC40,silver
+79-FPK-2,79560,Tesla,Model 3,grey
+L-458-KX,68831,Fiat,Tipo,brown
+JSL-85-K,27098,Mercedes-Benz,A-Class,brown
+77-XSJ-6,25136,Mercedes-Benz,C-Class,blue
+83-LFS-2,57874,Opel,Astra,grey
+KPV-92-L,89432,BMW,X1,white
+D-912-VP,56684,Peugeot,3008,grey
+HHD-58-H,66982,Fiat,500,blue
+ZJV-39-F,50843,Hyundai,i20,yellow
+X-896-XT,48333,Peugeot,208,green
+J-744-HR,51500,Peugeot,2008,white
+ZVB-00-N,87409,Volvo,V60,blue
+K-998-VS,15648,Kia,Picanto,red
+K-862-ZN,13900,BMW,1 Series,grey
+JTL-35-Z,48844,BMW,3 Series,grey
+87-GRG-8,72262,Audi,Q3,white
+NGD-23-F,72926,Audi,A4,grey
+GS-254-Z,86528,Opel,Astra,blue
+SV-114-X,66746,Peugeot,308,blue
+RBV-14-D,66983,Mercedes-Benz,C-Class,silver
+B-493-DS,46100,Audi,Q3,black
+38-GNX-1,71322,Peugeot,3008,white
+73-ZRB-9,85424,Kia,Picanto,white
+59-VNG-3,27810,Renault,Megane,red
+FVZ-33-D,92234,Skoda,Kodiaq,white
+NV-234-H,36698,Toyota,Prius,brown
+KL-794-J,36143,Hyundai,i20,white
+TL-631-H,40833,Volkswagen,Polo,yellow
+57-SGR-9,51954,Toyota,Yaris,yellow
+BPF-23-K,88889,Audi,A4,grey
+NL-411-N,41358,Volkswagen,ID.3,silver
+NTZ-11-S,23484,Skoda,Kodiaq,white
+GV-917-S,74601,Mercedes-Benz,C-Class,grey
+JG-402-D,69718,Volvo,XC40,black
+S-353-GZ,93264,Mercedes-Benz,C-Class,grey
+KK-643-Z,83106,Fiat,Tipo,silver
+K-453-JZ,49219,BMW,X1,black
+41-PHX-6,70845,Tesla,Model Y,silver
+38-LKB-6,33827,Ford,Focus,silver
+NRN-71-R,61193,Volvo,XC60,blue
+89-KVJ-5,81214,Toyota,Prius,silver
+TF-306-X,17037,Ford,Focus,blue
+ZRH-74-G,56327,Hyundai,Tucson,white
+H-124-PN,50843,Volkswagen,Polo,grey
+DHF-08-K,68406,Volvo,V60,black
+DP-273-G,83010,Toyota,Yaris,silver
+ZV-301-J,39129,BMW,X1,black
+TK-845-D,86528,Peugeot,308,grey
+94-LFP-3,83900,Opel,Mokka,black
+GPR-26-H,75989,BMW,3 Series,grey
+KV-458-L,60707,BMW,1 Series,grey
+KX-100-S,45984,Opel,Astra,blue
+NG-324-L,36836,Volvo,XC40,blue
+KS-841-B,81298,Mercedes-Benz,GLA,silver
+38-TND-5,12444,Fiat,Panda,blue
+GK-423-L,44563,Opel,Corsa,white
+KG-205-P,92488,Skoda,Fabia,brown
+GHH-88-K,22393,Tesla,Model Y,grey
+VXH-42-H,20158,Toyota,Aygo,white
+V-191-JJ,40382,Opel,Astra,black
+47-GKT-8,12051,Tesla,Model Y,grey
+ZRX-85-G,84029,Volkswagen,Polo,silver
+G-203-GX,32342,Hyundai,Tucson,green
+39-XLH-4,64219,Volvo,V40,silver
+F-602-NL,49682,Fiat,Panda,green
+JF-913-F,26736,Renault,Megane,blue
+GVG-22-Z,59444,Skoda,Fabia,grey
+37-GHS-0,95112,Fiat,Tipo,black
+N-002-BV,64038,Opel,Mokka,black
+G-874-ZL,24264,Toyota,Prius,grey
+VR-387-V,67622,Opel,Corsa,grey
+53-SJN-7,67043,Tesla,Model 3,black
+P-064-BJ,88898,Skoda,Kodiaq,silver
+45-PLG-4,45524,Volvo,XC40,grey
+JNB-73-B,82897,Hyundai,Tucson,red
+X-436-FF,67752,Skoda,Fabia,white
+89-XGZ-2,31474,Renault,Twingo,silver
+K-743-ZP,74576,Tesla,Model 3,black
+D-420-HB,50196,Volvo,XC60,grey
+VHT-52-P,54276,Toyota,Yaris,red
+BKV-18-L,35894,Tesla,Model Y,white
+J-269-ZP,58371,Opel,Mokka,grey
+J-811-VT,11354,Volkswagen,Golf,brown
+ZSL-73-D,52324,Audi,A1,red
+KP-874-K,15176,Toyota,Prius,blue
+N-170-ZD,73473,Peugeot,208,white
+J-327-FK,75420,BMW,3 Series,blue
+71-TFF-0,42677,Fiat,Panda,silver
+S-287-NG,53866,Mercedes-Benz,C-Class,grey
+JDT-19-F,19342,Ford,Kuga,blue
+G-094-JV,18677,Peugeot,208,black
+06-KFL-3,97966,Peugeot,2008,grey
+HL-870-F,21557,Volkswagen,Polo,grey
+60-VNF-2,34286,Peugeot,208,blue
+GBH-01-S,56138,Volkswagen,Golf,grey
+RTR-44-D,72349,Volkswagen,Up,black
+NNR-43-H,70831,Ford,Focus,black
+03-BFD-6,30535,Ford,Focus,black
+K-048-BK,39407,Ford,Kuga,white
+DHD-47-L,11281,BMW,1 Series,white
+DKN-29-D,21257,Audi,A3,black
+10-VSX-2,85519,Skoda,Kodiaq,yellow
+JV-961-V,63132,Volkswagen,Up,white
+F-398-BG,57129,Renault,Twingo,grey
+40-GNK-5,58651,Volkswagen,Golf,white
+BJK-79-V,82437,BMW,X1,blue
+42-LKD-9,91947,Fiat,Panda,black
+JBS-36-D,75037,Kia,Ceed,red
+LBT-14-H,33431,Audi,Q3,silver
+44-NSR-4,28923,Mercedes-Benz,C-Class,red
+RZK-33-H,66841,Tesla,Model Y,silver
+FRR-87-X,50287,Hyundai,Kona,blue
+TV-997-F,33935,Fiat,Panda,silver
+K-112-LR,27308,Hyundai,i10,grey
+H-645-ZR,31271,Toyota,Corolla,silver
+67-TNX-4,90117,Volvo,XC40,silver
+LH-246-F,67705,Volvo,V60,blue
+NL-311-G,62870,Audi,A1,black
+KD-706-R,86552,Tesla,Model Y,orange
+P-297-DK,94492,Opel,Astra,white
+FT-879-N,74021,Skoda,Kodiaq,white
+GD-648-N,98744,Peugeot,2008,grey
+BX-452-F,84254,Hyundai,Tucson,black
+BDB-72-G,81774,Mercedes-Benz,GLA,brown
+FLF-01-R,54425,Ford,Kuga,red
+RNG-18-K,78555,Fiat,500,blue
+91-RSL-8,62541,Renault,Captur,blue
+HL-755-H,92772,Tesla,Model Y,green
+80-FSN-1,97301,Peugeot,2008,silver
+JXN-89-J,46670,Toyota,Aygo,white
+D-230-BH,42586,Volvo,V60,black
+R-025-HD,65330,Mercedes-Benz,C-Class,blue
+RNB-67-P,54803,Volkswagen,Passat,silver
+RF-107-J,59807,Hyundai,Tucson,white
+FLZ-04-S,98526,Ford,Kuga,white
+L-590-RH,46572,Hyundai,i10,grey
+Z-059-XH,22599,Renault,Clio,grey
+DZ-058-H,94800,Peugeot,3008,grey
+DD-564-D,42900,Fiat,500,green
+HZP-42-V,58371,Toyota,Corolla,green
+29-RTP-2,52212,Volkswagen,Passat,silver
+NF-376-R,83272,Fiat,Tipo,silver
+TJB-19-V,17469,Fiat,500,silver
+V-100-BT,42905,Renault,Megane,red
+PRT-16-D,34346,Toyota,Corolla,silver
+XK-263-L,82373,Ford,Fiesta,grey
+LV-923-P,64153,Tesla,Model Y,white
+LX-770-L,42104,Ford,Focus,black
+19-FPN-4,85296,BMW,3 Series,grey
+LZG-04-P,98011,Hyundai,i20,blue
+J-842-BV,35330,BMW,3 Series,black
+TXG-25-X,74578,Opel,Corsa,grey
+75-SGT-7,52246,Skoda,Octavia,blue
+24-TXP-5,74237,Mercedes-Benz,GLA,white
+PV-654-B,40588,BMW,3 Series,blue
+L-392-FP,71395,Opel,Corsa,silver
+30-TTJ-2,29174,Audi,A1,red
+G-076-GZ,78296,Tesla,Model Y,silver
+19-JKK-7,62625,Audi,A3,blue
+HVK-62-X,51749,Tesla,Model 3,green
+J-403-HL,62604,Audi,Q3,white
+H-567-DH,73530,Volkswagen,Passat,white
+FXP-34-G,22236,Opel,Mokka,white
+XV-513-V,15266,Toyota,RAV4,grey
+86-PFN-1,18934,Volkswagen,Polo,white
+LV-824-P,52362,Fiat,500,white
+G-492-VS,16260,Toyota,Corolla,green
+49-HTT-7,37794,Renault,Twingo,silver
+T-453-KF,77046,Skoda,Fabia,white
+BJ-679-J,71458,Kia,Niro,blue
+FN-383-P,27897,Renault,Megane,blue
+DB-820-L,89687,Fiat,Panda,black
+26-VNT-8,52343,Hyundai,Kona,red
+HF-207-J,53021,Volvo,XC60,white
+D-507-XF,86853,BMW,1 Series,blue
+K-328-DF,50112,Audi,A1,silver
+RZ-883-K,79815,Kia,Sportage,red
+BGF-04-P,27248,Volvo,XC60,grey
+45-XLL-6,10099,Fiat,Panda,black
+T-622-ZD,88434,Volkswagen,Polo,green
+68-PST-0,22264,Renault,Twingo,white
+D-981-KH,24617,Tesla,Model Y,green
+SN-735-L,41361,Skoda,Fabia,blue
+BH-553-V,48221,Mercedes-Benz,C-Class,black
+V-351-NV,11318,Volvo,XC60,red
+P-357-JS,22415,Kia,Picanto,silver
+09-KZD-5,93502,Ford,Focus,black
+BR-697-B,44418,Toyota,Corolla,brown
+GH-947-V,17385,Opel,Astra,blue
+DFL-45-D,31619,Opel,Corsa,yellow
+BLD-80-D,19851,Fiat,Tipo,orange
+D-690-TB,58470,Audi,A3,blue
+DBV-25-P,56175,Mercedes-Benz,GLA,yellow
+89-SBJ-3,43740,BMW,X1,grey
+T-582-BZ,11818,Mercedes-Benz,C-Class,black
+42-TTG-9,51344,Volvo,XC60,grey
+XR-516-H,68034,Skoda,Fabia,grey
+72-TSP-7,25608,Renault,Clio,silver
+BLH-96-L,70163,Volvo,XC60,silver
+XFN-71-L,18163,Fiat,Panda,blue
+K-188-JR,33853,Ford,Kuga,orange
+NPP-75-J,88639,Toyota,Yaris,blue
+20-HSS-7,57845,Volvo,XC40,silver
+ZK-217-X,79050,Tesla,Model Y,black
+TSF-40-G,10780,Volvo,XC60,black
+KF-786-K,89140,Hyundai,Kona,black
+XGZ-66-T,86481,Skoda,Octavia,grey
+40-NSN-3,48083,Tesla,Model Y,black
+55-FXD-5,94488,Audi,A3,black
+LJP-27-H,80280,Fiat,Panda,grey
+VT-951-D,29054,Opel,Astra,black
+KDH-61-H,76811,Toyota,Prius,grey
+ZGF-52-R,97626,Skoda,Fabia,blue
+X-407-TJ,42229,BMW,1 Series,silver
+TNB-56-V,93748,Renault,Megane,black
+X-199-TN,90116,Opel,Astra,brown
+J-181-NT,20387,Volvo,V40,green
+HRB-07-Z,98645,Volkswagen,ID.3,silver
+B-938-SD,37530,Audi,A1,black
+66-THZ-9,29030,Hyundai,i20,white
+53-JSS-5,50983,Opel,Mokka,black
+F-387-RD,90087,Audi,Q3,orange
+LG-153-S,51400,Ford,Fiesta,white
+Z-390-TL,38184,Volkswagen,Passat,white
+H-751-BR,68830,Volvo,V40,red
+HG-442-D,99173,Mercedes-Benz,A-Class,grey
+DB-084-X,90736,Volvo,V40,blue
+77-ZJL-5,46775,Kia,Ceed,black
+84-SPL-9,67807,Tesla,Model Y,brown
+TG-021-S,15104,Toyota,Aygo,silver
+25-PRX-2,75275,Peugeot,308,black
+V-333-VV,89081,Skoda,Kodiaq,blue
+F-238-NP,29672,Fiat,500,silver
+02-KKR-4,45584,Audi,A1,orange
+79-FZB-8,75081,Volkswagen,Up,grey
+H-906-KS,72951,Kia,Picanto,grey
+SZH-67-D,30286,Toyota,RAV4,black
+R-212-FG,68124,Audi,A1,silver
+JJS-30-K,79980,Peugeot,2008,grey
+GK-910-D,10400,Ford,Fiesta,red
+31-SDH-3,52700,Renault,Twingo,silver
+JP-637-B,84983,Fiat,500,silver
+TT-914-R,29109,Audi,Q3,yellow
+GP-131-N,57578,Skoda,Kodiaq,brown
+GNV-60-Z,61184,Audi,A4,silver
+L-470-GZ,34928,Volvo,V40,silver
+LB-886-S,50545,Audi,A1,black
+NB-685-R,34078,Mercedes-Benz,A-Class,black
+KGX-42-Z,20368,Hyundai,i10,white
+VF-533-P,86880,Peugeot,308,red
+PFL-26-S,17290,BMW,X1,grey
+N-467-GX,49984,Opel,Corsa,grey
+88-ZPS-7,24730,Tesla,Model Y,grey
+BNT-48-L,50057,Volvo,V40,red
+RX-104-N,50675,Ford,Focus,black
+KT-677-P,68242,Renault,Twingo,white
+10-GHZ-4,77150,Kia,Niro,white
+DBG-87-X,67402,Opel,Corsa,black
+25-XRB-2,81751,Peugeot,3008,blue
+KZ-196-L,76165,Volkswagen,Up,red
+BB-069-T,57256,Tesla,Model Y,yellow
+TDX-08-V,50546,Kia,Ceed,green
+XR-600-N,62093,Peugeot,3008,white
+68-KLL-9,67035,Mercedes-Benz,GLA,black
+35-KGS-0,44958,Fiat,500,white
+77-JFD-1,13486,Ford,Kuga,white
+44-BDX-1,89022,Toyota,RAV4,orange
+SK-146-F,43352,Volvo,V60,white
+H-009-ZR,33806,Skoda,Kodiaq,blue
+NN-399-L,88048,Skoda,Octavia,blue
+XG-482-V,24307,Fiat,Panda,white
+K-322-XG,35683,Renault,Captur,white
+78-TLT-8,63824,Opel,Astra,brown
+PNS-38-H,14067,Kia,Niro,black
+J-369-DF,10446,Tesla,Model Y,red
+83-SFL-9,30361,Volkswagen,Passat,orange
+K-707-NZ,82714,Toyota,Prius,silver
+RN-282-X,86177,Opel,Corsa,white
+34-LLT-3,26809,Skoda,Kodiaq,silver
+68-ZXP-9,53158,Renault,Captur,black
+VNB-77-P,68706,Ford,Focus,grey
+86-FXF-8,65430,Audi,A4,red
+TLG-12-Z,91330,Peugeot,308,green
+J-214-PH,65450,Peugeot,208,white
+22-KGH-0,31860,Ford,Focus,green
+R-913-TR,24408,Kia,Picanto,silver
+PK-779-L,18898,Renault,Twingo,silver
+PTV-93-X,62720,BMW,3 Series,blue
+30-VLV-8,52252,Ford,Fiesta,red
+N-684-LX,61695,Opel,Astra,grey
+14-SJB-6,53503,Hyundai,i20,black
+JXP-27-V,49857,Opel,Corsa,black
+H-502-BD,41903,Ford,Kuga,silver
+69-TDD-9,68167,Mercedes-Benz,GLA,silver
+55-PZJ-6,64222,Ford,Fiesta,blue
+44-VHK-1,95974,Skoda,Octavia,grey
+15-LJZ-9,65573,Toyota,RAV4,black
+NJ-591-X,69366,Ford,Fiesta,yellow
+09-NNS-9,52052,Peugeot,3008,black
+VJ-129-G,37892,Opel,Mokka,white
+DGL-79-K,68121,Mercedes-Benz,A-Class,white
+T-498-BT,11144,Ford,Kuga,grey
+BJ-379-X,39310,Tesla,Model 3,red
+Z-066-GN,12335,Peugeot,3008,white
+R-509-RK,34669,Tesla,Model Y,green
+T-803-PN,99388,Mercedes-Benz,C-Class,yellow
+DZ-566-K,77716,Volvo,XC40,green
+JDS-85-N,57393,Tesla,Model 3,orange
+D-262-BN,32188,Volvo,V60,silver
+P-188-RJ,73613,Hyundai,i20,orange
+73-SGG-5,16006,Fiat,Panda,red
+69-XRS-7,89398,Kia,Niro,black
+SRN-18-G,39455,Peugeot,2008,blue
+FJ-346-V,30365,Peugeot,308,black
+J-750-XJ,59632,Peugeot,208,white
+78-FPT-8,52369,Toyota,Prius,grey
+05-LDZ-0,27765,Volkswagen,Up,brown
+VJ-201-L,80913,Volkswagen,ID.3,white
+R-657-NT,59701,Kia,Niro,silver
+73-ZRR-7,14673,Mercedes-Benz,C-Class,grey
+70-ZFX-3,48375,Peugeot,3008,white
+FZZ-44-H,37756,Renault,Clio,grey
+LZG-39-G,11640,Renault,Clio,black
+JHH-17-K,29358,BMW,3 Series,blue
+34-TNX-8,14057,Hyundai,Kona,silver
+16-DDB-1,34490,Peugeot,3008,yellow
+XP-608-V,98218,Skoda,Kodiaq,grey
+56-FHR-9,85557,Ford,Fiesta,orange
+XXH-90-V,68125,Skoda,Kodiaq,blue
+VDN-82-F,84569,Volvo,V60,white
+JBZ-44-S,51179,Audi,A4,white
+SKS-32-L,69971,Skoda,Kodiaq,orange
+35-TVX-6,69517,Toyota,Yaris,white
+DB-093-S,92686,Volvo,XC60,grey
+BRB-39-V,38230,Opel,Corsa,grey
+RFV-83-S,83971,Audi,A4,grey
+D-617-RJ,33017,Audi,A1,white
+HHG-83-H,89780,Mercedes-Benz,GLA,white
+BL-338-P,52390,Mercedes-Benz,C-Class,grey
+54-XFP-1,61696,Skoda,Fabia,blue
+L-059-ZN,45726,BMW,X1,yellow
+75-KZN-3,61542,Volvo,V40,silver
+22-ZKD-3,35819,Hyundai,Kona,red
+GJF-40-D,86061,BMW,X1,blue
+JBZ-47-S,90730,Kia,Picanto,black
+Z-466-LN,50369,Renault,Captur,blue
+39-KFH-4,32058,Toyota,Prius,silver
+V-163-TD,80443,Volvo,XC60,black
+H-565-RD,62693,Kia,Picanto,black
+46-ZNL-8,35967,Opel,Astra,red
+H-802-KL,34796,Renault,Twingo,white
+D-520-TN,74383,Mercedes-Benz,C-Class,grey
+B-650-KZ,92681,Tesla,Model 3,black
+JFK-47-T,71141,Audi,A1,white
+TX-146-T,93126,Volkswagen,ID.3,red
+R-545-KK,42904,Volkswagen,Up,black
+77-LFJ-1,71784,Peugeot,308,brown
+D-548-PP,63866,Opel,Mokka,black
+27-JRV-2,40563,Renault,Twingo,silver
+N-156-RB,42174,Toyota,RAV4,black
+TFS-67-T,90903,Audi,A4,blue
+T-813-DZ,54896,Hyundai,Kona,grey
+K-063-XR,22269,Skoda,Kodiaq,white
+H-695-GD,51594,Audi,A1,grey
+GLG-82-F,39604,Hyundai,i20,silver
+95-JNJ-8,67499,BMW,3 Series,blue
+ZTG-04-N,15792,Renault,Captur,orange
+53-SDL-3,56612,Fiat,Panda,grey
+SP-814-K,11974,Fiat,500,grey
+47-ZLB-7,21681,Tesla,Model 3,black
+ZGS-20-D,14911,Renault,Clio,grey
+F-268-ZJ,64206,Volkswagen,ID.3,grey
+21-TKK-1,72209,Fiat,500,white
+KPG-08-X,97561,Tesla,Model 3,grey
+04-TFG-5,63584,Tesla,Model Y,orange
+16-TKH-6,48845,Skoda,Kodiaq,grey
+JHJ-70-V,19972,Audi,A3,black
+TD-010-P,38851,BMW,3 Series,silver
+XV-574-P,45069,Toyota,Yaris,blue
+59-JFZ-1,67986,Hyundai,Tucson,grey
+39-KGS-0,55025,Hyundai,i10,red
+DJJ-03-S,87634,BMW,3 Series,black
+T-210-BH,73753,Kia,Ceed,grey
+51-XGJ-5,69393,Renault,Twingo,red
+FHB-86-X,90828,Fiat,Panda,green
+70-KJV-9,60747,Peugeot,308,black
+V-340-FT,74436,Toyota,RAV4,blue
+XD-985-P,73319,Hyundai,Kona,grey
+XXH-51-G,92838,Fiat,500,black
+55-ZZB-3,58417,Kia,Ceed,grey
+JKK-44-P,16830,Renault,Clio,blue
+V-649-DJ,83245,Skoda,Fabia,blue
+RNL-38-J,65155,Volkswagen,Passat,silver
+K-830-NR,19440,Audi,A4,black
+43-TDB-1,36913,Skoda,Fabia,grey
+XR-558-N,80083,Peugeot,208,grey
+VKG-24-P,28752,Toyota,Corolla,black
+SL-520-Z,32858,Renault,Megane,grey
+RN-302-R,26740,Hyundai,Tucson,blue
+NHN-88-J,28333,Renault,Clio,black
+LF-828-V,62961,Volvo,V60,grey
+G-913-KV,89529,Renault,Captur,grey
+73-VPZ-1,26345,Audi,Q3,red
+P-979-VX,40624,Peugeot,3008,white
+LVJ-78-J,43234,Volvo,V60,black
+HP-301-D,98757,Fiat,Tipo,red
+RNH-72-K,85778,Volvo,XC40,white
+BXT-11-X,90155,Tesla,Model 3,black
+99-VVZ-7,90087,Tesla,Model 3,black
+FRL-54-P,10232,Mercedes-Benz,A-Class,brown
+H-752-JH,16542,Audi,Q3,white
+36-BXL-0,77072,Volkswagen,Passat,black
+LSJ-59-X,28262,Kia,Ceed,white
+HTK-99-G,85202,Ford,Fiesta,silver
+17-PBR-4,53718,Ford,Focus,black
+07-XNV-2,51327,Volkswagen,Golf,grey
+G-330-FN,19851,Renault,Clio,black
+Z-253-NG,46343,Tesla,Model 3,blue
+45-NXT-0,73461,Tesla,Model Y,silver
+60-KLZ-0,27319,Opel,Mokka,blue
+JHD-45-N,90907,Audi,A1,white
+BH-920-V,74333,BMW,3 Series,blue
+HB-556-R,30096,Hyundai,i10,blue
+X-879-SG,14936,Toyota,Yaris,red
+P-426-XD,65390,Tesla,Model Y,white
+32-ZHD-5,52462,Toyota,Prius,white
+67-NKG-6,46462,Opel,Astra,black
+LJF-08-X,84601,Fiat,Tipo,grey
+PT-164-L,15126,Tesla,Model Y,blue
+SH-889-X,93575,Skoda,Octavia,black
+93-JRL-3,44240,Peugeot,2008,white
+T-636-ZG,59376,Kia,Sportage,silver
+HF-443-T,34687,Fiat,500,orange
+NJF-54-K,62172,Mercedes-Benz,A-Class,yellow
+XN-422-K,86101,Renault,Clio,white
+LL-160-J,96128,Volvo,V60,grey
+L-986-TV,52345,Volkswagen,Polo,black
+LHH-86-R,59132,Skoda,Octavia,blue
+GHD-96-N,34721,Mercedes-Benz,GLA,white
+B-932-ZG,89972,Hyundai,Kona,grey
+S-917-ZH,20845,Ford,Fiesta,silver
+BDK-61-B,13622,Skoda,Kodiaq,white
+ZGH-91-S,19273,Fiat,Tipo,blue
+TTS-33-B,95811,Hyundai,i10,white
+53-BRZ-0,20368,Peugeot,308,grey
+79-HHX-3,88771,Skoda,Kodiaq,orange
+44-GTD-1,56301,Fiat,Panda,black
+32-GPV-5,60349,Audi,A4,grey
+67-PKD-4,63582,Volkswagen,ID.3,silver
+51-HNJ-6,35902,Ford,Focus,silver
+91-VHV-3,35433,Kia,Ceed,silver
+36-HKJ-2,17967,Fiat,Panda,silver
+K-780-FZ,54283,Mercedes-Benz,C-Class,white
+JG-018-P,13783,Opel,Astra,black
+RK-090-S,81096,Toyota,RAV4,white
+HD-275-R,90138,Tesla,Model 3,black
+D-665-PL,82123,Tesla,Model 3,blue
+HSD-66-H,37547,Peugeot,308,white
+98-RLH-2,80856,Fiat,500,blue
+ZZF-80-R,62567,Audi,A3,black
+BJ-452-R,55271,Mercedes-Benz,A-Class,blue
+VBF-20-S,24922,Opel,Astra,white
+GG-029-B,25651,Tesla,Model 3,blue
+PNT-21-B,93610,Kia,Niro,yellow
+VKR-33-L,24573,Peugeot,208,silver
+TGR-15-J,66578,Peugeot,2008,black
+T-498-SP,32025,Volvo,V40,white
+JGN-28-Z,72371,Ford,Focus,silver
+64-TSR-7,14440,Ford,Fiesta,white
+69-KTR-9,72465,Mercedes-Benz,C-Class,brown
+FDL-96-P,93438,BMW,X1,white
+TK-214-S,74330,Fiat,Panda,silver
+KN-114-Z,59206,Kia,Picanto,black
+G-408-DV,98643,Kia,Ceed,white
+Z-000-TG,45343,Volvo,XC40,blue
+ZJ-188-R,20573,Opel,Astra,black
+VBN-94-X,77526,Renault,Megane,black
+R-045-JG,78618,Skoda,Octavia,grey
+FKH-85-B,22447,Hyundai,i10,green
+HZV-96-Z,52561,Volkswagen,ID.3,black
+54-BZZ-9,46725,Tesla,Model Y,red
+NBZ-77-N,96308,Toyota,Aygo,grey
+B-982-TJ,96117,Tesla,Model 3,grey
+86-XZK-1,31579,Ford,Kuga,blue
+K-163-JJ,46353,Fiat,500,black
+D-078-TH,23832,Audi,A3,red
+DJ-354-F,49003,Peugeot,2008,grey
+P-847-RF,32596,Renault,Clio,white
+P-958-TP,88806,Toyota,Corolla,blue
+X-027-KJ,71128,Skoda,Fabia,blue
+NPV-72-S,35879,Volvo,V60,white
+64-PST-6,49709,Opel,Astra,grey
+R-628-SK,19136,Mercedes-Benz,C-Class,black
+VHR-47-N,71400,Mercedes-Benz,C-Class,white
+NLR-62-T,91577,Toyota,RAV4,orange
+KK-908-P,44002,Toyota,Corolla,white
+FXJ-90-Z,62910,Hyundai,Tucson,grey
+ZTX-45-H,39042,Renault,Twingo,grey
+G-285-PJ,61406,Opel,Corsa,black
+KF-819-T,78074,Volvo,V40,silver
+J-348-ZX,14727,Tesla,Model 3,red
+PT-638-D,42663,Hyundai,i10,green
+TH-939-G,10133,Hyundai,i10,black
+FS-233-T,53433,Ford,Kuga,silver
+07-DPS-8,55418,Volvo,XC40,silver
+VVR-07-S,98615,Kia,Ceed,green
+GR-650-D,65693,Tesla,Model 3,white
+32-GTZ-8,68331,Skoda,Fabia,grey
+TDH-53-F,23384,BMW,X1,red
+SJ-507-D,85760,Toyota,Corolla,green
+G-201-LF,81197,Ford,Focus,black
+V-799-ZZ,71465,Mercedes-Benz,A-Class,red
+P-622-FR,27053,Ford,Focus,blue
+D-483-ZP,55633,Volvo,V60,green
+TP-848-R,48764,Peugeot,2008,silver
+R-153-SF,20134,Kia,Sportage,grey
+KK-671-B,55447,Kia,Ceed,grey
+X-726-JD,31384,Hyundai,Kona,silver
+Z-708-GT,64559,Hyundai,Kona,white
+49-ZXH-6,30684,Volkswagen,Golf,grey
+F-285-DB,27008,Toyota,Corolla,black
+61-RZD-8,69189,Audi,A1,white
+NP-272-T,18951,Hyundai,Kona,orange
+FG-517-N,91172,Ford,Kuga,blue
+XJ-252-G,39165,Skoda,Fabia,red
+S-909-VL,17697,BMW,3 Series,brown
+FHS-90-R,44105,Renault,Clio,black
+DLS-66-H,27768,Volkswagen,Passat,black
+35-RJH-4,43238,Peugeot,3008,brown
+FJ-571-S,62818,BMW,1 Series,white
+HJV-16-G,60811,Renault,Clio,silver
+51-GHD-3,18170,Kia,Niro,black
+F-884-NL,22264,Hyundai,Kona,grey
+BB-862-S,15713,Audi,Q3,black
+80-HPX-4,99665,Hyundai,Kona,grey
+P-293-NX,35232,Fiat,Panda,black
+FX-049-J,45963,Volkswagen,Golf,grey
+40-HPS-5,10660,Toyota,Prius,grey
+N-071-VP,59062,Kia,Niro,red
+G-401-DS,62047,Peugeot,208,yellow
+05-VPX-3,76857,Ford,Fiesta,grey
+G-503-HB,60807,Mercedes-Benz,GLA,blue
+KX-694-G,31160,Volkswagen,Polo,grey
+JTJ-28-H,82487,Renault,Megane,red
+HT-079-H,34512,BMW,1 Series,red
+KVD-20-H,43793,BMW,3 Series,white
+S-455-TP,82188,Hyundai,Tucson,blue
+47-BGS-6,35557,Hyundai,Kona,grey
+66-JVK-3,92335,Hyundai,Kona,grey
+B-360-FV,63961,Volvo,V40,silver
+73-ZTL-4,72779,BMW,3 Series,grey
+TD-083-G,27328,Skoda,Octavia,black
+GZ-486-H,60387,Volvo,V40,blue
+T-976-KR,96662,Renault,Clio,silver
+K-392-GF,36750,Volkswagen,ID.3,black
+X-782-GS,53170,Fiat,500,white
+HP-155-D,82813,Peugeot,3008,black
+63-JPT-4,96929,BMW,1 Series,red
+PT-201-Z,50028,Ford,Focus,grey
+RHT-04-T,27044,Toyota,RAV4,white
+23-KSN-5,14347,Tesla,Model Y,grey
+G-278-XX,89064,Tesla,Model Y,red
+DVL-15-K,92772,Mercedes-Benz,C-Class,grey
+Z-008-SD,43372,Mercedes-Benz,GLA,black
+XZH-57-F,64127,Hyundai,i20,grey
+LG-208-H,93130,Mercedes-Benz,GLA,blue
+X-296-NK,51569,Volvo,XC60,white
+32-NGJ-5,56924,Kia,Sportage,black
+04-LLL-1,85092,Peugeot,208,black
+BT-321-F,73518,Hyundai,i10,white
+FL-395-B,84620,Toyota,Aygo,silver
+68-XRT-4,61993,Tesla,Model 3,silver
+RKF-89-V,84938,Skoda,Fabia,black
+LBP-38-X,87103,Renault,Captur,silver
+XJ-100-B,69749,Mercedes-Benz,C-Class,black
+L-430-SF,63171,Skoda,Fabia,brown
+JX-185-B,90401,Renault,Clio,silver
+03-PHK-0,94734,Skoda,Octavia,blue
+22-KKV-3,19242,Opel,Mokka,grey
+NG-494-X,59698,Volvo,V60,white
+JRN-88-P,95356,Fiat,Panda,white
+S-555-JZ,80843,Kia,Picanto,black
+PLZ-71-L,98125,Mercedes-Benz,GLA,silver
+LNH-78-S,95101,Opel,Astra,blue
+XK-969-X,73509,Opel,Mokka,black
+ZBV-91-T,96503,Kia,Sportage,blue
+LZ-285-J,63862,Tesla,Model Y,blue
+FL-707-L,12085,Kia,Picanto,grey
+Z-143-FJ,50759,Kia,Niro,white
+S-909-VX,43423,Toyota,Aygo,orange
+G-559-NV,94526,Fiat,Tipo,white
+LHN-67-R,51942,Skoda,Kodiaq,blue
+KNP-57-S,63582,Hyundai,Tucson,red
+PSP-37-B,80270,Fiat,Tipo,black
+LNB-66-X,23722,Renault,Clio,silver
+NR-106-T,73606,BMW,X1,black
+JZP-85-S,59800,Peugeot,208,grey
+LBX-08-X,41354,Renault,Clio,blue
+XZ-229-S,96330,Hyundai,Tucson,grey
+HD-414-P,46515,Mercedes-Benz,GLA,blue
+79-DKF-8,33903,Peugeot,3008,white
+G-312-VP,47351,Skoda,Octavia,blue
+DD-161-T,87223,Audi,Q3,grey
+PHS-88-B,23224,Fiat,500,silver
+F-009-GN,56919,Mercedes-Benz,C-Class,blue
+LX-133-S,86826,Audi,A4,grey
+SS-125-F,95027,Opel,Mokka,blue
+JGN-99-J,95584,Renault,Clio,grey
+HH-165-G,34929,Tesla,Model Y,blue
+XJ-611-F,61270,Opel,Mokka,blue
+LG-802-G,67951,BMW,X1,grey
+83-KNG-5,71085,Volvo,XC60,silver
+NKH-55-H,39269,Opel,Astra,silver
+34-FKG-4,98896,Fiat,Tipo,silver
+93-DZS-9,98643,Mercedes-Benz,A-Class,silver
+DBZ-11-P,75912,Toyota,Aygo,silver
+BT-856-Z,11983,Mercedes-Benz,GLA,black
+T-703-PJ,31833,Audi,A1,silver
+79-FVV-0,92764,Hyundai,i20,grey
+H-412-NG,31056,Mercedes-Benz,A-Class,blue
+X-386-XK,15026,Kia,Ceed,brown
+63-LGV-2,67488,Audi,A3,grey
+Z-477-JZ,16435,Peugeot,208,grey
+XDR-75-Z,47622,Peugeot,3008,grey
+HKP-30-H,23405,Toyota,Prius,grey
+H-910-GN,78197,Mercedes-Benz,A-Class,blue
+13-VPX-8,49521,Kia,Niro,white
+JVB-54-D,67075,Opel,Corsa,grey
+JR-279-R,29679,Hyundai,i10,grey
+D-020-GR,90740,Audi,A1,silver
+FD-702-N,18357,Ford,Fiesta,yellow
+47-ZGP-4,59997,Volvo,V60,green
+V-721-FK,34067,Opel,Astra,red
+DVV-11-J,29997,Volkswagen,Up,blue
+BV-998-N,77454,Fiat,Panda,silver
+GFJ-42-P,96321,Fiat,Tipo,blue
+ZS-268-R,41055,Hyundai,i10,green
+PB-234-L,40053,Volkswagen,Passat,red
+S-400-ZJ,96004,Tesla,Model Y,silver
+53-BTL-3,76747,Fiat,500,black
+KR-775-T,68654,Opel,Mokka,white
+S-861-NB,46073,Peugeot,2008,black
+S-037-LH,39278,Mercedes-Benz,A-Class,brown
+RK-922-B,83091,Ford,Kuga,white
+RP-046-D,48654,Renault,Clio,white
+96-VDH-8,48876,Volvo,V40,silver
+SBJ-71-N,62058,Toyota,Corolla,red
+XXV-66-T,34629,Fiat,Panda,silver
+KFD-16-X,52270,Audi,Q3,silver
+VBX-44-L,98515,BMW,X1,brown
+SRF-33-K,94222,Ford,Kuga,silver
+N-255-VH,38907,Peugeot,2008,white
+JSG-33-S,67630,Peugeot,3008,blue
+NS-709-L,63711,Volkswagen,Up,grey
+LLZ-62-N,75078,Ford,Focus,white
+29-BNL-6,57449,Tesla,Model Y,black
+H-014-NF,77307,Skoda,Kodiaq,red
+95-BFT-6,16414,Ford,Fiesta,grey
+21-FRT-7,66838,Skoda,Kodiaq,black
+P-858-DR,60814,Volkswagen,Polo,brown
+94-RNG-5,30310,Kia,Sportage,green
+N-279-KB,38426,Tesla,Model 3,white
+X-178-JB,66247,Fiat,Tipo,red
+TJ-198-R,38571,Toyota,Aygo,silver
+PR-578-B,76872,Fiat,Panda,silver
+PLR-83-X,29576,Mercedes-Benz,A-Class,red
+PR-068-F,54197,Renault,Captur,yellow
+STF-48-S,78045,Hyundai,i10,grey
+VGX-57-P,67859,Fiat,500,black
+VDF-96-V,35416,BMW,X1,grey
+PGJ-52-H,84395,Skoda,Fabia,blue
+K-206-JF,86010,Tesla,Model Y,red
+BZJ-70-P,87350,Peugeot,208,white
+Z-752-KV,14859,Audi,Q3,grey
+DFR-27-F,31733,Audi,A1,yellow
+FZ-882-X,82225,Renault,Captur,white
+PL-561-V,50595,Fiat,Tipo,blue
+BHV-01-X,52989,BMW,X1,white
+V-658-JJ,85933,Fiat,500,white
+NP-478-B,22185,Opel,Mokka,green
+01-SBS-1,29720,Toyota,Yaris,silver
+D-926-TS,35731,Ford,Kuga,white
+09-ZZP-6,70692,Audi,A3,grey
+SP-462-P,75301,Skoda,Kodiaq,orange
+PT-508-T,38159,Renault,Twingo,black
+FZ-855-L,75011,Peugeot,308,silver
+FJS-81-K,95032,Renault,Captur,white
+HBP-21-L,15370,Volkswagen,Golf,black
+PP-650-D,53784,Audi,A4,grey
+96-GZF-1,58526,Hyundai,i10,white
+PV-910-X,43161,Peugeot,2008,white
+ZPS-12-K,78137,Ford,Focus,silver
+S-847-RP,20885,Mercedes-Benz,C-Class,blue
+DHS-34-V,77254,Ford,Fiesta,grey
+KHT-35-J,77463,Skoda,Octavia,yellow
+GP-105-N,78476,BMW,3 Series,black
+35-JNX-9,24686,Mercedes-Benz,A-Class,yellow
+XG-393-K,53550,Volkswagen,Passat,black
+16-LRN-0,96748,Tesla,Model Y,grey
+JG-115-F,57406,Skoda,Kodiaq,black
+L-622-GP,23190,Kia,Niro,brown
+GN-815-V,14265,Fiat,500,silver
+13-GHV-5,99228,Mercedes-Benz,A-Class,white
+67-SDH-4,35980,Mercedes-Benz,A-Class,red
+KS-262-D,84776,Volkswagen,ID.3,orange
+58-KTZ-9,14545,Mercedes-Benz,GLA,grey
+F-342-PJ,85550,Tesla,Model Y,grey
+NT-535-F,23670,Mercedes-Benz,C-Class,silver
+KNL-43-R,39138,Ford,Fiesta,white
+TPH-56-T,45991,Volvo,V40,white
+ZPP-80-B,56034,Hyundai,i10,grey
+ZS-545-R,76682,Volvo,XC40,grey
+JH-379-N,36326,Audi,Q3,grey
+26-BRS-7,10304,Skoda,Fabia,blue
+DVD-41-P,61003,Peugeot,208,white
+42-SNF-7,35395,Opel,Corsa,white
+28-DPZ-2,32843,Mercedes-Benz,GLA,green
+GT-245-V,57142,Volvo,V60,red
+LR-669-G,99074,Volkswagen,Up,silver
+KRB-08-D,30565,Audi,A4,grey
+RXV-72-V,32609,Tesla,Model 3,blue
+HH-533-J,52105,Fiat,Tipo,white
+S-146-GB,98027,Volvo,V40,silver
+NP-725-Z,47846,Volkswagen,Polo,black
+SD-557-V,89041,Kia,Ceed,grey
+XTL-90-Z,24393,BMW,1 Series,silver
+12-PLK-7,62638,Volkswagen,Polo,brown
+P-263-KR,99085,Opel,Astra,green
+LT-261-G,25450,Skoda,Kodiaq,orange
+KP-614-D,11347,Volvo,XC60,blue
+XFF-37-N,55457,Toyota,Prius,grey
+PJD-04-Z,93830,Tesla,Model 3,blue
+HSZ-22-D,54036,Kia,Sportage,silver
+96-JKP-8,72083,BMW,X1,grey
+VPS-91-B,99669,Volkswagen,Up,silver
+NZT-17-P,14952,Hyundai,Kona,white
+Z-941-SV,96828,BMW,X1,blue
+53-DDP-0,60066,Opel,Corsa,red
+K-429-RV,28022,Skoda,Octavia,red
+S-623-KN,71520,Mercedes-Benz,C-Class,blue
+KHK-81-Z,29030,Peugeot,208,black
+P-668-BX,21745,Mercedes-Benz,GLA,white
+93-RGB-5,12794,Hyundai,i10,blue
+V-673-KG,29881,Opel,Astra,white
+DFX-27-H,12282,Fiat,500,grey
+GTX-75-X,45199,Opel,Corsa,silver
+J-874-ZT,12379,Tesla,Model Y,black
+TG-999-X,77659,BMW,X1,silver
+HDV-50-N,64541,Tesla,Model Y,silver
+83-DTB-5,40222,Audi,A1,white
+99-SHZ-9,68067,Fiat,500,blue
+L-372-PN,54932,Mercedes-Benz,GLA,blue
+R-619-LV,26047,Ford,Focus,silver
+97-FGF-9,52310,Skoda,Octavia,red
+ZK-904-L,59420,Audi,Q3,white
+R-617-DD,86999,Fiat,500,black
+XS-331-T,27765,BMW,3 Series,black
+J-708-DP,89633,Opel,Astra,grey
+NT-266-K,68598,Kia,Ceed,orange
+X-962-NF,37633,Mercedes-Benz,GLA,white
+JVJ-01-J,60242,Audi,Q3,black
+DK-659-R,29712,Peugeot,208,silver
+TB-900-B,20065,Kia,Sportage,grey
+HHH-05-F,53153,Peugeot,2008,grey
+ZJ-626-R,15337,Opel,Mokka,silver
+R-422-DL,86718,Tesla,Model 3,red
+BR-511-N,54529,Volkswagen,ID.3,blue
+PZZ-80-R,27428,Toyota,Yaris,silver
+PLT-21-S,64734,Kia,Ceed,black
+XF-534-T,19819,Fiat,500,brown
+KN-648-J,29715,Volvo,XC60,blue
+31-DKZ-5,14707,Volkswagen,Up,grey
+JSP-76-H,58870,Toyota,Corolla,black
+B-378-GZ,19344,Hyundai,Kona,white
+RFJ-56-P,14667,Kia,Sportage,blue
+GJF-01-V,89217,Toyota,Prius,black
+64-VSL-2,54419,Peugeot,3008,red
+42-NTZ-2,97377,Fiat,Panda,blue
+PF-900-F,40978,BMW,1 Series,blue
+45-GBR-1,24307,Audi,A1,silver
+F-559-XF,62711,Kia,Sportage,blue
+86-SLS-8,67139,Volvo,V40,white
+TLV-89-L,54734,Ford,Focus,white
+57-NDT-1,65960,Audi,A3,silver
+LL-018-H,42871,Tesla,Model Y,blue
+FF-810-G,44607,Kia,Ceed,red
+37-PKS-6,35970,Ford,Kuga,blue
+LHX-63-Z,80500,BMW,X1,silver
+HSH-34-K,75845,Peugeot,2008,white
+SGG-43-X,37363,BMW,X1,silver
+HPF-30-R,49036,Audi,A3,black
+SP-366-J,48282,Tesla,Model 3,yellow
+JK-546-J,39707,Mercedes-Benz,A-Class,black
+KDS-42-R,61664,Hyundai,i10,white
+BJS-06-H,34474,Mercedes-Benz,A-Class,blue
+Z-344-GD,30082,Renault,Megane,silver
+RK-272-S,50796,Skoda,Kodiaq,black
+36-LTL-5,95020,Toyota,Yaris,red
+JL-087-G,75872,Volkswagen,Polo,grey
+J-430-FF,79416,Tesla,Model 3,red
+86-PZT-2,58186,BMW,1 Series,blue
+46-PPG-2,20371,Peugeot,3008,green
+74-DTJ-2,24902,Volvo,XC40,grey
+ZZ-113-K,59800,Fiat,500,white
+SPL-27-R,88206,Fiat,Panda,white
+T-442-LR,34697,BMW,X1,blue
+KRG-81-X,98706,BMW,1 Series,black
+34-ZRK-7,66681,Renault,Megane,black
+68-TDS-6,29356,Hyundai,Kona,grey
+TFF-64-N,25939,Ford,Focus,red
+TD-763-V,14603,Volvo,XC60,silver
+KZ-459-N,65287,Volkswagen,Up,grey
+66-VRB-1,71477,Renault,Twingo,blue
+G-961-VL,11349,Tesla,Model 3,silver
+H-637-TR,82165,Kia,Picanto,brown
+99-BGZ-5,86486,Fiat,Tipo,green
+P-513-DK,35987,Tesla,Model 3,black
+81-RZG-1,82798,Fiat,Tipo,grey
+J-094-RV,82985,Ford,Kuga,silver
+KSF-92-T,23459,Opel,Mokka,silver
+KP-338-T,50987,Mercedes-Benz,C-Class,orange
+FZR-11-D,87081,Audi,A3,yellow
+HZN-18-J,85420,Tesla,Model 3,white
+V-819-FG,86939,Kia,Niro,black
+VZ-181-H,50342,Volkswagen,Golf,white
+SZD-57-K,94207,Peugeot,308,grey
+GHF-86-X,55369,Mercedes-Benz,GLA,blue
+L-145-LT,60443,Tesla,Model Y,white
+01-TRL-4,24749,BMW,X1,blue
+DJK-86-R,32481,Kia,Sportage,silver
+66-PDS-1,96399,Renault,Megane,grey
+NTT-14-R,27425,Mercedes-Benz,C-Class,grey
+P-400-LJ,45259,Peugeot,308,silver
+LHK-45-N,22526,Toyota,RAV4,white
+DNF-24-D,36731,BMW,3 Series,black
+SN-818-T,96639,Volkswagen,ID.3,yellow
+NS-396-N,62119,BMW,3 Series,grey
+TLS-73-V,72063,Ford,Kuga,grey
+PT-378-J,52882,BMW,3 Series,blue
+V-088-FV,22694,Mercedes-Benz,GLA,grey
+96-VFJ-9,17415,Toyota,Prius,grey
+NKG-13-L,17971,Toyota,Aygo,silver
+61-XBR-4,80798,Renault,Twingo,blue
+VD-726-T,21625,Hyundai,i20,silver
+N-637-VN,66177,Fiat,500,blue
+K-150-FK,21457,Toyota,Aygo,silver
+TK-256-V,77693,Opel,Corsa,grey
+PLS-71-G,52507,Volkswagen,Passat,grey
+ZDD-73-K,15696,Peugeot,3008,white
+S-170-VL,91228,Toyota,Corolla,black
+62-HXK-6,21825,Audi,A1,blue
+H-441-HG,97600,Audi,A4,white
+12-DSX-4,11830,Mercedes-Benz,GLA,grey
+XT-305-L,41939,Fiat,Panda,brown
+P-390-XN,97961,Ford,Focus,black
+GBX-92-P,12240,BMW,1 Series,blue
+J-200-JG,69648,Mercedes-Benz,A-Class,silver
+27-VKN-3,25823,Skoda,Octavia,white
+FLZ-48-J,72465,BMW,X1,orange
+13-FFJ-6,78299,Kia,Niro,yellow
+74-JTN-1,82046,Mercedes-Benz,A-Class,red
+GG-822-S,58342,Volvo,XC40,black
+GBL-60-J,42485,Toyota,Aygo,yellow
+54-GKB-9,29117,Fiat,Panda,orange
+P-049-BX,82565,Skoda,Octavia,black
+GR-456-K,83192,Volvo,V60,green
+TZS-00-L,10415,Renault,Clio,blue
+BKR-74-J,69399,Skoda,Fabia,white
+PV-920-G,20927,Audi,Q3,grey
+T-825-GB,63308,BMW,3 Series,grey
+XD-266-F,71613,Toyota,RAV4,blue
+RDN-01-Z,17326,Toyota,Corolla,silver
+27-BHK-4,53517,Volkswagen,ID.3,blue
+PGP-23-N,63668,Volvo,V60,blue
+36-KVZ-8,48603,Renault,Twingo,blue
+18-HNL-8,82994,Volkswagen,Passat,silver
+NS-204-V,98718,Tesla,Model Y,silver
+DK-019-K,61984,BMW,3 Series,black
+56-LGG-5,19062,Volkswagen,Up,white
+G-458-ZL,65205,Ford,Kuga,blue
+VNF-82-B,61794,Audi,A3,blue
+VXX-22-H,83797,Toyota,RAV4,silver
+BFL-44-B,81331,Mercedes-Benz,A-Class,white
+R-495-XP,33528,Mercedes-Benz,GLA,red
+K-237-FZ,76708,Kia,Sportage,blue
+ZGL-13-N,75865,Skoda,Fabia,grey
+T-828-VX,99846,Audi,A4,grey
+SLG-85-S,57772,Audi,A4,silver
+TPS-76-D,60149,Kia,Sportage,white
+R-577-KN,22250,BMW,3 Series,blue
+Z-599-ZF,54343,Skoda,Fabia,grey
+02-ZPJ-2,49142,Mercedes-Benz,A-Class,black
+G-257-JF,11535,Hyundai,Tucson,silver
+83-FND-0,91117,Skoda,Kodiaq,black
+TJ-350-D,61196,Skoda,Kodiaq,grey
+PFP-29-V,77108,Fiat,Tipo,grey
+59-XJX-0,15947,Fiat,500,red
+74-FJV-8,42034,Renault,Captur,black
+P-266-PV,54301,Opel,Mokka,green
+BB-676-V,38898,Volvo,V40,black
+GGB-28-V,88058,Mercedes-Benz,C-Class,grey
+BZ-214-D,78311,Opel,Mokka,silver
+FS-316-D,87938,Hyundai,Tucson,grey
+19-RNV-2,93815,Kia,Sportage,silver
+TS-974-X,50790,Mercedes-Benz,GLA,white
+PB-481-X,92345,Fiat,500,white
+HTV-85-S,26624,Opel,Corsa,blue
+PLD-14-F,24145,Fiat,Tipo,white
+KNP-94-S,52804,Tesla,Model 3,grey
+GJH-17-R,42468,Volkswagen,Up,grey
+02-LXP-2,24462,Volkswagen,Golf,black
+G-136-LV,99014,Mercedes-Benz,GLA,blue
+HD-836-J,96907,BMW,3 Series,grey
+37-LLB-1,66554,Volkswagen,ID.3,blue
+F-454-GG,51824,Volkswagen,Golf,silver
+SN-206-D,86724,Opel,Astra,yellow
+H-526-KR,85130,Skoda,Kodiaq,silver
+KB-603-Z,63512,Hyundai,i20,green
+33-FDL-5,34748,Audi,Q3,white
+ZBX-22-K,60602,Kia,Sportage,silver
+RK-470-J,64173,Peugeot,308,black
+P-594-RK,97071,Tesla,Model Y,silver
+DSZ-81-T,88949,Fiat,500,blue
+00-LKZ-3,57388,Audi,A3,grey
+S-018-FG,67103,Peugeot,308,silver
+86-ZVZ-7,26511,Renault,Twingo,white
+JN-018-R,92226,Audi,A3,black
+GG-014-D,42251,Opel,Mokka,grey
+36-NJP-2,46155,Mercedes-Benz,GLA,blue
+47-GFX-4,60454,BMW,1 Series,silver
+HV-412-L,15026,Volkswagen,Up,silver
+GF-458-R,25393,BMW,1 Series,silver
+32-FSJ-3,38283,Toyota,Prius,silver
+LK-365-S,20754,Tesla,Model 3,silver
+V-855-GR,41449,Toyota,Corolla,black
+41-LRG-4,40884,Hyundai,i20,grey
+31-LLV-6,87631,Volvo,V40,brown
+ZH-314-L,35664,Kia,Sportage,black
+87-VBH-2,89478,Opel,Mokka,blue
+V-030-BK,10480,Peugeot,2008,blue
+LK-105-G,17985,Toyota,Prius,white
+73-BDX-0,63584,Skoda,Octavia,grey
+95-GRT-6,58681,Skoda,Octavia,red
+S-960-BV,88166,Peugeot,3008,grey
+79-JZP-3,79403,Opel,Mokka,silver
+41-FTZ-8,16523,Toyota,Corolla,grey
+H-983-FD,29029,Peugeot,308,yellow
+T-807-VH,53817,Skoda,Octavia,grey
+X-017-PT,46330,Kia,Sportage,orange
+G-334-TL,40435,Tesla,Model Y,silver
+49-PSK-8,60864,Kia,Sportage,grey
+BD-186-P,49954,Mercedes-Benz,GLA,black
+JSN-78-R,39042,Ford,Focus,brown
+ND-810-D,62505,Ford,Fiesta,black
+02-SHG-6,22721,Hyundai,Tucson,green
+93-ZLF-7,74215,Mercedes-Benz,A-Class,white
+TBD-84-L,90870,Opel,Astra,silver
+BG-571-V,84396,Skoda,Octavia,white
+63-TJN-0,12646,Hyundai,i10,white
+61-LNN-3,52053,Tesla,Model 3,silver
+X-867-FV,15209,Volkswagen,Golf,red
+SF-547-N,73611,Hyundai,Tucson,black
+PH-018-L,21753,Opel,Corsa,silver
+66-FJX-5,49931,Renault,Clio,grey
+57-PRT-6,39796,BMW,X1,grey
+N-124-NB,46097,Hyundai,i20,silver
+69-GFD-6,84596,Tesla,Model 3,black
+31-BTG-2,46887,Audi,A4,red
+G-679-DS,40898,Mercedes-Benz,C-Class,silver
+NR-118-P,55202,Volkswagen,Golf,white
+FXP-45-L,46404,Kia,Sportage,grey
+S-949-SJ,76945,Volvo,XC60,brown
+55-FLL-4,97693,Mercedes-Benz,A-Class,black
+XDB-24-R,53682,Mercedes-Benz,GLA,black
+LG-628-J,74520,Ford,Kuga,blue
+PBL-65-X,74306,Ford,Kuga,grey
+FJ-605-H,22828,Tesla,Model Y,grey
+LSV-47-T,38776,Toyota,RAV4,yellow
+GLF-10-X,66544,Opel,Astra,silver
+BTT-48-R,57355,Mercedes-Benz,GLA,grey
+FX-570-Z,82243,Volvo,V60,grey
+V-604-FJ,24155,BMW,3 Series,black
+ZXV-56-T,24407,Volkswagen,Polo,grey
+64-SSR-4,63167,Volvo,XC40,grey
+LLV-36-K,65305,Peugeot,3008,white
+BFL-56-P,77321,Skoda,Kodiaq,silver
+X-886-KR,90923,Skoda,Kodiaq,blue
+54-ZSF-3,31527,Skoda,Fabia,blue
+07-RPP-2,76276,BMW,3 Series,green
+L-730-XB,24664,Peugeot,308,white
+FL-774-N,66923,Renault,Megane,grey
+36-NDB-1,83905,Volkswagen,Passat,white
+20-XND-2,70046,Volkswagen,Up,blue
+08-ZPJ-6,90204,Audi,A3,black
+LD-139-Z,17916,Renault,Clio,black
+PD-447-L,34499,Kia,Niro,red
+X-676-KG,27123,Renault,Captur,white
+KLV-57-J,93272,Fiat,500,red
+XP-237-D,57609,Kia,Niro,blue
+FR-102-N,59098,Peugeot,3008,white
+DL-488-Z,38860,Mercedes-Benz,A-Class,silver
+LKT-69-J,33755,Opel,Astra,blue
+51-BPH-5,68668,Volvo,V40,white
+92-LRV-7,92875,Fiat,Tipo,red
+B-135-NV,28815,BMW,X1,red
+KSB-10-F,51282,Renault,Captur,silver
+KG-965-J,66795,Ford,Focus,blue
+43-SNS-5,96113,Volkswagen,Passat,red
+ZR-646-X,34212,Ford,Kuga,grey
+RJ-636-K,46372,Skoda,Fabia,green
+B-490-SJ,67920,Tesla,Model 3,silver
+96-XRK-1,70957,Volvo,XC40,blue
+JH-576-B,62617,Hyundai,Tucson,grey
+TDJ-73-V,43098,Skoda,Kodiaq,black
+89-ZBH-4,31142,Peugeot,3008,blue
+JPN-59-J,62502,Kia,Picanto,silver
+VB-284-P,21604,Volvo,V40,green
+PV-685-Z,29939,BMW,3 Series,black
+JHT-66-V,61913,Ford,Focus,red
+DHB-51-Z,65731,BMW,X1,blue
+ZSN-07-J,67369,Tesla,Model 3,grey
+24-DBL-6,98053,Volkswagen,ID.3,blue
+B-707-ND,81200,Peugeot,208,silver
+ZB-904-H,40953,Tesla,Model Y,silver
+N-422-VL,84994,Kia,Niro,red
+L-443-VZ,78037,Hyundai,Tucson,grey
+39-VSL-7,98128,Ford,Kuga,silver
+GL-808-N,34908,Fiat,Panda,white
+FH-252-Z,70666,Ford,Kuga,white
+L-465-FV,89481,Volkswagen,Polo,red
+NFH-67-G,57687,BMW,3 Series,black
+HNS-97-J,87090,Mercedes-Benz,A-Class,grey
+P-452-GN,80868,Hyundai,i20,black
+T-920-KH,72698,Volkswagen,Up,blue
+74-RDX-0,25648,Volkswagen,Polo,yellow
+38-TRH-3,72613,BMW,1 Series,grey
+PD-183-B,23006,Kia,Sportage,white
+22-LVL-0,55462,Ford,Focus,silver
+RK-452-V,14121,Hyundai,Tucson,white
+VRK-36-X,47544,Opel,Corsa,black
+57-XDR-6,35291,Renault,Captur,black

@@ -1,0 +1,596 @@
+report_id,date,time,city,category,description
+3409,2024-10-21,18:59,Havenburg,burglary,Burglary at Lindelaan 88; jewellery and a laptop missing.
+6573,2024-10-13,14:28,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+7453,2024-09-10,19:10,Zandmeer,noise,Complaint about loud music at Hoofdstraat 7.
+9511,2024-09-03,01:54,Havenburg,vandalism,Graffiti on the bus shelter on Kastanjelaan.
+9141,2024-11-23,15:22,Havenburg,theft,Bicycle stolen near Industrieweg.
+7111,2024-11-02,11:43,Zandmeer,accident,Collision between a car and a cyclist on Meeuwenlaan. No serious injuries.
+3144,2024-11-01,05:43,Havenburg,vandalism,Graffiti on the bus shelter on Havenkade.
+5930,2024-09-10,04:32,Havenburg,noise,Complaint about loud music at Oosterstraat 10.
+8172,2024-12-15,16:28,Molenstein,vandalism,Graffiti on the bus shelter on Marktstraat.
+4771,2024-12-11,02:41,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+8701,2024-10-26,08:03,Breedwater,vandalism,Car mirrors broken on Meeuwenlaan.
+4329,2024-09-27,06:53,Havenburg,noise,Complaint about loud music at Lindelaan 24.
+4669,2024-12-11,12:58,Havenburg,accident,Collision between a car and a cyclist on Vondellaan. No serious injuries.
+3157,2024-09-09,11:07,Havenburg,noise,Complaint about loud music at Grachtweg 25.
+6303,2024-12-07,12:31,Breedwater,vandalism,Car mirrors broken on Meeuwenlaan.
+9021,2024-10-16,13:27,Havenburg,theft,Bicycle stolen near Kerkstraat.
+6510,2024-10-07,15:46,Havenburg,theft,Handbag stolen from a parked car on Molenweg.
+5351,2024-12-05,11:55,Molenstein,accident,Collision between a car and a cyclist on Wilhelminastraat. No serious injuries.
+4196,2024-09-26,13:38,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Havenkade.
+9383,2024-10-15,08:19,Molenstein,theft,Handbag stolen from a parked car on Wilhelminastraat.
+2031,2024-09-04,06:27,Havenburg,vandalism,Graffiti on the bus shelter on Sluisweg.
+4600,2024-11-16,02:16,Havenburg,fraud,Report of a fake web shop selling bicycles.
+4786,2024-10-27,03:56,Molenstein,accident,Collision between a car and a cyclist on Kastanjelaan. No serious injuries.
+3522,2024-12-06,12:23,Havenburg,theft,Bicycle stolen near Dorpsstraat.
+5498,2024-11-12,00:50,Breedwater,vandalism,Car mirrors broken on Narcisstraat.
+7188,2024-10-31,13:32,Molenstein,burglary,Burglary at Lelieweg 66; jewellery and a laptop missing.
+6911,2024-10-19,14:56,Havenburg,theft,Handbag stolen from a parked car on Westerstraat.
+8301,2024-11-24,09:35,Zandmeer,fraud,Elderly man scammed by phone by a fake bank employee.
+2379,2024-10-04,16:11,Breedwater,theft,Handbag stolen from a parked car on Vissersstraat.
+1601,2024-09-09,07:00,Breedwater,theft,Bicycle stolen near Polderweg.
+9263,2024-09-02,17:55,Havenburg,fraud,Report of a fake web shop selling bicycles.
+2975,2024-10-13,10:35,Zandmeer,noise,Complaint about loud music at Duinpad 36.
+4969,2024-10-19,10:55,Havenburg,burglary,Burglary at Herengracht 24; jewellery and a laptop missing.
+5236,2024-11-10,12:27,Havenburg,fraud,Report of a fake web shop selling bicycles.
+3615,2024-11-11,01:39,Havenburg,fraud,Report of a fake web shop selling bicycles.
+7289,2024-11-07,15:49,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+2290,2024-12-02,23:35,Zandmeer,fraud,Report of a fake web shop selling bicycles.
+4843,2024-10-07,05:49,Molenstein,fraud,Report of a fake web shop selling bicycles.
+6624,2024-10-17,17:07,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+6146,2024-09-01,15:53,Breedwater,accident,Collision between a car and a cyclist on Ankerweg. No serious injuries.
+4850,2024-09-17,01:31,Molenstein,burglary,Burglary at Rozenlaan 57; jewellery and a laptop missing.
+9609,2024-10-15,09:52,Breedwater,theft,Bicycle stolen near Lijnbaanstraat.
+1126,2024-10-30,10:15,Havenburg,burglary,Burglary at Marktstraat 18; jewellery and a laptop missing.
+4169,2024-10-10,07:52,Molenstein,vandalism,Car mirrors broken on Wilgenstraat.
+4014,2024-11-23,04:26,Breedwater,theft,Bicycle stolen near Torenstraat.
+1993,2024-12-10,00:08,Breedwater,burglary,Burglary at Tulpstraat 51; jewellery and a laptop missing.
+2280,2024-09-23,10:49,Molenstein,vandalism,Car mirrors broken on Vermeerstraat.
+1047,2024-11-25,23:45,Zandmeer,fraud,Elderly man scammed by phone by a fake bank employee.
+3461,2024-10-02,19:11,Breedwater,accident,Collision between a car and a cyclist on Havenstraat. No serious injuries.
+4348,2024-11-25,21:06,Havenburg,theft,Bicycle stolen near Molenweg.
+9623,2024-09-10,14:05,Havenburg,noise,Complaint about loud music at Beukenlaan 21.
+5910,2024-10-05,05:03,Zandmeer,burglary,Burglary at Zwaluwstraat 3; jewellery and a laptop missing.
+6876,2024-11-11,13:01,Havenburg,burglary,Burglary at Grachtweg 85; jewellery and a laptop missing.
+3645,2024-11-13,05:25,Havenburg,burglary,Burglary at Julianastraat 24; jewellery and a laptop missing.
+9714,2024-11-15,10:45,Havenburg,vandalism,Car mirrors broken on Polderweg.
+8146,2024-12-15,07:27,Havenburg,noise,Complaint about loud music at Wilgenstraat 1.
+3655,2024-10-13,03:46,Zandmeer,theft,Bicycle stolen near Vondellaan.
+8572,2024-10-28,19:05,Molenstein,accident,Collision between a car and a cyclist on Polderweg. No serious injuries.
+6516,2024-12-11,05:00,Molenstein,fraud,Report of a fake web shop selling bicycles.
+6538,2024-12-05,06:13,Havenburg,vandalism,Graffiti on the bus shelter on Vondellaan.
+3323,2024-09-17,19:08,Havenburg,burglary,Burglary at Lijnbaan 53; jewellery and a laptop missing.
+8111,2024-09-04,21:42,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Zoutgracht.
+5611,2024-09-18,22:33,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+4842,2024-09-30,10:29,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+1729,2024-11-26,01:23,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Havenkade.
+3931,2024-11-16,13:54,Havenburg,vandalism,Car mirrors broken on Wilgenstraat.
+5489,2024-11-27,05:07,Zandmeer,vandalism,Car mirrors broken on Vermeerstraat.
+2261,2024-11-15,04:32,Molenstein,vandalism,Car mirrors broken on Vermeerstraat.
+3497,2024-10-14,19:20,Molenstein,missing person,Teenager did not come home; found the next morning at a friend's house on Marktstraat.
+5212,2024-10-09,17:13,Breedwater,vandalism,Graffiti on the bus shelter on Tulpstraat.
+7705,2024-12-03,17:35,Havenburg,fraud,Report of a fake web shop selling bicycles.
+6731,2024-11-28,23:04,Havenburg,noise,Complaint about loud music at Kerkstraat 28.
+3991,2024-09-26,14:12,Breedwater,theft,Bicycle stolen near Rozenlaan.
+6632,2024-12-11,23:03,Molenstein,fraud,Elderly man scammed by phone by a fake bank employee.
+5826,2024-09-07,21:03,Havenburg,theft,Bicycle stolen near Herengracht.
+4999,2024-10-02,16:52,Zandmeer,noise,Complaint about loud music at Narcisstraat 52.
+9644,2024-12-07,11:50,Zandmeer,fraud,Report of a fake web shop selling bicycles.
+1599,2024-10-17,03:11,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+4368,2024-09-29,03:11,Breedwater,fraud,Report of a fake web shop selling bicycles.
+7277,2024-12-04,20:52,Havenburg,theft,Handbag stolen from a parked car on Dijkweg.
+8558,2024-09-22,09:52,Breedwater,theft,Handbag stolen from a parked car on Vondellaan.
+9304,2024-11-17,04:12,Havenburg,theft,Bicycle stolen near Grachtweg.
+9390,2024-12-01,22:39,Molenstein,vandalism,Graffiti on the bus shelter on Meeuwenlaan.
+2320,2024-11-03,14:40,Havenburg,vandalism,Graffiti on the bus shelter on Torenstraat.
+6926,2024-09-19,09:00,Havenburg,vandalism,Graffiti on the bus shelter on Westerstraat.
+4048,2024-11-13,04:22,Molenstein,noise,Complaint about loud music at Zuiderweg 57.
+7775,2024-11-26,18:46,Havenburg,vandalism,Graffiti on the bus shelter on Berkenweg.
+9331,2024-11-25,13:27,Zandmeer,fraud,Elderly man scammed by phone by a fake bank employee.
+9432,2024-09-22,07:59,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Zuiderweg.
+5666,2024-11-21,22:32,Zandmeer,theft,Bicycle stolen near Rozenlaan.
+1474,2024-10-30,17:56,Havenburg,burglary,Burglary at Beukenlaan 68; jewellery and a laptop missing.
+7612,2024-11-30,21:44,Havenburg,vandalism,Graffiti on the bus shelter on Dorpsstraat.
+8705,2024-09-08,05:32,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+1838,2024-10-29,09:55,Havenburg,burglary,Burglary at Lijnbaan 80; jewellery and a laptop missing.
+2545,2024-12-11,18:45,Havenburg,noise,Complaint about loud music at Molenweg 73.
+9799,2024-12-12,06:36,Breedwater,vandalism,Graffiti on the bus shelter on Tulpstraat.
+1629,2024-10-03,18:03,Havenburg,burglary,Burglary at Nieuwstraat 38; jewellery and a laptop missing.
+4607,2024-10-31,17:05,Havenburg,noise,Complaint about loud music at Sluisweg 88.
+4720,2024-12-05,22:44,Havenburg,noise,Complaint about loud music at Dorpsstraat 2.
+3731,2024-12-15,20:42,Breedwater,vandalism,Graffiti on the bus shelter on Akkerweg.
+5831,2024-11-13,07:08,Molenstein,theft,Handbag stolen from a parked car on Zuiderweg.
+5962,2024-11-10,02:30,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Westerstraat.
+4093,2024-10-20,04:17,Molenstein,theft,Bicycle stolen near Torenstraat.
+9379,2024-10-14,22:36,Havenburg,theft,Handbag stolen from a parked car on Parallelweg.
+1299,2024-11-15,17:55,Havenburg,noise,Complaint about loud music at Kanaalweg 29.
+6725,2024-11-24,04:24,Breedwater,vandalism,Car mirrors broken on Dijkweg.
+1313,2024-10-10,21:59,Havenburg,noise,Complaint about loud music at Torenstraat 3.
+6908,2024-10-08,09:21,Havenburg,vandalism,Car mirrors broken on Wilhelminastraat.
+9775,2024-11-30,22:59,Breedwater,vandalism,Graffiti on the bus shelter on Ankerweg.
+8270,2024-12-04,12:59,Breedwater,fraud,Elderly man scammed by phone by a fake bank employee.
+8747,2024-11-15,20:44,Havenburg,burglary,Burglary at Marktstraat 81; jewellery and a laptop missing.
+4950,2024-09-29,02:17,Havenburg,fraud,Report of a fake web shop selling bicycles.
+8910,2024-11-02,13:22,Breedwater,fraud,Report of a fake web shop selling bicycles.
+6990,2024-11-29,09:19,Breedwater,missing person,Teenager did not come home; found the next morning at a friend's house on Marktstraat.
+7832,2024-12-05,08:14,Molenstein,missing person,Teenager did not come home; found the next morning at a friend's house on Rozenlaan.
+8384,2024-12-02,07:07,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Reigerweg.
+9063,2024-10-31,07:17,Havenburg,noise,Complaint about loud music at Westerstraat 13.
+1343,2024-11-03,15:33,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Kerkstraat.
+2750,2024-09-19,10:54,Havenburg,vandalism,Car mirrors broken on Havenkade.
+4965,2024-11-14,23:40,Havenburg,burglary,Burglary at Eikenlaan 38; jewellery and a laptop missing.
+9328,2024-10-01,02:34,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Hoofdstraat.
+8633,2024-12-02,08:20,Molenstein,noise,Complaint about loud music at Lelieweg 79.
+3759,2024-09-12,11:24,Zandmeer,fraud,Report of a fake web shop selling bicycles.
+2115,2024-09-20,21:54,Havenburg,accident,Collision between a car and a cyclist on Beatrixlaan. No serious injuries.
+5892,2024-10-13,15:55,Breedwater,burglary,Burglary at Tulpstraat 32; jewellery and a laptop missing.
+6768,2024-10-15,06:14,Breedwater,fraud,Elderly man scammed by phone by a fake bank employee.
+2447,2024-09-09,01:59,Havenburg,theft,Handbag stolen from a parked car on Torenstraat.
+2502,2024-10-16,09:24,Breedwater,vandalism,Car mirrors broken on Noorderweg.
+2415,2024-09-02,01:33,Breedwater,theft,Bicycle stolen near Zeilmakerstraat.
+8887,2024-10-01,08:46,Breedwater,missing person,Teenager did not come home; found the next morning at a friend's house on Akkerweg.
+5247,2024-09-17,22:45,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Lelieweg.
+2614,2024-10-17,23:21,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Noorderweg.
+4505,2024-10-19,22:46,Zandmeer,theft,Handbag stolen from a parked car on Zuiderweg.
+9510,2024-09-30,14:06,Zandmeer,fraud,Report of a fake web shop selling bicycles.
+2990,2024-12-04,12:15,Havenburg,vandalism,Graffiti on the bus shelter on Sluisweg.
+4762,2024-11-16,09:38,Havenburg,fraud,Report of a fake web shop selling bicycles.
+7588,2024-12-04,03:25,Havenburg,accident,Collision between a car and a cyclist on Sluisweg. No serious injuries.
+5051,2024-11-09,10:01,Molenstein,vandalism,Car mirrors broken on Noorderweg.
+6568,2024-12-03,20:33,Molenstein,burglary,Burglary at Rembrandtstraat 47; jewellery and a laptop missing.
+1784,2024-09-03,08:58,Havenburg,vandalism,Car mirrors broken on Parallelweg.
+2579,2024-09-30,16:20,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+8528,2024-09-12,21:34,Breedwater,vandalism,Graffiti on the bus shelter on Polderweg.
+8877,2024-10-08,17:13,Breedwater,theft,Handbag stolen from a parked car on Havenstraat.
+7897,2024-11-11,01:15,Havenburg,vandalism,Car mirrors broken on Nieuwstraat.
+9329,2024-10-15,21:33,Havenburg,theft,Bicycle stolen near Grachtweg.
+9856,2024-10-09,05:44,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+1578,2024-11-20,02:25,Havenburg,fraud,Report of a fake web shop selling bicycles.
+1295,2024-12-12,05:59,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Lijnbaan.
+6663,2024-10-05,17:06,Havenburg,theft,Handbag stolen from a parked car on Oosterstraat.
+8439,2024-11-07,04:00,Molenstein,fraud,Report of a fake web shop selling bicycles.
+9011,2024-10-22,16:59,Havenburg,noise,Complaint about loud music at Havenkade 29.
+7863,2024-11-26,07:04,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+8423,2024-10-26,00:22,Havenburg,theft,Bicycle stolen near Parallelweg.
+9102,2024-12-15,04:13,Breedwater,theft,Handbag stolen from a parked car on Boslaan.
+7846,2024-09-10,21:01,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Sluisweg.
+1523,2024-10-20,13:24,Breedwater,theft,Bicycle stolen near Sluisweg.
+1992,2024-10-04,22:31,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+6274,2024-10-03,10:22,Molenstein,theft,Handbag stolen from a parked car on Populierenweg.
+4385,2024-12-03,05:59,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Dorpsstraat.
+9400,2024-11-13,16:54,Havenburg,fraud,Report of a fake web shop selling bicycles.
+6279,2024-10-04,21:41,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+8748,2024-10-04,05:14,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Esdoornlaan.
+1191,2024-11-03,04:42,Havenburg,theft,Bicycle stolen near Schoolstraat.
+1871,2024-11-28,17:06,Havenburg,noise,Complaint about loud music at Lindelaan 36.
+4537,2024-11-30,22:22,Breedwater,vandalism,Graffiti on the bus shelter on Polderweg.
+6856,2024-10-18,06:49,Breedwater,accident,Collision between a car and a cyclist on Marktstraat. No serious injuries.
+9913,2024-11-30,11:21,Zandmeer,burglary,Burglary at Torenstraat 58; jewellery and a laptop missing.
+7885,2024-11-09,00:15,Breedwater,vandalism,Car mirrors broken on Vondellaan.
+8408,2024-09-14,06:09,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Dorpsstraat.
+9372,2024-10-05,12:01,Havenburg,burglary,Burglary at Wilgenstraat 51; jewellery and a laptop missing.
+9019,2024-11-07,14:04,Havenburg,theft,Bicycle stolen near Beukenlaan.
+3326,2024-10-16,12:01,Havenburg,burglary,Burglary at Polderweg 25; jewellery and a laptop missing.
+8157,2024-10-20,01:44,Zandmeer,vandalism,Graffiti on the bus shelter on Duinweg.
+5076,2024-10-10,17:24,Breedwater,burglary,Burglary at Vermeerstraat 27; jewellery and a laptop missing.
+3845,2024-10-23,15:56,Molenstein,theft,Handbag stolen from a parked car on Keizersgracht.
+4447,2024-09-29,10:39,Havenburg,burglary,Burglary at Schoolstraat 2; jewellery and a laptop missing.
+1891,2024-11-12,13:07,Havenburg,accident,Collision between a car and a cyclist on Schoolstraat. No serious injuries.
+6227,2024-11-20,10:16,Zandmeer,accident,Collision between a car and a cyclist on Industrieweg. No serious injuries.
+3094,2024-11-10,23:53,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Vondellaan.
+9165,2024-11-18,08:51,Zandmeer,burglary,Burglary at Parallelweg 64; jewellery and a laptop missing.
+8530,2024-11-19,09:27,Havenburg,burglary,Burglary at Beatrixlaan 13; jewellery and a laptop missing.
+6431,2024-09-08,11:41,Zandmeer,theft,Handbag stolen from a parked car on Zuiderweg.
+6802,2024-09-13,10:16,Breedwater,theft,Bicycle stolen near Lijsterlaan.
+8999,2024-09-20,22:46,Breedwater,vandalism,Car mirrors broken on Ankerweg.
+5468,2024-11-06,23:22,Havenburg,vandalism,Car mirrors broken on Populierenweg.
+4866,2024-10-04,22:21,Breedwater,fraud,Elderly man scammed by phone by a fake bank employee.
+1286,2024-10-03,11:19,Breedwater,theft,Bicycle stolen near Torenstraat.
+6038,2024-11-08,11:59,Havenburg,theft,Bicycle stolen near Molenweg.
+1829,2024-10-28,08:29,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Industrieweg.
+3513,2024-12-08,04:41,Havenburg,theft,Handbag stolen from a parked car on Torenstraat.
+2546,2024-12-02,11:05,Breedwater,murder,Woman found dead in the river. The police are still looking for witnesses.
+1518,2024-10-13,20:08,Havenburg,fraud,Report of a fake web shop selling bicycles.
+7269,2024-10-31,22:04,Molenstein,missing person,Teenager did not come home; found the next morning at a friend's house on Kastanjelaan.
+8112,2024-12-10,22:26,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+1727,2024-09-07,04:57,Havenburg,theft,Handbag stolen from a parked car on Schoolstraat.
+7454,2024-12-03,09:38,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Torenstraat.
+3270,2024-11-12,09:31,Breedwater,fraud,Report of a fake web shop selling bicycles.
+7827,2024-11-16,22:36,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Esdoornlaan.
+4975,2024-10-06,16:05,Molenstein,missing person,Teenager did not come home; found the next morning at a friend's house on Nieuwstraat.
+9515,2024-12-13,08:25,Breedwater,theft,Handbag stolen from a parked car on Noorderweg.
+9785,2024-10-05,01:08,Breedwater,vandalism,Graffiti on the bus shelter on Vermeerstraat.
+4943,2024-09-03,09:43,Havenburg,noise,Complaint about loud music at Schoolstraat 6.
+5034,2024-11-20,03:51,Molenstein,burglary,Burglary at Parallelweg 56; jewellery and a laptop missing.
+9317,2024-11-16,06:51,Breedwater,accident,Collision between a car and a cyclist on Rozenlaan. No serious injuries.
+2208,2024-10-22,13:09,Molenstein,fraud,Elderly man scammed by phone by a fake bank employee.
+4102,2024-09-09,07:50,Molenstein,noise,Complaint about loud music at Lijsterlaan 56.
+9975,2024-10-21,07:05,Molenstein,theft,Handbag stolen from a parked car on Nieuwstraat.
+6475,2024-11-19,15:45,Zandmeer,vandalism,Car mirrors broken on Weidelaan.
+2434,2024-10-12,15:19,Breedwater,noise,Complaint about loud music at Boslaan 87.
+7459,2024-10-13,02:20,Molenstein,vandalism,Graffiti on the bus shelter on Wilhelminastraat.
+2448,2024-11-07,23:49,Molenstein,noise,Complaint about loud music at Parallelweg 50.
+9593,2024-09-04,07:48,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Parallelweg.
+5220,2024-10-11,13:24,Molenstein,accident,Collision between a car and a cyclist on Wilhelminastraat. No serious injuries.
+6157,2024-12-06,09:50,Breedwater,missing person,Teenager did not come home; found the next morning at a friend's house on Meeuwenlaan.
+6914,2024-11-18,01:53,Havenburg,fraud,Report of a fake web shop selling bicycles.
+5491,2024-12-10,19:41,Havenburg,vandalism,Graffiti on the bus shelter on Beatrixlaan.
+8869,2024-12-13,06:20,Zandmeer,accident,Collision between a car and a cyclist on Rozenlaan. No serious injuries.
+2476,2024-10-25,13:00,Zandmeer,noise,Complaint about loud music at Polderweg 52.
+3896,2024-09-02,23:17,Breedwater,theft,Handbag stolen from a parked car on Weidelaan.
+5060,2024-09-20,13:10,Breedwater,burglary,Burglary at Oosterstraat 15; jewellery and a laptop missing.
+8707,2024-09-04,22:25,Breedwater,vandalism,Car mirrors broken on Akkerweg.
+3813,2024-10-22,00:32,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+3947,2024-11-16,07:42,Havenburg,fraud,Report of a fake web shop selling bicycles.
+4583,2024-11-29,18:41,Molenstein,theft,Bicycle stolen near Esdoornlaan.
+1092,2024-09-09,10:36,Molenstein,fraud,Report of a fake web shop selling bicycles.
+9362,2024-10-20,12:38,Zandmeer,accident,Collision between a car and a cyclist on Duinpad. No serious injuries.
+5429,2024-12-07,16:15,Havenburg,theft,Bicycle stolen near Westerstraat.
+4945,2024-09-05,10:27,Breedwater,vandalism,Graffiti on the bus shelter on Boslaan.
+2267,2024-09-25,22:57,Breedwater,vandalism,Graffiti on the bus shelter on Vermeerstraat.
+7131,2024-12-01,17:52,Havenburg,burglary,Burglary at Vondellaan 22; jewellery and a laptop missing.
+5984,2024-10-09,20:18,Havenburg,noise,Complaint about loud music at Wilgenstraat 18.
+8027,2024-11-19,23:34,Havenburg,vandalism,Car mirrors broken on Havenkade.
+5995,2024-11-30,13:27,Havenburg,burglary,Burglary at Westerstraat 9; jewellery and a laptop missing.
+6693,2024-10-30,07:56,Breedwater,fraud,Report of a fake web shop selling bicycles.
+5054,2024-10-01,03:08,Breedwater,theft,Handbag stolen from a parked car on Ankerweg.
+5931,2024-11-18,15:41,Molenstein,theft,Bicycle stolen near Nieuwstraat.
+3832,2024-11-26,02:10,Havenburg,accident,Collision between a car and a cyclist on Esdoornlaan. No serious injuries.
+9930,2024-10-27,07:10,Breedwater,vandalism,Car mirrors broken on Duinweg.
+6112,2024-10-19,03:15,Havenburg,murder,Body of a sailor found in the harbour near Kanaalweg. The ship's crew is being questioned.
+2193,2024-10-19,11:36,Molenstein,noise,Complaint about loud music at Wilgenstraat 88.
+4650,2024-11-25,03:19,Havenburg,fraud,Report of a fake web shop selling bicycles.
+8603,2024-10-29,16:42,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Eikenlaan.
+4613,2024-10-17,10:13,Molenstein,vandalism,Graffiti on the bus shelter on Vermeerstraat.
+4746,2024-09-15,07:13,Molenstein,theft,Bicycle stolen near Kastanjelaan.
+5398,2024-10-13,01:14,Havenburg,vandalism,Car mirrors broken on Marktstraat.
+1560,2024-09-09,13:51,Havenburg,noise,Complaint about loud music at Berkenweg 66.
+2211,2024-09-29,00:33,Havenburg,vandalism,Car mirrors broken on Noorderweg.
+2128,2024-11-21,15:08,Zandmeer,accident,Collision between a car and a cyclist on Lijnbaan. No serious injuries.
+2508,2024-09-10,02:25,Havenburg,noise,Complaint about loud music at Wilgenstraat 14.
+6199,2024-09-01,02:47,Breedwater,burglary,Burglary at Lijsterlaan 73; jewellery and a laptop missing.
+3564,2024-12-02,00:23,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+4808,2024-10-08,10:06,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Kerkstraat.
+9634,2024-10-08,10:13,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Havenkade.
+2248,2024-09-15,18:02,Havenburg,accident,Collision between a car and a cyclist on Grachtweg. No serious injuries.
+5071,2024-10-31,09:55,Havenburg,vandalism,Car mirrors broken on Zuiderweg.
+4438,2024-11-16,03:16,Breedwater,noise,Complaint about loud music at Duinweg 74.
+7837,2024-11-24,20:23,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Kastanjelaan.
+3817,2024-09-02,06:56,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Vondellaan.
+1911,2024-11-28,08:52,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Marktstraat.
+6327,2024-11-17,01:16,Havenburg,fraud,Report of a fake web shop selling bicycles.
+9255,2024-09-29,22:35,Breedwater,theft,Bicycle stolen near Lelieweg.
+9550,2024-09-30,17:36,Havenburg,vandalism,Car mirrors broken on Zuiderweg.
+8787,2024-12-15,04:46,Breedwater,vandalism,Car mirrors broken on Zeilmakerstraat.
+4885,2024-09-18,02:48,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Eikenlaan.
+6326,2024-10-31,05:14,Havenburg,fraud,Report of a fake web shop selling bicycles.
+5092,2024-11-08,16:20,Havenburg,theft,Ship's bell stolen from the garden of the Maritime Museum (Havenkade 1).
+2788,2024-11-02,12:44,Havenburg,theft,Handbag stolen from a parked car on Stationsweg.
+5486,2024-09-05,15:25,Havenburg,vandalism,Graffiti on the bus shelter on Zoutgracht.
+9496,2024-11-27,22:31,Havenburg,vandalism,Car mirrors broken on Kanaalweg.
+6900,2024-11-01,02:47,Molenstein,vandalism,Graffiti on the bus shelter on Tulpstraat.
+6958,2024-09-14,01:47,Havenburg,fraud,Report of a fake web shop selling bicycles.
+4028,2024-12-10,21:43,Molenstein,missing person,Teenager did not come home; found the next morning at a friend's house on Lijsterlaan.
+5041,2024-12-09,16:27,Havenburg,vandalism,Graffiti on the bus shelter on Schoolstraat.
+9893,2024-11-09,00:53,Zandmeer,theft,Handbag stolen from a parked car on Torenstraat.
+2253,2024-11-07,00:14,Havenburg,vandalism,Graffiti on the bus shelter on Dijkweg.
+2939,2024-10-20,07:45,Havenburg,vandalism,Graffiti on the bus shelter on Eikenlaan.
+3985,2024-11-02,14:13,Zandmeer,theft,Handbag stolen from a parked car on Lijsterlaan.
+1246,2024-11-16,20:36,Havenburg,theft,Handbag stolen from a parked car on Sluisweg.
+7608,2024-12-06,03:28,Molenstein,fraud,Report of a fake web shop selling bicycles.
+8318,2024-10-08,21:52,Zandmeer,noise,Complaint about loud music at Dijkweg 69.
+6353,2024-09-13,21:18,Breedwater,missing person,Teenager did not come home; found the next morning at a friend's house on Vermeerstraat.
+5276,2024-09-09,06:08,Zandmeer,theft,Bicycle stolen near Reigerweg.
+1394,2024-11-21,21:47,Havenburg,vandalism,Graffiti on the bus shelter on Herengracht.
+7074,2024-11-04,03:10,Havenburg,fraud,Report of a fake web shop selling bicycles.
+5734,2024-11-03,07:01,Zandmeer,noise,Complaint about loud music at Zwaluwstraat 48.
+9931,2024-09-16,10:49,Molenstein,vandalism,Car mirrors broken on Marktstraat.
+5418,2024-09-21,21:13,Havenburg,theft,Bicycle stolen near Dorpsstraat.
+5536,2024-10-13,11:07,Breedwater,noise,Complaint about loud music at Akkerweg 81.
+8936,2024-10-18,11:19,Havenburg,noise,Complaint about loud music at Populierenweg 76.
+2660,2024-09-26,03:07,Breedwater,noise,Complaint about loud music at Noorderweg 17.
+1105,2024-09-21,21:29,Molenstein,accident,Collision between a car and a cyclist on Noorderweg. No serious injuries.
+6136,2024-10-07,08:01,Havenburg,accident,Collision between a car and a cyclist on Julianastraat. No serious injuries.
+7707,2024-10-12,07:06,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Herengracht.
+6701,2024-11-08,23:55,Zandmeer,murder,Man found dead in his home on Duinpad. A neighbour heard an argument around 23:00.
+6887,2024-11-20,22:40,Zandmeer,accident,Collision between a car and a cyclist on Merelstraat. No serious injuries.
+3529,2024-09-13,03:31,Breedwater,vandalism,Car mirrors broken on Noorderweg.
+5370,2024-10-29,00:42,Molenstein,burglary,Burglary at Lelieweg 67; jewellery and a laptop missing.
+2845,2024-11-17,16:56,Havenburg,theft,Bicycle stolen near Schoolstraat.
+6226,2024-09-06,19:40,Zandmeer,fraud,Elderly man scammed by phone by a fake bank employee.
+8901,2024-09-16,04:42,Breedwater,fraud,Elderly man scammed by phone by a fake bank employee.
+1171,2024-09-12,06:26,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+8060,2024-12-13,12:45,Havenburg,noise,Complaint about loud music at Lindelaan 62.
+7795,2024-12-04,10:49,Breedwater,accident,Collision between a car and a cyclist on Torenstraat. No serious injuries.
+2285,2024-10-28,23:17,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Duinweg.
+2893,2024-12-05,03:26,Havenburg,burglary,Burglary at Stationsweg 48; jewellery and a laptop missing.
+9065,2024-09-05,21:29,Havenburg,vandalism,Graffiti on the bus shelter on Westerstraat.
+8563,2024-11-02,21:21,Breedwater,theft,Handbag stolen from a parked car on Noorderweg.
+3137,2024-11-19,08:37,Havenburg,accident,Collision between a car and a cyclist on Berkenweg. No serious injuries.
+4836,2024-12-13,18:20,Havenburg,theft,Bicycle stolen near Wilgenstraat.
+5266,2024-09-05,23:17,Havenburg,noise,Complaint about loud music at Lindelaan 36.
+6874,2024-12-11,11:43,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+4878,2024-10-03,09:18,Havenburg,vandalism,Graffiti on the bus shelter on Vondellaan.
+4908,2024-12-03,14:29,Havenburg,accident,Collision between a car and a cyclist on Nieuwstraat. No serious injuries.
+4379,2024-10-23,15:10,Havenburg,theft,Bicycle stolen near Beatrixlaan.
+9879,2024-12-09,15:13,Breedwater,missing person,Teenager did not come home; found the next morning at a friend's house on Brink.
+5066,2024-10-15,14:03,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Berkenweg.
+3410,2024-09-12,03:49,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Nieuwstraat.
+7231,2024-09-09,10:52,Havenburg,vandalism,Car mirrors broken on Nieuwstraat.
+2513,2024-10-20,17:14,Breedwater,vandalism,Car mirrors broken on Lijsterlaan.
+4013,2024-09-21,00:40,Havenburg,vandalism,Car mirrors broken on Noorderweg.
+6962,2024-11-17,11:38,Molenstein,noise,Complaint about loud music at Reigerweg 21.
+7490,2024-11-07,16:17,Molenstein,noise,Complaint about loud music at Rembrandtstraat 18.
+3840,2024-11-11,00:54,Molenstein,burglary,Burglary at Westerstraat 40; jewellery and a laptop missing.
+8411,2024-10-17,11:41,Molenstein,fraud,Report of a fake web shop selling bicycles.
+8880,2024-09-30,17:29,Havenburg,vandalism,Graffiti on the bus shelter on Dijkweg.
+6894,2024-11-05,13:01,Breedwater,burglary,Burglary at Marktstraat 57; jewellery and a laptop missing.
+2487,2024-10-31,21:02,Molenstein,fraud,Elderly man scammed by phone by a fake bank employee.
+5312,2024-11-05,17:04,Zandmeer,fraud,Elderly man scammed by phone by a fake bank employee.
+4595,2024-09-28,18:54,Havenburg,vandalism,Graffiti on the bus shelter on Zuiderweg.
+7566,2024-11-12,05:46,Havenburg,theft,Handbag stolen from a parked car on Industrieweg.
+4249,2024-10-23,11:55,Havenburg,theft,Bicycle stolen near Molenweg.
+7737,2024-11-22,08:30,Molenstein,noise,Complaint about loud music at Dijkweg 85.
+4772,2024-12-01,01:17,Zandmeer,theft,Bicycle stolen near Lijnbaan.
+4356,2024-12-05,07:47,Zandmeer,theft,Handbag stolen from a parked car on Tulpstraat.
+8855,2024-10-28,00:10,Molenstein,noise,Complaint about loud music at Populierenweg 68.
+8620,2024-10-15,07:02,Havenburg,fraud,Report of a fake web shop selling bicycles.
+2943,2024-10-17,19:26,Havenburg,noise,Complaint about loud music at Nieuwstraat 45.
+9083,2024-10-18,07:18,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Torenstraat.
+6085,2024-10-24,01:58,Breedwater,missing person,Teenager did not come home; found the next morning at a friend's house on Akkerweg.
+1398,2024-12-08,18:53,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Lijsterlaan.
+1236,2024-11-01,00:33,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Rozenlaan.
+5759,2024-09-07,03:19,Molenstein,fraud,Elderly man scammed by phone by a fake bank employee.
+2648,2024-10-12,00:10,Havenburg,vandalism,Graffiti on the bus shelter on Havenkade.
+9979,2024-12-12,07:38,Havenburg,noise,Complaint about loud music at Kerkstraat 31.
+3209,2024-12-03,01:29,Molenstein,fraud,Elderly man scammed by phone by a fake bank employee.
+5417,2024-09-23,07:33,Havenburg,vandalism,Graffiti on the bus shelter on Noorderweg.
+9223,2024-10-08,16:47,Havenburg,vandalism,Car mirrors broken on Julianastraat.
+3353,2024-10-13,13:11,Molenstein,vandalism,Car mirrors broken on Westerstraat.
+7733,2024-11-11,09:33,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+8287,2024-10-01,18:48,Havenburg,noise,Complaint about loud music at Westerstraat 49.
+5388,2024-11-23,23:02,Breedwater,fraud,Report of a fake web shop selling bicycles.
+9872,2024-09-28,19:48,Havenburg,theft,Bicycle stolen near Hoofdstraat.
+5935,2024-09-04,20:17,Molenstein,fraud,Elderly man scammed by phone by a fake bank employee.
+5546,2024-10-28,01:28,Havenburg,theft,Bicycle stolen near Parallelweg.
+4660,2024-12-15,20:22,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+3652,2024-10-28,19:50,Havenburg,noise,Complaint about loud music at Beatrixlaan 38.
+9885,2024-10-21,10:57,Breedwater,theft,Bicycle stolen near Westerstraat.
+1053,2024-11-04,18:18,Molenstein,accident,Collision between a car and a cyclist on Molengracht. No serious injuries.
+1687,2024-10-11,18:30,Zandmeer,noise,Complaint about loud music at Lijsterlaan 80.
+3541,2024-12-01,04:00,Breedwater,noise,Complaint about loud music at Akkerweg 89.
+1787,2024-11-18,14:03,Zandmeer,theft,Bicycle stolen near Nieuwstraat.
+2473,2024-09-19,05:18,Havenburg,theft,Bicycle stolen near Oosterstraat.
+7814,2024-10-22,11:17,Havenburg,accident,Collision between a car and a cyclist on Beatrixlaan. No serious injuries.
+6480,2024-10-01,19:36,Havenburg,burglary,Burglary at Havenkade 78; jewellery and a laptop missing.
+9354,2024-10-22,05:32,Havenburg,accident,Collision between a car and a cyclist on Dorpsstraat. No serious injuries.
+7927,2024-11-10,20:49,Havenburg,vandalism,Car mirrors broken on Kanaalweg.
+8008,2024-11-26,11:11,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Populierenweg.
+9860,2024-10-14,20:28,Havenburg,accident,Collision between a car and a cyclist on Kanaalweg. No serious injuries.
+3899,2024-11-21,04:08,Breedwater,fraud,Report of a fake web shop selling bicycles.
+6933,2024-11-22,18:53,Molenstein,vandalism,Car mirrors broken on Torenstraat.
+9889,2024-10-10,16:09,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Weidelaan.
+3009,2024-09-16,13:05,Molenstein,theft,Bicycle stolen near Kastanjelaan.
+6546,2024-12-02,18:09,Zandmeer,burglary,Burglary at Oosterstraat 31; jewellery and a laptop missing.
+7392,2024-09-28,08:28,Molenstein,fraud,Report of a fake web shop selling bicycles.
+8460,2024-11-21,03:00,Molenstein,noise,Complaint about loud music at Zwaluwstraat 78.
+4032,2024-09-15,19:10,Zandmeer,vandalism,Graffiti on the bus shelter on Duinpad.
+4894,2024-12-15,10:17,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+2807,2024-09-11,10:47,Breedwater,accident,Collision between a car and a cyclist on Rozenlaan. No serious injuries.
+6799,2024-10-21,17:47,Havenburg,theft,Bicycle stolen near Hoofdstraat.
+1789,2024-11-27,09:49,Havenburg,vandalism,Graffiti on the bus shelter on Populierenweg.
+3528,2024-11-11,01:53,Zandmeer,fraud,Elderly man scammed by phone by a fake bank employee.
+3863,2024-11-07,13:36,Molenstein,fraud,Report of a fake web shop selling bicycles.
+1368,2024-10-26,18:16,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+5822,2024-10-28,15:16,Breedwater,missing person,Teenager did not come home; found the next morning at a friend's house on Westerstraat.
+5570,2024-10-11,02:02,Breedwater,fraud,Elderly man scammed by phone by a fake bank employee.
+4478,2024-09-02,19:01,Zandmeer,vandalism,Car mirrors broken on Vondellaan.
+3301,2024-10-06,13:20,Molenstein,accident,Collision between a car and a cyclist on Beatrixlaan. No serious injuries.
+8598,2024-09-03,01:31,Havenburg,vandalism,Graffiti on the bus shelter on Noorderweg.
+3131,2024-09-11,21:03,Havenburg,vandalism,Car mirrors broken on Julianastraat.
+7186,2024-09-25,06:52,Havenburg,burglary,Burglary at Dorpsstraat 57; jewellery and a laptop missing.
+9358,2024-09-17,19:20,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+9097,2024-11-13,06:46,Havenburg,vandalism,Graffiti on the bus shelter on Herengracht.
+3939,2024-09-06,11:59,Breedwater,noise,Complaint about loud music at Lelieweg 64.
+1124,2024-10-12,20:16,Havenburg,vandalism,Graffiti on the bus shelter on Beatrixlaan.
+4399,2024-10-21,23:29,Molenstein,missing person,Teenager did not come home; found the next morning at a friend's house on Noorderweg.
+6667,2024-10-27,05:04,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+5645,2024-11-15,05:12,Havenburg,theft,Bicycle stolen near Beatrixlaan.
+2207,2024-10-01,03:49,Zandmeer,theft,Bicycle stolen near Lijnbaan.
+7292,2024-09-27,08:14,Havenburg,theft,Bicycle stolen near Polderweg.
+1566,2024-11-18,18:59,Havenburg,burglary,Burglary at Beukenlaan 2; jewellery and a laptop missing.
+7176,2024-10-27,23:37,Breedwater,burglary,Burglary at Zuiderweg 38; jewellery and a laptop missing.
+6845,2024-10-11,13:31,Breedwater,noise,Complaint about loud music at Reigerweg 42.
+4477,2024-11-11,02:29,Breedwater,fraud,Elderly man scammed by phone by a fake bank employee.
+7921,2024-09-14,14:00,Havenburg,fraud,Report of a fake web shop selling bicycles.
+4079,2024-09-07,22:03,Molenstein,missing person,Teenager did not come home; found the next morning at a friend's house on Vermeerstraat.
+8735,2024-12-09,21:14,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Wilgenstraat.
+4083,2024-12-04,07:40,Molenstein,vandalism,Car mirrors broken on Esdoornlaan.
+9709,2024-09-17,13:12,Breedwater,accident,Collision between a car and a cyclist on Noorderweg. No serious injuries.
+8968,2024-10-07,09:33,Molenstein,noise,Complaint about loud music at Noorderweg 21.
+4158,2024-11-08,22:40,Havenburg,murder,"The curator of the Maritime Museum (Havenkade 1) was found dead in the museum archive at 22:40. There are two witnesses. The first lives on Lijnbaan in Havenburg, in the house with the highest number. The second is called Fenna and lives in Havenburg, on a street whose name ends in 'gracht'."
+1951,2024-09-15,15:29,Zandmeer,fraud,Elderly man scammed by phone by a fake bank employee.
+5424,2024-11-22,05:43,Havenburg,theft,Bicycle stolen near Stationsweg.
+5026,2024-11-11,13:12,Havenburg,noise,Complaint about loud music at Schoolstraat 31.
+4645,2024-11-06,09:28,Havenburg,vandalism,Graffiti on the bus shelter on Oosterstraat.
+2035,2024-09-29,16:33,Havenburg,fraud,Report of a fake web shop selling bicycles.
+6779,2024-11-05,21:16,Havenburg,vandalism,Car mirrors broken on Zuiderweg.
+4513,2024-11-23,18:27,Breedwater,vandalism,Car mirrors broken on Lijnbaanstraat.
+5897,2024-10-22,09:11,Molenstein,theft,Bicycle stolen near Parallelweg.
+3980,2024-09-01,18:24,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Esdoornlaan.
+5515,2024-10-14,13:35,Havenburg,vandalism,Graffiti on the bus shelter on Nieuwstraat.
+3539,2024-10-30,18:08,Zandmeer,accident,Collision between a car and a cyclist on Lijsterlaan. No serious injuries.
+1478,2024-09-03,12:54,Breedwater,theft,Handbag stolen from a parked car on Lijnbaanstraat.
+5040,2024-09-13,07:13,Molenstein,burglary,Burglary at Oosterstraat 45; jewellery and a laptop missing.
+4085,2024-10-11,17:22,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+4581,2024-09-17,00:53,Zandmeer,fraud,Report of a fake web shop selling bicycles.
+3347,2024-11-22,00:24,Molenstein,missing person,Teenager did not come home; found the next morning at a friend's house on Esdoornlaan.
+3395,2024-11-22,05:02,Molenstein,fraud,Report of a fake web shop selling bicycles.
+4332,2024-09-03,11:11,Breedwater,fraud,Report of a fake web shop selling bicycles.
+9407,2024-09-29,19:03,Havenburg,accident,Collision between a car and a cyclist on Grachtweg. No serious injuries.
+5360,2024-10-09,03:47,Breedwater,theft,Bicycle stolen near Westerstraat.
+2462,2024-11-11,21:28,Breedwater,accident,Collision between a car and a cyclist on Polderweg. No serious injuries.
+5406,2024-09-11,09:02,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Vondellaan.
+8446,2024-11-08,20:00,Havenburg,accident,Collision between a car and a cyclist on Lijnbaan. No serious injuries.
+7180,2024-10-31,10:26,Havenburg,fraud,Report of a fake web shop selling bicycles.
+4215,2024-09-13,10:47,Molenstein,fraud,Report of a fake web shop selling bicycles.
+5020,2024-11-18,01:53,Havenburg,burglary,Burglary at Nieuwstraat 53; jewellery and a laptop missing.
+6213,2024-09-03,11:15,Havenburg,accident,Collision between a car and a cyclist on Populierenweg. No serious injuries.
+3869,2024-10-17,15:57,Molenstein,missing person,Teenager did not come home; found the next morning at a friend's house on Torenstraat.
+1203,2024-12-14,05:59,Molenstein,fraud,Elderly man scammed by phone by a fake bank employee.
+5393,2024-09-21,20:25,Zandmeer,vandalism,Car mirrors broken on Torenstraat.
+7774,2024-10-25,01:14,Zandmeer,theft,Handbag stolen from a parked car on Reigerweg.
+1270,2024-11-06,12:55,Havenburg,fraud,Report of a fake web shop selling bicycles.
+1320,2024-11-03,17:31,Havenburg,noise,Complaint about loud music at Julianastraat 24.
+1792,2024-09-08,20:22,Molenstein,fraud,Elderly man scammed by phone by a fake bank employee.
+1332,2024-10-02,05:29,Molenstein,fraud,Report of a fake web shop selling bicycles.
+8104,2024-09-12,11:06,Havenburg,accident,Collision between a car and a cyclist on Beatrixlaan. No serious injuries.
+4106,2024-10-10,03:01,Havenburg,fraud,Report of a fake web shop selling bicycles.
+5807,2024-09-19,13:04,Breedwater,accident,Collision between a car and a cyclist on Akkerweg. No serious injuries.
+6660,2024-10-01,07:23,Molenstein,fraud,Report of a fake web shop selling bicycles.
+2464,2024-11-18,02:27,Breedwater,theft,Handbag stolen from a parked car on Narcisstraat.
+2933,2024-11-08,08:08,Havenburg,vandalism,Car mirrors broken on Herengracht.
+9474,2024-10-09,11:16,Breedwater,theft,Bicycle stolen near Narcisstraat.
+7117,2024-11-06,13:27,Molenstein,accident,Collision between a car and a cyclist on Keizersgracht. No serious injuries.
+2633,2024-10-17,02:05,Molenstein,burglary,Burglary at Julianastraat 38; jewellery and a laptop missing.
+5146,2024-09-24,21:14,Molenstein,burglary,Burglary at Wilgenstraat 43; jewellery and a laptop missing.
+4807,2024-12-05,00:55,Breedwater,fraud,Report of a fake web shop selling bicycles.
+2119,2024-10-23,04:17,Zandmeer,vandalism,Graffiti on the bus shelter on Esdoornlaan.
+8371,2024-09-26,00:37,Molenstein,burglary,Burglary at Beatrixlaan 32; jewellery and a laptop missing.
+9092,2024-09-27,19:13,Havenburg,theft,Bicycle stolen near Molenweg.
+9699,2024-11-01,07:58,Havenburg,theft,Bicycle stolen near Wilhelminastraat.
+2536,2024-11-11,14:42,Zandmeer,fraud,Report of a fake web shop selling bicycles.
+4060,2024-10-04,23:49,Molenstein,missing person,Teenager did not come home; found the next morning at a friend's house on Parallelweg.
+4870,2024-11-08,05:28,Zandmeer,fraud,Elderly man scammed by phone by a fake bank employee.
+6424,2024-10-07,14:49,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+6319,2024-11-11,21:35,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+4486,2024-09-27,17:08,Zandmeer,fraud,Report of a fake web shop selling bicycles.
+3883,2024-10-01,03:59,Havenburg,theft,Bicycle stolen near Populierenweg.
+9558,2024-10-11,23:37,Havenburg,burglary,Burglary at Zuiderweg 11; jewellery and a laptop missing.
+6013,2024-11-11,17:30,Havenburg,accident,Collision between a car and a cyclist on Parallelweg. No serious injuries.
+5061,2024-11-27,01:10,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Reigerweg.
+4635,2024-11-10,14:08,Molenstein,missing person,Teenager did not come home; found the next morning at a friend's house on Keizersgracht.
+4469,2024-10-14,17:41,Havenburg,theft,Handbag stolen from a parked car on Zuiderweg.
+8473,2024-11-18,14:31,Breedwater,fraud,Report of a fake web shop selling bicycles.
+1926,2024-09-17,18:12,Molenstein,theft,Handbag stolen from a parked car on Marktstraat.
+8931,2024-10-31,22:07,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Tulpstraat.
+6985,2024-11-25,21:04,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Parallelweg.
+1923,2024-10-10,10:05,Havenburg,fraud,Report of a fake web shop selling bicycles.
+4641,2024-11-30,22:46,Havenburg,accident,Collision between a car and a cyclist on Dorpsstraat. No serious injuries.
+7899,2024-12-13,04:39,Zandmeer,vandalism,Graffiti on the bus shelter on Duinpad.
+8750,2024-11-03,02:07,Molenstein,vandalism,Car mirrors broken on Beukenlaan.
+6922,2024-09-02,09:25,Havenburg,vandalism,Graffiti on the bus shelter on Torenstraat.
+9961,2024-09-01,18:02,Havenburg,theft,Bicycle stolen near Schoolstraat.
+8697,2024-11-03,13:08,Zandmeer,theft,Handbag stolen from a parked car on Nieuwstraat.
+7677,2024-10-20,19:02,Molenstein,fraud,Elderly man scammed by phone by a fake bank employee.
+2316,2024-09-05,01:00,Havenburg,vandalism,Car mirrors broken on Zoutgracht.
+7251,2024-10-27,10:45,Havenburg,fraud,Report of a fake web shop selling bicycles.
+6919,2024-09-15,05:39,Havenburg,accident,Collision between a car and a cyclist on Wilhelminastraat. No serious injuries.
+3168,2024-09-11,04:01,Havenburg,accident,Collision between a car and a cyclist on Noorderweg. No serious injuries.
+6007,2024-10-21,12:32,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Kanaalweg.
+1558,2024-09-17,05:58,Havenburg,accident,Collision between a car and a cyclist on Zoutgracht. No serious injuries.
+5972,2024-09-30,04:45,Breedwater,fraud,Report of a fake web shop selling bicycles.
+4594,2024-09-07,05:26,Zandmeer,accident,Collision between a car and a cyclist on Westerstraat. No serious injuries.
+9614,2024-10-10,09:03,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Lijsterlaan.
+3683,2024-11-13,02:40,Havenburg,noise,Complaint about loud music at Westerstraat 81.
+3251,2024-10-10,04:59,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+9040,2024-10-04,18:10,Zandmeer,vandalism,Graffiti on the bus shelter on Zwaluwstraat.
+6803,2024-10-12,14:49,Havenburg,fraud,Report of a fake web shop selling bicycles.
+3006,2024-11-24,07:47,Havenburg,burglary,Burglary at Berkenweg 30; jewellery and a laptop missing.
+2601,2024-11-03,14:32,Havenburg,fraud,Report of a fake web shop selling bicycles.
+9539,2024-11-20,18:18,Havenburg,fraud,Report of a fake web shop selling bicycles.
+7135,2024-11-10,02:42,Havenburg,noise,Complaint about loud music at Wilhelminastraat 31.
+2118,2024-12-15,11:53,Zandmeer,noise,Complaint about loud music at Narcisstraat 3.
+9564,2024-11-07,09:11,Havenburg,noise,Complaint about loud music at Industrieweg 6.
+5128,2024-10-19,12:11,Molenstein,fraud,Report of a fake web shop selling bicycles.
+8554,2024-09-01,22:51,Breedwater,vandalism,Graffiti on the bus shelter on Duinweg.
+4144,2024-10-12,19:45,Havenburg,burglary,Burglary at Vondellaan 57; jewellery and a laptop missing.
+6178,2024-10-11,11:50,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+7200,2024-11-01,01:54,Havenburg,vandalism,Car mirrors broken on Noorderweg.
+8349,2024-10-18,22:28,Zandmeer,missing person,Teenager did not come home; found the next morning at a friend's house on Parallelweg.
+5514,2024-12-13,13:47,Havenburg,accident,Collision between a car and a cyclist on Eikenlaan. No serious injuries.
+8720,2024-09-24,13:37,Havenburg,noise,Complaint about loud music at Sluisweg 10.
+1516,2024-12-13,15:50,Havenburg,fraud,Report of a fake web shop selling bicycles.
+3125,2024-09-13,06:48,Havenburg,theft,Bicycle stolen near Wilgenstraat.
+2148,2024-11-05,07:05,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+1125,2024-10-06,11:08,Zandmeer,accident,Collision between a car and a cyclist on Nieuwstraat. No serious injuries.
+7796,2024-11-24,15:05,Havenburg,theft,Bicycle stolen near Eikenlaan.
+7971,2024-10-04,17:36,Breedwater,theft,Bicycle stolen near Polderweg.
+7155,2024-11-11,20:13,Havenburg,burglary,Burglary at Esdoornlaan 81; jewellery and a laptop missing.
+4244,2024-11-05,06:16,Havenburg,noise,Complaint about loud music at Lindelaan 49.
+8779,2024-09-25,14:23,Breedwater,theft,Handbag stolen from a parked car on Narcisstraat.
+7508,2024-09-08,04:42,Havenburg,theft,Handbag stolen from a parked car on Dijkweg.
+8950,2024-11-06,15:54,Havenburg,theft,Handbag stolen from a parked car on Torenstraat.
+8466,2024-09-08,16:31,Molenstein,theft,Handbag stolen from a parked car on Marktstraat.
+9819,2024-10-24,03:56,Zandmeer,fraud,Report of a fake web shop selling bicycles.
+5341,2024-12-10,01:33,Zandmeer,fraud,Report of a fake web shop selling bicycles.
+6169,2024-10-18,13:44,Zandmeer,noise,Complaint about loud music at Tulpstraat 13.
+2444,2024-10-15,05:13,Havenburg,burglary,Burglary at Hoofdstraat 50; jewellery and a laptop missing.
+7032,2024-09-23,13:04,Molenstein,noise,Complaint about loud music at Wilhelminastraat 89.
+8002,2024-11-20,21:37,Havenburg,theft,Bicycle stolen near Berkenweg.
+6392,2024-10-17,14:16,Breedwater,theft,Bicycle stolen near Sluisweg.
+6092,2024-10-07,08:15,Breedwater,theft,Bicycle stolen near Zeilmakerstraat.
+7946,2024-10-27,16:30,Zandmeer,vandalism,Car mirrors broken on Rembrandtstraat.
+4918,2024-12-14,10:18,Havenburg,vandalism,Car mirrors broken on Sluisweg.
+4736,2024-12-11,23:04,Havenburg,theft,Bicycle stolen near Hoofdstraat.
+5540,2024-12-04,01:58,Havenburg,theft,Bicycle stolen near Havenkade.
+7020,2024-10-19,06:04,Breedwater,missing person,Teenager did not come home; found the next morning at a friend's house on Zwaluwstraat.
+5177,2024-10-16,15:07,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Kanaalweg.
+6421,2024-12-02,02:22,Havenburg,vandalism,Graffiti on the bus shelter on Dorpsstraat.
+5511,2024-12-04,03:16,Breedwater,fraud,Report of a fake web shop selling bicycles.
+5573,2024-11-10,23:40,Breedwater,noise,Complaint about loud music at Zeilmakerstraat 48.
+2300,2024-10-09,21:42,Breedwater,missing person,Teenager did not come home; found the next morning at a friend's house on Havenstraat.
+1657,2024-12-07,23:02,Havenburg,accident,Collision between a car and a cyclist on Industrieweg. No serious injuries.
+9061,2024-11-24,17:24,Breedwater,noise,Complaint about loud music at Zeilmakerstraat 19.
+9513,2024-10-12,18:44,Havenburg,vandalism,Graffiti on the bus shelter on Wilhelminastraat.
+5820,2024-09-24,06:33,Molenstein,accident,Collision between a car and a cyclist on Nieuwstraat. No serious injuries.
+2198,2024-12-05,02:41,Molenstein,vandalism,Graffiti on the bus shelter on Industrieweg.
+5840,2024-09-30,02:07,Breedwater,fraud,Report of a fake web shop selling bicycles.
+6042,2024-11-03,02:32,Zandmeer,vandalism,Graffiti on the bus shelter on Sluisweg.
+3713,2024-11-22,11:48,Havenburg,burglary,Burglary at Stationsweg 43; jewellery and a laptop missing.
+2259,2024-11-23,02:27,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Oosterstraat.
+7383,2024-09-18,11:19,Havenburg,fraud,Report of a fake web shop selling bicycles.
+2083,2024-10-29,13:52,Havenburg,burglary,Burglary at Nieuwstraat 71; jewellery and a laptop missing.
+8789,2024-11-11,07:28,Havenburg,fraud,Report of a fake web shop selling bicycles.
+2018,2024-12-14,21:03,Havenburg,theft,Handbag stolen from a parked car on Parallelweg.
+9569,2024-11-11,14:35,Havenburg,theft,Handbag stolen from a parked car on Parallelweg.
+9559,2024-10-04,00:06,Molenstein,accident,Collision between a car and a cyclist on Parallelweg. No serious injuries.
+8452,2024-11-30,00:07,Zandmeer,vandalism,Car mirrors broken on Zwaluwstraat.
+3393,2024-12-08,13:28,Havenburg,theft,Handbag stolen from a parked car on Julianastraat.
+6456,2024-10-27,00:13,Molenstein,fraud,Elderly man scammed by phone by a fake bank employee.
+7583,2024-10-15,02:04,Zandmeer,fraud,Report of a fake web shop selling bicycles.
+9976,2024-10-25,23:29,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+1546,2024-12-11,20:17,Havenburg,vandalism,Graffiti on the bus shelter on Industrieweg.
+1326,2024-10-10,22:42,Zandmeer,vandalism,Car mirrors broken on Lijsterlaan.
+6237,2024-11-03,20:18,Molenstein,theft,Bicycle stolen near Lindelaan.
+9546,2024-11-29,14:24,Havenburg,missing person,Teenager did not come home; found the next morning at a friend's house on Grachtweg.
+4296,2024-09-13,09:58,Breedwater,accident,Collision between a car and a cyclist on Sluisweg. No serious injuries.
+4685,2024-10-24,19:13,Zandmeer,noise,Complaint about loud music at Duinweg 53.
+9051,2024-11-24,08:56,Havenburg,vandalism,Car mirrors broken on Esdoornlaan.
+1496,2024-10-25,04:08,Havenburg,vandalism,Car mirrors broken on Beatrixlaan.
+7321,2024-10-14,17:32,Havenburg,accident,Collision between a car and a cyclist on Kanaalweg. No serious injuries.
+6818,2024-09-05,00:21,Molenstein,vandalism,Car mirrors broken on Lindelaan.
+1317,2024-10-10,11:59,Molenstein,fraud,Elderly man scammed by phone by a fake bank employee.
+4725,2024-12-09,20:05,Breedwater,missing person,Teenager did not come home; found the next morning at a friend's house on Noorderweg.
+6333,2024-12-10,08:34,Molenstein,theft,Bicycle stolen near Zwaluwstraat.
+6698,2024-09-09,10:31,Zandmeer,burglary,Burglary at Duinweg 60; jewellery and a laptop missing.
+4948,2024-12-04,19:19,Havenburg,burglary,Burglary at Schoolstraat 15; jewellery and a laptop missing.
+6973,2024-10-07,21:22,Havenburg,accident,Collision between a car and a cyclist on Julianastraat. No serious injuries.
+8900,2024-10-24,21:24,Breedwater,vandalism,Car mirrors broken on Vondellaan.
+2175,2024-11-13,21:45,Molenstein,vandalism,Car mirrors broken on Lindelaan.
+8121,2024-12-10,00:31,Zandmeer,theft,Handbag stolen from a parked car on Dijkweg.
+6831,2024-11-15,21:11,Breedwater,fraud,Elderly man scammed by phone by a fake bank employee.
+1791,2024-09-02,07:31,Havenburg,vandalism,Graffiti on the bus shelter on Westerstraat.
+2573,2024-11-15,12:17,Breedwater,accident,Collision between a car and a cyclist on Kaaistraat. No serious injuries.
+1645,2024-10-31,23:31,Molenstein,noise,Complaint about loud music at Zuiderweg 36.
+6406,2024-11-12,09:25,Havenburg,theft,Bicycle stolen near Wilgenstraat.
+8063,2024-12-14,12:52,Breedwater,accident,Collision between a car and a cyclist on Polderweg. No serious injuries.
+6893,2024-10-08,09:57,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+7001,2024-10-18,06:58,Breedwater,noise,Complaint about loud music at Narcisstraat 15.
+3876,2024-10-05,21:39,Havenburg,fraud,Elderly man scammed by phone by a fake bank employee.
+2273,2024-10-18,03:35,Havenburg,noise,Complaint about loud music at Stationsweg 52.
+1898,2024-10-03,06:55,Havenburg,vandalism,Car mirrors broken on Sluisweg.
+7190,2024-10-20,07:29,Havenburg,vandalism,Graffiti on the bus shelter on Zoutgracht.
+1148,2024-10-17,21:23,Zandmeer,theft,Handbag stolen from a parked car on Lijnbaan.
+1587,2024-10-30,04:05,Zandmeer,vandalism,Car mirrors broken on Westerstraat.
+8766,2024-09-05,04:47,Breedwater,vandalism,Car mirrors broken on Rozenlaan.

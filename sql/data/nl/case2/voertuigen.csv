@@ -1,0 +1,5001 @@
+kenteken,eigenaar_id,merk,model,kleur
+K-827-RK,37320,Volkswagen,Passat,wit
+26-XDK-8,24408,Fiat,Tipo,zilver
+JTR-08-T,11230,Hyundai,i20,zilver
+KZ-969-J,89049,Volvo,V40,blauw
+66-DTK-7,93316,Peugeot,208,grijs
+83-XFK-1,87904,Renault,Captur,groen
+H-283-XG,11927,Renault,Clio,blauw
+ZBF-18-X,72482,Tesla,Model Y,blauw
+LRK-87-S,95068,Volvo,V40,grijs
+TZ-403-B,88925,Fiat,Tipo,zwart
+V-171-KL,39253,Skoda,Octavia,zilver
+67-VRH-9,56138,BMW,X1,groen
+79-ZHK-4,63303,Tesla,Model Y,wit
+LKN-19-K,68843,Hyundai,Kona,wit
+92-FLH-3,70674,Hyundai,i10,zilver
+21-PXX-2,39049,Hyundai,i10,grijs
+GDL-53-X,37969,Ford,Focus,blauw
+P-915-NX,43337,Fiat,Tipo,oranje
+N-343-LG,17588,Tesla,Model 3,grijs
+K-612-FH,38663,Ford,Kuga,blauw
+HGL-24-J,78281,Hyundai,Kona,wit
+X-957-GZ,20249,Audi,Q3,rood
+LG-614-G,38137,Renault,Clio,zilver
+RB-545-R,55920,Kia,Ceed,zilver
+F-312-KG,59120,Tesla,Model 3,zwart
+P-892-FX,50790,Audi,Q3,geel
+J-634-VF,60318,Toyota,Aygo,zwart
+RN-640-K,56580,Tesla,Model Y,zwart
+69-VVJ-8,63577,Opel,Corsa,blauw
+59-PGN-1,96259,Ford,Kuga,grijs
+TD-935-J,15975,Skoda,Kodiaq,wit
+Z-113-KX,37160,Mercedes-Benz,GLA,zilver
+06-DRX-4,25031,Audi,A1,blauw
+70-GGN-3,99261,Kia,Ceed,blauw
+LD-489-H,42485,Volvo,XC60,grijs
+LV-456-T,99228,BMW,3 Series,groen
+VN-120-G,65394,Tesla,Model Y,grijs
+68-HGF-9,57352,Toyota,Aygo,rood
+82-XPP-0,80773,Opel,Astra,oranje
+07-JRL-9,22491,Toyota,Corolla,wit
+PP-551-S,40089,Skoda,Fabia,blauw
+KD-449-H,48119,Renault,Clio,grijs
+LG-362-Z,35673,Peugeot,2008,zwart
+GZX-70-D,93509,Volkswagen,Golf,oranje
+X-721-PR,14974,Audi,A3,grijs
+VXD-91-L,59316,Skoda,Octavia,blauw
+LL-990-P,70456,Ford,Focus,zwart
+PR-937-K,30254,Kia,Sportage,rood
+THZ-60-K,14393,Volvo,V40,blauw
+XBR-31-T,19979,Skoda,Kodiaq,zilver
+VNR-19-J,86909,Kia,Ceed,rood
+61-KVN-3,19223,Renault,Twingo,zilver
+V-215-GN,36569,Hyundai,i20,rood
+96-PTR-0,82570,Audi,A3,zilver
+VB-547-V,66711,Peugeot,208,blauw
+67-SZK-1,58968,Toyota,RAV4,grijs
+H-809-DV,45470,Volvo,XC60,wit
+63-LKH-2,70924,Mercedes-Benz,A-Class,blauw
+HHV-35-P,61395,Kia,Ceed,groen
+PV-470-N,37009,Mercedes-Benz,A-Class,geel
+G-202-HX,11138,Kia,Picanto,blauw
+NVD-09-F,81423,Skoda,Octavia,blauw
+FZ-487-X,14679,Audi,A4,grijs
+KFL-50-T,28441,Peugeot,3008,zilver
+TX-738-S,15982,BMW,3 Series,zwart
+45-TZG-3,15437,Volvo,V40,blauw
+SK-240-N,35386,Mercedes-Benz,GLA,zilver
+27-XTH-8,22710,Volvo,V40,grijs
+LN-993-Z,81740,Skoda,Fabia,zwart
+KGZ-66-T,59162,Renault,Clio,rood
+85-HJH-6,82126,Skoda,Fabia,grijs
+05-VRJ-3,24739,Ford,Focus,grijs
+JN-957-T,43927,Skoda,Fabia,grijs
+FT-066-Z,59156,Tesla,Model Y,zwart
+VN-272-H,16610,BMW,3 Series,blauw
+DJK-89-J,82678,Skoda,Fabia,wit
+30-GPT-0,32128,BMW,1 Series,zwart
+HK-226-R,37434,Skoda,Fabia,grijs
+RBD-12-X,70066,BMW,3 Series,rood
+PD-878-P,19696,Renault,Twingo,grijs
+DD-680-N,95153,Volkswagen,Golf,zilver
+P-815-JK,74211,Renault,Captur,grijs
+XXP-31-V,25660,Volvo,XC40,zwart
+D-784-FX,43476,Hyundai,Kona,zilver
+72-JTH-5,48103,Volkswagen,ID.3,grijs
+FKB-98-D,67154,Volvo,V40,blauw
+40-SSZ-8,40491,Ford,Focus,zilver
+47-KKP-1,46414,Mercedes-Benz,C-Class,rood
+BG-754-X,52930,Fiat,Tipo,blauw
+VPD-52-K,64798,Renault,Clio,rood
+P-264-PT,16978,Volkswagen,Polo,zwart
+F-889-SZ,66277,Mercedes-Benz,GLA,blauw
+BH-876-B,98409,Ford,Fiesta,zwart
+HFP-71-P,83656,Audi,A3,blauw
+HT-958-H,69660,Tesla,Model 3,groen
+DHX-29-K,35394,Peugeot,3008,grijs
+KH-923-N,17081,Skoda,Kodiaq,blauw
+65-JBT-9,11368,Mercedes-Benz,A-Class,zwart
+NKB-89-P,14563,Peugeot,2008,wit
+JSH-01-H,16186,Volkswagen,Polo,grijs
+TN-275-X,20545,Opel,Astra,zilver
+GVB-11-S,67538,Volvo,XC40,grijs
+V-306-LD,39388,Skoda,Kodiaq,wit
+B-833-NF,39544,Kia,Picanto,oranje
+RPZ-77-N,69457,Audi,A1,blauw
+L-094-ZT,97469,Audi,A3,zwart
+F-920-HF,63250,BMW,1 Series,zilver
+FLR-44-S,17171,Fiat,500,grijs
+K-460-TH,52576,Fiat,500,wit
+T-530-XG,19755,Ford,Fiesta,zwart
+RGB-59-N,63454,Volvo,V40,blauw
+TGZ-68-X,25647,Toyota,Corolla,zilver
+HZ-444-N,33064,Toyota,Corolla,blauw
+02-GZH-2,85703,Hyundai,Kona,bruin
+14-KRS-7,15139,Volkswagen,Polo,zilver
+21-RZG-4,10262,Ford,Focus,zwart
+08-LDP-7,95896,Volvo,XC60,grijs
+ZJ-872-P,46850,Renault,Megane,grijs
+JST-81-J,70046,Fiat,Tipo,groen
+20-XNS-2,39711,Fiat,Tipo,zwart
+KH-396-H,94701,Ford,Fiesta,zilver
+94-FRG-2,73595,BMW,X1,blauw
+P-571-GR,21086,Opel,Corsa,zwart
+T-061-BH,89458,Skoda,Kodiaq,wit
+LJ-121-R,31022,BMW,1 Series,geel
+72-ZRF-8,22994,Renault,Clio,blauw
+NJ-987-P,87157,Volvo,XC60,zilver
+T-775-LP,78714,Kia,Picanto,zilver
+DXH-51-N,76329,Volkswagen,ID.3,wit
+18-ZVF-8,83442,Ford,Fiesta,groen
+H-447-FK,74181,Renault,Captur,blauw
+GB-417-V,17702,Tesla,Model Y,groen
+SBF-37-L,17525,Renault,Captur,blauw
+PBR-78-T,72495,Mercedes-Benz,C-Class,rood
+V-892-FV,53391,Kia,Ceed,blauw
+92-LXD-5,73306,Ford,Kuga,grijs
+N-251-GP,94662,Volvo,XC40,zilver
+67-PLS-1,29501,Fiat,Tipo,blauw
+PBN-86-K,42011,Fiat,Tipo,bruin
+80-PDG-0,83899,Mercedes-Benz,A-Class,zwart
+G-513-ZK,99489,Toyota,Prius,grijs
+TJR-52-Z,54257,Audi,Q3,grijs
+D-413-JX,17674,Audi,Q3,grijs
+89-SNN-6,66120,BMW,1 Series,zilver
+THZ-31-F,68881,Renault,Captur,zilver
+68-LZS-3,49107,BMW,1 Series,bruin
+93-VTG-9,82884,Tesla,Model Y,grijs
+94-VLD-0,55663,Fiat,Panda,wit
+PNZ-39-P,68828,BMW,X1,rood
+XB-856-D,14034,Fiat,Tipo,zilver
+TJB-34-X,88432,Tesla,Model 3,wit
+41-JJH-4,99553,Renault,Clio,zilver
+85-FTH-3,43600,Tesla,Model 3,blauw
+HN-647-V,90023,Opel,Mokka,zwart
+P-021-TL,20331,Opel,Mokka,wit
+JB-731-Z,41495,Hyundai,Kona,zilver
+VDL-98-T,82857,Hyundai,i20,wit
+LSD-92-V,50734,Opel,Astra,zwart
+F-107-BR,82942,Hyundai,Tucson,grijs
+FD-831-K,52977,Kia,Picanto,grijs
+J-142-LL,67429,Mercedes-Benz,C-Class,zwart
+R-185-RG,55812,Peugeot,308,wit
+KHN-83-N,90726,Ford,Kuga,geel
+HK-985-K,38916,Volkswagen,Passat,zilver
+VJ-961-H,73979,Volkswagen,Golf,rood
+18-DPV-0,99143,Toyota,Yaris,blauw
+VTP-02-K,72448,Audi,A3,bruin
+FZ-120-R,23219,Opel,Astra,blauw
+GVS-43-N,79128,Skoda,Kodiaq,grijs
+31-TRP-8,35915,BMW,X1,wit
+48-ZFV-2,59063,Volvo,XC60,blauw
+TVF-65-F,71554,Toyota,Aygo,zwart
+SRV-46-S,99604,Volkswagen,Golf,rood
+GBT-60-T,61140,Peugeot,2008,wit
+N-418-KL,73967,Hyundai,Tucson,blauw
+H-321-LB,96379,BMW,3 Series,zwart
+58-BGP-0,59671,Audi,A3,oranje
+FZH-07-P,50939,Hyundai,Tucson,bruin
+00-RGD-0,41428,Peugeot,308,blauw
+55-LJK-8,50175,Hyundai,i20,grijs
+FRR-66-T,33958,Kia,Picanto,zwart
+PRF-46-Z,16675,Fiat,Panda,zwart
+JS-711-R,51228,Peugeot,3008,grijs
+JZ-051-D,86238,Ford,Kuga,blauw
+ZXK-98-S,60857,Mercedes-Benz,GLA,zilver
+LJ-930-X,57927,Volkswagen,Up,zwart
+NBK-06-G,96812,Peugeot,208,wit
+N-002-TK,69807,Ford,Kuga,groen
+25-HSR-3,72980,Fiat,Tipo,zwart
+67-DTV-3,53161,Skoda,Octavia,grijs
+LX-068-P,72754,Renault,Twingo,bruin
+HPL-35-X,83830,Hyundai,Tucson,grijs
+HX-528-H,93821,Skoda,Octavia,rood
+SHG-19-P,71455,Volvo,V60,groen
+VKF-48-J,31759,Fiat,500,zwart
+NGG-31-D,60003,Kia,Ceed,blauw
+ZF-094-D,11663,Volkswagen,ID.3,groen
+14-ZTX-4,74159,Volkswagen,Polo,bruin
+PSN-34-Z,70249,Toyota,Prius,groen
+96-VTT-1,12018,Tesla,Model 3,wit
+62-JRD-6,15459,Hyundai,i10,zwart
+ZD-436-P,56059,Toyota,Prius,zwart
+RF-830-J,78392,Toyota,Corolla,geel
+82-PNL-0,91232,Kia,Niro,grijs
+19-TJP-5,61826,Tesla,Model Y,zwart
+24-XTJ-4,80797,BMW,1 Series,zilver
+75-BDN-1,23083,Fiat,500,zilver
+K-188-HS,85933,Mercedes-Benz,A-Class,zilver
+BFN-76-J,95052,Volkswagen,ID.3,rood
+48-GDS-8,65311,Volvo,V60,wit
+GZV-85-S,88895,Peugeot,2008,grijs
+T-214-KH,39656,Renault,Megane,zwart
+PPZ-81-T,38786,BMW,3 Series,zwart
+23-KTP-9,80991,Ford,Kuga,grijs
+T-061-VP,42100,Tesla,Model Y,zilver
+B-355-TF,67833,Peugeot,3008,grijs
+TH-100-X,43897,Audi,A4,wit
+X-250-NK,45187,Tesla,Model 3,rood
+X-738-BR,23169,Volvo,V60,grijs
+86-NHX-8,66685,Volvo,XC60,grijs
+19-ZNN-6,92056,Peugeot,3008,grijs
+BXS-50-X,85687,Kia,Niro,blauw
+RL-802-Z,30467,Hyundai,Tucson,grijs
+TJ-657-P,39959,Hyundai,Tucson,wit
+G-289-XB,75092,Toyota,Corolla,bruin
+Z-946-ZG,93509,Fiat,Tipo,grijs
+RX-758-X,59598,Tesla,Model Y,grijs
+TR-992-K,55923,BMW,X1,grijs
+G-196-RH,26555,Fiat,Tipo,zilver
+N-314-LZ,61967,BMW,X1,zwart
+XN-935-N,99530,Kia,Niro,groen
+NHX-29-B,18732,Volkswagen,Polo,zwart
+VZ-913-B,85671,Mercedes-Benz,C-Class,bruin
+FLK-24-H,96716,Kia,Sportage,wit
+G-478-KX,20277,Fiat,Tipo,rood
+L-746-XB,47521,BMW,X1,zilver
+16-JLV-7,84344,Opel,Mokka,wit
+41-SNN-2,82919,Fiat,Panda,zwart
+L-229-PF,79198,Fiat,Panda,groen
+15-JHN-2,83698,Volkswagen,Golf,zwart
+SHB-96-G,44290,Kia,Sportage,groen
+40-BTN-0,31499,Skoda,Kodiaq,wit
+ZPH-58-J,73737,BMW,3 Series,zilver
+59-RGJ-7,93704,Kia,Picanto,bruin
+ZN-297-H,41411,Kia,Niro,grijs
+N-773-JD,79750,Volvo,V40,wit
+B-395-DV,29977,Skoda,Kodiaq,zilver
+RDP-98-B,91728,Audi,Q3,grijs
+JXB-22-K,87787,Renault,Captur,wit
+77-JSB-1,44655,Audi,A3,wit
+R-010-DZ,85056,BMW,X1,grijs
+K-476-XB,56365,Fiat,Panda,rood
+PSJ-43-X,29567,Renault,Captur,blauw
+V-335-GJ,42859,Ford,Focus,zilver
+B-967-HS,68870,Peugeot,208,grijs
+STG-58-V,53213,BMW,1 Series,grijs
+K-941-HG,82549,Volkswagen,Passat,wit
+X-479-LJ,17552,Kia,Sportage,oranje
+R-200-RP,22891,Renault,Clio,zwart
+N-408-GF,11247,Toyota,Corolla,oranje
+BK-627-V,70325,Fiat,500,grijs
+ZJ-674-G,10980,Volvo,XC40,wit
+75-SVV-4,30288,Skoda,Fabia,grijs
+HTN-45-S,49206,Fiat,Tipo,wit
+H-637-FD,76307,Kia,Ceed,zwart
+65-GDF-5,16006,BMW,X1,oranje
+74-PTD-1,95098,BMW,X1,grijs
+71-JRR-7,32347,Peugeot,3008,zilver
+H-797-GN,91859,Volkswagen,ID.3,grijs
+KJB-48-Z,58052,Volkswagen,Polo,zwart
+51-DBL-0,34444,Fiat,Panda,zilver
+86-KTL-7,96174,Opel,Corsa,zwart
+VS-439-B,23113,Peugeot,2008,zilver
+S-446-LS,61844,Renault,Clio,grijs
+98-ZJT-6,75631,BMW,X1,groen
+ZNV-06-V,39505,BMW,3 Series,zwart
+XD-952-L,29925,Renault,Megane,wit
+71-RDL-8,69010,Fiat,Tipo,rood
+FJ-538-D,26333,Skoda,Kodiaq,wit
+Z-688-PR,38227,BMW,3 Series,zwart
+J-755-KF,84595,Renault,Captur,zwart
+T-025-VV,18808,Volkswagen,Polo,wit
+KB-848-P,39907,Renault,Twingo,wit
+27-NSJ-1,32750,Hyundai,Kona,rood
+09-KRD-5,10369,Audi,A3,wit
+69-NND-2,59572,Peugeot,208,zilver
+81-NZD-4,92875,Audi,A1,zilver
+RBV-84-F,51282,Peugeot,308,bruin
+DTZ-40-R,93005,Skoda,Octavia,grijs
+XFX-51-L,53705,Audi,A3,groen
+VZ-724-V,48300,Audi,A3,zwart
+TJX-91-T,54806,Fiat,500,zwart
+N-862-FN,95333,Mercedes-Benz,GLA,rood
+BHT-97-H,92178,Toyota,Corolla,blauw
+36-RVD-7,53862,Skoda,Fabia,rood
+68-GZV-8,57188,Kia,Picanto,zilver
+VD-673-J,45433,Volvo,XC60,zwart
+SH-927-F,88899,Volkswagen,Up,rood
+HNG-79-T,60788,Fiat,Panda,grijs
+KX-061-D,92959,Toyota,RAV4,grijs
+72-PFB-8,28037,Ford,Fiesta,zwart
+VPS-00-F,40316,Hyundai,i10,grijs
+FVZ-94-Z,56947,Tesla,Model 3,zwart
+JF-608-V,74066,Tesla,Model 3,grijs
+P-025-RD,11160,Audi,A4,rood
+GT-653-Z,55165,Opel,Mokka,zwart
+SB-706-Z,70650,Kia,Ceed,wit
+30-GFD-4,54555,Volvo,XC60,wit
+JL-746-Z,58077,Hyundai,Tucson,grijs
+J-221-BP,22385,Skoda,Kodiaq,zwart
+LJT-24-F,19553,Ford,Kuga,zilver
+BN-285-S,43614,Kia,Niro,grijs
+XK-689-D,81734,Volvo,V40,blauw
+FG-185-P,55821,Mercedes-Benz,GLA,zilver
+K-049-DV,64519,Audi,Q3,blauw
+53-ZXF-0,29795,Mercedes-Benz,GLA,blauw
+TKH-14-R,90610,Hyundai,i20,grijs
+B-468-VS,40476,Kia,Ceed,blauw
+40-JZX-1,10846,Opel,Corsa,zwart
+R-327-FZ,79972,Fiat,Panda,wit
+VPH-79-Z,33853,Renault,Twingo,wit
+S-868-TZ,67105,Kia,Ceed,wit
+99-RKS-8,34246,Renault,Twingo,blauw
+B-468-VT,60817,Toyota,RAV4,wit
+RB-083-R,65796,Renault,Megane,blauw
+DT-590-L,25681,Tesla,Model 3,rood
+PT-193-R,58913,BMW,3 Series,zilver
+38-FJN-3,62665,Peugeot,208,oranje
+L-035-JR,55315,Mercedes-Benz,C-Class,wit
+SZ-578-S,69369,Skoda,Octavia,blauw
+09-RZZ-7,68115,Toyota,Aygo,zwart
+53-BPV-2,87208,Volvo,XC60,zilver
+B-979-HT,20248,Volkswagen,Polo,grijs
+HT-323-Z,21237,Mercedes-Benz,A-Class,grijs
+45-TFV-7,46868,Audi,A3,blauw
+VGT-63-S,43714,Ford,Kuga,wit
+Z-702-XL,74587,Volkswagen,ID.3,grijs
+N-568-ZV,86852,BMW,X1,zwart
+JS-917-X,64210,Opel,Astra,grijs
+GD-494-L,51418,Tesla,Model 3,blauw
+DP-356-L,40569,Audi,A4,blauw
+49-VNV-0,90843,Mercedes-Benz,GLA,rood
+BG-009-K,38456,Mercedes-Benz,C-Class,zwart
+NZ-576-S,60191,Volkswagen,Golf,grijs
+D-487-RX,23761,Toyota,Prius,grijs
+GN-101-G,18461,Opel,Mokka,wit
+VP-063-X,28483,Hyundai,i10,wit
+80-ZZF-7,99827,Tesla,Model Y,grijs
+GX-733-B,85632,Ford,Fiesta,zwart
+ZG-502-S,21149,Tesla,Model 3,grijs
+74-VDS-7,26679,Volvo,XC60,oranje
+LS-453-S,86647,Fiat,Tipo,grijs
+38-LVF-1,70311,Opel,Astra,wit
+R-284-PF,21515,Renault,Twingo,grijs
+39-NXK-0,31593,Hyundai,i10,zilver
+JZ-482-J,53472,Ford,Fiesta,zwart
+96-FBT-4,97987,Mercedes-Benz,C-Class,blauw
+T-726-LZ,56403,Volvo,XC40,wit
+TFH-59-V,53273,Skoda,Fabia,wit
+NSL-90-V,72667,Hyundai,Kona,grijs
+LF-575-V,89042,Audi,A3,blauw
+R-396-ZF,10190,Ford,Kuga,groen
+T-413-KZ,21145,Opel,Astra,blauw
+02-ZPJ-7,48574,Opel,Astra,wit
+31-DTD-9,38722,Volkswagen,ID.3,groen
+83-LFL-5,85775,Fiat,Tipo,zwart
+G-611-GK,47142,Skoda,Kodiaq,grijs
+HH-243-B,72615,Mercedes-Benz,A-Class,groen
+ZR-949-F,49449,Skoda,Octavia,zilver
+L-954-GN,54363,Fiat,Tipo,groen
+S-290-RF,15919,Hyundai,Tucson,grijs
+02-LRJ-8,88120,Volkswagen,Polo,rood
+51-FHP-4,52261,Renault,Megane,grijs
+BR-509-T,26580,Audi,A1,zilver
+D-331-NP,39904,Hyundai,Kona,zilver
+D-961-PX,93278,Peugeot,208,grijs
+V-738-SN,86133,Opel,Astra,grijs
+74-PFH-8,37484,BMW,1 Series,groen
+F-524-XH,25271,Kia,Sportage,wit
+95-PNP-0,41621,Hyundai,i10,zwart
+HXF-98-Z,99101,Hyundai,i20,zilver
+T-950-RD,52406,Tesla,Model Y,wit
+R-556-RS,89619,Renault,Captur,zilver
+BZJ-20-T,77552,Toyota,Aygo,wit
+H-896-HS,38372,Peugeot,2008,grijs
+P-727-DN,79216,Opel,Astra,zwart
+S-845-GL,13355,Volkswagen,Passat,grijs
+ZX-477-Z,53724,Opel,Mokka,zilver
+13-HVR-3,47358,Skoda,Fabia,grijs
+T-775-PG,27452,Tesla,Model Y,zwart
+67-LRR-9,55630,BMW,3 Series,blauw
+XG-969-K,38767,Audi,A3,wit
+T-348-TK,60510,Hyundai,i10,wit
+K-638-HJ,31646,Fiat,500,grijs
+S-261-PK,77342,Volkswagen,Polo,rood
+J-572-XF,41213,Skoda,Octavia,zwart
+T-004-NZ,57956,Ford,Kuga,grijs
+S-302-TK,74891,Opel,Mokka,wit
+B-669-HT,69360,Renault,Captur,blauw
+J-262-ND,40633,Mercedes-Benz,C-Class,blauw
+H-701-BD,93502,Peugeot,3008,zwart
+90-LSR-2,23299,Renault,Captur,zwart
+DJZ-79-N,40385,BMW,X1,grijs
+ZK-039-D,95791,Peugeot,208,wit
+B-511-GK,28815,Toyota,Yaris,grijs
+SR-854-G,53418,Renault,Captur,rood
+BXF-52-V,27522,Kia,Picanto,wit
+KF-884-X,63433,Opel,Corsa,oranje
+KN-953-V,32840,Mercedes-Benz,GLA,zilver
+N-278-ZF,53720,Ford,Kuga,zwart
+JL-025-P,69932,Volkswagen,Golf,grijs
+GX-292-K,66669,Ford,Kuga,wit
+FVT-13-L,84385,Toyota,Corolla,grijs
+BSV-44-R,11193,BMW,1 Series,grijs
+XVX-79-V,25796,Skoda,Fabia,wit
+F-840-JD,14900,Audi,A1,groen
+P-680-ZX,42943,Renault,Clio,blauw
+ZK-842-G,10630,Ford,Fiesta,blauw
+BG-316-J,19293,Volkswagen,Polo,blauw
+T-262-KX,28515,Audi,A4,blauw
+86-GPJ-9,48410,Skoda,Octavia,grijs
+X-159-LK,24224,Tesla,Model Y,rood
+B-195-SH,98663,Volvo,XC40,groen
+38-FRT-4,33123,BMW,1 Series,zilver
+PB-664-D,49250,Fiat,500,zwart
+92-GGR-0,20693,BMW,1 Series,zilver
+B-450-GG,84023,Skoda,Fabia,blauw
+JPD-99-N,60478,BMW,X1,zilver
+RDN-50-L,18112,Volkswagen,ID.3,groen
+HNL-78-P,55665,Volvo,V40,zilver
+38-ZFN-7,49291,Skoda,Octavia,grijs
+VS-847-V,31604,Fiat,Tipo,wit
+S-844-GR,35263,Tesla,Model 3,zwart
+SV-476-N,97906,Ford,Kuga,geel
+SX-836-B,59179,Renault,Twingo,rood
+KXV-51-P,37071,Mercedes-Benz,GLA,blauw
+Z-217-FT,91359,Volvo,XC60,wit
+Z-004-BR,49575,Audi,A1,zwart
+HGB-73-K,70009,Hyundai,i10,grijs
+51-FVK-6,55719,Audi,A3,zwart
+Z-645-LD,64742,Ford,Focus,bruin
+KN-471-G,92844,Hyundai,i20,grijs
+35-PSH-2,58842,Ford,Fiesta,blauw
+T-111-JP,80040,Opel,Mokka,bruin
+92-TGP-3,28827,Skoda,Octavia,wit
+H-866-RJ,79852,Volkswagen,Golf,grijs
+73-FRK-2,77659,Skoda,Fabia,groen
+22-PJD-4,14607,Kia,Niro,zwart
+BS-109-N,68706,Fiat,Panda,wit
+22-GXB-3,39071,Kia,Niro,zilver
+B-773-DK,79078,Skoda,Kodiaq,zwart
+08-FHX-9,56576,Mercedes-Benz,C-Class,wit
+X-570-KS,21863,Ford,Focus,zwart
+TRZ-28-P,64436,Mercedes-Benz,GLA,grijs
+R-305-BZ,66367,Toyota,Aygo,groen
+40-JTT-3,45985,Toyota,Corolla,zilver
+26-HSK-9,69843,Mercedes-Benz,A-Class,zwart
+BKK-50-B,19217,Peugeot,308,rood
+BD-824-L,78033,Opel,Corsa,zilver
+KKL-13-D,76264,Audi,A4,grijs
+JX-531-S,20496,Peugeot,2008,zilver
+FN-020-Z,63948,Peugeot,2008,zwart
+14-SRZ-8,40762,Skoda,Fabia,zwart
+03-BVB-6,61176,Tesla,Model 3,zwart
+PZ-588-H,20550,Opel,Corsa,zwart
+JVS-04-K,37316,Ford,Kuga,wit
+49-XVL-8,38436,Audi,A4,wit
+33-TKB-0,72073,Ford,Kuga,wit
+ZJS-43-Z,67318,Kia,Picanto,groen
+K-948-TV,33177,Peugeot,308,blauw
+J-011-FF,30333,Audi,Q3,grijs
+RR-775-X,19231,Ford,Kuga,blauw
+86-LRT-4,34983,Renault,Clio,geel
+50-TFB-4,88361,Volvo,XC40,wit
+41-TGN-9,52186,Toyota,Yaris,grijs
+GV-934-V,31785,Volvo,V40,zilver
+22-SSR-9,77893,Tesla,Model Y,zwart
+89-DFK-6,15992,Volkswagen,Up,zwart
+10-VRR-8,20528,Toyota,Yaris,blauw
+55-JRB-6,10080,BMW,3 Series,blauw
+K-937-RX,66665,Volvo,V40,wit
+B-231-DJ,23472,Tesla,Model 3,grijs
+N-037-JK,94674,Toyota,RAV4,zilver
+JPB-18-P,94596,Audi,Q3,grijs
+20-DBB-0,53853,Renault,Megane,bruin
+VRJ-66-R,95975,Volvo,XC40,groen
+LR-755-V,77440,Skoda,Octavia,zilver
+V-240-SS,76463,Opel,Corsa,zilver
+40-BBL-7,98477,BMW,X1,zwart
+FGF-66-J,95884,Skoda,Kodiaq,bruin
+96-HLZ-8,85236,Volkswagen,ID.3,grijs
+TJD-87-J,39811,Kia,Sportage,wit
+GPS-61-K,91151,Ford,Focus,rood
+80-NFT-6,91055,Toyota,Prius,bruin
+22-HPH-9,55875,Kia,Sportage,zwart
+JBB-07-B,54054,Tesla,Model 3,groen
+RZL-43-K,46467,Opel,Mokka,groen
+RN-235-T,39812,Renault,Captur,blauw
+39-DND-6,12473,Tesla,Model Y,bruin
+T-038-PH,13548,Opel,Corsa,blauw
+R-923-GV,86966,Kia,Ceed,wit
+RP-622-K,66351,Fiat,Tipo,blauw
+41-DRL-1,34504,Volkswagen,Polo,zilver
+ZP-376-D,20312,Peugeot,2008,wit
+42-ZXR-2,49857,Tesla,Model Y,bruin
+F-792-LG,38451,Opel,Astra,rood
+RH-734-G,83165,Renault,Captur,zilver
+13-GNG-2,42077,Audi,A1,geel
+L-512-HS,24790,Volkswagen,Golf,blauw
+R-030-ZP,84125,Opel,Mokka,grijs
+X-219-BS,38663,Volkswagen,Golf,grijs
+14-PXG-6,50131,Toyota,Prius,bruin
+GHR-37-G,71859,Fiat,Tipo,groen
+N-487-HH,43011,Fiat,Tipo,rood
+S-451-RD,46134,Kia,Niro,blauw
+GT-304-B,49127,Toyota,Yaris,rood
+08-KKL-1,80989,Opel,Mokka,zwart
+JBH-70-T,90311,Toyota,Corolla,zwart
+86-KZH-6,39151,Opel,Corsa,wit
+G-996-PR,65085,Ford,Kuga,wit
+L-773-NX,62949,Ford,Focus,zwart
+L-865-XH,99000,Fiat,Panda,rood
+TDL-90-S,39525,Hyundai,Kona,zwart
+V-698-HP,16672,Peugeot,308,grijs
+70-PTB-8,28940,Mercedes-Benz,GLA,blauw
+D-045-BL,93933,Peugeot,3008,rood
+07-HKR-5,65595,Kia,Picanto,blauw
+G-459-HT,42386,Volvo,XC40,grijs
+15-VKD-8,51440,Ford,Fiesta,bruin
+NL-081-B,16453,Tesla,Model 3,wit
+V-473-XF,33367,Volkswagen,Up,oranje
+ZF-336-D,31984,Peugeot,208,grijs
+B-139-RV,44971,Renault,Twingo,blauw
+56-HZT-0,81969,Kia,Niro,wit
+S-185-DF,67159,Hyundai,Tucson,zwart
+DPP-16-R,61841,Skoda,Fabia,bruin
+KV-531-R,58625,Fiat,Panda,blauw
+LV-392-N,18845,Ford,Fiesta,groen
+N-897-TB,47145,Ford,Focus,rood
+52-XVV-6,42935,Toyota,Yaris,groen
+KJ-666-L,23519,Toyota,Prius,zwart
+N-976-VB,76704,Hyundai,i10,grijs
+R-658-LZ,40133,Skoda,Octavia,zwart
+15-XST-1,99819,Renault,Twingo,zwart
+NS-337-L,33736,Volvo,XC60,rood
+RRZ-42-G,41343,Tesla,Model 3,grijs
+55-JLX-9,82931,Volvo,V40,wit
+RLX-47-R,75204,Volkswagen,Up,grijs
+61-NJN-6,65764,Opel,Corsa,groen
+XT-445-K,36991,Opel,Astra,rood
+74-GHS-2,11230,Toyota,RAV4,rood
+S-227-NN,83708,Fiat,500,zwart
+FL-390-R,80448,Peugeot,3008,oranje
+18-BKG-4,27362,Opel,Mokka,geel
+VZH-60-R,33019,Skoda,Fabia,blauw
+LV-626-L,78256,Volkswagen,Passat,zilver
+DBG-91-K,80977,Renault,Twingo,bruin
+DSG-18-L,33578,Volkswagen,Polo,grijs
+G-959-NJ,62103,Volkswagen,Polo,blauw
+69-RXN-9,87085,BMW,1 Series,rood
+23-FXX-5,87155,Toyota,Aygo,rood
+F-383-DF,69011,Hyundai,i10,blauw
+05-VSR-1,58930,Opel,Astra,grijs
+HN-923-T,59067,Volvo,XC60,wit
+KJS-42-K,50065,Skoda,Kodiaq,groen
+LHB-37-P,88636,Peugeot,2008,zilver
+ZKH-41-H,88385,Volvo,V60,grijs
+29-PRL-0,48855,Renault,Clio,wit
+58-FHS-2,87350,BMW,X1,blauw
+VTS-95-F,14181,Audi,A4,grijs
+BK-225-G,97132,Ford,Kuga,grijs
+35-RNT-1,90071,Tesla,Model 3,grijs
+FN-358-H,27360,Opel,Astra,bruin
+87-XXB-6,58370,Volkswagen,Golf,grijs
+RJ-991-Z,75357,Toyota,Prius,blauw
+00-NVF-8,97901,Renault,Captur,zilver
+T-248-LP,90119,Mercedes-Benz,A-Class,blauw
+FH-854-P,94969,Mercedes-Benz,GLA,grijs
+PV-510-B,34723,Skoda,Fabia,grijs
+LFS-62-S,31108,Mercedes-Benz,GLA,groen
+JK-892-V,17167,Kia,Niro,bruin
+JJ-647-V,25837,Toyota,Corolla,zilver
+P-517-PR,87627,Volkswagen,Up,grijs
+JPN-31-T,42095,Opel,Corsa,wit
+BZ-608-B,91682,Opel,Mokka,grijs
+P-348-GL,92191,Mercedes-Benz,C-Class,blauw
+62-ZSB-1,85565,Renault,Megane,grijs
+35-BDP-5,39127,BMW,X1,grijs
+FH-726-R,34714,Volvo,V60,grijs
+Z-465-GR,97835,Fiat,Tipo,rood
+VX-623-J,35739,Toyota,Yaris,zwart
+NG-553-P,34768,Skoda,Octavia,rood
+GXD-55-S,39651,Volkswagen,ID.3,grijs
+L-624-BS,99158,Hyundai,Kona,groen
+75-ZVP-0,33404,Hyundai,i20,geel
+09-RHV-3,92042,Audi,Q3,zwart
+L-802-GG,48446,BMW,1 Series,grijs
+NBT-91-S,90551,Ford,Fiesta,zilver
+DZ-303-J,44956,BMW,X1,grijs
+LF-789-D,51065,Mercedes-Benz,A-Class,zilver
+JT-000-N,50595,Volvo,V60,grijs
+D-937-DP,84972,Mercedes-Benz,C-Class,wit
+TD-651-S,22830,Renault,Twingo,wit
+KHX-71-B,36364,Skoda,Kodiaq,zilver
+BTR-02-P,51860,Peugeot,208,zwart
+V-335-FG,69906,Hyundai,Tucson,blauw
+43-JBT-8,53177,Renault,Clio,grijs
+L-493-GV,85241,Skoda,Kodiaq,rood
+Z-714-JG,91953,Skoda,Octavia,grijs
+RHF-36-T,96722,Ford,Fiesta,grijs
+ZG-837-F,75019,Volvo,V60,zilver
+Z-110-LD,17515,Peugeot,308,wit
+DGT-68-J,51041,Volvo,V40,bruin
+05-XVF-5,63914,Tesla,Model Y,blauw
+B-435-VV,14498,Fiat,Tipo,zilver
+70-ZJG-6,76012,Fiat,Tipo,wit
+VGK-93-T,69714,Peugeot,208,geel
+95-FGD-2,44536,Tesla,Model 3,wit
+L-203-KL,57174,Renault,Clio,grijs
+SNR-77-F,85106,Fiat,500,blauw
+GF-319-R,58093,Peugeot,208,zwart
+R-824-KZ,18586,Peugeot,308,rood
+85-KDT-7,39574,Mercedes-Benz,A-Class,wit
+HP-028-B,63983,Volkswagen,Passat,blauw
+T-259-BB,75981,Kia,Ceed,groen
+06-JRJ-1,69815,Volvo,V40,grijs
+34-GGV-4,31839,Volvo,XC40,blauw
+RLZ-45-K,88120,Tesla,Model 3,grijs
+GTF-72-D,45475,Mercedes-Benz,GLA,wit
+BS-384-G,51008,Renault,Megane,geel
+JL-551-S,15588,Toyota,Yaris,blauw
+NBT-66-L,67859,BMW,1 Series,zwart
+TR-071-N,40038,Audi,A1,grijs
+47-LBB-9,17511,BMW,1 Series,rood
+PGK-77-N,97058,Toyota,Aygo,zwart
+GLX-07-P,26001,Renault,Captur,zwart
+ND-590-F,76873,Volvo,V60,grijs
+15-TZB-6,53672,Toyota,Corolla,zwart
+XP-676-B,53153,Volvo,XC60,blauw
+27-DVG-7,72175,Skoda,Octavia,zwart
+XS-994-S,20986,Kia,Sportage,grijs
+TB-371-S,31033,Fiat,Panda,wit
+LXZ-92-N,44026,Opel,Mokka,blauw
+F-855-XF,51496,Hyundai,i20,oranje
+ZS-357-D,58525,Peugeot,208,wit
+68-NZD-1,20004,Kia,Ceed,grijs
+PLH-63-L,83165,Hyundai,i10,groen
+PHD-13-T,83907,Opel,Astra,rood
+65-JXL-8,56797,Peugeot,3008,blauw
+V-949-DJ,27885,Mercedes-Benz,C-Class,grijs
+63-TXG-5,87366,Toyota,Prius,rood
+KXH-27-J,66258,BMW,1 Series,zwart
+JLJ-50-T,78472,Opel,Mokka,rood
+96-PNG-3,41912,Skoda,Octavia,grijs
+F-382-NZ,12169,Opel,Mokka,zilver
+H-784-RD,60580,Tesla,Model Y,wit
+PN-917-V,20134,Audi,A3,grijs
+BFR-58-H,83935,BMW,1 Series,groen
+SP-387-R,77632,Opel,Mokka,groen
+G-085-SH,28457,Skoda,Fabia,zilver
+JK-312-B,47194,Kia,Picanto,zilver
+07-NZX-1,35926,Ford,Fiesta,wit
+L-508-KR,64814,Kia,Picanto,wit
+Z-426-KT,94843,BMW,1 Series,zwart
+KKG-47-F,20357,Kia,Sportage,zilver
+TSN-78-D,30975,Volkswagen,ID.3,zilver
+RKS-43-B,62464,Peugeot,208,wit
+84-PBT-0,43318,Renault,Megane,wit
+JZ-772-L,26853,Volvo,V40,geel
+PHH-00-P,52670,Skoda,Kodiaq,zilver
+02-GGD-9,38230,Kia,Picanto,wit
+66-SLR-2,58587,Opel,Corsa,grijs
+ZBH-00-L,36212,Audi,A4,zilver
+B-773-RX,23305,Skoda,Octavia,blauw
+GS-001-P,77050,Renault,Twingo,blauw
+BHS-85-R,41242,Skoda,Fabia,rood
+HH-724-S,33662,Opel,Astra,wit
+LL-216-X,49751,Skoda,Fabia,zilver
+RL-056-N,72818,BMW,3 Series,zilver
+N-868-RR,40556,Audi,A3,oranje
+BXG-76-Z,93294,Fiat,500,grijs
+RZS-39-K,70694,Kia,Sportage,wit
+DP-869-F,33903,Volvo,V40,wit
+Z-107-GS,42670,Tesla,Model Y,wit
+F-303-DF,27927,Ford,Fiesta,grijs
+K-449-GF,50921,Mercedes-Benz,A-Class,oranje
+32-PTZ-0,18093,Ford,Fiesta,zwart
+TJD-80-S,28977,Audi,A1,zwart
+LJ-152-S,37972,Peugeot,3008,blauw
+DHS-29-J,88325,Tesla,Model 3,grijs
+G-112-RR,16561,Tesla,Model 3,zilver
+ZB-292-P,95957,Tesla,Model Y,zwart
+F-258-SV,99449,Fiat,500,grijs
+BXV-94-T,45581,Volkswagen,Golf,zwart
+54-BFV-8,53038,Ford,Kuga,grijs
+ZB-960-S,78421,Audi,Q3,zwart
+T-717-VV,15830,Peugeot,208,grijs
+20-TNV-9,16130,Toyota,Yaris,blauw
+RFK-46-L,55244,Toyota,Yaris,grijs
+TR-079-G,36939,Mercedes-Benz,A-Class,wit
+47-DKB-6,42800,Kia,Picanto,blauw
+K-168-PH,46010,Mercedes-Benz,C-Class,grijs
+99-VFV-6,68571,Hyundai,i10,grijs
+HBR-86-D,90096,Toyota,Aygo,grijs
+59-NFJ-6,24853,Mercedes-Benz,GLA,grijs
+NTH-42-L,67798,Audi,A3,grijs
+RN-220-T,74069,Ford,Focus,grijs
+HFN-56-N,49059,Ford,Kuga,grijs
+ZX-182-G,35035,Skoda,Octavia,grijs
+SJ-135-S,50189,Tesla,Model Y,blauw
+D-044-FB,39128,Volkswagen,Golf,grijs
+R-541-ZN,75244,Volvo,XC60,grijs
+FVD-09-B,87601,Skoda,Fabia,zwart
+XN-273-J,81876,Tesla,Model 3,wit
+P-519-TH,36573,Mercedes-Benz,A-Class,zwart
+31-GBS-3,30128,Tesla,Model Y,zwart
+K-183-GK,32160,Renault,Captur,wit
+NB-064-V,48633,Renault,Clio,grijs
+K-906-HZ,82121,Kia,Ceed,grijs
+DFH-72-D,90914,Toyota,Corolla,blauw
+DL-447-V,61906,Toyota,Corolla,zwart
+51-XNS-1,98090,Tesla,Model Y,wit
+LS-364-P,35510,BMW,X1,rood
+KZG-08-G,38593,Volkswagen,Polo,blauw
+H-679-JL,89236,Fiat,Tipo,wit
+SFJ-28-Z,35416,Hyundai,i10,zwart
+56-HGF-0,71609,Volvo,V40,rood
+85-TDB-1,46062,Peugeot,2008,zilver
+F-698-FL,59405,Tesla,Model 3,wit
+15-NRN-8,91040,BMW,3 Series,rood
+DZX-03-L,38555,Volvo,XC60,zilver
+RBK-43-V,71915,Fiat,Panda,blauw
+HJJ-66-G,92173,Opel,Corsa,blauw
+XNP-31-X,63629,Mercedes-Benz,C-Class,rood
+08-TBB-7,18227,BMW,1 Series,zwart
+B-739-BD,34949,Volkswagen,Up,grijs
+HLX-63-D,38551,Volvo,V40,zilver
+T-493-RD,88713,Volvo,XC40,blauw
+TN-140-B,53957,Opel,Corsa,grijs
+RT-618-N,93205,Volvo,XC60,grijs
+98-LKZ-5,92353,Peugeot,308,rood
+77-HBX-9,66923,Hyundai,Tucson,grijs
+D-693-VN,49509,Skoda,Octavia,zwart
+KG-507-H,52507,Toyota,RAV4,bruin
+44-ZJF-0,32435,Peugeot,3008,grijs
+K-963-RJ,29907,Hyundai,Kona,grijs
+56-PKG-5,95931,Hyundai,i10,zwart
+BXZ-06-G,62256,Mercedes-Benz,A-Class,zilver
+RSD-13-S,83916,Renault,Twingo,groen
+HN-664-X,24866,Audi,Q3,grijs
+58-GBX-2,18019,Toyota,Corolla,grijs
+FR-380-J,96469,Renault,Twingo,rood
+PF-838-J,67122,Ford,Fiesta,blauw
+BGX-40-F,97417,Peugeot,208,zilver
+BXP-48-K,91188,Opel,Corsa,zwart
+02-NFV-7,80880,Opel,Mokka,blauw
+V-954-TV,70114,Renault,Captur,oranje
+XL-438-R,18552,Tesla,Model Y,wit
+P-806-NJ,11927,Renault,Twingo,zilver
+F-118-NF,48081,Volvo,XC60,zilver
+87-PSK-2,50990,Peugeot,2008,zwart
+49-FJT-5,52186,Mercedes-Benz,A-Class,groen
+VTS-20-R,53536,Kia,Picanto,geel
+56-TTG-7,79980,Opel,Corsa,grijs
+T-524-TF,80260,Toyota,Prius,wit
+RDS-04-H,63343,Tesla,Model Y,groen
+TG-877-V,18501,Tesla,Model 3,grijs
+LP-738-Z,83521,Ford,Kuga,oranje
+25-VDG-3,95330,Kia,Ceed,wit
+89-BZR-0,14994,Mercedes-Benz,GLA,wit
+66-SJX-0,86189,Renault,Clio,rood
+NRH-36-D,28758,Toyota,RAV4,wit
+V-484-JD,11368,BMW,1 Series,zwart
+R-567-TH,34350,Skoda,Fabia,zwart
+DR-361-K,79451,Hyundai,Tucson,zilver
+LZ-575-X,37598,Tesla,Model Y,blauw
+JLN-80-T,50428,Kia,Sportage,zwart
+FB-141-G,87778,Skoda,Octavia,grijs
+XSS-60-T,87253,Opel,Astra,bruin
+38-HNT-7,57020,Fiat,Panda,blauw
+PR-115-P,72468,Hyundai,Tucson,wit
+JT-607-P,13852,Peugeot,208,rood
+R-372-FF,87393,Toyota,Aygo,wit
+XPV-01-L,13792,Toyota,Corolla,wit
+Z-750-PJ,53686,Skoda,Octavia,blauw
+XGZ-39-F,80989,Opel,Corsa,grijs
+JTP-89-J,67683,Kia,Sportage,zwart
+FT-763-K,90527,Mercedes-Benz,C-Class,zilver
+LPT-14-X,86177,Volkswagen,Polo,bruin
+20-VRL-6,71025,Ford,Fiesta,wit
+VK-665-P,91724,Peugeot,208,zwart
+LRP-21-F,48585,Hyundai,Kona,zilver
+L-838-HS,12522,Audi,A3,blauw
+BJZ-45-N,32035,Toyota,Aygo,blauw
+GBH-82-F,23508,Fiat,Panda,rood
+T-356-TV,56864,Mercedes-Benz,GLA,zilver
+DT-415-D,18496,Audi,A4,grijs
+24-RDP-6,57601,Peugeot,308,grijs
+PGK-32-T,47420,Hyundai,Kona,blauw
+FL-745-V,55527,Hyundai,Kona,wit
+ZTP-24-N,77379,Toyota,RAV4,wit
+XJ-843-X,81774,BMW,1 Series,wit
+P-885-RK,90665,Toyota,Yaris,oranje
+TP-756-V,90762,Renault,Megane,blauw
+B-544-LP,70155,Mercedes-Benz,A-Class,wit
+25-BGT-4,12086,BMW,3 Series,zilver
+78-ZFZ-6,41977,Ford,Focus,oranje
+XN-857-D,76012,Ford,Kuga,grijs
+NRR-87-J,98600,Kia,Niro,blauw
+G-066-RB,52101,Renault,Twingo,rood
+LRP-03-V,97857,Opel,Mokka,grijs
+15-ZDH-2,34235,Kia,Picanto,grijs
+VD-643-P,54497,Toyota,Prius,bruin
+V-552-VD,35333,Tesla,Model Y,grijs
+52-GDN-6,92796,Tesla,Model Y,zwart
+L-598-XN,84942,Volkswagen,Golf,blauw
+XJZ-88-R,55587,Skoda,Kodiaq,zwart
+RVH-77-V,96617,Tesla,Model Y,grijs
+XHJ-58-N,40912,BMW,1 Series,grijs
+BP-127-P,95176,Peugeot,208,zwart
+JT-488-F,66423,Kia,Niro,wit
+NNZ-24-V,29382,Ford,Kuga,bruin
+07-KBN-8,52787,Opel,Corsa,zwart
+H-332-JD,21435,Opel,Mokka,zilver
+D-109-RN,55214,Volvo,V40,wit
+BKR-00-D,29420,Fiat,Tipo,geel
+P-128-SK,53178,Audi,A1,zwart
+P-503-FS,95908,Mercedes-Benz,C-Class,blauw
+PLT-50-H,64659,Skoda,Fabia,grijs
+GS-990-N,51337,Toyota,Prius,grijs
+RX-337-G,86173,BMW,3 Series,rood
+V-598-FX,29427,Hyundai,i20,rood
+SR-407-F,62345,Ford,Kuga,blauw
+N-361-DJ,17779,Ford,Fiesta,zwart
+RN-732-D,30485,Mercedes-Benz,A-Class,wit
+07-JFV-9,38807,BMW,3 Series,blauw
+69-PGS-7,63223,Volvo,XC60,zwart
+87-RHJ-6,88604,Audi,A1,grijs
+G-618-ZR,36413,Hyundai,i20,groen
+BPS-69-Z,23921,Opel,Corsa,oranje
+X-015-NR,21898,Opel,Mokka,zwart
+06-NLT-8,93935,Skoda,Kodiaq,zilver
+SV-843-G,40570,Ford,Fiesta,wit
+Z-749-NB,16399,Ford,Kuga,zilver
+99-HBT-2,84684,Opel,Corsa,blauw
+ZH-648-T,61475,Renault,Megane,grijs
+VLV-69-N,60149,Skoda,Kodiaq,grijs
+R-237-SH,18604,Skoda,Octavia,grijs
+RGJ-89-R,82114,Peugeot,308,wit
+F-387-FX,15422,Tesla,Model Y,blauw
+06-PSL-0,85706,Skoda,Octavia,rood
+XF-006-H,39078,Ford,Kuga,zwart
+09-GJR-6,76344,Skoda,Fabia,wit
+F-249-BF,85557,Fiat,Tipo,bruin
+ZTL-17-G,41577,Opel,Mokka,zwart
+JTZ-75-S,66448,Ford,Kuga,blauw
+DNH-04-N,51773,Fiat,500,zilver
+RBZ-84-N,68758,Kia,Picanto,zwart
+HRB-26-J,12088,Volvo,XC60,zwart
+XX-408-H,37249,Audi,A1,rood
+DH-242-Z,93671,Hyundai,Tucson,grijs
+93-ZSL-4,21890,Mercedes-Benz,GLA,wit
+49-XNG-6,19104,Toyota,Aygo,grijs
+XLD-40-T,69751,Mercedes-Benz,C-Class,grijs
+50-XHZ-6,51457,Mercedes-Benz,C-Class,grijs
+SV-302-K,70944,Hyundai,Kona,rood
+KB-197-G,26320,Mercedes-Benz,C-Class,groen
+G-957-KK,23334,Ford,Fiesta,blauw
+41-TKV-9,22281,Kia,Sportage,zwart
+KPP-71-B,95824,Toyota,Yaris,grijs
+20-NBJ-7,99359,Hyundai,Tucson,grijs
+00-VGV-4,30650,Volkswagen,Up,grijs
+ZGV-45-J,62050,BMW,X1,grijs
+GDX-64-B,13226,Volkswagen,ID.3,wit
+FBG-77-J,24334,Audi,A3,blauw
+P-842-TZ,32473,Fiat,500,blauw
+GXX-25-G,64898,Fiat,500,grijs
+RFN-83-N,30252,Tesla,Model 3,blauw
+HKF-49-D,53536,Ford,Fiesta,wit
+BX-367-R,21352,Toyota,Yaris,bruin
+XVZ-77-R,30651,Ford,Focus,wit
+SL-815-F,61193,Peugeot,308,wit
+Z-169-FN,34905,Mercedes-Benz,C-Class,groen
+JR-884-Z,30773,Opel,Astra,zilver
+R-568-NP,73449,Ford,Fiesta,blauw
+GPG-99-B,20144,Mercedes-Benz,C-Class,blauw
+N-558-TK,47019,Volvo,V60,oranje
+59-JLB-2,45775,Volkswagen,Golf,wit
+63-GXH-8,81271,Tesla,Model 3,blauw
+RRP-58-X,90548,Fiat,Panda,wit
+L-317-ZN,98311,Peugeot,308,grijs
+SZ-561-S,75844,Renault,Captur,blauw
+ZFR-55-X,61694,Mercedes-Benz,A-Class,blauw
+V-181-KT,74303,Renault,Twingo,groen
+Z-474-JH,42078,Volkswagen,Polo,zilver
+LKZ-79-N,87614,Kia,Ceed,groen
+GDT-71-Z,56909,Peugeot,308,blauw
+FXJ-61-P,40117,Ford,Fiesta,wit
+PL-543-G,80072,BMW,1 Series,wit
+R-870-HJ,30195,Peugeot,208,blauw
+D-348-ZH,97370,Toyota,RAV4,grijs
+BH-688-Z,98137,Ford,Kuga,wit
+HJ-006-L,91223,Toyota,Yaris,blauw
+GTD-46-Z,34812,BMW,3 Series,zwart
+HND-99-G,88184,Peugeot,208,zwart
+BHZ-27-G,29432,Hyundai,i10,blauw
+TT-075-G,12708,Opel,Mokka,wit
+ZV-903-S,77149,BMW,3 Series,wit
+NBF-45-N,66992,Tesla,Model Y,bruin
+TPK-74-J,97175,Renault,Twingo,geel
+68-BKV-5,28938,Tesla,Model Y,wit
+TTP-47-R,81695,Volkswagen,Up,wit
+DH-380-R,68332,Toyota,Corolla,rood
+NF-902-S,47540,BMW,X1,wit
+HBP-54-K,93952,Fiat,500,zilver
+JR-769-X,89380,Peugeot,208,grijs
+94-GHZ-6,36578,Opel,Mokka,zwart
+ZL-368-V,94524,Skoda,Kodiaq,bruin
+LB-808-D,57849,Toyota,Aygo,zilver
+69-HHP-8,14631,Peugeot,308,zwart
+P-089-PN,72109,Volvo,V40,wit
+73-HPK-7,29998,Tesla,Model 3,blauw
+43-HGH-0,32026,Fiat,500,blauw
+HX-259-S,62408,Volkswagen,Up,grijs
+KL-941-L,59063,Peugeot,3008,grijs
+67-ZVD-9,40588,Peugeot,208,blauw
+GBK-30-L,16288,Renault,Megane,blauw
+V-121-HX,27602,BMW,3 Series,grijs
+N-030-ZH,25970,Peugeot,208,grijs
+SG-134-B,69944,BMW,1 Series,blauw
+G-039-LP,13940,Audi,Q3,blauw
+N-378-RV,27135,Opel,Corsa,blauw
+27-KBS-4,96859,Skoda,Fabia,bruin
+TDZ-41-V,51579,Tesla,Model 3,zwart
+26-RLZ-4,78475,Toyota,Prius,zwart
+KZ-720-V,33925,Volkswagen,Up,grijs
+NRS-01-G,81430,Skoda,Octavia,grijs
+85-NSJ-0,39873,Ford,Focus,wit
+NP-851-Z,50759,Skoda,Octavia,rood
+99-LRH-6,20438,Audi,A3,zilver
+VLD-61-S,92841,Renault,Megane,wit
+98-NHJ-7,74584,Peugeot,208,zwart
+02-NHL-1,98095,Volkswagen,Polo,zwart
+G-197-FH,16404,Peugeot,2008,rood
+18-VFB-6,99522,Volkswagen,Golf,groen
+40-LBL-3,11255,Kia,Ceed,grijs
+88-ZJS-3,47145,Volvo,V40,grijs
+Z-412-GB,46143,Audi,A3,blauw
+GDZ-40-R,74126,Peugeot,2008,zwart
+79-LNG-4,83442,Tesla,Model Y,blauw
+NJZ-60-G,48665,Fiat,Tipo,blauw
+03-TFG-2,57613,Renault,Captur,wit
+JR-317-S,94868,Fiat,500,grijs
+NS-187-J,92739,Skoda,Kodiaq,bruin
+HKZ-40-V,26150,Tesla,Model Y,grijs
+NSL-47-V,28064,Audi,Q3,blauw
+RL-854-T,33493,Renault,Twingo,wit
+SBH-11-Z,50273,Hyundai,i10,rood
+H-013-BN,58068,Opel,Corsa,zwart
+B-460-NP,48985,Volvo,V60,zwart
+28-DFV-7,73970,Hyundai,i10,groen
+RSG-91-G,68935,Opel,Astra,wit
+LX-236-X,84826,Kia,Picanto,zwart
+S-464-FK,81270,Volvo,XC40,rood
+66-JRR-7,69393,Audi,A3,wit
+31-KXR-4,93760,Ford,Fiesta,groen
+P-596-NF,89144,Volkswagen,Polo,zilver
+09-VGN-7,63043,Hyundai,i20,bruin
+FPT-38-P,81278,Renault,Twingo,grijs
+63-HDZ-5,90071,Hyundai,i20,groen
+NR-447-Z,96929,Volkswagen,Passat,groen
+VXJ-94-L,41939,Mercedes-Benz,A-Class,zilver
+HP-649-P,20170,BMW,1 Series,grijs
+HR-832-S,25111,Fiat,Tipo,zilver
+64-DKX-5,85053,Renault,Megane,zilver
+SF-484-T,86086,Fiat,Tipo,zilver
+KSJ-98-D,43138,Skoda,Kodiaq,wit
+V-128-VZ,28865,Renault,Megane,zwart
+D-146-NS,41908,Opel,Corsa,zwart
+D-652-ST,47544,BMW,X1,wit
+P-503-RX,69726,Opel,Mokka,grijs
+06-SRK-9,79516,Volkswagen,Polo,grijs
+P-349-HT,88502,Hyundai,i20,blauw
+XSN-89-H,45897,Volvo,XC60,wit
+JB-992-X,37461,BMW,3 Series,grijs
+F-472-HN,83077,Renault,Twingo,blauw
+31-TLP-4,93899,BMW,3 Series,zwart
+L-505-ZX,85836,Volvo,XC60,rood
+F-092-GP,54947,Kia,Niro,grijs
+79-PGF-3,46887,Toyota,RAV4,zwart
+KHH-49-P,72818,Kia,Picanto,zwart
+NJ-919-P,32955,Fiat,Tipo,bruin
+95-FTH-4,61872,Toyota,Yaris,grijs
+DD-712-V,11144,Ford,Focus,zwart
+TFK-71-S,12522,Skoda,Kodiaq,oranje
+SZ-586-S,26478,Fiat,500,wit
+PKG-88-P,28316,Peugeot,2008,blauw
+PG-565-Z,36038,Skoda,Kodiaq,zilver
+B-699-ZS,18080,BMW,1 Series,grijs
+KLH-02-F,24861,BMW,3 Series,grijs
+DRS-64-Z,17501,Kia,Ceed,bruin
+D-038-NH,98677,Audi,Q3,grijs
+KJZ-17-L,50055,Fiat,500,grijs
+KG-753-G,50190,Opel,Corsa,grijs
+PVD-11-G,19364,Kia,Ceed,grijs
+NFB-18-S,15110,Volkswagen,Golf,zilver
+JKK-56-G,69329,Peugeot,308,wit
+SZ-156-J,88332,Kia,Niro,rood
+BVR-30-S,81828,Peugeot,308,zilver
+J-249-KN,94734,Ford,Fiesta,groen
+R-124-ST,32779,Volkswagen,Polo,grijs
+LNV-20-R,44961,Fiat,Tipo,grijs
+LBK-44-J,84876,Kia,Niro,wit
+SG-472-R,26073,Volkswagen,Golf,rood
+ZHK-74-L,62102,Hyundai,Kona,grijs
+83-ZRS-9,82292,Volkswagen,Up,zilver
+X-581-BX,12919,Renault,Twingo,grijs
+J-813-JR,59363,BMW,X1,zwart
+VJ-931-R,67534,Volvo,V60,groen
+ZLK-57-J,14713,Toyota,Corolla,rood
+GK-918-V,16188,Ford,Kuga,rood
+NK-071-G,95377,Skoda,Fabia,blauw
+52-RPL-8,31480,Kia,Niro,zilver
+86-GZJ-4,19648,Opel,Corsa,wit
+LBG-24-F,82180,Volkswagen,Golf,groen
+S-523-RV,11540,Kia,Niro,wit
+N-401-SD,37732,BMW,X1,zwart
+JPG-30-H,75613,Volvo,V40,zilver
+FPK-15-K,67527,Volkswagen,ID.3,zwart
+G-901-FT,97112,Audi,Q3,zwart
+72-PPN-2,45593,Fiat,Panda,wit
+P-441-TB,21898,Fiat,Tipo,grijs
+JZR-14-K,59104,Opel,Astra,rood
+ND-731-T,82884,Kia,Ceed,rood
+V-399-DN,92817,Opel,Astra,blauw
+V-262-JN,47785,Hyundai,Kona,zwart
+VNK-92-S,54720,BMW,3 Series,zwart
+F-364-XN,28523,Volkswagen,Golf,zilver
+BPF-13-S,63737,Hyundai,i20,zilver
+FZD-00-G,54985,Opel,Astra,blauw
+KJV-69-X,40107,Audi,A3,wit
+LK-540-V,81104,Renault,Twingo,grijs
+89-RFS-3,42494,Mercedes-Benz,A-Class,grijs
+SR-213-H,93706,Renault,Captur,wit
+HPP-77-S,49103,Opel,Mokka,zilver
+JPR-56-V,52626,Volvo,XC60,rood
+B-541-SJ,77893,Mercedes-Benz,C-Class,zilver
+LXR-71-R,69517,Ford,Fiesta,rood
+77-VLK-8,94110,Mercedes-Benz,A-Class,rood
+HLX-70-X,18244,Peugeot,2008,wit
+K-659-SB,74863,Volvo,V60,bruin
+NJ-498-J,47808,Peugeot,3008,zilver
+B-211-ZJ,37224,Peugeot,2008,wit
+55-PBT-1,76803,Volkswagen,ID.3,rood
+LP-564-R,78514,Skoda,Octavia,rood
+NV-845-H,78642,Opel,Corsa,wit
+GLR-78-L,24843,BMW,1 Series,grijs
+58-JRS-6,32624,Kia,Niro,rood
+X-119-SR,92540,Fiat,500,bruin
+DT-728-S,58186,Opel,Mokka,groen
+XR-572-D,45524,Hyundai,Tucson,zwart
+GHG-06-K,66787,BMW,1 Series,blauw
+TPR-39-D,47917,Opel,Astra,geel
+F-475-SG,76801,Peugeot,208,zwart
+V-142-XT,80940,Ford,Focus,zwart
+ZPL-51-D,78110,Peugeot,208,rood
+T-641-TK,60277,Kia,Picanto,zwart
+LLG-40-L,99549,Audi,A1,rood
+HX-357-Z,42011,Tesla,Model Y,grijs
+VBL-79-J,76278,Kia,Ceed,geel
+06-RRR-2,83622,BMW,X1,wit
+RJR-66-L,12828,Renault,Twingo,wit
+Z-030-FZ,27454,Tesla,Model 3,zilver
+RZ-975-Z,42444,Renault,Megane,rood
+23-DJV-8,19652,Volkswagen,ID.3,zwart
+G-861-SH,67881,Opel,Corsa,zwart
+L-661-TN,87027,Peugeot,2008,rood
+RJ-068-N,99093,Kia,Picanto,grijs
+KXV-69-L,37746,Skoda,Fabia,grijs
+35-DST-0,14977,Ford,Focus,zwart
+TZ-565-P,68029,Toyota,Corolla,rood
+GF-913-F,11256,Opel,Astra,zwart
+JG-059-K,79134,Peugeot,3008,blauw
+81-GTS-9,64574,Volvo,XC60,grijs
+ZDT-53-T,65625,Audi,Q3,zilver
+RK-194-T,33093,Fiat,500,blauw
+P-526-VN,78473,Volkswagen,Golf,zilver
+BTT-27-R,89846,Ford,Focus,blauw
+BF-757-V,36316,Peugeot,2008,blauw
+N-283-VF,54265,Hyundai,Kona,wit
+48-ZKK-0,34990,Ford,Fiesta,blauw
+09-FFR-9,56264,Skoda,Fabia,blauw
+DP-019-P,47113,Volkswagen,Golf,blauw
+RGS-92-Z,22765,Ford,Kuga,grijs
+J-289-TH,83946,Audi,Q3,rood
+VT-542-T,88265,Peugeot,2008,zilver
+V-045-JB,95668,Peugeot,208,blauw
+PVH-50-N,83622,Renault,Captur,rood
+91-GDX-9,32396,Opel,Corsa,blauw
+SLV-25-J,35124,Opel,Astra,groen
+RX-354-B,26500,Renault,Megane,rood
+J-085-HF,10987,Opel,Astra,rood
+NG-180-T,40692,Kia,Picanto,blauw
+NS-234-N,83494,BMW,1 Series,wit
+STH-66-N,13405,Peugeot,2008,geel
+HX-689-S,81519,Hyundai,i20,blauw
+NR-444-P,90914,Mercedes-Benz,GLA,zwart
+82-HHN-8,19708,Hyundai,i10,zilver
+FV-863-N,17178,Fiat,Panda,blauw
+TZP-95-J,42776,Tesla,Model Y,blauw
+KBT-47-K,96292,Peugeot,3008,grijs
+BZZ-75-V,90101,Kia,Picanto,grijs
+16-LDZ-9,26693,Kia,Sportage,zwart
+23-HFJ-9,92001,Volvo,XC60,grijs
+JZ-108-X,83229,Volvo,V60,grijs
+76-VLD-2,26222,Peugeot,308,zilver
+02-ZJX-0,18951,Hyundai,Tucson,blauw
+NS-014-L,69118,BMW,3 Series,wit
+G-229-KZ,29756,Skoda,Fabia,grijs
+VDJ-48-P,70389,Kia,Ceed,wit
+R-445-XB,23359,Audi,A4,groen
+BBD-01-G,10013,Peugeot,208,zwart
+Z-429-FJ,67222,Peugeot,3008,zwart
+LZ-212-N,83859,Peugeot,308,zwart
+LL-680-V,39544,BMW,3 Series,rood
+VNV-98-X,36316,Toyota,Yaris,groen
+PS-405-J,81520,Renault,Megane,grijs
+B-325-NL,63497,Volvo,V40,blauw
+GL-113-F,31556,Volkswagen,Polo,zwart
+NFG-17-J,50417,Fiat,500,zwart
+BD-969-D,52553,BMW,X1,wit
+56-LVX-6,56778,Audi,Q3,groen
+TK-577-X,16475,Toyota,RAV4,blauw
+LSH-83-R,88237,Tesla,Model 3,wit
+HBZ-70-T,70831,Ford,Kuga,oranje
+BDB-96-F,23392,Mercedes-Benz,A-Class,blauw
+PB-912-G,50619,Toyota,Corolla,zwart
+50-GGS-0,42025,Volvo,XC60,wit
+31-FHB-2,71656,Audi,A3,zilver
+JTD-62-V,40146,Opel,Corsa,rood
+SNH-99-P,24334,Opel,Corsa,groen
+HJG-00-K,87880,Fiat,500,blauw
+H-524-HP,71784,Mercedes-Benz,GLA,wit
+42-TGR-2,52872,Skoda,Kodiaq,zilver
+P-756-DZ,76509,Fiat,Panda,grijs
+16-VJN-5,29559,Volvo,XC60,zwart
+58-JPP-0,27580,Peugeot,3008,blauw
+D-943-JB,19526,Renault,Captur,grijs
+B-697-XR,24060,Fiat,500,zwart
+27-NGF-0,56549,Volvo,XC40,zwart
+SVB-08-F,90898,Kia,Picanto,wit
+50-HFN-3,39883,BMW,1 Series,rood
+JJK-74-V,80824,Mercedes-Benz,A-Class,wit
+51-BTH-4,73132,BMW,1 Series,rood
+V-563-FP,81737,Opel,Mokka,blauw
+J-331-HF,33530,Opel,Corsa,zwart
+PJ-347-G,62923,BMW,3 Series,groen
+T-577-VL,18300,Kia,Picanto,geel
+19-VFT-4,79441,Opel,Corsa,bruin
+F-372-VH,17501,Mercedes-Benz,C-Class,zwart
+R-720-HR,30993,Tesla,Model Y,zwart
+VX-001-V,74142,Kia,Ceed,bruin
+H-966-XZ,72993,Opel,Astra,zwart
+T-696-HB,17373,Toyota,RAV4,zwart
+G-487-LN,59964,Opel,Corsa,wit
+LV-599-P,62700,Kia,Ceed,bruin
+JG-722-Z,73776,Audi,Q3,grijs
+ZZG-36-B,23052,Fiat,Tipo,grijs
+LTL-56-G,14596,Renault,Twingo,rood
+87-LNJ-5,91100,Skoda,Octavia,grijs
+DX-616-T,27996,Audi,A3,grijs
+99-FST-7,23219,Volkswagen,Golf,zwart
+V-353-NB,51484,Volvo,XC60,zilver
+XRK-21-G,28241,Renault,Clio,rood
+RL-610-S,95715,Tesla,Model 3,zwart
+XLH-17-H,95101,Toyota,Corolla,zwart
+NN-988-K,19626,Ford,Fiesta,wit
+TT-151-B,48125,Skoda,Octavia,zwart
+F-654-PV,42508,Mercedes-Benz,GLA,wit
+X-346-ZH,88462,Ford,Kuga,wit
+55-GXV-0,60704,Fiat,Tipo,rood
+G-938-PS,45826,Fiat,Panda,zwart
+HVD-21-N,11238,Toyota,Corolla,wit
+K-783-DB,14520,Renault,Megane,zwart
+DRK-40-J,92553,Hyundai,i10,rood
+02-DZD-0,43077,Opel,Mokka,grijs
+XFN-17-R,44290,Opel,Corsa,groen
+GD-196-R,91542,Mercedes-Benz,A-Class,zwart
+SND-10-K,77102,Volkswagen,Polo,zwart
+P-253-ST,67711,Ford,Focus,zilver
+H-025-BV,26352,Toyota,Corolla,zwart
+40-KHX-5,30394,Hyundai,Kona,zwart
+V-122-TZ,35523,Ford,Kuga,geel
+ZD-715-S,33765,Volkswagen,Up,oranje
+Z-094-DN,98016,BMW,3 Series,zwart
+07-XPD-4,35073,Peugeot,3008,zilver
+JVL-03-G,91357,Tesla,Model 3,zilver
+54-GXH-8,60212,Fiat,Panda,groen
+G-815-KV,82118,Volvo,XC60,zilver
+PH-365-Z,89042,Skoda,Octavia,groen
+G-079-LF,63438,Hyundai,Tucson,oranje
+93-XRG-3,94237,Renault,Captur,zwart
+D-155-BF,69082,Audi,A3,zilver
+DVZ-05-H,26846,Opel,Mokka,wit
+XD-139-R,59968,Volkswagen,ID.3,zilver
+N-563-GB,52731,Volvo,V60,zwart
+RK-592-P,31580,Hyundai,Kona,zwart
+Z-411-FK,43459,Volkswagen,Polo,wit
+BBP-42-D,11460,BMW,1 Series,grijs
+BFN-80-G,64785,Skoda,Octavia,rood
+Z-952-DL,95020,Toyota,RAV4,zilver
+TRB-95-P,62750,Toyota,Yaris,blauw
+LN-582-L,69108,Hyundai,i10,grijs
+10-LHN-3,63062,Opel,Astra,zwart
+S-309-RZ,63938,Ford,Focus,grijs
+FJF-68-X,43963,Skoda,Kodiaq,zwart
+BBJ-59-H,53027,Peugeot,2008,blauw
+XJG-90-Z,75374,Renault,Captur,zwart
+TZZ-76-V,11696,Kia,Niro,grijs
+11-SKZ-7,26133,Audi,Q3,geel
+N-894-BK,59715,Opel,Astra,wit
+53-FPN-0,34738,Skoda,Kodiaq,blauw
+KF-951-V,58569,Fiat,500,zilver
+N-157-GX,35268,Opel,Mokka,zwart
+GD-318-K,45897,Mercedes-Benz,A-Class,blauw
+29-XHG-4,23083,Toyota,Yaris,grijs
+V-513-XN,73718,Peugeot,3008,grijs
+R-746-RD,12181,Fiat,Panda,zwart
+Z-668-LK,16649,Volvo,V40,wit
+HV-830-Z,78862,Volkswagen,Golf,wit
+62-XHG-8,95326,Toyota,Prius,wit
+LB-198-L,41104,Skoda,Octavia,grijs
+BZG-16-L,45398,Hyundai,i10,grijs
+66-TKZ-3,83766,Audi,Q3,zwart
+H-603-KB,30016,Audi,A4,zwart
+P-743-XN,18429,Renault,Captur,zwart
+21-HLD-8,56125,Volvo,XC60,rood
+ZDT-67-R,39904,Audi,Q3,oranje
+RDZ-51-S,25456,Audi,A3,grijs
+KKP-65-S,15476,Toyota,Yaris,zwart
+XG-001-L,69120,Hyundai,i20,grijs
+KB-008-R,90510,Peugeot,3008,rood
+VSJ-64-L,17086,Skoda,Fabia,wit
+HP-302-K,63401,Hyundai,Tucson,zwart
+DZT-15-L,58658,Mercedes-Benz,A-Class,grijs
+ZD-172-D,90105,Ford,Focus,zilver
+RKN-66-J,64158,Mercedes-Benz,A-Class,zwart
+DD-230-R,68013,Opel,Astra,grijs
+93-LLG-0,38408,Kia,Ceed,grijs
+65-HLB-7,53902,Hyundai,Kona,zilver
+NHS-74-Z,74191,Peugeot,3008,groen
+NB-657-J,18067,Renault,Megane,grijs
+RZ-727-H,92810,Opel,Astra,oranje
+ZST-34-N,65226,BMW,X1,zilver
+87-RRB-1,42779,Ford,Fiesta,grijs
+SBT-88-H,23116,Toyota,Yaris,grijs
+FJ-980-R,49995,Skoda,Kodiaq,groen
+V-724-JR,81518,Mercedes-Benz,GLA,geel
+L-833-HV,37204,Fiat,Panda,blauw
+KV-604-S,93651,Volvo,XC40,grijs
+91-DKX-0,73578,Fiat,Tipo,grijs
+JHF-50-K,26241,Toyota,RAV4,wit
+LNP-62-P,12379,Fiat,500,wit
+TP-501-V,81104,Skoda,Fabia,bruin
+KTF-56-F,78127,Toyota,Yaris,rood
+NV-428-V,48303,Kia,Ceed,zwart
+DZ-953-L,67763,Mercedes-Benz,A-Class,blauw
+89-JDN-1,87743,Fiat,Tipo,wit
+P-479-HD,63416,Kia,Sportage,rood
+46-GSV-6,62802,Ford,Kuga,zwart
+GZZ-87-V,42606,Volvo,V60,zwart
+VG-945-B,60800,Mercedes-Benz,C-Class,zwart
+PFF-47-B,98462,Volvo,V60,zwart
+R-426-ZG,61183,Volkswagen,Up,groen
+DK-030-G,71274,Fiat,500,grijs
+RNS-26-P,20659,Audi,A3,zilver
+PF-538-J,35268,Volkswagen,Passat,grijs
+N-859-RG,80865,Kia,Ceed,oranje
+V-763-FR,65801,Volvo,XC60,grijs
+56-JPF-2,39796,Volkswagen,Polo,geel
+KPN-41-H,84652,Ford,Kuga,rood
+NGZ-69-R,43305,BMW,3 Series,wit
+S-694-RS,66779,Opel,Corsa,zwart
+L-756-SP,60015,Renault,Twingo,zwart
+SPR-04-J,51126,Fiat,500,grijs
+VT-327-R,71436,Opel,Corsa,zilver
+LH-206-F,20302,Opel,Astra,blauw
+LS-818-V,12945,Kia,Niro,zilver
+56-TVS-4,73421,Volvo,V40,zilver
+J-255-VS,48461,Fiat,500,grijs
+VX-796-X,21482,BMW,1 Series,grijs
+58-KTK-0,45382,Volkswagen,Up,zwart
+H-927-TS,97357,Audi,A4,bruin
+51-VVH-0,47449,Hyundai,i10,grijs
+RXZ-29-Z,21479,Audi,A3,grijs
+NL-778-F,20136,Hyundai,i10,grijs
+L-791-TZ,28211,Hyundai,i20,zilver
+HH-096-R,89117,Fiat,Tipo,wit
+55-BFB-2,83221,Hyundai,i10,blauw
+KVJ-63-R,50863,Fiat,500,grijs
+V-641-XZ,66545,Skoda,Kodiaq,rood
+R-856-XV,68642,Toyota,RAV4,blauw
+96-RVT-6,81764,Toyota,Corolla,blauw
+VP-234-S,21149,Tesla,Model Y,grijs
+PJN-43-B,88785,Kia,Ceed,wit
+79-ZZF-7,50939,Audi,A1,wit
+NJZ-41-D,90213,Volvo,XC40,wit
+H-155-DH,62372,Volkswagen,Up,rood
+K-922-FB,67711,Opel,Corsa,grijs
+X-101-TK,76509,Audi,A4,bruin
+GTN-14-B,56789,Audi,A3,zwart
+G-856-NK,71322,Toyota,Corolla,zilver
+H-561-RV,21001,Ford,Kuga,wit
+ZS-224-L,77962,Mercedes-Benz,C-Class,zilver
+80-DFS-3,90107,Toyota,RAV4,rood
+B-768-TT,84091,Toyota,Yaris,wit
+FBV-68-K,38245,Renault,Clio,blauw
+54-TKN-2,90993,BMW,1 Series,zilver
+BRJ-39-S,16831,BMW,1 Series,grijs
+DZ-978-J,41584,Opel,Corsa,groen
+NN-825-G,32370,Volvo,XC40,wit
+SGJ-43-R,72074,Audi,Q3,wit
+47-GDN-9,82942,Volvo,XC60,zwart
+PN-675-Z,46081,Volkswagen,ID.3,grijs
+G-370-NB,21159,Kia,Niro,grijs
+S-345-TV,27016,Audi,Q3,blauw
+TH-575-K,13966,Fiat,Tipo,zwart
+LKL-14-X,13910,Renault,Captur,wit
+20-PBS-1,43672,Skoda,Kodiaq,blauw
+PX-695-N,95925,Fiat,Tipo,blauw
+G-814-HR,84468,Hyundai,i20,groen
+90-BZL-2,32193,Fiat,Tipo,zwart
+LD-998-P,98105,BMW,1 Series,rood
+N-316-KG,73715,Mercedes-Benz,GLA,zilver
+TRS-35-N,60237,BMW,3 Series,blauw
+VJ-110-L,33286,Renault,Clio,wit
+SG-038-N,60890,Audi,A4,geel
+98-GTH-4,33567,Volvo,XC60,zwart
+JDH-59-L,55080,BMW,X1,grijs
+L-241-SR,86726,Skoda,Kodiaq,wit
+P-305-BD,50996,Volkswagen,ID.3,wit
+95-ZDF-1,53363,Peugeot,2008,blauw
+X-340-XJ,43781,Audi,A3,rood
+28-SRS-7,52403,Hyundai,Kona,blauw
+J-895-HD,57237,Toyota,Yaris,grijs
+62-XNB-4,42419,Renault,Megane,grijs
+45-JZL-5,53102,Renault,Megane,bruin
+JP-197-S,92721,Fiat,Panda,grijs
+H-723-NG,15176,Fiat,500,zilver
+62-VKB-7,22600,Toyota,Corolla,grijs
+ZKN-37-H,86670,Fiat,Panda,grijs
+H-157-JH,88094,Volvo,V40,rood
+ZP-982-H,85854,Renault,Captur,grijs
+39-DRK-8,39622,Peugeot,3008,blauw
+ZTJ-47-H,47174,Mercedes-Benz,GLA,rood
+HH-343-K,90105,Hyundai,i20,zwart
+GD-614-Z,66430,Peugeot,308,wit
+27-KKX-0,99053,Fiat,500,blauw
+62-JPV-1,71915,Renault,Megane,grijs
+L-742-FS,23905,Fiat,Panda,groen
+65-FLP-7,87923,Volkswagen,Passat,grijs
+S-483-GJ,91848,BMW,1 Series,rood
+G-697-BK,57404,Kia,Ceed,zilver
+F-212-XB,35745,Ford,Focus,zilver
+72-GZN-8,15551,Audi,A1,grijs
+P-000-VZ,53606,Hyundai,i20,grijs
+F-773-ZT,57800,Renault,Clio,blauw
+VZL-07-S,90490,Toyota,Corolla,zilver
+VRD-39-H,33211,Toyota,Aygo,grijs
+NH-458-G,85632,Mercedes-Benz,C-Class,blauw
+S-711-NZ,53601,Tesla,Model 3,zilver
+XN-629-L,86185,Toyota,Aygo,grijs
+27-SXF-0,21803,Volkswagen,Polo,zilver
+09-FRD-4,52366,Hyundai,i20,rood
+PBF-72-L,98043,BMW,X1,zilver
+T-911-BB,43880,Kia,Picanto,zilver
+GHS-02-K,92916,Volkswagen,Passat,wit
+ZN-043-N,54057,Fiat,Panda,blauw
+KH-083-T,37636,Mercedes-Benz,GLA,zwart
+B-759-HB,40863,Kia,Ceed,rood
+DFH-82-R,49916,Volvo,V40,wit
+06-HNK-5,66904,Volvo,XC60,blauw
+N-497-DF,95165,Hyundai,Tucson,rood
+B-406-GS,73486,Tesla,Model Y,grijs
+LB-099-V,67611,Skoda,Fabia,wit
+02-FRG-6,90435,Volvo,V40,grijs
+15-GFN-5,54509,Opel,Corsa,grijs
+FPZ-86-J,10538,Renault,Twingo,wit
+P-100-HK,59908,Fiat,500,oranje
+L-468-BX,20528,Volvo,XC40,rood
+GV-916-R,80458,Opel,Mokka,grijs
+HBB-65-L,74069,Audi,Q3,groen
+K-157-HZ,88016,Volkswagen,Polo,zwart
+D-588-ZG,96444,Kia,Niro,groen
+90-RRT-1,97419,Fiat,Tipo,zilver
+LPH-54-V,80040,Ford,Kuga,zwart
+NX-085-Z,72900,Fiat,500,blauw
+B-285-HX,58273,Toyota,RAV4,wit
+LXD-43-X,95668,BMW,X1,wit
+R-175-RP,45731,Volkswagen,Polo,blauw
+DD-627-F,12116,Peugeot,2008,grijs
+44-JTF-3,42133,Mercedes-Benz,A-Class,zwart
+HRH-71-K,41543,Toyota,Yaris,grijs
+PR-533-Z,90190,Ford,Focus,oranje
+GR-471-K,31363,Tesla,Model Y,rood
+VV-673-K,64813,Renault,Twingo,groen
+17-XHX-7,26968,Toyota,Corolla,grijs
+VH-915-H,47227,Opel,Mokka,rood
+04-SKS-7,76799,Toyota,Prius,grijs
+58-NHJ-3,81003,Opel,Astra,zwart
+B-942-DX,17059,Kia,Picanto,rood
+DJK-79-V,54777,Ford,Focus,blauw
+L-817-LD,83369,Hyundai,Tucson,zwart
+35-TRP-5,59128,Mercedes-Benz,A-Class,grijs
+SKF-64-R,17287,BMW,3 Series,wit
+X-873-TD,51095,Kia,Niro,zwart
+PF-435-T,71331,Mercedes-Benz,GLA,zilver
+17-JFH-1,91056,Fiat,Panda,grijs
+97-PRK-4,73894,Kia,Picanto,wit
+KLN-02-H,74702,Renault,Clio,zwart
+T-740-ZT,47172,Tesla,Model Y,grijs
+JD-757-D,91392,Renault,Twingo,wit
+ZPT-75-V,82450,Renault,Captur,grijs
+N-706-GF,78877,Fiat,Panda,grijs
+NJB-52-D,85603,Toyota,Aygo,blauw
+65-VPR-3,31443,Toyota,RAV4,wit
+S-633-ZJ,24866,Ford,Kuga,bruin
+10-DBP-1,80683,Ford,Kuga,zwart
+G-763-LD,82683,Peugeot,3008,zwart
+71-ZVN-0,35386,Audi,A1,grijs
+PKN-17-Z,70126,Fiat,500,zilver
+LZZ-93-D,85703,Volvo,XC60,grijs
+59-RLR-5,94081,Ford,Fiesta,grijs
+12-DGX-6,33487,Peugeot,3008,wit
+34-BSN-5,10369,Ford,Focus,grijs
+L-650-TX,67823,Skoda,Fabia,blauw
+51-NJT-9,26473,Renault,Megane,zilver
+44-NSR-0,35926,Hyundai,i20,groen
+TR-740-D,97926,Volkswagen,Up,grijs
+S-581-DN,71512,Kia,Picanto,zwart
+T-727-FH,11393,Toyota,Yaris,oranje
+24-ZJS-8,40562,Kia,Ceed,wit
+TK-860-S,41446,Audi,Q3,groen
+SGF-40-G,97035,BMW,1 Series,grijs
+HKK-35-J,52267,Audi,A3,zilver
+TD-865-G,93451,BMW,X1,grijs
+FKK-21-T,90507,Fiat,Tipo,blauw
+LSR-79-F,89742,Volvo,XC60,grijs
+FVJ-20-H,94921,Audi,A1,groen
+G-723-XJ,90898,Kia,Picanto,geel
+61-TZZ-0,70135,Renault,Megane,rood
+X-415-NS,87627,Mercedes-Benz,C-Class,grijs
+PND-89-N,91103,Renault,Megane,blauw
+NL-872-F,19439,Volkswagen,Polo,zilver
+DVV-33-T,93635,Volvo,V60,grijs
+TX-637-J,14726,Toyota,Corolla,groen
+61-DDN-3,21590,Mercedes-Benz,A-Class,wit
+XJ-808-F,14874,Volkswagen,Polo,zwart
+D-840-LJ,57532,Volvo,V60,oranje
+FP-144-N,51249,Peugeot,308,grijs
+LD-017-N,13943,Volvo,V40,zilver
+21-BZZ-3,62177,Skoda,Fabia,blauw
+B-238-NN,78608,Volvo,XC40,grijs
+XPT-16-T,18228,Renault,Clio,rood
+66-TKZ-7,32817,Renault,Clio,zwart
+VFD-28-G,56712,Volkswagen,Polo,groen
+SK-955-Z,16523,Volvo,XC40,bruin
+DXZ-70-J,30795,BMW,X1,blauw
+LDS-50-J,98857,Toyota,Prius,rood
+09-LGB-9,99585,Volkswagen,Golf,bruin
+NFF-94-V,98693,Opel,Mokka,wit
+34-TZS-0,11717,Mercedes-Benz,C-Class,geel
+L-743-XT,19858,Skoda,Octavia,zwart
+JXL-91-Z,77944,Renault,Megane,rood
+86-ZZB-4,77276,Peugeot,208,grijs
+JG-348-J,96107,Audi,Q3,zilver
+PG-854-L,85052,Audi,A3,zilver
+KNR-84-H,56368,Mercedes-Benz,GLA,grijs
+BL-891-H,19195,Renault,Clio,rood
+52-HTD-5,23946,Volkswagen,Polo,zilver
+D-351-ZK,43502,Hyundai,Tucson,blauw
+SPB-47-J,19083,Hyundai,Tucson,zwart
+D-759-VZ,77548,Renault,Captur,blauw
+JDD-11-J,32542,Fiat,500,geel
+42-BRT-4,40952,Audi,A1,zilver
+35-ZFZ-8,91705,Volkswagen,Golf,grijs
+P-991-XG,14290,Volkswagen,Passat,grijs
+BDV-12-B,48897,Volvo,V40,wit
+S-097-XR,42910,Hyundai,i20,blauw
+25-FXS-9,22596,Renault,Megane,wit
+95-KNT-7,16632,Skoda,Octavia,grijs
+34-NKB-1,66679,Skoda,Kodiaq,oranje
+KB-739-D,67920,Skoda,Octavia,groen
+RGB-10-D,20239,Skoda,Kodiaq,grijs
+T-048-DZ,68667,Skoda,Octavia,zilver
+FRK-46-Z,89591,Tesla,Model Y,zilver
+XN-921-V,27468,Mercedes-Benz,A-Class,zwart
+10-PRB-0,16998,Volvo,V60,wit
+GPF-15-T,65304,Audi,Q3,wit
+NG-658-Z,64467,Audi,A4,zwart
+FG-312-Z,78627,Toyota,Aygo,geel
+10-BRN-1,79402,Toyota,Aygo,blauw
+35-SBB-4,91238,Fiat,500,grijs
+XG-302-J,37546,Toyota,Prius,zilver
+BF-622-F,51353,Hyundai,i20,grijs
+J-299-NZ,73703,Audi,A3,blauw
+KB-450-D,24581,Volkswagen,Golf,groen
+41-XRZ-1,70830,Fiat,Tipo,zwart
+21-HFR-1,82158,Mercedes-Benz,GLA,blauw
+SFL-02-X,12614,Fiat,500,groen
+NNV-08-B,12469,Tesla,Model Y,zwart
+92-RBN-5,67777,Kia,Sportage,blauw
+BBP-65-K,50190,Mercedes-Benz,GLA,rood
+X-294-GB,32474,Hyundai,Tucson,grijs
+KXK-09-X,39068,Skoda,Kodiaq,wit
+JGG-14-H,74606,Skoda,Kodiaq,zwart
+SKK-01-H,86599,Audi,A4,blauw
+92-LBN-2,92753,Volvo,V40,zilver
+15-GPP-9,80284,Kia,Niro,wit
+36-LDX-4,44755,Toyota,RAV4,grijs
+LVD-90-X,63258,BMW,1 Series,grijs
+80-RBF-4,28580,Audi,A3,geel
+28-XZJ-1,58263,Peugeot,3008,grijs
+KK-193-J,33485,BMW,1 Series,wit
+JS-411-D,20830,Volvo,XC60,grijs
+84-VDX-6,93629,Tesla,Model 3,zilver
+BX-443-S,29811,BMW,3 Series,groen
+H-960-GK,55131,Skoda,Fabia,grijs
+S-990-FH,61506,Skoda,Octavia,grijs
+69-VXD-0,29298,Volvo,XC60,zwart
+T-718-RR,79574,Kia,Sportage,wit
+76-TXB-7,20178,Mercedes-Benz,GLA,zwart
+95-RVB-5,18309,Tesla,Model 3,zilver
+02-SXP-5,39253,Ford,Kuga,zwart
+42-PGF-8,77172,Audi,A4,blauw
+ZT-941-D,84406,Ford,Focus,grijs
+KDB-79-F,54542,Volkswagen,Passat,blauw
+LK-698-V,22394,BMW,X1,blauw
+SZ-226-N,78682,Volvo,XC40,rood
+S-668-VP,13078,Kia,Ceed,zwart
+XS-979-V,58891,Tesla,Model 3,zwart
+TFN-49-S,81630,Toyota,Corolla,wit
+JTX-59-V,62700,Audi,A1,geel
+17-SDD-0,40663,Skoda,Octavia,grijs
+NZD-09-R,36439,Skoda,Octavia,zwart
+G-615-LF,37852,Tesla,Model Y,wit
+DB-918-H,31076,Kia,Ceed,rood
+ZTT-28-G,85579,Volkswagen,Golf,zwart
+S-356-NN,44122,Volvo,XC40,zilver
+96-NJJ-7,51490,Volkswagen,Polo,grijs
+NNP-59-V,10716,Kia,Sportage,wit
+ZL-466-T,81307,Toyota,Corolla,blauw
+53-XLD-8,78421,Renault,Twingo,zwart
+Z-846-PH,69374,Renault,Megane,grijs
+34-LBV-9,31865,Renault,Megane,wit
+X-506-KD,38501,Ford,Fiesta,grijs
+PTN-93-T,38343,Skoda,Kodiaq,grijs
+VD-315-S,41529,BMW,1 Series,wit
+F-661-GP,20387,Ford,Focus,groen
+75-JKB-0,46094,Hyundai,i20,blauw
+94-LKK-4,79347,Audi,A3,grijs
+BR-960-K,42038,Hyundai,Kona,zilver
+30-TKS-8,62319,Hyundai,i20,blauw
+PZ-281-Z,50875,Volkswagen,Passat,zwart
+V-153-ZL,34793,BMW,X1,grijs
+56-RGV-0,61058,Mercedes-Benz,A-Class,grijs
+FVZ-35-T,65578,BMW,3 Series,grijs
+NLK-49-V,75874,Ford,Fiesta,zwart
+V-837-LR,46982,Ford,Kuga,blauw
+DZ-813-S,81678,Hyundai,i10,zilver
+DN-477-K,98001,Volkswagen,Passat,geel
+ZJ-368-B,78502,Skoda,Fabia,bruin
+H-105-RP,66070,Peugeot,3008,bruin
+R-884-NN,28580,BMW,3 Series,geel
+RJ-055-S,73259,BMW,3 Series,blauw
+J-571-HX,24410,Toyota,Aygo,blauw
+TV-020-R,11465,Opel,Corsa,wit
+30-BSX-1,94149,Toyota,RAV4,rood
+KVP-02-D,73753,Audi,A4,blauw
+HV-583-F,35590,Volkswagen,Passat,zwart
+FRF-72-T,47217,Peugeot,208,zilver
+DZS-22-G,92205,Volkswagen,Passat,rood
+D-568-SR,15494,Hyundai,i20,zwart
+D-082-JG,38444,Kia,Picanto,grijs
+LT-439-R,83781,Renault,Twingo,wit
+VVB-61-P,86724,Toyota,Aygo,zilver
+L-080-NB,58294,Fiat,500,zilver
+R-097-TD,73286,Hyundai,Kona,wit
+71-ZHB-6,94524,Tesla,Model Y,groen
+PP-474-K,39554,Volvo,XC60,blauw
+HVP-63-R,65926,Peugeot,3008,wit
+18-ZNB-4,99998,Volkswagen,Up,grijs
+14-NPJ-3,35466,Skoda,Fabia,blauw
+VB-353-X,22898,Ford,Fiesta,grijs
+V-691-JJ,79465,Volkswagen,Passat,zwart
+75-NHG-8,86046,Tesla,Model Y,grijs
+43-HBZ-1,72505,Ford,Fiesta,zwart
+GXL-65-Z,79795,Fiat,Tipo,rood
+50-PHF-3,97077,Peugeot,208,wit
+RGB-79-N,63889,Fiat,500,zilver
+82-JZP-1,95829,Skoda,Kodiaq,zilver
+21-SGX-9,28566,BMW,X1,wit
+JVD-94-G,17067,Hyundai,Tucson,grijs
+N-511-GD,61917,Peugeot,308,rood
+KLV-65-D,29150,Skoda,Octavia,zilver
+45-TGD-9,93760,BMW,X1,wit
+D-985-PP,16427,Tesla,Model 3,rood
+85-GXX-1,54656,Tesla,Model 3,zwart
+VD-554-T,40250,Toyota,RAV4,wit
+KT-310-L,77821,Renault,Captur,grijs
+42-PSH-8,27850,Toyota,Yaris,grijs
+81-HNX-1,19272,Volvo,XC40,geel
+21-JPZ-8,60836,Toyota,Aygo,zwart
+43-HFS-0,29389,Toyota,Aygo,wit
+TG-748-K,80959,Skoda,Octavia,blauw
+VJD-16-P,99992,Hyundai,i20,grijs
+D-623-RD,13300,Opel,Astra,zilver
+GPZ-82-H,93798,Volvo,V40,zilver
+49-DRG-1,41922,Peugeot,3008,grijs
+99-NDG-1,74863,BMW,X1,blauw
+XZB-29-R,77716,Skoda,Fabia,zilver
+FSG-88-F,30356,Audi,A4,zwart
+DK-102-H,60300,Audi,A4,wit
+HJ-301-B,92675,Ford,Kuga,wit
+BFP-05-L,96202,Kia,Ceed,zilver
+J-070-TD,92934,Audi,A1,grijs
+04-DSG-8,83918,Peugeot,3008,grijs
+01-RNG-9,42297,BMW,3 Series,zilver
+VBF-49-L,63401,Volvo,XC40,grijs
+PFK-37-N,79214,Opel,Astra,zwart
+68-SVV-0,72682,Peugeot,3008,wit
+76-PNS-2,24639,Toyota,Aygo,grijs
+XNB-03-X,31108,Mercedes-Benz,A-Class,zilver
+T-114-PN,22347,Ford,Kuga,wit
+LX-321-S,45191,Volvo,XC60,grijs
+T-914-LX,56589,Hyundai,i20,blauw
+14-XXD-5,88805,Opel,Mokka,groen
+G-777-TK,36751,Hyundai,i20,zilver
+VJP-70-R,34564,Volkswagen,Up,zwart
+38-THR-1,59734,Mercedes-Benz,C-Class,oranje
+LX-697-S,24042,Toyota,Prius,grijs
+HP-239-V,49344,Opel,Astra,zilver
+V-776-VK,41474,Audi,A4,grijs
+DRT-40-Z,20338,Volvo,XC60,zwart
+HS-597-N,21477,Skoda,Kodiaq,blauw
+B-502-HJ,26275,Hyundai,i10,zilver
+ZH-179-X,48686,Audi,A1,groen
+PXJ-56-J,49449,Renault,Captur,bruin
+H-121-SD,36584,Mercedes-Benz,GLA,grijs
+71-TKD-4,55517,Toyota,RAV4,blauw
+ST-294-P,68010,Fiat,500,blauw
+K-471-FG,67729,Ford,Fiesta,grijs
+DTK-87-T,32516,Toyota,Corolla,zwart
+KBH-82-X,11457,BMW,3 Series,geel
+L-434-LB,94320,Volvo,V60,grijs
+N-324-TR,24382,Tesla,Model 3,wit
+02-NPT-8,39479,Peugeot,208,wit
+NSV-71-V,79431,Hyundai,Kona,zilver
+D-171-KZ,33794,Toyota,Yaris,blauw
+XL-453-P,67915,Opel,Astra,grijs
+VK-015-V,48961,Ford,Focus,zwart
+Z-032-XD,56133,Peugeot,3008,wit
+TDH-73-H,91869,Tesla,Model 3,zwart
+LKK-63-P,45063,Fiat,Panda,blauw
+KRF-41-H,17771,Toyota,Yaris,zilver
+78-DBG-2,24278,Renault,Megane,zilver
+87-NZT-2,83313,Ford,Fiesta,zilver
+93-PLV-0,62789,Skoda,Octavia,zwart
+95-RLZ-6,15860,Tesla,Model Y,zilver
+F-043-ZS,13326,Hyundai,Tucson,blauw
+25-HND-5,10030,Mercedes-Benz,A-Class,blauw
+G-443-KJ,22549,Opel,Astra,wit
+T-876-SP,92891,Peugeot,3008,grijs
+VXV-35-K,94514,Kia,Ceed,groen
+RR-264-G,66186,Tesla,Model Y,wit
+67-FLB-3,51819,Kia,Ceed,blauw
+78-BBV-3,96387,Fiat,500,rood
+L-559-PS,54215,Volkswagen,Polo,zwart
+VXZ-85-X,96068,Volkswagen,Passat,zwart
+73-LKF-3,53970,Kia,Picanto,zilver
+SL-139-L,71608,Volvo,V40,zilver
+FLJ-65-D,40624,Renault,Megane,bruin
+DPK-91-X,59147,Skoda,Fabia,wit
+TLH-54-R,69761,Tesla,Model Y,grijs
+X-337-XX,69945,BMW,1 Series,wit
+46-NVJ-9,27130,Volkswagen,Polo,groen
+VNV-28-R,15997,Volkswagen,Golf,blauw
+NF-976-K,46390,Audi,A1,wit
+LDD-17-J,68125,Renault,Twingo,zilver
+Z-486-JX,25138,Volkswagen,Polo,zwart
+FPJ-72-H,37063,Kia,Ceed,zwart
+15-TPF-6,79065,Renault,Captur,blauw
+T-311-GK,76079,Fiat,Tipo,blauw
+BR-645-N,97801,Skoda,Kodiaq,bruin
+JR-035-S,95223,Audi,Q3,zilver
+ZSR-13-G,62288,Skoda,Fabia,blauw
+ZJZ-53-Z,64399,Hyundai,i20,wit
+LV-152-Z,96211,Volkswagen,Polo,rood
+FDP-57-G,80206,Ford,Focus,wit
+TS-288-D,31528,BMW,3 Series,zilver
+N-891-VH,43133,Volvo,V60,zwart
+NR-707-X,18824,Tesla,Model 3,grijs
+VB-892-N,33795,Opel,Astra,zwart
+96-XPV-4,93111,Tesla,Model 3,grijs
+H-628-DZ,14648,BMW,3 Series,zilver
+HS-024-P,36429,Opel,Mokka,blauw
+XRX-17-P,17702,Hyundai,Kona,zilver
+34-PDV-8,90623,Audi,Q3,grijs
+21-NGV-9,37224,Opel,Astra,oranje
+HSP-29-N,19465,BMW,X1,wit
+RS-199-G,63806,Tesla,Model Y,blauw
+00-RKK-3,35659,Fiat,500,rood
+SK-597-D,36409,Tesla,Model Y,zwart
+41-PVB-9,44691,Audi,A4,rood
+NNB-97-J,69339,Kia,Ceed,grijs
+KSP-25-P,93846,Mercedes-Benz,A-Class,grijs
+RPH-56-J,69206,Renault,Megane,zilver
+DRD-04-S,64694,Mercedes-Benz,C-Class,blauw
+SRB-23-V,87044,Renault,Twingo,grijs
+RV-407-K,65311,Toyota,Aygo,wit
+J-079-KJ,44636,Audi,A3,grijs
+49-BHB-0,24022,Skoda,Fabia,blauw
+K-538-DB,43096,Renault,Megane,zilver
+90-TZX-5,75957,Opel,Astra,oranje
+XZX-83-J,90422,Kia,Picanto,zilver
+JR-065-J,44710,Skoda,Kodiaq,zwart
+74-DPX-5,64032,Fiat,500,grijs
+G-976-SJ,30889,Kia,Ceed,grijs
+83-HFL-8,74657,Fiat,Tipo,grijs
+BRZ-10-K,68250,Kia,Ceed,geel
+R-645-ZR,16855,Toyota,Aygo,wit
+62-GRR-3,74535,Kia,Ceed,zilver
+DFG-36-J,64813,Peugeot,308,rood
+SP-407-S,94755,Volvo,XC60,groen
+GN-069-G,30960,Peugeot,208,blauw
+03-BHS-7,53147,Peugeot,308,blauw
+JZ-833-X,91193,Volvo,V60,zwart
+S-224-GL,18981,Peugeot,2008,blauw
+D-758-PP,49868,Audi,A1,grijs
+R-339-HR,78834,Ford,Kuga,wit
+DZ-002-F,87883,Ford,Kuga,oranje
+LXS-94-S,68184,Kia,Niro,rood
+40-ZLD-6,61912,Toyota,Aygo,grijs
+D-154-TT,88867,Renault,Captur,bruin
+B-073-DZ,88187,Fiat,500,grijs
+B-944-TF,45340,Skoda,Kodiaq,zwart
+X-780-DR,63171,Peugeot,3008,rood
+PD-089-N,47917,Ford,Fiesta,wit
+ZPS-44-K,26868,Toyota,Prius,zilver
+38-RKN-6,13852,Volvo,V40,grijs
+JRH-37-V,89217,BMW,3 Series,zwart
+FXK-62-X,29714,Volvo,XC60,wit
+N-419-BZ,30902,Skoda,Fabia,wit
+VVT-85-T,91627,Volvo,V40,geel
+S-782-GX,15134,BMW,3 Series,grijs
+VGL-62-J,93932,Hyundai,i10,wit
+ZZ-359-B,79869,Opel,Corsa,blauw
+NN-738-L,33988,Kia,Ceed,grijs
+S-588-JZ,98398,Audi,A4,zilver
+64-RZG-1,39131,Renault,Clio,zilver
+X-994-GT,68101,Kia,Sportage,grijs
+76-PNV-1,48435,Renault,Captur,bruin
+95-SSX-6,21394,Skoda,Fabia,zilver
+96-FHH-7,11357,Opel,Corsa,grijs
+F-688-ZR,53934,Audi,A1,blauw
+L-065-XV,59866,Skoda,Fabia,rood
+93-PBF-6,80124,BMW,X1,zilver
+77-SJJ-0,66679,Renault,Captur,wit
+GDD-38-B,80961,Opel,Astra,wit
+GJP-87-N,31710,BMW,3 Series,grijs
+42-HKN-4,62126,Fiat,Tipo,zwart
+ZBZ-73-F,92109,Tesla,Model 3,blauw
+79-NGN-2,93609,Audi,Q3,zilver
+16-VVH-0,32783,Skoda,Octavia,zwart
+R-297-GG,27196,BMW,X1,zilver
+98-GTH-1,68881,Peugeot,208,bruin
+T-035-TJ,48007,Ford,Focus,zwart
+27-BXV-7,62192,Ford,Fiesta,rood
+G-813-XV,84994,Hyundai,Kona,blauw
+24-KDG-5,36772,Opel,Corsa,zwart
+L-276-BL,54497,Tesla,Model Y,grijs
+32-HKX-9,49951,Kia,Sportage,grijs
+85-KNP-2,69329,Peugeot,308,oranje
+LVH-55-T,20705,Skoda,Fabia,zilver
+JF-027-T,39503,BMW,X1,rood
+33-KKR-3,34125,Kia,Ceed,grijs
+GT-628-L,18189,Fiat,Panda,grijs
+LF-751-B,53786,Audi,Q3,zwart
+XZ-331-Z,18267,Opel,Corsa,blauw
+NP-428-T,95874,Hyundai,i10,zwart
+99-TLP-5,25433,Kia,Picanto,blauw
+JZ-942-T,26543,Toyota,Aygo,rood
+H-394-PX,55920,Volvo,XC40,blauw
+SR-882-L,89328,Audi,A3,zilver
+KRN-39-H,11354,BMW,X1,grijs
+G-475-RH,19156,Fiat,Tipo,zwart
+NZL-98-S,80341,Volvo,V40,grijs
+VZ-834-Z,44253,Fiat,Tipo,grijs
+XF-670-Z,59141,Renault,Captur,zilver
+K-297-HF,65132,Hyundai,i10,oranje
+NJ-026-V,64340,Toyota,RAV4,wit
+TDD-52-J,44363,Fiat,Tipo,zilver
+RP-410-B,64057,Ford,Kuga,blauw
+K-594-TN,97361,Volvo,XC40,grijs
+V-112-BG,12471,Peugeot,3008,grijs
+XV-993-R,58071,BMW,1 Series,wit
+VV-304-N,96898,Renault,Captur,grijs
+XG-367-S,74398,Hyundai,i20,wit
+16-GJG-6,58692,Opel,Corsa,zilver
+VN-439-G,16905,BMW,1 Series,grijs
+RPS-52-N,90101,Skoda,Kodiaq,groen
+42-KKB-9,83303,Mercedes-Benz,GLA,wit
+T-614-NV,82454,Opel,Mokka,blauw
+FPJ-75-G,66812,BMW,X1,zwart
+LSK-72-X,59040,Toyota,Yaris,geel
+X-343-HG,55270,Skoda,Fabia,zilver
+SV-744-F,23186,Toyota,Prius,zilver
+62-BNP-4,80560,Renault,Megane,groen
+GRL-23-B,14115,Peugeot,308,blauw
+XRF-80-Z,46669,Peugeot,3008,grijs
+LKS-56-S,97035,Peugeot,308,oranje
+JDV-50-K,78164,Volkswagen,ID.3,blauw
+NBT-23-T,29360,Renault,Captur,rood
+TH-470-H,68585,Volvo,XC60,grijs
+72-PDP-7,38126,Mercedes-Benz,GLA,wit
+DFB-66-S,79133,Mercedes-Benz,A-Class,zilver
+44-GKN-7,16036,BMW,1 Series,grijs
+J-126-RX,68373,Tesla,Model Y,zilver
+X-107-ZN,85721,Audi,A3,rood
+21-NLJ-6,81795,Fiat,Tipo,oranje
+74-FDD-3,81270,Hyundai,i10,zwart
+KB-207-F,39807,Toyota,Prius,wit
+ZLZ-93-K,86635,Toyota,Aygo,wit
+02-RSP-1,29808,BMW,X1,blauw
+K-744-PD,31529,BMW,X1,zilver
+51-NBG-5,86503,BMW,3 Series,blauw
+KXT-79-N,24978,Audi,Q3,zwart
+SZG-88-G,67001,Volvo,XC40,rood
+G-670-SV,92015,Tesla,Model 3,blauw
+TJN-78-J,50697,Kia,Ceed,grijs
+DG-841-T,54839,Hyundai,i10,grijs
+DK-977-Z,14286,Volkswagen,ID.3,zwart
+N-573-RX,94337,Volvo,V60,zwart
+X-983-BP,18156,Volkswagen,Passat,rood
+X-749-XP,35370,Audi,Q3,zwart
+02-SSR-9,42259,Opel,Astra,blauw
+FD-546-S,26565,BMW,1 Series,blauw
+J-798-FN,21105,Peugeot,3008,zwart
+P-047-TJ,55309,Opel,Astra,blauw
+N-491-NK,78333,Volkswagen,Up,zilver
+RR-117-K,89004,Audi,A3,wit
+TT-951-L,32056,Kia,Sportage,grijs
+DS-080-R,35807,Mercedes-Benz,C-Class,zilver
+BHR-41-H,68441,Peugeot,2008,grijs
+JD-768-F,72921,Kia,Ceed,zwart
+DNJ-06-F,50314,Opel,Mokka,blauw
+GDL-79-J,58414,Skoda,Fabia,zwart
+ZJD-58-B,62960,Ford,Kuga,blauw
+58-PFS-3,72512,Fiat,Tipo,grijs
+FX-274-K,29937,Audi,A3,wit
+XK-326-X,88506,BMW,1 Series,grijs
+BZK-26-V,36034,Skoda,Octavia,groen
+GTL-57-H,87006,Tesla,Model 3,grijs
+VJR-08-T,55210,Volvo,XC40,wit
+29-ZDZ-3,48634,Tesla,Model Y,zilver
+94-JSR-8,67848,Renault,Megane,grijs
+28-PRX-1,27662,Tesla,Model 3,wit
+61-NRB-7,96658,Opel,Corsa,zwart
+02-RBR-4,82229,Volvo,XC40,zilver
+36-LFV-1,24703,Peugeot,208,geel
+ZS-722-B,90960,Hyundai,i10,wit
+VPL-25-Z,16848,Peugeot,308,zwart
+JL-764-X,97353,Renault,Megane,grijs
+G-425-SR,30123,Toyota,Corolla,grijs
+VJ-851-K,34087,BMW,3 Series,blauw
+V-313-VV,95960,BMW,3 Series,zwart
+FBT-86-F,15209,Audi,Q3,zwart
+XX-593-K,52399,Hyundai,Tucson,wit
+69-SLX-3,47019,Kia,Picanto,grijs
+VSK-87-N,63738,Fiat,Panda,zwart
+78-GDN-2,84636,Hyundai,i10,grijs
+T-414-VH,82998,Opel,Mokka,wit
+05-JBX-0,32200,Audi,A3,blauw
+V-442-DP,54736,Renault,Captur,zwart
+74-JBR-5,53164,Renault,Twingo,rood
+JDS-05-F,75641,Toyota,Corolla,wit
+HLB-03-T,57577,Audi,A4,rood
+96-ZTD-7,96937,Kia,Niro,zwart
+KG-760-V,89813,Ford,Focus,zwart
+86-RXH-5,32291,Skoda,Fabia,zwart
+NS-097-G,56693,Skoda,Kodiaq,zwart
+Z-531-BH,14002,Tesla,Model Y,blauw
+N-827-SJ,30464,Volvo,XC40,rood
+LXS-53-B,96727,Kia,Ceed,wit
+73-FGV-3,52389,Fiat,Tipo,zwart
+JTD-05-S,24968,Opel,Astra,wit
+TS-235-Z,93771,Opel,Mokka,wit
+JXF-27-P,25299,Audi,A1,oranje
+37-DLR-6,92820,BMW,3 Series,rood
+48-GNP-1,58917,Mercedes-Benz,A-Class,zilver
+B-773-TV,54610,Tesla,Model Y,wit
+J-066-SB,37102,Volkswagen,Golf,grijs
+DL-530-H,96906,Audi,A4,wit
+17-HFR-0,12200,Hyundai,Tucson,wit
+H-624-NJ,98457,Renault,Megane,zwart
+HB-168-T,10493,Renault,Megane,zwart
+BJR-66-D,40592,Tesla,Model 3,zilver
+08-XJB-3,32329,Kia,Sportage,zilver
+ZPJ-46-P,65930,Tesla,Model Y,zwart
+HL-522-G,14496,Volvo,V60,oranje
+96-SDK-3,49586,Tesla,Model Y,rood
+14-XFD-2,29043,Renault,Megane,wit
+G-463-ZP,47259,Tesla,Model 3,grijs
+29-BTF-6,84039,Peugeot,308,zwart
+HTD-08-V,96787,Hyundai,Tucson,zwart
+NXP-29-L,53032,Peugeot,308,groen
+XG-361-Z,67796,Peugeot,3008,blauw
+BS-787-J,22709,Kia,Sportage,bruin
+PH-214-K,16604,Audi,Q3,zilver
+GPH-50-J,29313,Audi,A4,zilver
+ZK-258-N,12776,Fiat,500,wit
+G-779-RL,67622,Hyundai,Tucson,zilver
+HX-742-V,61963,Fiat,500,grijs
+FDD-23-H,86541,BMW,X1,bruin
+B-981-VX,46397,Fiat,Panda,zwart
+JXZ-02-L,58056,Tesla,Model Y,grijs
+NJT-87-G,68486,Toyota,Corolla,grijs
+20-VVS-2,28899,Volkswagen,Golf,wit
+RX-828-K,60011,Skoda,Fabia,zwart
+FPN-16-T,20569,Ford,Fiesta,blauw
+T-695-LN,91027,Skoda,Kodiaq,rood
+JH-645-L,32694,Volkswagen,Golf,bruin
+ZRB-23-L,35652,Volvo,XC60,wit
+BX-718-D,66009,Mercedes-Benz,A-Class,oranje
+ZK-606-X,16685,Mercedes-Benz,GLA,grijs
+RZB-79-D,61991,Tesla,Model Y,wit
+T-068-ZZ,26392,Toyota,Aygo,rood
+LZL-60-B,70491,Peugeot,208,rood
+V-492-RT,36721,Tesla,Model 3,grijs
+V-606-HG,36252,Kia,Niro,zilver
+39-JGJ-4,38058,Hyundai,i20,blauw
+NG-963-S,51084,Fiat,500,blauw
+65-HFN-5,31853,Peugeot,3008,zwart
+B-166-BL,12802,Mercedes-Benz,GLA,zwart
+11-BSS-8,20288,Volkswagen,Passat,zilver
+G-910-PZ,33439,BMW,1 Series,zwart
+PTV-22-V,97404,Fiat,500,zwart
+JK-892-D,41204,Ford,Fiesta,grijs
+LJN-60-F,17994,Opel,Astra,oranje
+TKT-63-Z,76418,Mercedes-Benz,C-Class,zilver
+45-RZG-0,51244,BMW,1 Series,grijs
+JKH-83-H,65263,Hyundai,Tucson,zwart
+JPX-57-X,95102,Audi,A1,grijs
+80-FRP-0,95565,Ford,Focus,zilver
+F-090-VH,89202,Volvo,V60,grijs
+KT-532-T,15039,Volkswagen,Polo,grijs
+S-138-LL,55587,Tesla,Model Y,grijs
+KKG-33-N,41489,Peugeot,208,wit
+91-LNL-8,23325,Kia,Sportage,rood
+DSD-64-V,10091,Hyundai,i20,blauw
+81-DVR-2,59855,Opel,Astra,zwart
+22-HPN-5,96693,Tesla,Model 3,zilver
+ZF-775-X,40514,BMW,1 Series,groen
+51-KNJ-4,21426,Kia,Picanto,grijs
+82-LFV-0,45678,Tesla,Model Y,rood
+R-161-DH,73188,Volkswagen,ID.3,groen
+P-270-BL,13746,Volkswagen,Passat,blauw
+L-432-PF,65135,Mercedes-Benz,A-Class,grijs
+54-SHX-8,53545,Volvo,V40,grijs
+Z-634-TN,68385,Opel,Astra,grijs
+38-BRH-9,97680,Audi,A4,bruin
+BH-015-S,61817,Renault,Megane,blauw
+KV-135-Z,95100,Skoda,Octavia,bruin
+PN-063-Z,89049,Toyota,Corolla,zwart
+T-940-TL,54072,Hyundai,i20,wit
+79-GZD-9,35702,Toyota,Corolla,wit
+Z-516-LZ,44638,Renault,Megane,rood
+GH-710-J,97060,Opel,Corsa,blauw
+ZTN-20-D,11974,Volvo,XC40,zilver
+G-161-SZ,31692,Mercedes-Benz,C-Class,zilver
+DJX-32-J,49072,Opel,Mokka,wit
+FX-407-V,77757,Mercedes-Benz,A-Class,grijs
+X-701-PD,29151,Skoda,Octavia,zilver
+K-674-PT,15163,BMW,3 Series,zilver
+SD-683-S,84559,Volvo,XC60,zwart
+F-190-GR,45993,Audi,A4,zwart
+BV-223-J,42967,Renault,Captur,wit
+D-658-VK,81929,Hyundai,i20,zwart
+VSJ-02-T,31791,Renault,Clio,grijs
+BF-237-D,21053,Hyundai,i10,blauw
+L-935-KV,92855,Tesla,Model Y,blauw
+DG-332-J,18876,Renault,Twingo,zilver
+DT-073-P,77756,Kia,Ceed,geel
+NLR-11-J,55256,Volvo,V60,blauw
+52-TPR-1,31619,Volkswagen,Up,zwart
+95-TZS-9,74711,Kia,Ceed,zwart
+30-BBN-6,93592,Opel,Mokka,blauw
+HLB-41-N,64435,BMW,1 Series,zwart
+FJB-76-H,40888,Ford,Fiesta,wit
+ZT-557-X,63628,Mercedes-Benz,GLA,groen
+SL-910-D,48618,Skoda,Octavia,zwart
+N-032-TR,94372,Kia,Niro,zilver
+35-FFN-7,53150,Peugeot,208,grijs
+01-HPD-4,43474,Peugeot,208,grijs
+TPJ-23-T,17725,Renault,Clio,zilver
+34-SFT-7,46408,Volvo,V60,zilver
+01-FRJ-1,57767,Audi,A4,zwart
+XHJ-15-G,88385,Toyota,Aygo,bruin
+V-079-XB,36162,Fiat,Tipo,wit
+V-444-ZR,16406,Volkswagen,Golf,groen
+S-612-JK,25175,Skoda,Octavia,wit
+83-HBV-9,53862,Audi,A4,blauw
+GG-658-T,79294,Renault,Megane,zwart
+GFV-19-L,62990,Fiat,Tipo,zwart
+FPG-47-L,22791,Volvo,V60,rood
+G-965-BT,59339,Audi,A3,wit
+D-787-FZ,11897,BMW,1 Series,blauw
+95-KPL-1,73200,Peugeot,208,wit
+ND-750-K,99928,BMW,X1,zwart
+R-486-XN,21800,Peugeot,3008,grijs
+LLG-37-L,18051,Tesla,Model 3,zwart
+BF-254-B,83540,Mercedes-Benz,A-Class,bruin
+DN-055-Z,72469,Fiat,500,wit
+BLZ-13-L,47431,BMW,3 Series,groen
+P-988-NV,83310,Ford,Fiesta,zilver
+HV-922-Z,68845,Hyundai,Tucson,grijs
+FB-294-L,11674,Skoda,Fabia,geel
+29-RSP-5,88311,Fiat,Panda,zwart
+BBT-43-V,89435,Ford,Focus,blauw
+SSB-48-B,92243,Skoda,Octavia,zwart
+24-PZK-1,90969,BMW,1 Series,zilver
+V-574-SP,35902,Audi,Q3,groen
+11-FDN-5,35006,Tesla,Model Y,groen
+01-SBK-6,56028,Kia,Picanto,zwart
+21-DZJ-0,80270,Peugeot,208,bruin
+S-329-DD,86640,Skoda,Octavia,groen
+76-ZTZ-1,31796,Skoda,Octavia,blauw
+R-314-NL,13966,Mercedes-Benz,GLA,rood
+GFZ-86-B,16610,Opel,Astra,zilver
+99-KZH-0,51002,Toyota,Corolla,bruin
+77-BTD-9,15460,Skoda,Octavia,zwart
+GS-247-R,77827,Mercedes-Benz,C-Class,geel
+GRZ-78-S,86820,Toyota,Yaris,zwart
+TFK-15-P,66456,Renault,Megane,zilver
+VZD-36-R,46013,Kia,Niro,blauw
+NT-967-H,97548,Kia,Picanto,grijs
+VPP-57-K,43263,Hyundai,Tucson,geel
+GZ-886-X,37636,Ford,Kuga,wit
+F-279-ST,59566,Kia,Picanto,zilver
+83-TBG-0,35012,Volkswagen,Up,zilver
+T-846-BK,24148,Hyundai,Tucson,blauw
+N-108-GX,30808,Renault,Megane,blauw
+PHJ-95-L,28607,Hyundai,Kona,zwart
+BG-774-N,29560,Toyota,Yaris,zilver
+HBD-85-Z,61270,Mercedes-Benz,GLA,grijs
+RVT-48-L,97122,Ford,Kuga,blauw
+PRT-02-X,39756,Kia,Sportage,blauw
+ZF-788-Z,93874,Skoda,Fabia,zwart
+43-VTD-5,37074,Skoda,Kodiaq,wit
+FGP-03-P,35948,Peugeot,3008,rood
+21-PLJ-5,79065,Renault,Captur,rood
+47-XPG-5,14146,Volkswagen,Up,wit
+JZD-83-D,73564,Volvo,V40,zwart
+00-PFT-1,25619,Audi,A4,wit
+75-FLN-1,70307,Tesla,Model 3,grijs
+J-258-PR,59748,Renault,Captur,blauw
+49-KVP-6,36548,Kia,Ceed,zilver
+85-KLH-7,34957,Fiat,Panda,grijs
+36-XKZ-7,29328,Toyota,RAV4,zilver
+LRB-82-D,38378,Opel,Mokka,grijs
+46-RKV-4,24450,Hyundai,i20,blauw
+41-GGD-5,25574,Toyota,Prius,wit
+NH-236-F,85758,Opel,Corsa,grijs
+12-JVK-0,24602,Audi,A3,grijs
+HHG-82-Z,24793,Peugeot,208,rood
+16-DXK-9,45808,Ford,Focus,zilver
+50-JXZ-8,59551,Hyundai,i10,zilver
+99-KGP-9,49972,Mercedes-Benz,A-Class,zwart
+TSD-06-J,73021,Opel,Corsa,grijs
+04-HTP-4,81256,BMW,X1,blauw
+XJ-401-B,86074,BMW,3 Series,wit
+H-627-JN,76642,Tesla,Model Y,zilver
+GXR-16-X,74083,Volkswagen,Golf,blauw
+51-GFH-7,56402,BMW,X1,wit
+G-112-ST,19360,Tesla,Model 3,grijs
+59-FVD-1,56116,Tesla,Model 3,geel
+21-RVF-8,10503,BMW,X1,zilver
+X-932-ZZ,44602,BMW,3 Series,blauw
+45-RVL-1,57073,Volkswagen,Polo,blauw
+G-681-HK,96231,Mercedes-Benz,C-Class,zilver
+31-ZVL-3,88479,Hyundai,Tucson,grijs
+GL-260-J,38240,Skoda,Fabia,blauw
+DBS-90-H,33651,Volkswagen,Up,blauw
+G-753-FD,66035,Mercedes-Benz,A-Class,wit
+JRL-91-R,48098,Renault,Megane,grijs
+G-468-ZT,60097,Renault,Megane,zwart
+56-PRH-5,82594,Tesla,Model 3,grijs
+NPB-49-Z,33809,Ford,Fiesta,zilver
+H-251-HT,69784,Tesla,Model 3,groen
+D-071-BH,97615,Fiat,Panda,zwart
+VRR-85-R,40322,Peugeot,2008,zwart
+VJZ-72-L,40472,Tesla,Model Y,grijs
+20-ZJB-7,40774,Renault,Twingo,wit
+30-TXS-2,27717,Skoda,Kodiaq,rood
+Z-537-KD,21206,Volvo,XC40,zwart
+SDZ-85-T,66035,Hyundai,Tucson,oranje
+54-BPP-0,17695,Ford,Fiesta,zilver
+J-354-ZJ,98441,Fiat,Panda,oranje
+DV-204-H,10205,Renault,Twingo,blauw
+KGV-89-K,24501,Ford,Fiesta,blauw
+JZ-038-R,16235,Fiat,500,grijs
+Z-010-BK,45130,Renault,Megane,zilver
+N-552-KP,28340,Volkswagen,Passat,bruin
+58-ZJJ-5,54235,Audi,Q3,grijs
+51-VDR-4,10262,Peugeot,308,zwart
+N-500-PB,94432,Fiat,500,blauw
+61-RNZ-6,51083,Ford,Fiesta,oranje
+J-090-LL,37446,Toyota,Corolla,grijs
+TPH-09-S,12650,Audi,A3,groen
+66-PSP-8,66623,Peugeot,3008,blauw
+48-BZG-7,42444,BMW,3 Series,zwart
+ZD-308-F,20927,Audi,A1,oranje
+L-381-PG,96244,Fiat,Panda,wit
+BZ-782-F,44068,Opel,Astra,zilver
+87-SNH-0,39595,Opel,Astra,blauw
+RV-826-P,62248,Renault,Clio,zwart
+DX-184-V,12321,Hyundai,i10,grijs
+J-281-PF,87786,Volvo,V60,zilver
+41-GKZ-6,82292,Tesla,Model 3,grijs
+NGF-87-K,31356,Hyundai,i20,grijs
+SR-140-D,75685,Hyundai,i20,grijs
+BDN-42-H,85630,Renault,Captur,blauw
+LNV-90-Z,44116,Hyundai,i10,blauw
+98-TNL-8,41003,Volvo,XC60,grijs
+KK-238-N,38771,Mercedes-Benz,C-Class,zwart
+H-616-ZJ,79353,Tesla,Model 3,wit
+LF-695-F,12708,Skoda,Octavia,rood
+X-549-TK,53669,Ford,Focus,zwart
+BP-388-P,46745,Hyundai,Kona,zilver
+RPH-86-R,32424,Skoda,Octavia,zwart
+X-253-TP,62512,Tesla,Model 3,wit
+49-GXS-5,37530,Hyundai,Tucson,oranje
+06-GTH-6,92505,Peugeot,308,zwart
+73-FDJ-4,87516,Kia,Sportage,rood
+VL-280-F,90148,Kia,Picanto,wit
+LKV-86-S,36324,Ford,Focus,zwart
+TN-778-T,30049,Mercedes-Benz,C-Class,groen
+BR-937-Z,54928,Mercedes-Benz,GLA,wit
+PJF-29-V,41293,Tesla,Model 3,groen
+77-DZZ-6,29579,Volkswagen,Passat,zwart
+SR-235-L,58940,Volvo,V60,wit
+NFN-06-R,14665,Tesla,Model Y,geel
+V-047-FK,82568,Peugeot,208,wit
+72-SJN-5,71163,Mercedes-Benz,A-Class,blauw
+L-282-GH,96339,Toyota,Prius,zilver
+TPX-02-D,94202,Toyota,RAV4,zilver
+90-KDK-2,90821,Renault,Twingo,grijs
+80-KLN-0,33707,BMW,1 Series,grijs
+LS-425-V,61694,Volvo,V60,grijs
+FH-897-T,34129,Renault,Megane,rood
+98-XRK-7,88392,Volkswagen,Golf,wit
+H-926-LF,10890,Volvo,V60,grijs
+FP-164-N,88506,Volkswagen,Golf,blauw
+50-ZLR-8,57031,BMW,X1,groen
+S-445-DG,34848,Hyundai,i10,zilver
+NT-613-F,96562,Mercedes-Benz,C-Class,blauw
+Z-387-GL,40149,Ford,Focus,zilver
+G-196-PD,11293,Fiat,500,rood
+HTK-19-G,28573,Tesla,Model 3,zwart
+ZVN-77-J,94883,Kia,Sportage,blauw
+VG-109-X,90907,Skoda,Fabia,wit
+05-BHP-7,30931,Ford,Focus,blauw
+20-JKX-2,76428,Toyota,Aygo,wit
+V-373-JF,77170,Volvo,V60,zilver
+SDJ-64-R,96942,Hyundai,i20,bruin
+BF-024-V,98252,Skoda,Octavia,zilver
+KGS-15-P,73677,Volvo,XC60,grijs
+N-996-TK,96991,Volkswagen,Passat,blauw
+P-783-ZF,51831,Tesla,Model 3,blauw
+34-NDS-8,52719,Ford,Kuga,blauw
+N-272-ZN,16704,Volvo,XC60,zilver
+SBD-72-S,77495,Tesla,Model 3,blauw
+DS-614-S,76825,Ford,Kuga,groen
+BHN-62-R,82580,Skoda,Kodiaq,wit
+31-BDD-2,96387,Audi,A1,groen
+V-395-PN,19112,Kia,Niro,wit
+BPD-34-F,16790,Peugeot,208,wit
+31-XGB-7,15612,Toyota,Prius,blauw
+RB-649-B,46835,Renault,Captur,grijs
+KHG-43-G,35990,Peugeot,3008,zilver
+S-924-PZ,38137,Volvo,V60,zilver
+XLZ-44-G,47811,Renault,Captur,blauw
+R-384-KP,80799,Kia,Sportage,geel
+38-KPH-8,54074,Toyota,Yaris,grijs
+L-086-VB,27418,Ford,Focus,blauw
+ZZD-49-Z,26531,Peugeot,208,blauw
+58-VNN-8,33628,BMW,3 Series,blauw
+T-186-FR,54947,Opel,Astra,geel
+FJ-617-P,35464,Toyota,Corolla,geel
+29-RBT-4,10582,Peugeot,2008,blauw
+DF-744-G,59715,Skoda,Octavia,zilver
+52-ZRH-1,86342,Kia,Niro,grijs
+HK-015-R,35996,Renault,Captur,zilver
+49-XJD-9,57922,Kia,Ceed,blauw
+PN-147-H,97594,Toyota,Yaris,groen
+T-817-KK,72010,Skoda,Fabia,grijs
+BD-259-P,23520,Audi,A3,zilver
+TT-305-Z,36253,Audi,A3,grijs
+Z-781-GF,77360,Volvo,V60,wit
+HL-602-J,98001,Volkswagen,Polo,grijs
+DRZ-55-Z,57985,Toyota,RAV4,grijs
+ZN-907-R,71609,Skoda,Fabia,zwart
+FL-507-H,30558,Fiat,Panda,rood
+00-ZHS-9,45888,Volkswagen,Golf,wit
+TX-740-G,54016,Ford,Kuga,wit
+VZ-568-F,55212,Kia,Ceed,blauw
+TXK-00-Z,72230,Hyundai,i10,wit
+SB-840-G,78618,BMW,3 Series,rood
+BJ-474-F,95122,Skoda,Octavia,wit
+J-584-LJ,13225,Mercedes-Benz,C-Class,blauw
+12-ZKH-4,94711,Tesla,Model 3,wit
+S-959-FN,75865,Renault,Clio,oranje
+RRL-85-J,28441,Opel,Mokka,wit
+R-419-NT,42094,Volkswagen,Polo,blauw
+HTG-02-N,10303,Hyundai,Tucson,zwart
+NH-269-V,73784,Volkswagen,Golf,wit
+84-SLL-3,35225,Mercedes-Benz,C-Class,wit
+F-456-NJ,23389,Volkswagen,Polo,groen
+42-XRR-6,92601,Tesla,Model 3,blauw
+28-BHX-7,30809,Fiat,500,grijs
+VNZ-75-T,25213,Kia,Ceed,zilver
+37-VFG-1,73377,Opel,Corsa,grijs
+ZZ-477-D,76940,Skoda,Octavia,zilver
+22-GGX-1,77982,BMW,3 Series,zilver
+91-SXB-3,60696,Ford,Fiesta,blauw
+HZ-858-P,46053,Kia,Niro,zwart
+B-221-ZG,90441,Skoda,Octavia,wit
+34-XNZ-3,19813,Fiat,Tipo,groen
+HS-926-F,34485,Peugeot,2008,grijs
+K-593-PR,53432,Toyota,Corolla,grijs
+63-PJX-9,90375,Hyundai,i20,zilver
+RR-995-L,11236,Opel,Mokka,zilver
+LXP-77-Z,76046,Skoda,Kodiaq,rood
+SF-887-N,60171,Ford,Fiesta,blauw
+35-KTL-4,59531,Tesla,Model 3,wit
+42-XJK-8,82660,Mercedes-Benz,A-Class,oranje
+H-812-JP,29346,Mercedes-Benz,C-Class,zilver
+VJ-954-N,85031,Tesla,Model Y,grijs
+XS-113-V,88254,Volkswagen,Golf,zilver
+91-JHB-5,98163,Audi,A3,geel
+Z-135-XR,57266,Renault,Twingo,geel
+KK-313-X,89008,Fiat,Panda,wit
+S-823-LX,84275,Skoda,Kodiaq,grijs
+JDS-72-T,14386,Volkswagen,Polo,grijs
+N-791-NX,46350,Mercedes-Benz,C-Class,groen
+DJP-45-R,80880,Opel,Corsa,zilver
+26-KRV-8,56116,Hyundai,i20,zilver
+VT-757-D,98891,Ford,Fiesta,zilver
+JD-364-P,57839,Volvo,V60,grijs
+N-033-TD,46862,Kia,Ceed,grijs
+RRR-88-G,31239,Ford,Kuga,wit
+D-007-KL,43682,Toyota,RAV4,rood
+V-594-RF,35884,Audi,A1,blauw
+STH-31-F,54163,Hyundai,i10,grijs
+B-843-PX,68120,Mercedes-Benz,GLA,wit
+45-JPZ-0,24574,Mercedes-Benz,C-Class,blauw
+SZ-847-J,13314,BMW,1 Series,wit
+LZ-232-B,19205,Renault,Clio,rood
+T-341-BL,58432,Opel,Mokka,wit
+09-DPD-5,62878,Hyundai,i10,grijs
+FH-917-V,55276,Renault,Twingo,grijs
+D-205-XF,89037,Toyota,Corolla,zilver
+Z-659-PR,88030,Fiat,Panda,oranje
+Z-927-TJ,47730,Audi,A1,blauw
+PN-508-S,89060,Ford,Fiesta,grijs
+D-995-FJ,83192,Tesla,Model 3,bruin
+FJN-15-R,69844,Fiat,Tipo,rood
+PLS-24-G,66491,Volkswagen,Golf,zwart
+57-TPV-5,61352,Volkswagen,Golf,rood
+R-020-DF,62440,Toyota,Aygo,blauw
+R-708-BJ,80215,Mercedes-Benz,A-Class,zilver
+DRL-63-J,83575,Peugeot,308,blauw
+SBH-08-J,44758,Renault,Clio,grijs
+DJ-071-P,91223,Skoda,Fabia,grijs
+97-ZBJ-1,16704,Skoda,Kodiaq,blauw
+63-KDJ-0,12533,Kia,Ceed,wit
+FZF-62-F,19435,Volvo,V60,zilver
+64-LJJ-7,76349,Skoda,Fabia,zilver
+LR-659-P,67445,Tesla,Model 3,blauw
+21-ZNH-0,11557,Mercedes-Benz,GLA,rood
+T-854-RX,30171,Peugeot,2008,zilver
+63-TNN-0,37267,Fiat,Tipo,bruin
+J-317-GH,91237,Volkswagen,Up,grijs
+TD-416-P,34366,BMW,3 Series,wit
+ZX-836-G,64680,Volvo,V40,wit
+BGS-13-V,67777,Opel,Corsa,wit
+46-JBG-5,68111,Fiat,500,blauw
+82-KLZ-8,78613,Audi,A1,zwart
+DP-451-D,28525,Skoda,Octavia,rood
+S-212-DZ,47142,Ford,Focus,blauw
+B-062-HX,55378,Peugeot,308,grijs
+NBN-82-H,19524,Ford,Focus,grijs
+23-GJH-3,87454,Opel,Corsa,rood
+L-373-SN,13705,BMW,X1,wit
+FJ-060-G,80149,Mercedes-Benz,C-Class,grijs
+H-685-BZ,29707,Renault,Captur,zwart
+HKR-78-P,71531,Tesla,Model Y,blauw
+R-581-HZ,67996,Audi,Q3,zilver
+15-DJT-4,40739,Ford,Kuga,grijs
+04-PJZ-5,22063,Audi,A3,zwart
+TH-080-H,47220,Audi,A4,rood
+22-FFF-2,41966,Toyota,Yaris,grijs
+HV-154-B,96701,Hyundai,Kona,zilver
+82-VSK-1,89289,Skoda,Kodiaq,bruin
+R-020-NL,23405,Toyota,RAV4,blauw
+F-383-NF,89328,Opel,Mokka,oranje
+R-255-RZ,63389,Ford,Kuga,zilver
+V-660-BB,73538,Skoda,Fabia,grijs
+RS-416-G,47015,Opel,Corsa,blauw
+Z-730-XD,72042,Fiat,500,wit
+H-258-SJ,62467,Toyota,Prius,zilver
+61-KBZ-9,55769,Kia,Ceed,zwart
+GVN-24-G,20822,Renault,Captur,wit
+FVL-00-K,42238,BMW,1 Series,blauw
+XN-091-F,67086,Tesla,Model Y,zwart
+Z-011-BJ,32560,Volvo,XC40,wit
+NHL-99-D,95968,BMW,X1,wit
+DJ-149-J,19619,Mercedes-Benz,C-Class,wit
+K-317-HG,41474,Tesla,Model 3,bruin
+X-691-DP,40963,Renault,Megane,blauw
+VF-489-J,97829,Fiat,Tipo,zwart
+J-090-HR,56771,Opel,Corsa,zwart
+30-XTF-6,93589,Fiat,Tipo,blauw
+LTN-85-P,99489,BMW,1 Series,zwart
+HRX-24-S,57714,Ford,Kuga,rood
+J-292-HB,68043,Volkswagen,Golf,rood
+04-SNB-3,66618,Volvo,V40,bruin
+08-HSR-0,43399,Mercedes-Benz,C-Class,wit
+H-399-FD,54245,Renault,Clio,zwart
+D-602-NS,65905,Skoda,Octavia,blauw
+LTK-07-F,94000,BMW,X1,grijs
+T-904-JL,76122,Fiat,Tipo,blauw
+S-287-RG,52810,Hyundai,Tucson,blauw
+TZZ-10-K,71820,Mercedes-Benz,C-Class,zwart
+D-669-FB,93222,Hyundai,Kona,oranje
+V-842-LG,21797,Peugeot,308,blauw
+X-783-HF,21338,Audi,A4,rood
+GFR-62-H,74965,Fiat,Tipo,zwart
+RZH-04-B,27079,Ford,Kuga,groen
+B-829-PH,85840,Kia,Ceed,blauw
+58-PJF-7,34526,Opel,Astra,wit
+17-PRH-3,23492,Peugeot,2008,grijs
+65-RTL-9,24902,Fiat,500,zwart
+ZXG-03-Z,87311,BMW,X1,zwart
+V-491-LR,15437,Audi,A4,grijs
+N-257-VN,22038,Volkswagen,Up,blauw
+FNL-97-L,79809,BMW,X1,grijs
+PN-115-X,27196,Skoda,Kodiaq,zwart
+K-204-XJ,57034,Volkswagen,Golf,grijs
+X-619-KJ,37061,Peugeot,208,zwart
+FH-624-S,96578,Ford,Fiesta,wit
+RP-064-Z,31610,Opel,Corsa,blauw
+LPG-49-P,30293,Renault,Twingo,blauw
+G-862-DT,78167,Ford,Kuga,blauw
+DK-003-N,47001,Audi,Q3,rood
+JV-529-S,48015,Audi,Q3,zilver
+XL-499-S,10320,Toyota,Prius,zwart
+F-673-KZ,70643,Renault,Captur,blauw
+HH-802-X,64283,Opel,Mokka,blauw
+JPD-45-L,77073,Fiat,Panda,blauw
+ZN-990-D,21065,Kia,Picanto,zwart
+96-HNG-3,95781,Skoda,Fabia,grijs
+SRB-57-N,15196,Tesla,Model Y,grijs
+FD-025-V,23651,Hyundai,Tucson,blauw
+XV-665-Z,71310,Ford,Kuga,grijs
+VPZ-89-H,70891,Hyundai,i10,zilver
+66-FPN-8,68692,Hyundai,i10,rood
+RZ-112-H,68323,Ford,Kuga,oranje
+87-BRD-1,30130,Peugeot,208,rood
+L-555-TK,41121,Toyota,Yaris,zwart
+KDF-17-G,10615,Opel,Corsa,grijs
+LG-694-V,40141,BMW,X1,zilver
+TZ-964-K,42238,Ford,Fiesta,zwart
+DX-523-L,26959,Opel,Astra,blauw
+P-567-JX,25646,Audi,A3,grijs
+B-666-SG,75830,Kia,Niro,zilver
+GJ-654-J,49916,BMW,3 Series,zilver
+KTD-88-L,30236,Mercedes-Benz,GLA,rood
+90-HHX-2,72085,Tesla,Model Y,zwart
+NL-404-S,15549,Peugeot,308,groen
+ZZZ-55-X,50055,BMW,1 Series,rood
+N-255-JD,47479,Fiat,500,wit
+ZGV-17-Z,66337,Renault,Twingo,zwart
+ZPS-30-X,90614,Skoda,Fabia,grijs
+ZD-469-T,67351,Hyundai,Tucson,zilver
+TB-162-S,49951,Fiat,Panda,grijs
+VDJ-16-N,74584,Renault,Megane,blauw
+10-PND-0,36756,Mercedes-Benz,GLA,zilver
+G-150-VS,82475,BMW,1 Series,blauw
+V-360-HZ,62689,BMW,X1,grijs
+LN-990-L,28965,Hyundai,i20,groen
+76-JJT-0,94652,Opel,Astra,grijs
+04-BLT-1,59163,Toyota,Yaris,grijs
+R-288-GV,44367,Mercedes-Benz,C-Class,wit
+TS-735-N,91692,Volvo,XC40,zilver
+DVX-04-N,20620,BMW,X1,rood
+LZ-387-H,31561,Hyundai,i20,zwart
+DT-562-B,44731,Tesla,Model 3,zilver
+51-XXB-3,56573,BMW,3 Series,zilver
+PR-395-H,53968,Mercedes-Benz,C-Class,zwart
+HFN-61-G,46467,Hyundai,Tucson,grijs
+NB-733-V,10958,Fiat,Panda,grijs
+74-XJJ-9,16424,Fiat,Panda,blauw
+J-303-ZK,90726,Peugeot,3008,zilver
+N-834-DN,43502,Toyota,Yaris,zwart
+P-146-ZK,57663,Tesla,Model Y,zilver
+01-NXD-7,96032,Opel,Astra,rood
+BTP-85-H,90651,Renault,Captur,zwart
+ZJH-18-K,94594,Ford,Focus,zwart
+XGT-83-P,28072,BMW,3 Series,grijs
+NF-343-G,23412,Kia,Niro,zwart
+FG-471-S,50131,Mercedes-Benz,A-Class,grijs
+77-VHH-6,12234,Ford,Kuga,zwart
+11-KFZ-0,62198,Fiat,Tipo,zilver
+V-237-HJ,43269,Kia,Picanto,zilver
+NKR-64-H,98398,Tesla,Model 3,blauw
+S-043-DK,50621,Volkswagen,Passat,rood
+N-937-PV,57372,BMW,1 Series,zwart
+31-BLK-6,39574,Audi,A4,oranje
+FRK-29-L,32026,Audi,A1,groen
+39-PPJ-7,57407,BMW,X1,zwart
+60-DLJ-6,30082,Mercedes-Benz,C-Class,grijs
+HDP-26-P,33837,Peugeot,208,zwart
+NTJ-81-R,67054,Fiat,Tipo,grijs
+18-HLB-7,15444,Tesla,Model Y,wit
+S-554-LN,39205,Volkswagen,Polo,blauw
+70-TRV-3,76297,Audi,Q3,zilver
+BD-181-H,27658,Skoda,Kodiaq,rood
+89-RSL-2,82336,Volkswagen,Polo,blauw
+88-JFR-2,57772,Renault,Clio,grijs
+JD-152-G,50361,Kia,Ceed,wit
+H-335-PH,32950,Kia,Picanto,blauw
+DX-597-F,83557,Peugeot,208,zwart
+03-BSN-9,67841,Skoda,Octavia,zilver
+RLL-85-J,26724,Toyota,Aygo,geel
+N-027-JV,30315,Volvo,XC40,wit
+ZJ-848-F,37701,BMW,3 Series,rood
+JDT-74-T,63937,Skoda,Fabia,blauw
+BJN-79-J,38964,Skoda,Fabia,zwart
+S-692-GP,11481,Skoda,Octavia,zilver
+BTV-50-Z,17004,Audi,A1,grijs
+SKX-00-S,32945,Volvo,XC40,wit
+ZZ-817-P,93651,Opel,Corsa,oranje
+GL-854-H,69673,Tesla,Model 3,zilver
+VBJ-06-H,90133,Mercedes-Benz,C-Class,zilver
+ZP-022-F,80271,Peugeot,2008,zwart
+PF-354-V,10686,Tesla,Model Y,oranje
+TXH-53-B,86142,Volvo,XC40,wit
+DVF-90-N,57162,Fiat,Tipo,zwart
+HS-652-L,25370,Toyota,Aygo,grijs
+61-LHR-0,20690,Renault,Captur,blauw
+F-708-JG,42954,Toyota,Yaris,zwart
+12-VFN-6,74159,Tesla,Model 3,blauw
+VR-275-D,88640,Volvo,XC40,wit
+59-PHS-7,40964,Skoda,Octavia,zwart
+SLZ-30-G,79166,Opel,Mokka,zilver
+97-VGS-0,19182,Toyota,Corolla,wit
+NTV-01-S,21367,Kia,Picanto,grijs
+01-LRG-8,33387,Toyota,Corolla,wit
+BFV-30-F,38796,Opel,Astra,zwart
+76-DLK-5,19648,Volvo,V60,wit
+RH-711-F,78607,Audi,A4,wit
+DFJ-10-T,10899,BMW,3 Series,wit
+FP-664-K,33210,Mercedes-Benz,A-Class,grijs
+BPN-31-N,76499,Renault,Twingo,grijs
+R-228-RR,48461,Ford,Kuga,zwart
+H-333-GH,63241,Toyota,RAV4,geel
+D-907-JL,19458,Mercedes-Benz,GLA,grijs
+KZD-64-X,92806,Kia,Ceed,rood
+F-047-BH,20301,Hyundai,Kona,geel
+T-772-XB,76105,Peugeot,2008,grijs
+D-863-DJ,86927,Kia,Sportage,wit
+SH-048-D,42477,Toyota,Yaris,wit
+38-JFG-4,29993,Mercedes-Benz,GLA,grijs
+HF-034-B,49106,Toyota,RAV4,zilver
+ZLV-66-S,51371,Volvo,V60,blauw
+PRF-89-P,73293,Hyundai,Tucson,blauw
+V-591-VK,50441,Volvo,V60,wit
+36-FKN-5,11889,Volvo,V60,blauw
+LBD-51-K,35185,Skoda,Octavia,zwart
+HS-056-X,60377,Kia,Niro,grijs
+G-231-JZ,77751,Opel,Astra,grijs
+H-749-GK,79942,Fiat,Panda,blauw
+H-929-XZ,21576,Tesla,Model 3,wit
+BH-393-T,45487,Audi,A4,zwart
+P-278-NH,63456,Opel,Corsa,grijs
+27-VBJ-8,72018,Renault,Megane,zwart
+K-758-FF,51280,Tesla,Model Y,grijs
+PBB-25-N,74371,Toyota,Yaris,grijs
+TLS-12-F,90131,Skoda,Kodiaq,zwart
+KHG-89-Z,29406,Volkswagen,Passat,wit
+SZZ-52-F,11579,Peugeot,208,oranje
+ZH-965-D,15800,Volkswagen,ID.3,zilver
+55-LDF-8,81719,Fiat,Panda,blauw
+LS-627-Z,76825,Mercedes-Benz,C-Class,oranje
+X-021-XD,23138,Mercedes-Benz,GLA,grijs
+ZNZ-05-R,41646,Volkswagen,Polo,wit
+TFP-99-G,75977,Fiat,Panda,zilver
+D-316-VP,46871,Skoda,Kodiaq,blauw
+FT-123-F,90117,Opel,Astra,grijs
+NNK-57-L,38857,Audi,A4,wit
+LX-730-D,88175,Peugeot,208,zwart
+24-TNV-0,63810,Opel,Corsa,wit
+58-LKV-8,60669,Mercedes-Benz,A-Class,zwart
+D-360-BZ,96562,Opel,Astra,zwart
+N-079-FH,42209,BMW,X1,zwart
+P-551-JZ,82169,Hyundai,i20,groen
+00-SZK-8,31652,Fiat,500,grijs
+GJR-58-J,93219,Skoda,Octavia,blauw
+HVB-43-L,11145,Renault,Megane,rood
+82-XRV-0,16427,Peugeot,3008,zwart
+JTG-53-D,13061,Opel,Corsa,zwart
+19-XFZ-4,53123,Skoda,Fabia,blauw
+F-679-RT,14831,Kia,Ceed,blauw
+VVB-91-B,68269,Volvo,XC40,blauw
+ZKT-24-X,14408,Ford,Focus,groen
+NR-130-T,29533,Volvo,XC40,zwart
+K-474-FD,68926,Ford,Kuga,zwart
+XD-588-H,72513,Volvo,XC40,blauw
+JG-322-T,33415,Renault,Captur,geel
+BFX-59-V,90361,Kia,Picanto,oranje
+JD-292-F,53397,Audi,A4,wit
+S-050-SJ,91297,Volkswagen,Polo,grijs
+82-FNB-3,76714,Peugeot,308,wit
+R-487-VF,10574,Skoda,Fabia,zilver
+64-VLK-2,12916,Kia,Sportage,oranje
+X-508-SP,31387,Opel,Astra,zwart
+ZV-129-X,85800,Peugeot,308,zwart
+JZV-37-B,76393,Kia,Ceed,wit
+TH-426-P,73595,Volkswagen,ID.3,geel
+19-NHB-0,43713,BMW,3 Series,wit
+HDP-74-S,26435,Toyota,Aygo,groen
+LGX-27-K,14292,Mercedes-Benz,A-Class,zilver
+RBG-24-L,82243,Hyundai,Kona,oranje
+ZDP-26-L,81795,Mercedes-Benz,C-Class,zilver
+ZDX-95-H,44543,Kia,Picanto,zilver
+55-HFN-8,38099,Tesla,Model 3,wit
+H-300-HT,71961,Renault,Captur,grijs
+P-714-BH,40649,Volkswagen,Up,zwart
+JB-442-K,74255,Skoda,Octavia,rood
+GPR-51-X,73494,Opel,Astra,groen
+GX-795-K,27248,Skoda,Octavia,geel
+J-592-PZ,54903,Audi,A3,zwart
+J-616-ZN,22247,Hyundai,Tucson,zwart
+SSN-41-N,72656,BMW,X1,blauw
+Z-125-PN,96589,Skoda,Fabia,zwart
+K-427-RL,28282,Volvo,V60,grijs
+08-BXT-2,77847,Tesla,Model Y,geel
+SZ-132-D,86888,Skoda,Octavia,grijs
+VN-956-P,31469,Opel,Corsa,geel
+36-PZX-4,99071,Toyota,Yaris,grijs
+38-KFJ-8,52101,Kia,Niro,grijs
+VBS-76-L,98483,Skoda,Fabia,grijs
+S-664-HK,56267,Peugeot,3008,grijs
+FKZ-50-F,42385,Ford,Fiesta,grijs
+V-951-RB,44149,Hyundai,i10,wit
+HPB-01-H,64089,Kia,Niro,wit
+47-BHB-5,93111,Renault,Captur,rood
+DRR-06-K,91001,BMW,3 Series,blauw
+L-526-HV,42390,Peugeot,208,bruin
+29-FPJ-8,40651,Opel,Astra,grijs
+PS-501-S,12817,Peugeot,2008,grijs
+26-NXK-5,25055,Renault,Captur,grijs
+V-900-LF,72365,Volvo,V60,grijs
+H-093-GB,40783,Peugeot,308,rood
+S-587-TP,90042,Tesla,Model 3,bruin
+DJ-433-Z,60230,Mercedes-Benz,A-Class,grijs
+GD-332-T,60377,Mercedes-Benz,GLA,wit
+88-VFK-3,33312,Opel,Astra,grijs
+95-XKJ-6,67689,BMW,1 Series,zilver
+53-SRR-7,42219,Opel,Corsa,zilver
+42-LFF-6,63544,Kia,Picanto,rood
+DRD-45-N,56403,Opel,Corsa,groen
+JSN-05-T,94609,Peugeot,3008,zwart
+TPH-21-D,49250,Mercedes-Benz,A-Class,blauw
+BXL-26-K,75972,Tesla,Model Y,wit
+L-657-FZ,52003,Opel,Astra,zilver
+X-388-ZX,51827,Fiat,500,rood
+89-GXZ-2,82744,Ford,Fiesta,blauw
+H-709-NL,22017,Audi,Q3,grijs
+NJ-407-P,80889,Peugeot,2008,grijs
+GK-543-J,50060,Fiat,Panda,grijs
+TDK-77-R,67227,Peugeot,3008,blauw
+SNK-14-G,13437,Volvo,XC60,zilver
+DLX-49-H,70548,Ford,Fiesta,zwart
+83-ZKB-8,29241,Audi,Q3,zilver
+11-TFD-2,85670,Opel,Mokka,grijs
+ZS-148-R,22371,Opel,Mokka,grijs
+SJJ-26-K,39281,Hyundai,Tucson,rood
+27-DRV-4,63840,Hyundai,i20,groen
+H-415-PL,57956,Hyundai,Kona,rood
+BJ-093-V,82514,Fiat,Panda,blauw
+F-304-BX,55938,Fiat,Panda,wit
+DBJ-80-H,12317,Opel,Mokka,grijs
+40-KPZ-3,79436,Tesla,Model Y,zilver
+PN-195-R,95831,Fiat,Panda,zilver
+JRX-90-H,30171,Skoda,Kodiaq,blauw
+FRF-93-H,29029,BMW,1 Series,blauw
+38-BFX-0,68865,Ford,Fiesta,zilver
+70-STB-8,11219,Mercedes-Benz,GLA,zwart
+61-DNS-0,44304,Toyota,Corolla,zilver
+PXZ-06-R,75468,Volkswagen,Passat,wit
+31-LXT-4,34154,Peugeot,3008,blauw
+Z-144-GF,56517,Ford,Focus,grijs
+T-476-SJ,24306,Mercedes-Benz,A-Class,zilver
+S-024-VK,84603,Skoda,Kodiaq,blauw
+L-017-PK,73285,Peugeot,308,zwart
+X-504-DR,54580,Toyota,RAV4,grijs
+P-446-ZN,93020,Tesla,Model Y,bruin
+N-840-KG,99541,Volvo,V40,blauw
+L-579-KZ,88551,Volkswagen,ID.3,zwart
+P-349-RG,77046,Kia,Picanto,blauw
+R-688-VT,34154,BMW,3 Series,oranje
+HSG-76-J,25818,Renault,Twingo,zilver
+DS-877-P,37895,Opel,Astra,zilver
+39-SBS-0,67875,Hyundai,Tucson,blauw
+VVF-82-R,39624,Kia,Ceed,zwart
+53-XFX-6,19396,Renault,Captur,wit
+VXG-88-V,89150,Renault,Clio,zwart
+30-XRF-5,88122,Volkswagen,Golf,zwart
+V-015-BZ,35448,Tesla,Model Y,grijs
+29-LXX-4,59354,Opel,Mokka,grijs
+05-JSG-8,63389,Skoda,Octavia,grijs
+H-905-KR,17499,Ford,Kuga,blauw
+RDF-63-T,14039,Tesla,Model Y,wit
+30-VHS-0,22525,Kia,Niro,blauw
+XG-267-R,70865,Fiat,500,zilver
+DHJ-03-X,70247,BMW,3 Series,groen
+HKJ-47-P,79368,Hyundai,i20,zwart
+19-KZX-2,10986,Skoda,Kodiaq,groen
+10-PSJ-4,37993,Kia,Ceed,grijs
+S-908-BK,80193,Toyota,Corolla,zwart
+NTZ-34-F,37993,Kia,Niro,groen
+82-HZX-6,84408,Ford,Kuga,wit
+LBF-47-K,91631,Volkswagen,Up,blauw
+L-860-LH,97005,Audi,Q3,grijs
+J-961-GK,56174,BMW,3 Series,geel
+JBF-12-N,85103,Volkswagen,ID.3,blauw
+ZZN-53-X,66400,Toyota,Aygo,blauw
+R-341-ZR,95010,BMW,X1,rood
+S-147-BS,14075,Peugeot,308,zilver
+V-819-HN,28489,BMW,1 Series,zilver
+52-PTN-2,31450,Skoda,Octavia,blauw
+GTV-48-B,14707,BMW,3 Series,wit
+06-GRP-2,60580,Volkswagen,Golf,zwart
+X-778-SV,63866,Renault,Clio,wit
+KN-921-F,84344,Mercedes-Benz,C-Class,blauw
+TR-286-L,63286,Mercedes-Benz,C-Class,groen
+GD-744-H,88791,Opel,Astra,rood
+69-SKF-8,97179,Volvo,XC40,rood
+27-BTD-6,54978,Mercedes-Benz,C-Class,zwart
+R-708-FX,98691,Peugeot,208,wit
+SBL-10-J,32762,Mercedes-Benz,A-Class,zwart
+LL-565-Z,95338,Audi,A4,geel
+F-613-RG,80873,Skoda,Fabia,zilver
+LL-366-L,58177,Tesla,Model Y,geel
+X-343-DT,44788,Toyota,Yaris,zwart
+NFZ-53-G,63063,Hyundai,i20,zilver
+HLG-48-K,48961,Mercedes-Benz,GLA,blauw
+P-486-VS,51254,Hyundai,i20,wit
+15-NNH-9,30707,Opel,Mokka,geel
+VJF-04-Z,85920,Peugeot,208,zilver
+06-TLS-5,28337,Volkswagen,ID.3,zwart
+21-ZKN-2,39151,BMW,3 Series,oranje
+P-272-SV,13339,Kia,Sportage,blauw
+FJX-54-H,16744,Skoda,Octavia,rood
+N-079-BD,26759,Toyota,Corolla,wit
+HN-650-N,19840,Ford,Focus,bruin
+P-423-HF,12619,Kia,Ceed,rood
+JRH-41-R,41551,Mercedes-Benz,GLA,grijs
+99-BNP-2,36227,BMW,1 Series,blauw
+JFP-05-S,25766,Hyundai,i20,wit
+02-KDS-2,89933,Peugeot,2008,zilver
+FKF-45-N,98365,Renault,Clio,blauw
+ZG-440-J,43967,Skoda,Octavia,zwart
+HZG-58-T,67270,Renault,Captur,grijs
+34-LHB-8,42209,Volvo,XC40,grijs
+89-ZPZ-6,99012,BMW,3 Series,zilver
+H-633-BN,21189,Peugeot,3008,zwart
+B-012-ZX,61009,Skoda,Octavia,grijs
+PG-473-N,72513,Fiat,Panda,grijs
+NPK-72-J,36698,BMW,1 Series,wit
+66-KRB-0,38371,Hyundai,Tucson,blauw
+VR-385-B,12707,Renault,Megane,grijs
+BX-820-J,61419,Hyundai,i20,blauw
+FL-181-X,37591,Audi,A3,zilver
+XD-046-N,27921,Volkswagen,Up,grijs
+V-977-LT,98891,Kia,Ceed,wit
+ZP-300-V,34922,Fiat,Panda,wit
+86-PDL-0,23960,Opel,Corsa,grijs
+HFN-70-J,40884,BMW,X1,oranje
+96-BHT-4,61064,Opel,Corsa,geel
+49-ZXH-1,90146,Volvo,XC40,zilver
+H-886-DN,40772,Volkswagen,Up,zwart
+KTN-24-K,74555,Volvo,XC40,oranje
+72-NVT-0,10348,Kia,Picanto,geel
+GNK-42-F,40242,Opel,Corsa,grijs
+T-899-HK,97693,Tesla,Model Y,grijs
+HZ-764-X,83196,Tesla,Model 3,groen
+BNS-03-T,52171,Kia,Picanto,zwart
+HPJ-26-N,65814,Kia,Ceed,grijs
+N-538-BJ,48917,Tesla,Model Y,zilver
+PPJ-08-T,20618,Hyundai,Tucson,blauw
+X-398-KV,35673,Hyundai,i20,zwart
+JZJ-80-B,23389,Skoda,Fabia,groen
+BX-175-T,39800,Ford,Fiesta,grijs
+L-653-ZD,88434,BMW,X1,zwart
+G-670-KN,65867,Ford,Fiesta,bruin
+82-FNN-3,42586,Skoda,Octavia,zilver
+29-RGH-9,46620,BMW,3 Series,blauw
+RL-412-P,53454,Opel,Corsa,groen
+B-680-FT,15805,Volvo,V60,rood
+ZSN-97-R,50058,Fiat,Tipo,wit
+22-VLD-4,56932,Opel,Astra,zilver
+90-BLZ-2,44393,BMW,3 Series,oranje
+BK-381-H,27094,Ford,Kuga,zwart
+NJ-164-F,32025,BMW,1 Series,blauw
+GK-045-P,18488,Ford,Focus,blauw
+20-GBH-2,25451,Fiat,Tipo,zwart
+N-362-TL,60814,Kia,Picanto,zwart
+27-FNJ-4,24650,Hyundai,Kona,blauw
+VG-523-S,21875,Toyota,Corolla,zilver
+HR-179-L,51677,Mercedes-Benz,GLA,zwart
+JK-988-D,16347,Kia,Ceed,blauw
+V-049-XB,14888,Renault,Megane,bruin
+GB-191-R,39231,Audi,A1,zilver
+SP-661-T,45726,Fiat,Panda,grijs
+N-492-RJ,12957,Kia,Niro,rood
+H-047-DH,29232,Fiat,Tipo,wit
+18-PRP-9,88034,Peugeot,3008,geel
+XZT-51-T,87968,Opel,Astra,wit
+Z-678-ND,52356,Fiat,Panda,grijs
+JKV-89-P,72511,Renault,Megane,grijs
+FST-42-B,87306,Volvo,XC60,zwart
+41-DHB-4,47200,Kia,Picanto,rood
+V-563-DZ,13380,Kia,Ceed,blauw
+39-KXV-7,49073,Fiat,Tipo,geel
+PFV-22-P,40456,Volkswagen,Passat,wit
+DS-165-K,49180,Audi,A1,zwart
+R-209-NP,30065,Volvo,V40,wit
+Z-773-DX,20573,Renault,Captur,oranje
+77-RFB-0,59989,Kia,Picanto,zilver
+JD-629-N,21201,Opel,Astra,zwart
+DD-124-G,37616,Peugeot,308,zwart
+GLS-98-G,41164,Renault,Captur,zwart
+HK-025-D,85687,BMW,1 Series,wit
+L-689-GD,61628,Renault,Twingo,zilver
+42-XXN-9,76281,Mercedes-Benz,GLA,zilver
+J-668-GL,45739,Fiat,500,zilver
+30-KRF-7,13581,Peugeot,3008,wit
+FB-232-N,83028,Volvo,XC40,oranje
+GS-145-K,46580,Renault,Clio,zilver
+SJ-173-L,55513,Volvo,V40,zilver
+KDL-23-R,53010,Ford,Fiesta,grijs
+GZ-877-J,85296,Volkswagen,Up,zwart
+BV-989-R,16445,Hyundai,i20,wit
+48-XKB-5,94662,Skoda,Kodiaq,bruin
+X-087-FV,93335,Hyundai,Tucson,zwart
+11-PGB-4,77828,Kia,Sportage,bruin
+69-HTZ-4,44542,BMW,3 Series,grijs
+67-HBJ-4,42129,Tesla,Model 3,bruin
+98-TPS-2,85099,BMW,3 Series,zwart
+F-522-JP,77440,Volvo,XC60,rood
+BJZ-24-F,32783,Ford,Fiesta,blauw
+SZ-808-L,33293,Audi,A4,zilver
+D-526-VF,42239,Opel,Mokka,blauw
+JD-287-D,16620,Opel,Astra,zilver
+B-432-BK,21841,Audi,A4,grijs
+JN-616-T,41228,Volvo,V40,blauw
+VD-339-R,67225,Toyota,Prius,zilver
+V-645-TF,37892,Volvo,V60,zwart
+LVF-00-B,14976,Ford,Focus,zilver
+K-300-VH,86043,Peugeot,308,grijs
+26-GXJ-5,67067,Renault,Twingo,zilver
+X-091-FS,83424,Mercedes-Benz,GLA,grijs
+N-251-SK,95456,Hyundai,Tucson,grijs
+H-507-JV,37464,Volkswagen,Up,zilver
+HR-289-F,55110,Volkswagen,Golf,zwart
+44-FXR-3,60044,Fiat,Panda,zilver
+GDX-49-X,43149,Mercedes-Benz,GLA,wit
+59-BRB-7,42477,BMW,X1,rood
+R-066-FT,49423,Volkswagen,Up,zwart
+VLH-11-T,32239,Hyundai,Kona,grijs
+91-FJR-1,48856,Tesla,Model Y,zilver
+DL-314-B,56945,Ford,Kuga,grijs
+T-810-JN,79085,Kia,Sportage,blauw
+G-744-LR,14021,Tesla,Model Y,wit
+51-JGX-3,59227,Volkswagen,Up,grijs
+T-375-VN,44932,Fiat,Tipo,wit
+LVZ-72-S,33455,Kia,Niro,zilver
+N-602-RV,37532,Volkswagen,Up,grijs
+ZS-083-H,95717,Hyundai,Tucson,zwart
+16-LFV-0,34998,Fiat,Panda,groen
+20-JZB-5,27535,Hyundai,Tucson,zwart
+LBX-35-G,94308,Kia,Niro,wit
+73-GRZ-7,95641,Hyundai,Kona,grijs
+G-365-GP,67630,Fiat,Panda,blauw
+97-FPB-1,25644,Toyota,RAV4,zwart
+J-123-PZ,70942,Renault,Captur,wit
+RBN-58-L,22004,Peugeot,3008,grijs
+RTX-59-R,66248,Ford,Fiesta,wit
+ZTG-42-H,25257,Renault,Megane,blauw
+F-264-HK,10819,Mercedes-Benz,C-Class,groen
+F-220-GT,50711,Peugeot,208,bruin
+ZKV-26-P,64250,Volvo,V60,grijs
+BB-333-R,43759,Audi,Q3,wit
+J-342-PV,32630,Opel,Mokka,zwart
+N-089-LN,67360,Renault,Clio,zilver
+SRD-62-R,77303,Renault,Megane,zwart
+RB-309-K,28416,Ford,Fiesta,grijs
+L-067-LS,70895,Mercedes-Benz,A-Class,wit
+BL-659-N,68168,Opel,Corsa,zilver
+F-702-RV,61304,Toyota,Yaris,zwart
+NVX-22-N,35448,Mercedes-Benz,C-Class,bruin
+ZZR-88-R,72871,Tesla,Model 3,grijs
+95-HPR-0,10929,BMW,3 Series,bruin
+64-HFV-5,13066,Renault,Captur,wit
+TN-287-D,24343,Opel,Mokka,zilver
+N-247-HX,72992,Toyota,Corolla,rood
+RV-466-D,63470,Audi,A4,zwart
+L-290-RT,93771,Renault,Twingo,bruin
+BK-927-J,58917,Mercedes-Benz,C-Class,geel
+81-FFN-7,55725,Volvo,XC40,zwart
+JR-576-T,95213,Hyundai,Tucson,zwart
+68-ZGB-3,28126,Tesla,Model Y,geel
+89-HNN-0,44903,Hyundai,i10,zwart
+K-673-LZ,54749,Mercedes-Benz,C-Class,blauw
+R-556-PP,96189,Mercedes-Benz,A-Class,grijs
+83-JHG-6,15551,Hyundai,Tucson,grijs
+F-050-ZF,65330,Audi,A3,wit
+P-873-KD,40192,Peugeot,208,zwart
+NDP-47-V,54222,Opel,Mokka,grijs
+NTF-09-F,91627,Toyota,RAV4,bruin
+84-JFP-9,73006,Audi,A1,grijs
+N-456-XH,53644,Tesla,Model Y,grijs
+LV-188-Z,29972,Ford,Fiesta,wit
+ZXZ-73-P,51101,Kia,Picanto,grijs
+83-JZH-0,46312,Mercedes-Benz,C-Class,zilver
+VB-902-X,73842,Ford,Focus,bruin
+LV-028-K,61360,Fiat,Panda,wit
+26-DZL-1,49543,Tesla,Model Y,blauw
+59-ZDV-0,80644,Volkswagen,Polo,zilver
+VSR-05-J,24511,Renault,Clio,zwart
+KS-192-N,74601,Toyota,Yaris,geel
+L-805-PB,81768,Peugeot,308,zilver
+H-912-JS,56000,Audi,A3,rood
+50-PPD-5,42259,Audi,A4,grijs
+RS-263-K,63869,Tesla,Model 3,grijs
+LRK-94-K,53937,Opel,Corsa,zwart
+98-KFZ-3,59531,Volkswagen,Up,bruin
+33-PZS-8,48007,Skoda,Fabia,groen
+KVT-07-J,10075,Ford,Fiesta,zilver
+LSX-07-X,94059,Ford,Focus,zilver
+GH-097-X,64343,Kia,Sportage,groen
+N-255-TS,39747,Tesla,Model Y,blauw
+30-TXX-7,98083,Kia,Sportage,rood
+KZ-150-X,23587,Hyundai,Tucson,blauw
+FTN-87-K,69622,Toyota,RAV4,grijs
+Z-548-SD,70511,Fiat,Tipo,zwart
+99-SPJ-6,24077,Tesla,Model 3,wit
+DN-685-T,80428,Fiat,Panda,zilver
+VFK-87-J,84302,BMW,3 Series,grijs
+HDD-99-V,12333,BMW,1 Series,zilver
+29-TZR-1,21119,Volvo,V40,rood
+L-128-ZG,58993,Audi,A4,groen
+80-KGZ-8,52466,Skoda,Octavia,rood
+LX-527-L,42358,Ford,Focus,zwart
+36-FKZ-7,69041,Ford,Fiesta,blauw
+RJF-56-D,91774,Volvo,XC40,zilver
+GL-522-L,86997,Volvo,V40,wit
+41-JGV-7,99453,Fiat,500,zilver
+JR-076-Z,59964,BMW,3 Series,zilver
+LH-051-T,12156,Fiat,Tipo,zwart
+48-KSB-7,56285,Peugeot,3008,zilver
+82-SZZ-3,31963,Kia,Sportage,zilver
+SVB-42-F,60290,Peugeot,2008,blauw
+FNV-74-D,46450,Toyota,Corolla,zilver
+XR-900-G,79372,Renault,Megane,wit
+D-361-LS,39073,Volkswagen,Passat,grijs
+D-388-DB,54508,Kia,Ceed,grijs
+G-757-DB,88026,Volkswagen,Up,zilver
+57-BJJ-8,53239,Volvo,XC40,blauw
+L-064-JF,32566,Opel,Corsa,zilver
+57-RDR-8,35017,Tesla,Model Y,grijs
+LZB-51-D,82545,Renault,Twingo,zwart
+H-987-VN,75557,Mercedes-Benz,GLA,grijs
+S-077-DS,88347,Tesla,Model Y,grijs
+ZR-970-N,35216,Fiat,500,wit
+00-VXT-1,72140,Peugeot,208,blauw
+T-504-SH,56580,BMW,1 Series,zwart
+08-NLL-7,62285,Kia,Sportage,zwart
+H-926-RL,61525,Kia,Niro,groen
+J-048-RP,72643,Tesla,Model Y,blauw
+HHH-94-G,40225,Skoda,Fabia,grijs
+TNJ-66-N,90107,Mercedes-Benz,GLA,zwart
+39-XHN-0,88019,Tesla,Model Y,grijs
+F-921-KK,79664,Volvo,V40,wit
+90-XNT-8,28090,Volvo,V60,wit
+LD-518-S,26321,Audi,A1,blauw
+L-830-DD,51733,Hyundai,i20,wit
+X-020-ND,87496,Ford,Kuga,rood
+KGF-41-T,27381,Opel,Astra,zwart
+PL-086-J,25136,Skoda,Fabia,oranje
+XVS-71-J,93923,Fiat,500,zwart
+TLB-06-N,10391,Renault,Megane,blauw
+ZP-351-K,89386,BMW,1 Series,grijs
+J-943-SH,25132,Tesla,Model Y,blauw
+F-066-SJ,32071,Tesla,Model Y,grijs
+KV-747-H,97754,Volkswagen,Polo,grijs
+F-423-TS,31679,Volvo,XC40,blauw
+30-HLP-1,20545,Ford,Kuga,blauw
+P-686-GT,21417,Hyundai,i20,blauw
+01-PZB-8,38831,Fiat,500,blauw
+Z-650-BX,27184,Peugeot,2008,zilver
+LP-605-S,82531,Peugeot,308,zwart
+BFD-19-F,19112,Skoda,Fabia,rood
+GV-295-N,10986,Skoda,Octavia,geel
+ND-838-V,97821,Volvo,XC40,rood
+25-ZPD-3,29715,Audi,A4,groen
+65-VVP-0,91485,Skoda,Fabia,wit
+S-955-ZD,29433,Volkswagen,Up,rood
+SV-110-F,78702,Volkswagen,ID.3,groen
+RF-233-D,94069,Hyundai,Tucson,rood
+SGV-11-F,28573,Volkswagen,Polo,zilver
+HV-076-F,60011,Skoda,Kodiaq,grijs
+G-257-HF,60861,Toyota,RAV4,rood
+TRL-21-G,79323,Renault,Twingo,blauw
+TS-108-V,15630,Volvo,V40,wit
+XR-470-N,59907,Audi,A4,grijs
+61-XDV-5,76175,Peugeot,308,oranje
+J-859-GX,61403,Kia,Ceed,grijs
+78-PXB-5,39721,Skoda,Kodiaq,groen
+XPK-36-X,50414,Audi,A3,blauw
+RX-939-G,57390,Renault,Clio,bruin
+V-185-VH,63352,Volvo,XC40,wit
+03-HZB-3,64480,Audi,A1,zilver
+J-787-SL,15033,Fiat,500,grijs
+BLJ-39-L,15590,BMW,1 Series,oranje
+K-915-KD,44834,Volvo,V40,grijs
+H-622-ZX,23099,Tesla,Model 3,rood
+KP-490-V,99914,Kia,Niro,rood
+DHR-12-P,62114,Mercedes-Benz,GLA,bruin
+45-DKB-9,99936,Fiat,Panda,rood
+Z-813-TV,30709,Volkswagen,Polo,rood
+FSK-18-H,69189,Fiat,Tipo,wit
+VP-057-H,52337,Mercedes-Benz,GLA,grijs
+P-832-ZD,55347,Renault,Megane,zilver
+NR-429-H,55430,BMW,1 Series,groen
+X-628-PZ,36460,Fiat,500,grijs
+Z-917-HH,87398,BMW,3 Series,grijs
+FLK-57-N,46413,Ford,Kuga,grijs
+B-190-JJ,10174,Peugeot,2008,wit
+ZS-803-T,93442,Hyundai,i10,grijs
+11-KXZ-9,63066,Fiat,Panda,grijs
+11-RBG-5,77806,Hyundai,Kona,zwart
+ZT-312-P,17946,Mercedes-Benz,A-Class,zilver
+33-SGX-3,26903,Toyota,Aygo,zwart
+48-KXN-7,86015,Audi,A1,wit
+F-517-GZ,39339,Peugeot,208,grijs
+JN-144-R,21716,Ford,Focus,wit
+P-983-JR,91696,Fiat,500,zwart
+GX-550-X,36460,Volkswagen,Golf,zilver
+86-PBB-6,74374,Renault,Twingo,rood
+31-KVD-7,19426,Tesla,Model 3,grijs
+TP-427-K,73062,Fiat,Panda,blauw
+FTB-67-K,63330,Audi,A4,blauw
+DVT-77-S,38647,Ford,Fiesta,groen
+27-NTH-1,95942,Mercedes-Benz,A-Class,rood
+THP-09-B,79926,Audi,A3,wit
+B-367-ZT,83234,Ford,Fiesta,grijs
+JGB-70-P,24913,Opel,Mokka,rood
+XD-674-D,41796,Fiat,500,blauw
+VJ-320-N,14663,Toyota,RAV4,blauw
+66-FKG-1,69249,Hyundai,Tucson,rood
+PDS-27-K,39825,Kia,Ceed,wit
+K-835-LB,17467,Skoda,Octavia,zwart
+P-332-GN,81739,Audi,A4,zwart
+GJ-664-B,57013,Hyundai,i20,groen
+TZS-69-Z,19629,BMW,1 Series,grijs
+GD-183-H,41128,Volvo,V40,zilver
+FV-191-J,64401,Tesla,Model Y,zwart
+VST-98-B,66091,Toyota,Aygo,grijs
+HVB-66-P,28105,Opel,Astra,wit
+92-LLB-6,51594,Volvo,V40,groen
+82-RZG-3,29790,Kia,Niro,grijs
+JX-729-K,73246,Renault,Megane,groen
+BD-330-B,98308,Volkswagen,Polo,zwart
+G-249-KH,54285,Toyota,Aygo,wit
+G-053-SP,49371,Hyundai,Tucson,zilver
+K-660-RS,10408,BMW,3 Series,zwart
+HTD-13-J,78734,BMW,3 Series,rood
+PJ-146-D,35065,Tesla,Model Y,zwart
+F-875-HH,27164,Opel,Astra,blauw
+SDD-02-X,27186,Audi,Q3,blauw
+97-NDZ-9,27139,Renault,Captur,groen
+KV-816-L,92451,Ford,Fiesta,grijs
+XV-459-N,94207,BMW,1 Series,grijs
+SVF-02-Z,99444,Opel,Mokka,rood
+GL-377-G,91365,Opel,Corsa,wit
+D-735-NV,75204,Renault,Captur,groen
+84-SPN-3,73415,Ford,Kuga,zwart
+31-VLL-5,91256,Skoda,Fabia,zwart
+RGP-77-L,22583,Kia,Ceed,zilver
+TZ-457-G,18174,Mercedes-Benz,GLA,zwart
+ZT-613-J,62350,Volvo,XC40,grijs
+N-081-LD,54374,Audi,A3,grijs
+LBV-33-P,92824,Opel,Corsa,grijs
+05-XJG-7,59399,Volvo,XC40,blauw
+V-917-ZN,53450,Mercedes-Benz,C-Class,zilver
+BDS-60-P,75769,Volkswagen,Polo,oranje
+71-KFX-6,33490,Fiat,500,zwart
+87-BVN-1,58370,Kia,Sportage,wit
+KS-214-J,95166,Volkswagen,Passat,zwart
+VT-384-K,70587,Fiat,Panda,grijs
+58-VTV-3,74965,Kia,Picanto,oranje
+32-NXL-8,54378,Toyota,Corolla,wit
+FX-890-P,66367,Skoda,Fabia,groen
+VS-597-S,48427,Peugeot,208,blauw
+TRX-72-J,76091,Toyota,RAV4,zwart
+FNK-54-H,26348,Opel,Astra,bruin
+XP-638-N,60352,Skoda,Octavia,blauw
+FGR-92-J,54263,Toyota,Aygo,grijs
+KHP-59-P,75245,Hyundai,Tucson,geel
+L-209-BX,51363,Toyota,Yaris,grijs
+RHN-34-X,77639,Volvo,XC40,rood
+DHD-02-N,55386,Skoda,Kodiaq,grijs
+37-LKL-9,24241,Mercedes-Benz,C-Class,zilver
+41-XSK-6,34714,Ford,Focus,oranje
+XFD-79-H,15585,Ford,Fiesta,zwart
+V-648-FB,37338,Volvo,V60,zwart
+72-TSK-8,10450,Toyota,RAV4,zilver
+XGX-72-Z,56179,Audi,A1,zilver
+SV-530-K,13131,Volvo,XC40,blauw
+D-420-JP,48006,Fiat,500,wit
+XXN-37-J,64009,Mercedes-Benz,C-Class,rood
+06-PPP-1,63555,Toyota,Yaris,zwart
+VGJ-40-P,50599,Opel,Mokka,groen
+Z-832-XX,47104,Opel,Corsa,blauw
+03-SJH-6,22898,BMW,3 Series,grijs
+11-NJR-2,95417,Kia,Picanto,zilver
+FSD-09-D,33118,Tesla,Model Y,wit
+G-693-VJ,15621,Tesla,Model Y,blauw
+GR-227-H,78992,Skoda,Kodiaq,zilver
+DV-538-H,84447,Toyota,Yaris,blauw
+T-902-SF,58467,Fiat,Panda,blauw
+B-438-SJ,66142,Volkswagen,Golf,blauw
+XB-249-P,79645,BMW,3 Series,wit
+94-HBD-0,66317,Volvo,V60,zilver
+86-KTJ-0,42426,Skoda,Octavia,grijs
+X-547-KS,29656,Ford,Kuga,zwart
+55-ZDS-8,24495,Peugeot,2008,grijs
+SFJ-87-S,39278,Mercedes-Benz,C-Class,rood
+HR-141-H,38853,Audi,A1,wit
+VJ-802-V,82019,Fiat,500,wit
+33-JXS-0,84832,Hyundai,Kona,zilver
+X-614-LF,65917,Ford,Focus,grijs
+79-ZTV-7,97891,Kia,Sportage,grijs
+65-XVN-1,64907,BMW,1 Series,wit
+XXH-03-B,41892,Fiat,Panda,oranje
+JJ-674-J,71947,Mercedes-Benz,GLA,zwart
+TVR-18-P,62692,Opel,Astra,wit
+N-430-RS,26637,Ford,Kuga,blauw
+P-293-BT,23972,Ford,Fiesta,wit
+TZ-250-S,10141,Skoda,Fabia,blauw
+P-929-NR,79035,Peugeot,208,geel
+N-313-LZ,37497,Volvo,V40,wit
+ZR-514-P,79130,Skoda,Octavia,zilver
+NHT-37-N,18116,Mercedes-Benz,A-Class,blauw
+BX-465-L,18228,Fiat,Tipo,wit
+JBP-46-G,43729,Fiat,500,zilver
+DV-642-J,50058,Opel,Mokka,zwart
+K-192-XP,48098,Renault,Twingo,zilver
+D-229-BH,19654,Ford,Kuga,groen
+R-966-PH,23670,Opel,Corsa,wit
+82-VPL-1,85053,Audi,Q3,wit
+R-282-VV,31975,Ford,Kuga,bruin
+TVX-40-R,76789,BMW,1 Series,wit
+D-948-FR,49733,Hyundai,i10,wit
+HTX-36-V,93741,Renault,Clio,wit
+81-XSJ-0,47364,Audi,A1,grijs
+HLH-80-K,84082,Ford,Fiesta,zwart
+FP-421-L,52628,Tesla,Model 3,wit
+N-995-TK,99705,Peugeot,2008,zwart
+09-GBS-5,97076,Peugeot,208,grijs
+PJ-998-V,36449,Hyundai,i20,grijs
+PKN-96-S,49368,Skoda,Kodiaq,rood
+96-SGH-2,39779,Volkswagen,ID.3,grijs
+PD-646-T,31839,Volkswagen,Golf,oranje
+N-007-GB,80954,BMW,3 Series,grijs
+51-VFK-2,29493,Renault,Twingo,zilver
+10-SDP-5,40394,BMW,1 Series,geel
+H-981-JN,58915,Skoda,Octavia,wit
+K-415-DS,78514,Toyota,RAV4,geel
+JXG-24-J,69318,Volvo,XC60,zwart
+BR-659-B,68751,Fiat,Tipo,grijs
+SHF-33-N,25907,Fiat,Tipo,zilver
+PB-176-J,66968,BMW,X1,zwart
+K-685-JD,75245,Opel,Corsa,zilver
+RL-849-N,61695,Toyota,Aygo,grijs
+KBN-88-J,46744,Peugeot,3008,blauw
+SZ-451-F,19572,BMW,3 Series,zilver
+LR-352-G,41162,Fiat,Panda,grijs
+BHZ-70-L,36591,Renault,Twingo,groen
+F-419-NX,97680,Audi,Q3,grijs
+TP-694-H,21931,Hyundai,Kona,groen
+BHG-22-V,84376,Audi,A1,wit
+BXT-71-Z,55225,Ford,Fiesta,zilver
+PB-439-K,68221,Ford,Kuga,blauw
+75-RFR-3,37352,Tesla,Model 3,zilver
+GG-599-L,28541,BMW,3 Series,zwart
+Z-629-XB,42358,Mercedes-Benz,A-Class,grijs
+47-SKB-9,28250,Toyota,Aygo,zilver
+DXB-26-H,27362,Opel,Corsa,blauw
+X-921-BT,47692,Toyota,Prius,blauw
+PT-115-T,31865,Kia,Sportage,grijs
+LN-712-Z,11646,Volvo,XC60,zwart
+P-140-LT,61383,Volvo,V60,wit
+G-826-LS,37615,Volkswagen,Up,grijs
+ZDS-91-P,68945,Renault,Clio,blauw
+FNZ-27-J,93985,Volvo,V40,grijs
+RH-135-Z,91525,Tesla,Model Y,wit
+GTB-34-D,84338,Audi,Q3,geel
+V-053-GB,65779,Ford,Focus,zilver
+RPP-08-K,11536,Volkswagen,Up,zilver
+B-831-FX,21333,Skoda,Fabia,geel
+VJ-915-P,93014,Skoda,Octavia,grijs
+TBK-52-Z,99091,Volkswagen,Golf,zwart
+TL-398-Z,82733,BMW,3 Series,zwart
+RXV-30-N,59489,Hyundai,Kona,zilver
+RXN-75-G,47457,Fiat,Panda,wit
+GL-801-T,79142,Opel,Corsa,groen
+34-XHJ-1,13750,Ford,Fiesta,zwart
+F-920-PH,51057,Renault,Captur,blauw
+SFJ-62-N,92088,Opel,Mokka,zwart
+RDR-18-S,50441,Tesla,Model 3,zwart
+VGR-24-J,85020,Renault,Twingo,zwart
+75-FBP-9,73035,Fiat,Tipo,zilver
+DJ-091-N,47932,Opel,Corsa,zilver
+V-919-JV,39180,Skoda,Kodiaq,grijs
+68-JHS-6,18478,Toyota,Aygo,wit
+HH-325-L,65838,Ford,Focus,zwart
+73-KBS-2,23589,Ford,Focus,grijs
+DDR-60-Z,95868,Fiat,Panda,zwart
+HBP-99-L,10630,Skoda,Fabia,blauw
+FF-333-K,90154,Toyota,Aygo,blauw
+GDF-31-D,34926,Audi,A1,wit
+H-060-GV,54370,Hyundai,i10,zilver
+S-376-TS,40021,Peugeot,308,wit
+49-BKD-1,56675,Skoda,Fabia,grijs
+PS-152-T,89818,Tesla,Model 3,zwart
+RXJ-75-P,45775,Mercedes-Benz,A-Class,rood
+G-935-TT,35965,Opel,Astra,zilver
+G-907-LV,56255,Volkswagen,Golf,wit
+FSJ-71-Z,82580,Renault,Clio,bruin
+FZ-208-L,85760,Renault,Clio,geel
+SG-652-J,71900,Ford,Fiesta,grijs
+PR-310-Z,58090,BMW,1 Series,wit
+FDX-84-D,36337,Renault,Twingo,zwart
+DBJ-77-H,96287,Hyundai,Tucson,zwart
+SZ-853-X,30275,Mercedes-Benz,A-Class,wit
+LFT-36-F,72438,Tesla,Model 3,wit
+49-DNZ-9,16964,Renault,Twingo,zwart
+51-VXX-7,67476,BMW,1 Series,bruin
+T-583-SV,67933,Renault,Megane,blauw
+G-547-GV,21201,Renault,Clio,rood
+X-063-HZ,40089,Renault,Megane,grijs
+SS-244-R,47362,Volkswagen,Golf,wit
+DZ-399-L,93928,Hyundai,Tucson,bruin
+B-248-NS,16122,Hyundai,Kona,grijs
+HP-843-K,64519,Kia,Ceed,groen
+NB-158-K,50645,Tesla,Model 3,wit
+H-534-JF,42647,Volvo,XC40,zwart
+N-145-ZL,21442,Tesla,Model 3,blauw
+FTN-08-X,65687,Skoda,Kodiaq,zilver
+HN-091-H,77781,Volkswagen,Up,wit
+G-996-JV,73196,Opel,Astra,blauw
+LD-448-K,64017,Renault,Megane,blauw
+BP-448-S,20374,Ford,Kuga,grijs
+KN-565-N,60955,Skoda,Kodiaq,zwart
+J-585-VJ,95510,Mercedes-Benz,GLA,rood
+HF-514-K,64158,Volvo,XC60,blauw
+NNV-54-H,38310,Ford,Fiesta,zilver
+XR-876-D,23067,Volvo,V60,zilver
+F-175-NR,95735,Audi,Q3,wit
+H-601-PH,78115,Peugeot,3008,zilver
+67-BBG-2,75103,Peugeot,2008,grijs
+90-VTJ-4,31959,Volkswagen,Polo,zwart
+41-DST-6,51204,Ford,Fiesta,blauw
+KD-056-D,71757,Skoda,Octavia,rood
+ZTR-06-G,86118,Volkswagen,Golf,zwart
+GB-127-P,24515,Audi,A3,wit
+21-XTJ-4,20459,Opel,Astra,grijs
+DKS-41-K,69520,BMW,3 Series,zilver
+96-XLS-1,31847,Ford,Kuga,grijs
+T-389-KH,88445,Opel,Mokka,blauw
+GS-439-T,34687,Audi,A4,zwart
+X-382-XT,79988,BMW,X1,zilver
+T-484-PB,20475,Ford,Focus,wit
+GDJ-17-G,74094,Skoda,Fabia,rood
+BGS-81-B,75313,Volvo,V60,wit
+L-953-VX,88240,Volkswagen,Golf,blauw
+22-KNP-6,87770,Toyota,Corolla,blauw
+TJZ-93-H,61640,Volkswagen,ID.3,wit
+PN-812-K,56154,Audi,A1,rood
+FZN-72-D,66369,Kia,Picanto,wit
+60-VHH-8,48279,Tesla,Model 3,blauw
+N-738-GD,13840,Renault,Clio,wit
+HDS-45-Z,39688,Tesla,Model 3,blauw
+KP-835-X,48429,Skoda,Fabia,blauw
+DHD-17-R,37210,Tesla,Model Y,wit
+94-XXH-9,98254,Kia,Niro,geel
+J-786-HX,26261,Renault,Captur,wit
+XBX-19-S,78570,Toyota,RAV4,blauw
+VRV-86-S,54459,Audi,A1,groen
+RR-025-H,53103,Peugeot,3008,zilver
+KGS-09-H,69223,Ford,Fiesta,zwart
+VX-393-T,43733,Tesla,Model 3,blauw
+RV-104-G,97335,Renault,Twingo,geel
+82-DLV-8,72164,Toyota,Aygo,rood
+N-832-VJ,29259,Opel,Mokka,wit
+HP-621-N,31607,Fiat,Tipo,wit
+D-215-FK,55022,Volvo,XC40,wit
+KV-703-H,12943,Renault,Megane,zwart
+T-004-DT,56145,Fiat,Tipo,wit
+38-JPZ-4,87921,Skoda,Fabia,blauw
+36-FTF-3,17934,Volvo,V40,grijs
+90-PTH-8,31056,Ford,Fiesta,grijs
+KP-445-D,95395,Volvo,V40,oranje
+HXB-15-K,72349,Peugeot,308,grijs
+63-GJN-7,13378,Opel,Astra,zilver
+RH-779-G,84126,Mercedes-Benz,GLA,zilver
+KVK-89-X,87515,Kia,Ceed,rood
+JT-704-F,66863,Opel,Mokka,oranje
+TZN-15-G,72459,Renault,Clio,rood
+PXK-26-B,34059,Tesla,Model 3,blauw
+P-175-HK,26776,Peugeot,2008,zwart
+VTR-93-T,91172,Opel,Corsa,grijs
+81-SZB-2,12018,Skoda,Kodiaq,groen
+HDB-68-B,79215,Peugeot,3008,zilver
+DX-328-B,15696,Volvo,XC60,blauw
+RJ-738-D,71982,Hyundai,Tucson,zwart
+S-635-NS,31654,Ford,Kuga,zwart
+XKJ-53-T,10832,Audi,Q3,wit
+P-736-GK,87057,Hyundai,Kona,zilver
+K-872-JV,32601,Renault,Twingo,zwart
+10-JNG-4,12774,Hyundai,i10,rood
+J-587-VJ,34600,Fiat,Panda,rood
+D-388-FR,11513,Peugeot,208,oranje
+VF-926-H,46803,Hyundai,Tucson,blauw
+LB-797-J,57523,Fiat,Tipo,zwart
+RD-602-J,48201,Ford,Kuga,grijs
+66-KSF-4,82476,Toyota,Aygo,grijs
+R-026-DK,78641,Audi,A4,grijs
+KNJ-83-X,17552,Skoda,Octavia,grijs
+98-SGF-2,35258,Fiat,Tipo,zilver
+69-KLH-2,62648,Opel,Corsa,oranje
+TBG-29-D,57497,Hyundai,Tucson,grijs
+LTJ-18-Z,97179,Peugeot,3008,rood
+L-158-LP,76040,Fiat,Panda,rood
+97-FVR-3,96088,Skoda,Fabia,grijs
+J-924-XG,67476,Audi,Q3,grijs
+F-381-GT,36409,Volkswagen,Up,rood
+LG-283-L,46390,Hyundai,i20,wit
+HS-937-V,11182,Skoda,Octavia,wit
+70-HNP-6,86927,Tesla,Model Y,oranje
+92-RBN-9,95375,Ford,Focus,wit
+FJJ-26-B,32999,Hyundai,i20,bruin
+XF-109-L,94710,Skoda,Octavia,wit
+J-636-TD,14977,Volkswagen,Up,groen
+HSX-93-F,70313,Fiat,Panda,wit
+V-356-TH,54735,Skoda,Octavia,zilver
+66-JZL-5,23237,Peugeot,2008,blauw
+Z-845-VF,31033,Volkswagen,Up,grijs
+KZ-418-F,90267,Tesla,Model Y,rood
+FS-949-D,75394,Fiat,Tipo,grijs
+06-VFZ-8,24206,Hyundai,i20,grijs
+R-549-SS,29974,Peugeot,2008,grijs
+R-297-NZ,44376,Skoda,Fabia,grijs
+50-PNZ-0,92365,Skoda,Kodiaq,blauw
+74-BLF-9,67745,Peugeot,2008,grijs
+RKN-50-D,97019,Volkswagen,Passat,blauw
+ZK-648-Z,66400,Hyundai,Kona,groen
+ZVK-73-T,31561,Peugeot,308,wit
+04-TLX-0,17515,Skoda,Octavia,rood
+10-LKP-1,30300,Opel,Mokka,zilver
+PVD-00-N,80157,Skoda,Kodiaq,wit
+70-RHJ-5,74930,Kia,Ceed,wit
+BH-894-L,53165,Volvo,XC60,zwart
+J-408-BN,50337,Kia,Picanto,zwart
+30-GKX-2,96312,BMW,X1,zwart
+TF-670-X,74828,Tesla,Model Y,grijs
+N-649-KN,96475,Kia,Niro,zilver
+P-668-RT,66262,Mercedes-Benz,A-Class,groen
+L-805-PD,81921,Skoda,Octavia,wit
+00-GNB-0,42792,Ford,Focus,zwart
+VDT-17-V,82893,Mercedes-Benz,C-Class,wit
+R-703-RB,37677,Volvo,V60,zwart
+84-TLH-8,51909,Kia,Niro,grijs
+68-HKK-3,52963,Fiat,Panda,zwart
+45-ZTJ-7,36908,Toyota,Yaris,wit
+ND-022-S,20801,Peugeot,3008,rood
+20-PNV-2,45792,Skoda,Kodiaq,blauw
+KLD-91-V,62177,Toyota,Aygo,blauw
+HD-327-Z,74374,Mercedes-Benz,A-Class,wit
+DHK-61-V,33543,Kia,Sportage,grijs
+41-XJN-7,59622,Tesla,Model 3,grijs
+DB-042-J,20944,Hyundai,i10,zilver
+06-RBX-6,38252,Hyundai,i20,zilver
+NR-986-S,86379,Kia,Ceed,zwart
+R-619-HJ,32246,Peugeot,208,wit
+59-RRX-9,28511,Kia,Picanto,grijs
+04-GHD-0,64236,Volvo,XC40,grijs
+HKS-13-S,41115,BMW,X1,grijs
+48-XKZ-0,32619,Volkswagen,Up,zwart
+KX-489-H,89882,Ford,Focus,zwart
+KG-500-F,15468,Skoda,Fabia,grijs
+L-094-DF,76460,Peugeot,208,zwart
+65-XRV-8,66146,Kia,Sportage,wit
+GT-681-Z,72992,Renault,Clio,zilver
+L-333-VK,43219,Volkswagen,Polo,grijs
+FT-829-R,10867,Fiat,Panda,zilver
+28-DSB-0,95619,Renault,Captur,grijs
+GR-824-H,84945,Skoda,Kodiaq,blauw
+79-GJK-4,62123,Peugeot,308,wit
+63-GBT-3,92197,Renault,Twingo,wit
+N-968-SN,11637,Renault,Captur,rood
+S-505-FX,99225,Volkswagen,ID.3,geel
+14-VGV-8,64173,Volkswagen,ID.3,blauw
+85-JST-1,70334,Hyundai,i10,zilver
+F-124-FP,10924,Volvo,XC60,groen
+V-710-FV,33897,Ford,Kuga,zwart
+78-KFN-8,55591,Volkswagen,Polo,grijs
+B-375-NF,73066,Kia,Sportage,wit
+SGT-23-J,47248,Mercedes-Benz,C-Class,zwart
+NHP-75-S,95837,Audi,Q3,wit
+ZT-502-P,58975,Kia,Niro,zwart
+NH-505-F,79830,Fiat,Tipo,zwart
+39-FTP-7,99420,Volvo,V40,wit
+PK-394-K,50385,Kia,Sportage,zilver
+27-HSK-0,10606,Peugeot,3008,wit
+BL-800-D,85142,BMW,X1,grijs
+JPD-19-F,13528,Toyota,Prius,wit
+PX-200-P,86311,Renault,Captur,rood
+VV-967-T,66448,Audi,A1,zilver
+15-TFZ-2,83557,Volvo,XC60,grijs
+ZN-040-N,91365,Renault,Twingo,oranje
+50-KNK-9,73736,Tesla,Model 3,blauw
+PD-772-B,65578,Renault,Twingo,bruin
+SG-030-R,52374,Hyundai,Tucson,zilver
+ND-384-D,98051,Mercedes-Benz,A-Class,geel
+VJ-852-T,95395,Opel,Astra,grijs
+GKT-09-K,51613,Hyundai,Kona,wit
+VHR-95-K,92085,Ford,Kuga,zwart
+BDH-40-L,84747,Tesla,Model 3,grijs
+DLF-48-G,96787,Audi,A3,grijs
+SXD-40-F,42618,Volvo,XC40,zwart
+R-497-GV,95233,Mercedes-Benz,A-Class,blauw
+RGN-87-F,41163,Renault,Captur,rood
+71-VHT-8,79606,Audi,A3,blauw
+XV-305-X,94568,Mercedes-Benz,A-Class,grijs
+58-NFG-2,74861,BMW,1 Series,wit
+40-FJT-1,74215,BMW,X1,oranje
+XLG-65-G,59360,Peugeot,208,grijs
+ZF-847-T,80012,Ford,Focus,blauw
+ND-166-J,14204,Hyundai,i20,grijs
+JG-933-G,45557,Peugeot,2008,zwart
+14-JZF-2,80686,Skoda,Fabia,zilver
+K-611-GJ,79526,Fiat,Panda,grijs
+ZD-824-P,13929,Peugeot,208,grijs
+R-204-TT,52584,Opel,Astra,groen
+GXF-46-X,70114,Tesla,Model 3,wit
+H-621-RZ,95841,Volkswagen,Up,wit
+FP-424-B,64199,Kia,Sportage,wit
+43-KRZ-6,47885,Toyota,Corolla,bruin
+76-HHV-7,50782,Volvo,XC40,grijs
+TKP-92-P,16271,Skoda,Octavia,groen
+N-947-KD,66028,Audi,A1,groen
+FPJ-62-V,25360,Renault,Megane,zilver
+T-853-HR,54536,Skoda,Fabia,zwart
+DXL-61-B,26205,Mercedes-Benz,GLA,zilver
+44-ZLG-8,61592,Audi,Q3,wit
+R-318-FN,61209,Volvo,V40,zwart
+BN-250-D,44418,Peugeot,308,grijs
+LKH-75-P,34140,Peugeot,308,grijs
+KFB-78-D,16758,Fiat,Panda,groen
+86-JJG-5,33474,Fiat,Tipo,zilver
+60-JGV-3,11145,BMW,3 Series,wit
+PNK-05-L,25890,Volvo,V60,blauw
+FNX-21-F,42716,Tesla,Model Y,zilver
+HVR-93-S,20300,Renault,Megane,geel
+FKV-91-K,89665,Fiat,Panda,grijs
+93-NBK-2,66172,Skoda,Kodiaq,wit
+01-BZS-9,37302,Ford,Fiesta,blauw
+RXZ-79-L,39129,Kia,Picanto,grijs
+PSV-92-K,39836,Toyota,Corolla,geel
+90-JJX-5,45069,Ford,Fiesta,grijs
+J-695-BL,72094,Peugeot,2008,groen
+17-HNV-7,28685,Opel,Corsa,zilver
+37-NJT-9,35653,BMW,1 Series,zwart
+FL-481-L,68250,Mercedes-Benz,GLA,blauw
+XH-352-S,61390,Opel,Mokka,zwart
+ZDT-07-X,13019,Audi,A4,wit
+G-832-TJ,59092,Ford,Focus,zwart
+25-SGD-9,97944,Volkswagen,Golf,grijs
+57-DZV-7,66132,Renault,Clio,wit
+JRD-25-B,60956,Opel,Corsa,rood
+48-JNV-6,38179,Volkswagen,Polo,groen
+PG-763-V,39188,Mercedes-Benz,A-Class,zilver
+DKX-43-R,22831,BMW,X1,blauw
+KSF-65-D,92829,Renault,Captur,grijs
+SJ-547-Z,74191,Ford,Kuga,zwart
+PHN-54-T,14502,Hyundai,i10,grijs
+FD-269-H,47220,Tesla,Model Y,grijs
+80-GRT-9,72855,Volvo,V40,blauw
+97-BFP-3,99908,Renault,Clio,zwart
+LB-967-G,32858,Renault,Megane,geel
+GN-190-X,26470,Hyundai,Kona,wit
+BJ-488-T,66158,Ford,Focus,grijs
+40-PKF-3,14002,BMW,1 Series,zilver
+XD-467-N,25545,Volvo,V60,blauw
+T-286-GX,68581,Peugeot,208,blauw
+VDN-25-B,86940,Kia,Niro,wit
+20-TFX-0,61367,Tesla,Model Y,grijs
+NXK-87-F,32556,BMW,1 Series,wit
+P-818-BG,94021,Skoda,Octavia,zwart
+HR-847-F,21591,BMW,3 Series,grijs
+04-PVB-5,83404,Opel,Corsa,zwart
+ZJ-306-V,45035,Peugeot,2008,zwart
+41-JNS-3,92359,Ford,Fiesta,grijs
+JKN-82-N,92209,Skoda,Fabia,zilver
+89-LXV-8,83861,Peugeot,208,rood
+59-DPH-6,99713,Skoda,Kodiaq,rood
+HBS-27-D,52071,Ford,Focus,rood
+BJX-37-Z,55411,Kia,Picanto,grijs
+FP-585-F,89735,Fiat,500,zilver
+DTD-17-F,18481,Mercedes-Benz,C-Class,wit
+16-ZND-1,12479,Opel,Mokka,oranje
+72-TNL-9,57025,Ford,Focus,groen
+30-RXR-5,69845,Tesla,Model Y,wit
+GHB-03-B,47432,Hyundai,i20,grijs
+S-998-TH,12366,BMW,X1,zwart
+RBX-89-S,19840,Mercedes-Benz,C-Class,grijs
+GB-747-D,36908,Skoda,Fabia,rood
+VZ-250-D,26714,Toyota,Prius,wit
+TD-956-N,12336,Toyota,Aygo,zilver
+VP-262-N,43212,Volkswagen,Polo,zilver
+T-761-PG,19451,Opel,Corsa,wit
+Z-829-HK,97330,Skoda,Octavia,grijs
+F-707-PD,64153,Ford,Kuga,grijs
+H-644-VZ,74170,BMW,1 Series,zwart
+R-239-ZX,42161,Volkswagen,Golf,blauw
+JBD-55-J,64986,Peugeot,208,zilver
+DNK-55-L,50302,Hyundai,Tucson,zwart
+L-484-SL,32944,Volvo,V40,zwart
+VK-765-S,16918,Ford,Focus,wit
+D-337-NS,33183,Hyundai,i20,wit
+20-JPS-1,89320,Kia,Sportage,rood
+BK-167-G,77145,Tesla,Model 3,grijs
+N-897-PB,68013,Volkswagen,Golf,zilver
+LXT-89-B,80773,Kia,Picanto,zilver
+KL-474-L,30049,Kia,Picanto,zwart
+52-JHJ-7,76789,Renault,Megane,zwart
+FNR-95-G,67409,Hyundai,i10,blauw
+70-DJK-1,37470,Mercedes-Benz,GLA,wit
+47-RXN-2,68065,Skoda,Fabia,wit
+RR-016-P,10677,Hyundai,Tucson,zwart
+95-RPP-7,38099,Toyota,RAV4,blauw
+Z-887-TX,30064,Audi,Q3,bruin
+18-FTL-8,95858,Volvo,XC40,zwart
+VJ-838-S,61051,Toyota,Aygo,grijs
+ZNL-54-K,70428,Renault,Captur,zilver
+LJ-347-K,42552,Volkswagen,Up,blauw
+NGK-95-G,11653,Peugeot,2008,zilver
+HGK-91-G,95604,Volkswagen,Polo,grijs
+BTK-84-X,62834,Kia,Picanto,grijs
+NVV-85-L,68831,Skoda,Fabia,grijs
+69-NNX-2,60775,Toyota,Prius,zwart
+60-GVP-4,11513,Toyota,Corolla,zwart
+LBP-44-B,88762,Volvo,XC60,zilver
+DFD-02-K,30709,Fiat,500,blauw
+70-VVV-4,38965,BMW,1 Series,rood
+Z-186-TG,50842,Tesla,Model Y,zilver
+BTZ-36-D,51256,Ford,Kuga,zwart
+63-GGR-7,87534,Opel,Mokka,zilver
+DT-474-V,94582,Toyota,Aygo,rood
+22-XGR-5,68209,Opel,Corsa,zwart
+12-JJN-0,69243,BMW,1 Series,grijs
+04-VJB-3,79270,Fiat,Panda,grijs
+02-RJJ-4,70643,Tesla,Model Y,wit
+15-KDL-0,77821,Toyota,RAV4,rood
+93-KFF-7,39930,Volvo,XC60,grijs
+VZ-271-Z,86521,Peugeot,2008,zwart
+X-144-DD,90116,Mercedes-Benz,C-Class,grijs
+VRL-71-J,47612,Hyundai,i20,zwart
+KFL-92-V,79316,Hyundai,Tucson,zilver
+D-417-GF,40563,Volvo,XC40,rood
+H-744-TS,77017,Ford,Fiesta,blauw
+B-277-GZ,43201,Toyota,Aygo,wit
+HGX-40-F,95148,Kia,Niro,wit
+JF-686-K,47550,Fiat,500,blauw
+86-JKJ-9,56589,Peugeot,308,bruin
+B-159-RS,82856,Peugeot,208,zilver
+Z-408-RS,24997,Kia,Ceed,blauw
+PR-842-V,38585,Ford,Focus,blauw
+61-SJL-4,32474,Toyota,Prius,rood
+TX-026-B,73886,Volkswagen,ID.3,wit
+J-079-SF,71500,Renault,Megane,blauw
+20-VNR-2,36652,Opel,Mokka,wit
+96-TGZ-0,77344,Volkswagen,Polo,groen
+70-TBP-5,22779,Hyundai,Kona,zwart
+88-LGT-8,59874,Hyundai,Kona,zilver
+TXH-85-R,21897,Peugeot,2008,groen
+JB-379-X,13047,Mercedes-Benz,C-Class,zwart
+NRV-03-H,21429,Mercedes-Benz,C-Class,zilver
+94-TKN-6,78797,Volkswagen,Up,grijs
+NH-353-K,82437,Opel,Astra,zilver
+K-687-ZG,57613,BMW,X1,zwart
+G-374-KT,66644,Audi,A3,geel
+D-014-NS,31400,Hyundai,Tucson,grijs
+45-KRV-3,49453,Audi,A1,oranje
+SP-677-H,89626,Kia,Ceed,blauw
+GK-755-V,90431,Ford,Focus,zwart
+63-DHZ-7,61519,Opel,Astra,wit
+PB-990-L,86826,Skoda,Fabia,grijs
+RKG-85-S,20738,Skoda,Kodiaq,zilver
+NHN-25-P,51613,BMW,X1,rood
+XZ-187-K,69521,Audi,A1,zilver
+BTD-53-B,39079,Renault,Clio,grijs
+H-663-PP,32995,Fiat,Panda,oranje
+65-SDS-4,24615,Renault,Clio,wit
+N-516-RH,25689,Audi,A4,rood
+FT-410-B,45018,Volkswagen,Up,blauw
+Z-075-DL,25008,Fiat,Panda,oranje
+PD-158-G,24581,Renault,Captur,grijs
+BJK-21-F,77114,Volvo,XC40,zwart
+G-323-GL,70122,BMW,1 Series,grijs
+DZ-340-T,67881,Renault,Clio,oranje
+NK-256-D,68587,Ford,Kuga,zwart
+32-FXN-7,69850,Kia,Ceed,zilver
+JP-985-T,92155,Hyundai,i20,blauw
+HF-980-F,17107,Hyundai,Kona,grijs
+L-764-FJ,73613,Hyundai,i20,grijs
+Z-435-XR,80737,Kia,Picanto,blauw
+RH-137-P,74894,Kia,Sportage,grijs
+BD-812-N,72865,Ford,Fiesta,blauw
+BN-302-D,73886,BMW,3 Series,zilver
+62-JBT-0,97316,Opel,Astra,grijs
+48-VNR-3,72750,Fiat,Tipo,zwart
+HDX-11-X,22131,Ford,Focus,grijs
+12-JXR-9,67752,Peugeot,308,wit
+X-138-RP,43459,Peugeot,2008,blauw
+HS-451-V,40632,Peugeot,2008,zilver
+HFT-62-Z,51060,Tesla,Model Y,blauw
+BBV-57-X,41208,Hyundai,Tucson,grijs
+KRL-66-D,57204,Skoda,Kodiaq,zwart
+S-492-LR,18759,Kia,Picanto,zilver
+LDG-94-L,35759,Volkswagen,Up,zwart
+XNX-24-T,13867,Audi,A4,zwart
+PH-375-S,56573,Opel,Corsa,grijs
+GS-917-L,47767,Renault,Megane,blauw
+JD-084-P,51129,Mercedes-Benz,GLA,blauw
+RTH-77-F,27647,Skoda,Kodiaq,rood
+88-VVH-2,40345,Fiat,500,wit
+04-RPT-7,35989,Audi,Q3,rood
+R-249-JV,17176,Ford,Fiesta,wit
+20-KHR-8,56143,Skoda,Fabia,blauw
+RZX-46-P,88356,Mercedes-Benz,A-Class,blauw
+GBR-84-G,14161,Hyundai,i10,zilver
+SVV-95-H,11067,Audi,A3,wit
+PD-459-N,37036,Fiat,Panda,zilver
+LF-157-X,79942,Mercedes-Benz,GLA,zwart
+DDL-58-H,91258,Tesla,Model Y,blauw
+V-959-RB,26476,Opel,Mokka,rood
+VND-69-D,19121,Volvo,XC40,rood
+Z-795-GZ,14427,Tesla,Model Y,geel
+LL-953-F,42893,Volkswagen,Passat,zwart
+RL-920-F,34089,Volvo,XC60,zilver
+S-288-BT,23145,BMW,3 Series,grijs
+FHV-14-J,98885,Kia,Ceed,bruin
+BS-099-S,46977,Peugeot,308,wit
+SZF-50-Z,97412,Hyundai,Tucson,wit
+D-012-VS,62761,Volkswagen,Passat,zilver
+LL-802-L,43318,Toyota,Aygo,rood
+R-356-NX,41439,Volkswagen,Up,zilver
+FD-495-T,79766,Skoda,Fabia,grijs
+ZG-496-P,40556,Kia,Sportage,wit
+X-040-PK,70895,Mercedes-Benz,GLA,blauw
+66-PXV-0,35829,Toyota,Yaris,zwart
+F-533-FB,54529,Volkswagen,Golf,zilver
+ZGB-13-S,10005,Audi,Q3,grijs
+JXB-33-R,94456,Opel,Mokka,blauw
+HSF-15-D,63130,Hyundai,Kona,blauw
+RL-512-V,75676,BMW,3 Series,bruin
+NBF-66-X,17562,Opel,Mokka,zwart
+52-TBV-3,29974,Tesla,Model Y,wit
+ZH-545-V,42372,Hyundai,Kona,rood
+14-FLV-0,81621,Renault,Captur,grijs
+X-897-TG,98051,Fiat,Tipo,wit
+ZKP-93-B,76254,Ford,Fiesta,zwart
+Z-872-KR,98238,Opel,Astra,zwart
+85-JFX-3,90103,BMW,1 Series,zilver
+03-DSG-0,99992,BMW,X1,wit
+G-422-KK,92481,Mercedes-Benz,GLA,grijs
+N-177-BB,25813,Fiat,Tipo,zwart
+98-ZKP-5,21887,Toyota,Prius,groen
+HGP-54-B,63487,Volvo,XC60,zwart
+25-DTB-5,38040,Kia,Sportage,grijs
+60-KST-3,29714,Mercedes-Benz,C-Class,wit
+14-PPV-2,34619,Toyota,Corolla,rood
+BH-800-H,59607,Tesla,Model Y,wit
+V-967-RX,56172,Opel,Corsa,blauw
+PS-714-T,67409,Tesla,Model 3,zwart
+SB-650-P,26868,Tesla,Model Y,zwart
+X-657-ZP,38587,Audi,A3,blauw
+50-FBR-7,27116,Opel,Astra,wit
+16-GPF-1,27302,Volvo,XC40,zwart
+LNF-92-T,35800,Volvo,V60,grijs
+JHN-73-H,99230,Ford,Focus,wit
+68-XXD-9,88487,Kia,Sportage,zilver
+P-086-SL,78030,Audi,Q3,grijs
+H-254-SF,54244,BMW,X1,zilver
+T-439-LJ,62256,Tesla,Model 3,oranje
+18-ZDK-9,57331,Opel,Mokka,zilver
+60-KNH-8,74477,Tesla,Model 3,blauw
+NST-96-J,83640,Peugeot,208,groen
+DJK-20-L,30508,Toyota,Prius,zilver
+JV-628-V,71319,Mercedes-Benz,C-Class,zwart
+G-210-NG,25829,Hyundai,Tucson,grijs
+02-VGG-5,33160,BMW,X1,zilver
+DZJ-13-T,21366,Audi,A1,groen
+XTB-01-P,40254,BMW,3 Series,zwart
+71-XBJ-9,78256,Skoda,Kodiaq,grijs
+TFB-61-L,66186,Volvo,V40,geel
+L-210-PN,32009,Audi,A1,blauw
+G-107-SF,71827,Ford,Kuga,wit
+97-TZP-1,53113,BMW,3 Series,geel
+FG-115-X,72811,BMW,3 Series,wit
+F-378-BP,53079,Hyundai,Kona,zwart
+ZH-678-X,14838,Skoda,Octavia,grijs
+63-GND-2,77667,Skoda,Octavia,zilver
+GSZ-99-J,60160,Skoda,Fabia,grijs
+S-544-TD,20302,Toyota,RAV4,blauw
+43-KBS-0,22083,Peugeot,3008,blauw
+N-040-BV,83196,Kia,Sportage,wit
+KK-287-R,24401,Kia,Niro,blauw
+54-GSL-6,50155,Peugeot,3008,zwart
+DB-181-Z,16111,Opel,Corsa,zwart
+ZS-405-V,72311,Hyundai,i20,grijs
+PHG-69-R,42300,Hyundai,i10,rood
+ZX-080-B,64301,Peugeot,2008,rood
+X-010-VH,11138,Audi,A1,zilver
+74-KFS-2,62283,Hyundai,Kona,zilver
+39-XDN-5,34174,Peugeot,3008,grijs
+G-504-PV,12160,Volkswagen,Up,zilver
+S-327-JF,93029,BMW,X1,zwart
+PP-260-S,15510,Toyota,Yaris,zilver
+VR-204-V,88416,Peugeot,208,zilver
+BPN-82-H,32793,Audi,A1,grijs
+HNV-85-N,12281,Toyota,Corolla,zwart
+88-GKD-6,93092,Volkswagen,Golf,wit
+DHS-72-D,41119,BMW,3 Series,groen
+57-FFP-2,53247,Ford,Kuga,blauw
+SBN-21-P,11361,Toyota,Yaris,blauw
+67-STP-6,97030,Skoda,Octavia,grijs
+R-544-ST,27123,Fiat,Tipo,blauw
+84-KFP-0,29021,Audi,A4,zwart
+D-438-TJ,67545,Skoda,Kodiaq,rood
+SX-138-T,21683,Peugeot,208,wit
+53-VSN-5,11816,Skoda,Fabia,zwart
+DN-113-F,34569,Mercedes-Benz,GLA,grijs
+S-086-PD,67328,Audi,A1,zwart
+FL-326-K,42543,Hyundai,i20,blauw
+85-FRZ-1,79416,Audi,Q3,wit
+F-740-DD,22805,BMW,1 Series,geel
+57-KPN-6,38807,Toyota,RAV4,bruin
+J-266-RX,95376,Volkswagen,Polo,zwart
+11-NFJ-8,84416,Skoda,Kodiaq,wit
+SZ-143-L,52460,Tesla,Model 3,bruin
+H-820-HZ,99218,Skoda,Fabia,geel
+N-286-RT,98813,Fiat,500,grijs
+29-VSH-1,54932,BMW,X1,geel
+NHT-86-J,87951,Kia,Ceed,blauw
+R-922-XZ,82855,Toyota,Aygo,grijs
+JGG-53-F,39538,Hyundai,i20,grijs
+36-TKB-1,78742,Fiat,Panda,rood
+N-346-ZT,42797,Skoda,Kodiaq,zwart
+G-061-VJ,84019,Peugeot,208,grijs
+S-234-ND,66430,BMW,3 Series,rood
+FD-259-D,20117,Hyundai,Kona,zwart
+76-LNR-1,71682,Opel,Astra,wit
+V-482-PH,92265,Mercedes-Benz,GLA,zwart
+Z-536-KR,57073,Peugeot,208,grijs
+DKR-11-X,16032,Kia,Ceed,grijs
+PF-760-D,20253,Toyota,Corolla,grijs
+D-265-XF,70098,Volvo,V60,grijs
+N-748-SP,83904,Volkswagen,Up,zwart
+91-LKH-3,11275,Hyundai,i20,zilver
+RG-566-G,49109,Volkswagen,Polo,grijs
+NH-278-P,73530,Hyundai,i20,rood
+TLL-33-X,59835,Ford,Focus,groen
+N-113-KB,92513,BMW,X1,zilver
+21-GRZ-2,78322,Peugeot,308,zwart
+16-FHK-3,52634,Mercedes-Benz,A-Class,blauw
+N-875-FS,33712,Volkswagen,Golf,groen
+FJF-04-L,44520,Mercedes-Benz,A-Class,wit
+VT-428-X,89273,Mercedes-Benz,C-Class,zwart
+X-727-DB,63806,Skoda,Fabia,blauw
+S-485-ND,83755,Volvo,V40,blauw
+07-XKX-9,73486,Skoda,Fabia,wit
+J-443-HT,17996,Audi,A3,rood
+K-344-ZX,71996,Audi,A1,zilver
+36-JDF-7,41942,Ford,Focus,zwart
+HVD-69-F,74339,Toyota,Aygo,bruin
+ZDX-97-P,65324,Volvo,V40,zwart
+L-625-VT,14496,Renault,Clio,zwart
+L-277-RT,21738,Fiat,500,blauw
+GT-606-S,62592,Ford,Focus,zwart
+RH-272-Z,34796,Volkswagen,ID.3,blauw
+NN-711-N,29881,Peugeot,3008,oranje
+XVP-34-T,63070,Toyota,RAV4,wit
+61-XGK-7,22828,Hyundai,i10,zwart
+DT-024-V,77157,Opel,Astra,blauw
+T-753-RF,84227,Volvo,V60,blauw
+Z-099-TK,93656,Fiat,Tipo,zilver
+ZZS-28-P,46199,Opel,Mokka,blauw
+HV-241-G,93386,Mercedes-Benz,A-Class,grijs
+K-739-VR,59700,Fiat,Tipo,groen
+PF-644-H,30133,Opel,Astra,oranje
+H-179-KV,85227,Opel,Corsa,rood
+KR-581-L,81057,Kia,Niro,zwart
+NLF-37-R,14588,Volkswagen,Golf,rood
+KV-218-Z,42751,Skoda,Fabia,oranje
+32-THL-0,89015,Fiat,500,grijs
+R-004-NF,36112,Volkswagen,ID.3,zwart
+97-DFL-8,42695,Fiat,500,grijs
+DV-995-G,60770,Volkswagen,Golf,zwart
+63-XDS-8,83507,Kia,Ceed,wit
+KXS-52-K,36319,Fiat,500,blauw
+VKT-31-X,27094,Volvo,XC60,wit
+NZX-61-F,94325,Peugeot,208,rood
+ZV-236-T,70359,Volkswagen,Polo,zilver
+B-005-TR,11300,Hyundai,i20,zilver
+TN-068-P,63343,Volvo,XC60,grijs
+91-VKP-4,26637,Peugeot,208,groen
+KJZ-19-R,26261,Opel,Astra,wit
+PHT-85-G,39477,Hyundai,Kona,zilver
+SJ-824-H,99434,Peugeot,3008,rood
+DZK-41-V,16918,Peugeot,3008,zilver
+BJS-47-S,54803,Skoda,Kodiaq,zilver
+VZ-404-G,54374,Volkswagen,Polo,geel
+VBT-01-G,90962,Ford,Kuga,groen
+R-195-FV,14393,BMW,1 Series,zwart
+XRL-45-Z,91841,Tesla,Model Y,zwart
+HJD-46-T,52341,Renault,Megane,grijs
+45-XLV-4,31329,Renault,Captur,blauw
+KBF-42-J,88889,Toyota,Corolla,zilver
+SS-803-H,38645,Opel,Astra,grijs
+XR-833-B,18764,Audi,A3,zwart
+94-SFZ-4,89529,Skoda,Octavia,grijs
+01-SFD-6,95925,Volvo,V60,oranje
+93-BTZ-1,40621,BMW,3 Series,grijs
+GJ-358-X,73102,Tesla,Model Y,zwart
+77-SLG-2,57883,Renault,Megane,blauw
+TV-200-N,68583,Kia,Niro,bruin
+KV-990-P,43589,Hyundai,i10,wit
+70-HDH-8,58516,Toyota,RAV4,grijs
+82-ZDN-9,40705,Skoda,Fabia,grijs
+42-PRB-6,35561,Kia,Sportage,blauw
+GJ-564-T,98876,Audi,Q3,zwart
+65-JJN-2,72060,Tesla,Model Y,zilver
+HFT-55-J,31711,Audi,A4,wit
+BBZ-43-F,62138,Volkswagen,ID.3,grijs
+G-796-TL,55251,Peugeot,308,zwart
+45-FRT-0,91163,Ford,Fiesta,grijs
+73-SRS-9,85216,Fiat,500,grijs
+44-TRT-8,52056,Opel,Corsa,grijs
+96-LSZ-5,59671,Ford,Fiesta,zwart
+K-533-DR,85840,Fiat,Tipo,grijs
+FPP-28-T,86892,Volkswagen,ID.3,zwart
+75-FNN-0,61991,Skoda,Fabia,grijs
+DGH-66-K,66027,Mercedes-Benz,C-Class,blauw
+TL-608-L,26922,Fiat,Tipo,blauw
+HN-069-V,19178,Mercedes-Benz,GLA,blauw
+GHV-31-N,24650,BMW,X1,bruin
+SGJ-03-L,63132,BMW,X1,zwart
+ZFH-21-L,56327,Audi,A1,zwart
+VF-109-K,44902,Opel,Astra,grijs
+S-696-HX,95048,Hyundai,Tucson,blauw
+96-RFZ-1,70221,Audi,Q3,wit
+VVN-54-N,50337,Volkswagen,Polo,blauw
+BHD-70-X,19344,Volvo,XC60,groen
+X-266-NK,40086,Toyota,Yaris,grijs
+00-FXD-7,25315,Hyundai,Kona,grijs
+V-248-FG,70603,Toyota,Prius,zwart
+06-NBF-9,12155,Mercedes-Benz,C-Class,grijs
+82-PTT-6,90510,Tesla,Model 3,geel
+98-JKB-8,36204,Skoda,Kodiaq,groen
+HG-342-R,34271,Opel,Mokka,grijs
+VTP-98-L,60807,Audi,Q3,rood
+ZJ-872-H,98205,Kia,Niro,zwart
+NHT-99-S,81364,Ford,Fiesta,zwart
+K-549-BF,86503,Audi,A1,rood
+JB-882-X,90144,Toyota,Yaris,blauw
+KRL-86-V,97353,Renault,Clio,wit
+BKK-19-X,41357,Volvo,XC40,groen
+65-TTB-9,33177,Peugeot,3008,blauw
+V-722-TX,29420,Peugeot,208,grijs
+X-908-FR,97950,Hyundai,i10,blauw
+PN-152-B,52864,Kia,Sportage,zwart
+JDT-34-S,53296,Fiat,Panda,zilver
+PVV-86-V,51384,Toyota,Yaris,grijs
+F-030-RD,15201,Hyundai,Kona,zwart
+S-795-KS,84776,Volvo,XC60,zwart
+V-939-TR,24849,Audi,A3,zwart
+T-580-BP,90234,Peugeot,208,zwart
+DG-338-N,31230,Volvo,XC40,geel
+42-VGP-5,31449,Kia,Ceed,zilver
+D-331-LT,50987,BMW,3 Series,blauw
+GGS-89-B,94543,Renault,Captur,zilver
+V-846-DT,34875,Skoda,Octavia,wit
+04-KTB-0,19545,Peugeot,3008,wit
+GK-926-K,78501,Ford,Focus,grijs
+46-RHP-1,21945,Mercedes-Benz,A-Class,blauw
+GSL-19-P,81737,Ford,Kuga,blauw
+23-JRR-3,10688,BMW,X1,groen
+HT-842-G,57435,Tesla,Model 3,blauw
+B-636-ZL,38273,Hyundai,Tucson,zwart
+J-213-LP,60961,Peugeot,208,zilver
+42-NJK-7,47429,Volkswagen,ID.3,wit
+BGX-35-H,54208,Mercedes-Benz,GLA,zwart
+ZTK-67-B,97085,Ford,Focus,groen
+J-115-XZ,71820,Volkswagen,Up,zilver
+HF-214-P,91285,Toyota,Aygo,bruin
+30-RVL-2,98259,Volkswagen,ID.3,zwart
+72-LRT-6,71328,Hyundai,Tucson,zilver
+65-TBD-5,12879,Volvo,V40,zilver
+HJ-998-K,16109,Ford,Fiesta,grijs
+PKP-40-J,71720,Tesla,Model Y,zwart
+V-302-DN,84428,Peugeot,308,wit
+BT-221-G,73836,BMW,3 Series,bruin
+JF-497-P,10219,Skoda,Octavia,grijs
+X-643-PJ,77862,Kia,Ceed,wit
+BRG-40-N,93430,Tesla,Model 3,grijs
+RKR-13-N,45218,Hyundai,i20,groen
+JG-439-F,52839,Toyota,Prius,zilver
+G-408-NP,83645,Skoda,Kodiaq,zwart
+ZG-084-V,39639,Toyota,Prius,oranje
+V-018-LB,10030,BMW,1 Series,blauw
+D-672-FK,25522,Fiat,Panda,geel
+TJ-649-T,54946,BMW,1 Series,zwart
+FRR-20-G,23423,Hyundai,Kona,wit
+STX-10-R,53460,Audi,A3,blauw
+62-BTF-1,74079,Peugeot,308,rood
+HR-269-X,31038,BMW,X1,zilver
+20-BNP-0,26496,Toyota,Prius,geel
+HHH-49-F,34291,Volvo,XC40,wit
+PHH-95-B,32502,Audi,A4,zwart
+Z-157-BF,41770,Audi,A3,blauw
+PH-674-Z,75061,Audi,A3,zwart
+KJ-271-J,69964,Tesla,Model Y,grijs
+SPZ-80-G,61229,Fiat,Panda,grijs
+P-762-XT,10406,Skoda,Kodiaq,blauw
+R-530-FL,21957,Volkswagen,Polo,groen
+GX-798-D,15778,Kia,Sportage,zwart
+FH-514-L,73165,Toyota,Corolla,zwart
+GNZ-16-X,74614,Opel,Astra,grijs
+KX-578-P,81904,Skoda,Kodiaq,zilver
+JNV-52-H,71041,Skoda,Octavia,blauw
+X-958-JG,28552,Peugeot,3008,grijs
+GS-911-G,93513,Ford,Kuga,bruin
+17-TXT-9,35965,Volkswagen,Up,bruin
+DXZ-52-Z,43958,Ford,Focus,wit
+PGS-27-F,12611,Skoda,Kodiaq,blauw
+BSX-88-V,40295,Fiat,Panda,rood
+ZZ-477-S,90040,Tesla,Model 3,zilver
+LFP-85-P,35464,Hyundai,i10,wit
+93-LJF-8,63659,Renault,Clio,groen
+11-GXL-1,51066,Audi,A1,zilver
+SN-443-T,10175,Volkswagen,Golf,zilver
+04-TKS-2,32353,Tesla,Model 3,wit
+GL-740-G,79851,Volvo,XC60,oranje
+LGH-36-P,67768,Volkswagen,Passat,rood
+V-827-BR,71209,Hyundai,i10,zilver
+VZ-842-Z,84852,Volkswagen,Passat,grijs
+15-PKX-0,11699,Opel,Corsa,zwart
+04-KNH-0,43591,Volkswagen,ID.3,grijs
+LVV-84-G,37931,Skoda,Kodiaq,zilver
+XH-057-N,54063,Skoda,Octavia,zwart
+05-NJX-2,70202,Toyota,RAV4,wit
+04-FTD-1,34595,Volvo,XC40,grijs
+V-877-KN,42799,Opel,Corsa,rood
+31-SST-7,18814,Toyota,Prius,rood
+RST-02-F,45084,Toyota,Corolla,wit
+H-487-PF,98047,Tesla,Model 3,grijs
+JDV-01-N,78358,Mercedes-Benz,A-Class,wit
+JF-459-V,58061,Toyota,Yaris,blauw
+NJS-70-S,69085,Mercedes-Benz,A-Class,zilver
+NPL-85-P,53977,Peugeot,208,rood
+97-NPD-0,70418,Skoda,Kodiaq,groen
+V-533-VG,46383,Volvo,XC60,grijs
+05-VRG-1,95854,Tesla,Model 3,wit
+KX-393-D,41444,BMW,X1,zwart
+93-GKL-2,32301,Tesla,Model Y,grijs
+TLN-07-G,23642,Kia,Niro,zilver
+GFF-25-T,32561,Volvo,XC60,zwart
+Z-843-RD,32153,Skoda,Fabia,zwart
+02-FPH-2,50440,Hyundai,Kona,zwart
+DV-216-F,13906,Skoda,Fabia,zwart
+26-KDG-4,12338,Volkswagen,ID.3,oranje
+KSN-34-D,95078,Volvo,XC40,oranje
+G-343-JN,82842,Opel,Astra,zilver
+KDF-08-J,99951,Peugeot,308,blauw
+FTG-25-G,68200,Ford,Kuga,zwart
+BXR-26-S,51344,Opel,Corsa,grijs
+BTD-67-P,80939,Volvo,XC40,wit
+92-TVR-2,93967,Toyota,RAV4,rood
+GXG-23-G,96639,Ford,Kuga,rood
+33-TGZ-3,60887,Mercedes-Benz,C-Class,grijs
+P-970-KP,36764,Opel,Corsa,zilver
+HNG-40-P,69399,Skoda,Octavia,zwart
+ZH-677-J,23079,Volkswagen,Polo,grijs
+33-XLJ-2,62438,Volvo,XC40,blauw
+T-558-DN,47158,Fiat,Tipo,grijs
+RJX-78-G,32057,Peugeot,2008,grijs
+PX-514-J,77463,Toyota,Yaris,bruin
+KZS-81-P,79459,Hyundai,i20,geel
+54-VJL-5,34818,BMW,3 Series,zwart
+R-866-TV,79701,Mercedes-Benz,C-Class,blauw
+VJ-530-J,50059,Volvo,V40,zilver
+HZJ-45-H,11689,Skoda,Kodiaq,zilver
+GZL-94-L,76758,Renault,Megane,blauw
+DJS-51-K,20249,Ford,Kuga,blauw
+G-284-LP,59422,Tesla,Model 3,grijs
+88-NXT-1,92810,Kia,Ceed,zwart
+VXL-03-L,48140,Skoda,Octavia,wit
+Z-651-JX,12470,Mercedes-Benz,C-Class,grijs
+48-FJR-1,60617,Fiat,Tipo,geel
+KJZ-01-S,59573,Kia,Picanto,blauw
+HX-078-B,81205,Ford,Fiesta,rood
+ZLZ-04-L,66765,Peugeot,2008,zwart
+HDV-22-B,32420,Tesla,Model 3,zilver
+BJL-26-S,66604,Peugeot,208,zwart
+HG-765-H,63629,Toyota,Yaris,zwart
+KB-181-G,63839,Ford,Kuga,zwart
+P-285-BK,52221,Opel,Mokka,zwart
+33-TDS-3,28304,Peugeot,2008,blauw
+DG-325-V,40063,Mercedes-Benz,A-Class,grijs
+NH-749-Z,77360,Toyota,Yaris,rood
+FTV-97-B,72236,Volvo,XC40,zilver
+79-FPK-2,79560,Tesla,Model 3,grijs
+L-458-KX,68831,Fiat,Tipo,bruin
+JSL-85-K,27098,Mercedes-Benz,A-Class,bruin
+77-XSJ-6,25136,Mercedes-Benz,C-Class,blauw
+83-LFS-2,57874,Opel,Astra,grijs
+KPV-92-L,89432,BMW,X1,wit
+D-912-VP,56684,Peugeot,3008,grijs
+HHD-58-H,66982,Fiat,500,blauw
+ZJV-39-F,50843,Hyundai,i20,geel
+X-896-XT,48333,Peugeot,208,groen
+J-744-HR,51500,Peugeot,2008,wit
+ZVB-00-N,87409,Volvo,V60,blauw
+K-998-VS,15648,Kia,Picanto,rood
+K-862-ZN,13900,BMW,1 Series,grijs
+JTL-35-Z,48844,BMW,3 Series,grijs
+87-GRG-8,72262,Audi,Q3,wit
+NGD-23-F,72926,Audi,A4,grijs
+GS-254-Z,86528,Opel,Astra,blauw
+SV-114-X,66746,Peugeot,308,blauw
+RBV-14-D,66983,Mercedes-Benz,C-Class,zilver
+B-493-DS,46100,Audi,Q3,zwart
+38-GNX-1,71322,Peugeot,3008,wit
+73-ZRB-9,85424,Kia,Picanto,wit
+59-VNG-3,27810,Renault,Megane,rood
+FVZ-33-D,92234,Skoda,Kodiaq,wit
+NV-234-H,36698,Toyota,Prius,bruin
+KL-794-J,36143,Hyundai,i20,wit
+TL-631-H,40833,Volkswagen,Polo,geel
+57-SGR-9,51954,Toyota,Yaris,geel
+BPF-23-K,88889,Audi,A4,grijs
+NL-411-N,41358,Volkswagen,ID.3,zilver
+NTZ-11-S,23484,Skoda,Kodiaq,wit
+GV-917-S,74601,Mercedes-Benz,C-Class,grijs
+JG-402-D,69718,Volvo,XC40,zwart
+S-353-GZ,93264,Mercedes-Benz,C-Class,grijs
+KK-643-Z,83106,Fiat,Tipo,zilver
+K-453-JZ,49219,BMW,X1,zwart
+41-PHX-6,70845,Tesla,Model Y,zilver
+38-LKB-6,33827,Ford,Focus,zilver
+NRN-71-R,61193,Volvo,XC60,blauw
+89-KVJ-5,81214,Toyota,Prius,zilver
+TF-306-X,17037,Ford,Focus,blauw
+ZRH-74-G,56327,Hyundai,Tucson,wit
+H-124-PN,50843,Volkswagen,Polo,grijs
+DHF-08-K,68406,Volvo,V60,zwart
+DP-273-G,83010,Toyota,Yaris,zilver
+ZV-301-J,39129,BMW,X1,zwart
+TK-845-D,86528,Peugeot,308,grijs
+94-LFP-3,83900,Opel,Mokka,zwart
+GPR-26-H,75989,BMW,3 Series,grijs
+KV-458-L,60707,BMW,1 Series,grijs
+KX-100-S,45984,Opel,Astra,blauw
+NG-324-L,36836,Volvo,XC40,blauw
+KS-841-B,81298,Mercedes-Benz,GLA,zilver
+38-TND-5,12444,Fiat,Panda,blauw
+GK-423-L,44563,Opel,Corsa,wit
+KG-205-P,92488,Skoda,Fabia,bruin
+GHH-88-K,22393,Tesla,Model Y,grijs
+VXH-42-H,20158,Toyota,Aygo,wit
+V-191-JJ,40382,Opel,Astra,zwart
+47-GKT-8,12051,Tesla,Model Y,grijs
+ZRX-85-G,84029,Volkswagen,Polo,zilver
+G-203-GX,32342,Hyundai,Tucson,groen
+39-XLH-4,64219,Volvo,V40,zilver
+F-602-NL,49682,Fiat,Panda,groen
+JF-913-F,26736,Renault,Megane,blauw
+GVG-22-Z,59444,Skoda,Fabia,grijs
+37-GHS-0,95112,Fiat,Tipo,zwart
+N-002-BV,64038,Opel,Mokka,zwart
+G-874-ZL,24264,Toyota,Prius,grijs
+VR-387-V,67622,Opel,Corsa,grijs
+53-SJN-7,67043,Tesla,Model 3,zwart
+P-064-BJ,88898,Skoda,Kodiaq,zilver
+45-PLG-4,45524,Volvo,XC40,grijs
+JNB-73-B,82897,Hyundai,Tucson,rood
+X-436-FF,67752,Skoda,Fabia,wit
+89-XGZ-2,31474,Renault,Twingo,zilver
+K-743-ZP,74576,Tesla,Model 3,zwart
+D-420-HB,50196,Volvo,XC60,grijs
+VHT-52-P,54276,Toyota,Yaris,rood
+BKV-18-L,35894,Tesla,Model Y,wit
+J-269-ZP,58371,Opel,Mokka,grijs
+J-811-VT,11354,Volkswagen,Golf,bruin
+ZSL-73-D,52324,Audi,A1,rood
+KP-874-K,15176,Toyota,Prius,blauw
+N-170-ZD,73473,Peugeot,208,wit
+J-327-FK,75420,BMW,3 Series,blauw
+71-TFF-0,42677,Fiat,Panda,zilver
+S-287-NG,53866,Mercedes-Benz,C-Class,grijs
+JDT-19-F,19342,Ford,Kuga,blauw
+G-094-JV,18677,Peugeot,208,zwart
+06-KFL-3,97966,Peugeot,2008,grijs
+HL-870-F,21557,Volkswagen,Polo,grijs
+60-VNF-2,34286,Peugeot,208,blauw
+GBH-01-S,56138,Volkswagen,Golf,grijs
+RTR-44-D,72349,Volkswagen,Up,zwart
+NNR-43-H,70831,Ford,Focus,zwart
+03-BFD-6,30535,Ford,Focus,zwart
+K-048-BK,39407,Ford,Kuga,wit
+DHD-47-L,11281,BMW,1 Series,wit
+DKN-29-D,21257,Audi,A3,zwart
+10-VSX-2,85519,Skoda,Kodiaq,geel
+JV-961-V,63132,Volkswagen,Up,wit
+F-398-BG,57129,Renault,Twingo,grijs
+40-GNK-5,58651,Volkswagen,Golf,wit
+BJK-79-V,82437,BMW,X1,blauw
+42-LKD-9,91947,Fiat,Panda,zwart
+JBS-36-D,75037,Kia,Ceed,rood
+LBT-14-H,33431,Audi,Q3,zilver
+44-NSR-4,28923,Mercedes-Benz,C-Class,rood
+RZK-33-H,66841,Tesla,Model Y,zilver
+FRR-87-X,50287,Hyundai,Kona,blauw
+TV-997-F,33935,Fiat,Panda,zilver
+K-112-LR,27308,Hyundai,i10,grijs
+H-645-ZR,31271,Toyota,Corolla,zilver
+67-TNX-4,90117,Volvo,XC40,zilver
+LH-246-F,67705,Volvo,V60,blauw
+NL-311-G,62870,Audi,A1,zwart
+KD-706-R,86552,Tesla,Model Y,oranje
+P-297-DK,94492,Opel,Astra,wit
+FT-879-N,74021,Skoda,Kodiaq,wit
+GD-648-N,98744,Peugeot,2008,grijs
+BX-452-F,84254,Hyundai,Tucson,zwart
+BDB-72-G,81774,Mercedes-Benz,GLA,bruin
+FLF-01-R,54425,Ford,Kuga,rood
+RNG-18-K,78555,Fiat,500,blauw
+91-RSL-8,62541,Renault,Captur,blauw
+HL-755-H,92772,Tesla,Model Y,groen
+80-FSN-1,97301,Peugeot,2008,zilver
+JXN-89-J,46670,Toyota,Aygo,wit
+D-230-BH,42586,Volvo,V60,zwart
+R-025-HD,65330,Mercedes-Benz,C-Class,blauw
+RNB-67-P,54803,Volkswagen,Passat,zilver
+RF-107-J,59807,Hyundai,Tucson,wit
+FLZ-04-S,98526,Ford,Kuga,wit
+L-590-RH,46572,Hyundai,i10,grijs
+Z-059-XH,22599,Renault,Clio,grijs
+DZ-058-H,94800,Peugeot,3008,grijs
+DD-564-D,42900,Fiat,500,groen
+HZP-42-V,58371,Toyota,Corolla,groen
+29-RTP-2,52212,Volkswagen,Passat,zilver
+NF-376-R,83272,Fiat,Tipo,zilver
+TJB-19-V,17469,Fiat,500,zilver
+V-100-BT,42905,Renault,Megane,rood
+PRT-16-D,34346,Toyota,Corolla,zilver
+XK-263-L,82373,Ford,Fiesta,grijs
+LV-923-P,64153,Tesla,Model Y,wit
+LX-770-L,42104,Ford,Focus,zwart
+19-FPN-4,85296,BMW,3 Series,grijs
+LZG-04-P,98011,Hyundai,i20,blauw
+J-842-BV,35330,BMW,3 Series,zwart
+TXG-25-X,74578,Opel,Corsa,grijs
+75-SGT-7,52246,Skoda,Octavia,blauw
+24-TXP-5,74237,Mercedes-Benz,GLA,wit
+PV-654-B,40588,BMW,3 Series,blauw
+L-392-FP,71395,Opel,Corsa,zilver
+30-TTJ-2,29174,Audi,A1,rood
+G-076-GZ,78296,Tesla,Model Y,zilver
+19-JKK-7,62625,Audi,A3,blauw
+HVK-62-X,51749,Tesla,Model 3,groen
+J-403-HL,62604,Audi,Q3,wit
+H-567-DH,73530,Volkswagen,Passat,wit
+FXP-34-G,22236,Opel,Mokka,wit
+XV-513-V,15266,Toyota,RAV4,grijs
+86-PFN-1,18934,Volkswagen,Polo,wit
+LV-824-P,52362,Fiat,500,wit
+G-492-VS,16260,Toyota,Corolla,groen
+49-HTT-7,37794,Renault,Twingo,zilver
+T-453-KF,77046,Skoda,Fabia,wit
+BJ-679-J,71458,Kia,Niro,blauw
+FN-383-P,27897,Renault,Megane,blauw
+DB-820-L,89687,Fiat,Panda,zwart
+26-VNT-8,52343,Hyundai,Kona,rood
+HF-207-J,53021,Volvo,XC60,wit
+D-507-XF,86853,BMW,1 Series,blauw
+K-328-DF,50112,Audi,A1,zilver
+RZ-883-K,79815,Kia,Sportage,rood
+BGF-04-P,27248,Volvo,XC60,grijs
+45-XLL-6,10099,Fiat,Panda,zwart
+T-622-ZD,88434,Volkswagen,Polo,groen
+68-PST-0,22264,Renault,Twingo,wit
+D-981-KH,24617,Tesla,Model Y,groen
+SN-735-L,41361,Skoda,Fabia,blauw
+BH-553-V,48221,Mercedes-Benz,C-Class,zwart
+V-351-NV,11318,Volvo,XC60,rood
+P-357-JS,22415,Kia,Picanto,zilver
+09-KZD-5,93502,Ford,Focus,zwart
+BR-697-B,44418,Toyota,Corolla,bruin
+GH-947-V,17385,Opel,Astra,blauw
+DFL-45-D,31619,Opel,Corsa,geel
+BLD-80-D,19851,Fiat,Tipo,oranje
+D-690-TB,58470,Audi,A3,blauw
+DBV-25-P,56175,Mercedes-Benz,GLA,geel
+89-SBJ-3,43740,BMW,X1,grijs
+T-582-BZ,11818,Mercedes-Benz,C-Class,zwart
+42-TTG-9,51344,Volvo,XC60,grijs
+XR-516-H,68034,Skoda,Fabia,grijs
+72-TSP-7,25608,Renault,Clio,zilver
+BLH-96-L,70163,Volvo,XC60,zilver
+XFN-71-L,18163,Fiat,Panda,blauw
+K-188-JR,33853,Ford,Kuga,oranje
+NPP-75-J,88639,Toyota,Yaris,blauw
+20-HSS-7,57845,Volvo,XC40,zilver
+ZK-217-X,79050,Tesla,Model Y,zwart
+TSF-40-G,10780,Volvo,XC60,zwart
+KF-786-K,89140,Hyundai,Kona,zwart
+XGZ-66-T,86481,Skoda,Octavia,grijs
+40-NSN-3,48083,Tesla,Model Y,zwart
+55-FXD-5,94488,Audi,A3,zwart
+LJP-27-H,80280,Fiat,Panda,grijs
+VT-951-D,29054,Opel,Astra,zwart
+KDH-61-H,76811,Toyota,Prius,grijs
+ZGF-52-R,97626,Skoda,Fabia,blauw
+X-407-TJ,42229,BMW,1 Series,zilver
+TNB-56-V,93748,Renault,Megane,zwart
+X-199-TN,90116,Opel,Astra,bruin
+J-181-NT,20387,Volvo,V40,groen
+HRB-07-Z,98645,Volkswagen,ID.3,zilver
+B-938-SD,37530,Audi,A1,zwart
+66-THZ-9,29030,Hyundai,i20,wit
+53-JSS-5,50983,Opel,Mokka,zwart
+F-387-RD,90087,Audi,Q3,oranje
+LG-153-S,51400,Ford,Fiesta,wit
+Z-390-TL,38184,Volkswagen,Passat,wit
+H-751-BR,68830,Volvo,V40,rood
+HG-442-D,99173,Mercedes-Benz,A-Class,grijs
+DB-084-X,90736,Volvo,V40,blauw
+77-ZJL-5,46775,Kia,Ceed,zwart
+84-SPL-9,67807,Tesla,Model Y,bruin
+TG-021-S,15104,Toyota,Aygo,zilver
+25-PRX-2,75275,Peugeot,308,zwart
+V-333-VV,89081,Skoda,Kodiaq,blauw
+F-238-NP,29672,Fiat,500,zilver
+02-KKR-4,45584,Audi,A1,oranje
+79-FZB-8,75081,Volkswagen,Up,grijs
+H-906-KS,72951,Kia,Picanto,grijs
+SZH-67-D,30286,Toyota,RAV4,zwart
+R-212-FG,68124,Audi,A1,zilver
+JJS-30-K,79980,Peugeot,2008,grijs
+GK-910-D,10400,Ford,Fiesta,rood
+31-SDH-3,52700,Renault,Twingo,zilver
+JP-637-B,84983,Fiat,500,zilver
+TT-914-R,29109,Audi,Q3,geel
+GP-131-N,57578,Skoda,Kodiaq,bruin
+GNV-60-Z,61184,Audi,A4,zilver
+L-470-GZ,34928,Volvo,V40,zilver
+LB-886-S,50545,Audi,A1,zwart
+NB-685-R,34078,Mercedes-Benz,A-Class,zwart
+KGX-42-Z,20368,Hyundai,i10,wit
+VF-533-P,86880,Peugeot,308,rood
+PFL-26-S,17290,BMW,X1,grijs
+N-467-GX,49984,Opel,Corsa,grijs
+88-ZPS-7,24730,Tesla,Model Y,grijs
+BNT-48-L,50057,Volvo,V40,rood
+RX-104-N,50675,Ford,Focus,zwart
+KT-677-P,68242,Renault,Twingo,wit
+10-GHZ-4,77150,Kia,Niro,wit
+DBG-87-X,67402,Opel,Corsa,zwart
+25-XRB-2,81751,Peugeot,3008,blauw
+KZ-196-L,76165,Volkswagen,Up,rood
+BB-069-T,57256,Tesla,Model Y,geel
+TDX-08-V,50546,Kia,Ceed,groen
+XR-600-N,62093,Peugeot,3008,wit
+68-KLL-9,67035,Mercedes-Benz,GLA,zwart
+35-KGS-0,44958,Fiat,500,wit
+77-JFD-1,13486,Ford,Kuga,wit
+44-BDX-1,89022,Toyota,RAV4,oranje
+SK-146-F,43352,Volvo,V60,wit
+H-009-ZR,33806,Skoda,Kodiaq,blauw
+NN-399-L,88048,Skoda,Octavia,blauw
+XG-482-V,24307,Fiat,Panda,wit
+K-322-XG,35683,Renault,Captur,wit
+78-TLT-8,63824,Opel,Astra,bruin
+PNS-38-H,14067,Kia,Niro,zwart
+J-369-DF,10446,Tesla,Model Y,rood
+83-SFL-9,30361,Volkswagen,Passat,oranje
+K-707-NZ,82714,Toyota,Prius,zilver
+RN-282-X,86177,Opel,Corsa,wit
+34-LLT-3,26809,Skoda,Kodiaq,zilver
+68-ZXP-9,53158,Renault,Captur,zwart
+VNB-77-P,68706,Ford,Focus,grijs
+86-FXF-8,65430,Audi,A4,rood
+TLG-12-Z,91330,Peugeot,308,groen
+J-214-PH,65450,Peugeot,208,wit
+22-KGH-0,31860,Ford,Focus,groen
+R-913-TR,24408,Kia,Picanto,zilver
+PK-779-L,18898,Renault,Twingo,zilver
+PTV-93-X,62720,BMW,3 Series,blauw
+30-VLV-8,52252,Ford,Fiesta,rood
+N-684-LX,61695,Opel,Astra,grijs
+14-SJB-6,53503,Hyundai,i20,zwart
+JXP-27-V,49857,Opel,Corsa,zwart
+H-502-BD,41903,Ford,Kuga,zilver
+69-TDD-9,68167,Mercedes-Benz,GLA,zilver
+55-PZJ-6,64222,Ford,Fiesta,blauw
+44-VHK-1,95974,Skoda,Octavia,grijs
+15-LJZ-9,65573,Toyota,RAV4,zwart
+NJ-591-X,69366,Ford,Fiesta,geel
+09-NNS-9,52052,Peugeot,3008,zwart
+VJ-129-G,37892,Opel,Mokka,wit
+DGL-79-K,68121,Mercedes-Benz,A-Class,wit
+T-498-BT,11144,Ford,Kuga,grijs
+BJ-379-X,39310,Tesla,Model 3,rood
+Z-066-GN,12335,Peugeot,3008,wit
+R-509-RK,34669,Tesla,Model Y,groen
+T-803-PN,99388,Mercedes-Benz,C-Class,geel
+DZ-566-K,77716,Volvo,XC40,groen
+JDS-85-N,57393,Tesla,Model 3,oranje
+D-262-BN,32188,Volvo,V60,zilver
+P-188-RJ,73613,Hyundai,i20,oranje
+73-SGG-5,16006,Fiat,Panda,rood
+69-XRS-7,89398,Kia,Niro,zwart
+SRN-18-G,39455,Peugeot,2008,blauw
+FJ-346-V,30365,Peugeot,308,zwart
+J-750-XJ,59632,Peugeot,208,wit
+78-FPT-8,52369,Toyota,Prius,grijs
+05-LDZ-0,27765,Volkswagen,Up,bruin
+VJ-201-L,80913,Volkswagen,ID.3,wit
+R-657-NT,59701,Kia,Niro,zilver
+73-ZRR-7,14673,Mercedes-Benz,C-Class,grijs
+70-ZFX-3,48375,Peugeot,3008,wit
+FZZ-44-H,37756,Renault,Clio,grijs
+LZG-39-G,11640,Renault,Clio,zwart
+JHH-17-K,29358,BMW,3 Series,blauw
+34-TNX-8,14057,Hyundai,Kona,zilver
+16-DDB-1,34490,Peugeot,3008,geel
+XP-608-V,98218,Skoda,Kodiaq,grijs
+56-FHR-9,85557,Ford,Fiesta,oranje
+XXH-90-V,68125,Skoda,Kodiaq,blauw
+VDN-82-F,84569,Volvo,V60,wit
+JBZ-44-S,51179,Audi,A4,wit
+SKS-32-L,69971,Skoda,Kodiaq,oranje
+35-TVX-6,69517,Toyota,Yaris,wit
+DB-093-S,92686,Volvo,XC60,grijs
+BRB-39-V,38230,Opel,Corsa,grijs
+RFV-83-S,83971,Audi,A4,grijs
+D-617-RJ,33017,Audi,A1,wit
+HHG-83-H,89780,Mercedes-Benz,GLA,wit
+BL-338-P,52390,Mercedes-Benz,C-Class,grijs
+54-XFP-1,61696,Skoda,Fabia,blauw
+L-059-ZN,45726,BMW,X1,geel
+75-KZN-3,61542,Volvo,V40,zilver
+22-ZKD-3,35819,Hyundai,Kona,rood
+GJF-40-D,86061,BMW,X1,blauw
+JBZ-47-S,90730,Kia,Picanto,zwart
+Z-466-LN,50369,Renault,Captur,blauw
+39-KFH-4,32058,Toyota,Prius,zilver
+V-163-TD,80443,Volvo,XC60,zwart
+H-565-RD,62693,Kia,Picanto,zwart
+46-ZNL-8,35967,Opel,Astra,rood
+H-802-KL,34796,Renault,Twingo,wit
+D-520-TN,74383,Mercedes-Benz,C-Class,grijs
+B-650-KZ,92681,Tesla,Model 3,zwart
+JFK-47-T,71141,Audi,A1,wit
+TX-146-T,93126,Volkswagen,ID.3,rood
+R-545-KK,42904,Volkswagen,Up,zwart
+77-LFJ-1,71784,Peugeot,308,bruin
+D-548-PP,63866,Opel,Mokka,zwart
+27-JRV-2,40563,Renault,Twingo,zilver
+N-156-RB,42174,Toyota,RAV4,zwart
+TFS-67-T,90903,Audi,A4,blauw
+T-813-DZ,54896,Hyundai,Kona,grijs
+K-063-XR,22269,Skoda,Kodiaq,wit
+H-695-GD,51594,Audi,A1,grijs
+GLG-82-F,39604,Hyundai,i20,zilver
+95-JNJ-8,67499,BMW,3 Series,blauw
+ZTG-04-N,15792,Renault,Captur,oranje
+53-SDL-3,56612,Fiat,Panda,grijs
+SP-814-K,11974,Fiat,500,grijs
+47-ZLB-7,21681,Tesla,Model 3,zwart
+ZGS-20-D,14911,Renault,Clio,grijs
+F-268-ZJ,64206,Volkswagen,ID.3,grijs
+21-TKK-1,72209,Fiat,500,wit
+KPG-08-X,97561,Tesla,Model 3,grijs
+04-TFG-5,63584,Tesla,Model Y,oranje
+16-TKH-6,48845,Skoda,Kodiaq,grijs
+JHJ-70-V,19972,Audi,A3,zwart
+TD-010-P,38851,BMW,3 Series,zilver
+XV-574-P,45069,Toyota,Yaris,blauw
+59-JFZ-1,67986,Hyundai,Tucson,grijs
+39-KGS-0,55025,Hyundai,i10,rood
+DJJ-03-S,87634,BMW,3 Series,zwart
+T-210-BH,73753,Kia,Ceed,grijs
+51-XGJ-5,69393,Renault,Twingo,rood
+FHB-86-X,90828,Fiat,Panda,groen
+70-KJV-9,60747,Peugeot,308,zwart
+V-340-FT,74436,Toyota,RAV4,blauw
+XD-985-P,73319,Hyundai,Kona,grijs
+XXH-51-G,92838,Fiat,500,zwart
+55-ZZB-3,58417,Kia,Ceed,grijs
+JKK-44-P,16830,Renault,Clio,blauw
+V-649-DJ,83245,Skoda,Fabia,blauw
+RNL-38-J,65155,Volkswagen,Passat,zilver
+K-830-NR,19440,Audi,A4,zwart
+43-TDB-1,36913,Skoda,Fabia,grijs
+XR-558-N,80083,Peugeot,208,grijs
+VKG-24-P,28752,Toyota,Corolla,zwart
+SL-520-Z,32858,Renault,Megane,grijs
+RN-302-R,26740,Hyundai,Tucson,blauw
+NHN-88-J,28333,Renault,Clio,zwart
+LF-828-V,62961,Volvo,V60,grijs
+G-913-KV,89529,Renault,Captur,grijs
+73-VPZ-1,26345,Audi,Q3,rood
+P-979-VX,40624,Peugeot,3008,wit
+LVJ-78-J,43234,Volvo,V60,zwart
+HP-301-D,98757,Fiat,Tipo,rood
+RNH-72-K,85778,Volvo,XC40,wit
+BXT-11-X,90155,Tesla,Model 3,zwart
+99-VVZ-7,90087,Tesla,Model 3,zwart
+FRL-54-P,10232,Mercedes-Benz,A-Class,bruin
+H-752-JH,16542,Audi,Q3,wit
+36-BXL-0,77072,Volkswagen,Passat,zwart
+LSJ-59-X,28262,Kia,Ceed,wit
+HTK-99-G,85202,Ford,Fiesta,zilver
+17-PBR-4,53718,Ford,Focus,zwart
+07-XNV-2,51327,Volkswagen,Golf,grijs
+G-330-FN,19851,Renault,Clio,zwart
+Z-253-NG,46343,Tesla,Model 3,blauw
+45-NXT-0,73461,Tesla,Model Y,zilver
+60-KLZ-0,27319,Opel,Mokka,blauw
+JHD-45-N,90907,Audi,A1,wit
+BH-920-V,74333,BMW,3 Series,blauw
+HB-556-R,30096,Hyundai,i10,blauw
+X-879-SG,14936,Toyota,Yaris,rood
+P-426-XD,65390,Tesla,Model Y,wit
+32-ZHD-5,52462,Toyota,Prius,wit
+67-NKG-6,46462,Opel,Astra,zwart
+LJF-08-X,84601,Fiat,Tipo,grijs
+PT-164-L,15126,Tesla,Model Y,blauw
+SH-889-X,93575,Skoda,Octavia,zwart
+93-JRL-3,44240,Peugeot,2008,wit
+T-636-ZG,59376,Kia,Sportage,zilver
+HF-443-T,34687,Fiat,500,oranje
+NJF-54-K,62172,Mercedes-Benz,A-Class,geel
+XN-422-K,86101,Renault,Clio,wit
+LL-160-J,96128,Volvo,V60,grijs
+L-986-TV,52345,Volkswagen,Polo,zwart
+LHH-86-R,59132,Skoda,Octavia,blauw
+GHD-96-N,34721,Mercedes-Benz,GLA,wit
+B-932-ZG,89972,Hyundai,Kona,grijs
+S-917-ZH,20845,Ford,Fiesta,zilver
+BDK-61-B,13622,Skoda,Kodiaq,wit
+ZGH-91-S,19273,Fiat,Tipo,blauw
+TTS-33-B,95811,Hyundai,i10,wit
+53-BRZ-0,20368,Peugeot,308,grijs
+79-HHX-3,88771,Skoda,Kodiaq,oranje
+44-GTD-1,56301,Fiat,Panda,zwart
+32-GPV-5,60349,Audi,A4,grijs
+67-PKD-4,63582,Volkswagen,ID.3,zilver
+51-HNJ-6,35902,Ford,Focus,zilver
+91-VHV-3,35433,Kia,Ceed,zilver
+36-HKJ-2,17967,Fiat,Panda,zilver
+K-780-FZ,54283,Mercedes-Benz,C-Class,wit
+JG-018-P,13783,Opel,Astra,zwart
+RK-090-S,81096,Toyota,RAV4,wit
+HD-275-R,90138,Tesla,Model 3,zwart
+D-665-PL,82123,Tesla,Model 3,blauw
+HSD-66-H,37547,Peugeot,308,wit
+98-RLH-2,80856,Fiat,500,blauw
+ZZF-80-R,62567,Audi,A3,zwart
+BJ-452-R,55271,Mercedes-Benz,A-Class,blauw
+VBF-20-S,24922,Opel,Astra,wit
+GG-029-B,25651,Tesla,Model 3,blauw
+PNT-21-B,93610,Kia,Niro,geel
+VKR-33-L,24573,Peugeot,208,zilver
+TGR-15-J,66578,Peugeot,2008,zwart
+T-498-SP,32025,Volvo,V40,wit
+JGN-28-Z,72371,Ford,Focus,zilver
+64-TSR-7,14440,Ford,Fiesta,wit
+69-KTR-9,72465,Mercedes-Benz,C-Class,bruin
+FDL-96-P,93438,BMW,X1,wit
+TK-214-S,74330,Fiat,Panda,zilver
+KN-114-Z,59206,Kia,Picanto,zwart
+G-408-DV,98643,Kia,Ceed,wit
+Z-000-TG,45343,Volvo,XC40,blauw
+ZJ-188-R,20573,Opel,Astra,zwart
+VBN-94-X,77526,Renault,Megane,zwart
+R-045-JG,78618,Skoda,Octavia,grijs
+FKH-85-B,22447,Hyundai,i10,groen
+HZV-96-Z,52561,Volkswagen,ID.3,zwart
+54-BZZ-9,46725,Tesla,Model Y,rood
+NBZ-77-N,96308,Toyota,Aygo,grijs
+B-982-TJ,96117,Tesla,Model 3,grijs
+86-XZK-1,31579,Ford,Kuga,blauw
+K-163-JJ,46353,Fiat,500,zwart
+D-078-TH,23832,Audi,A3,rood
+DJ-354-F,49003,Peugeot,2008,grijs
+P-847-RF,32596,Renault,Clio,wit
+P-958-TP,88806,Toyota,Corolla,blauw
+X-027-KJ,71128,Skoda,Fabia,blauw
+NPV-72-S,35879,Volvo,V60,wit
+64-PST-6,49709,Opel,Astra,grijs
+R-628-SK,19136,Mercedes-Benz,C-Class,zwart
+VHR-47-N,71400,Mercedes-Benz,C-Class,wit
+NLR-62-T,91577,Toyota,RAV4,oranje
+KK-908-P,44002,Toyota,Corolla,wit
+FXJ-90-Z,62910,Hyundai,Tucson,grijs
+ZTX-45-H,39042,Renault,Twingo,grijs
+G-285-PJ,61406,Opel,Corsa,zwart
+KF-819-T,78074,Volvo,V40,zilver
+J-348-ZX,14727,Tesla,Model 3,rood
+PT-638-D,42663,Hyundai,i10,groen
+TH-939-G,10133,Hyundai,i10,zwart
+FS-233-T,53433,Ford,Kuga,zilver
+07-DPS-8,55418,Volvo,XC40,zilver
+VVR-07-S,98615,Kia,Ceed,groen
+GR-650-D,65693,Tesla,Model 3,wit
+32-GTZ-8,68331,Skoda,Fabia,grijs
+TDH-53-F,23384,BMW,X1,rood
+SJ-507-D,85760,Toyota,Corolla,groen
+G-201-LF,81197,Ford,Focus,zwart
+V-799-ZZ,71465,Mercedes-Benz,A-Class,rood
+P-622-FR,27053,Ford,Focus,blauw
+D-483-ZP,55633,Volvo,V60,groen
+TP-848-R,48764,Peugeot,2008,zilver
+R-153-SF,20134,Kia,Sportage,grijs
+KK-671-B,55447,Kia,Ceed,grijs
+X-726-JD,31384,Hyundai,Kona,zilver
+Z-708-GT,64559,Hyundai,Kona,wit
+49-ZXH-6,30684,Volkswagen,Golf,grijs
+F-285-DB,27008,Toyota,Corolla,zwart
+61-RZD-8,69189,Audi,A1,wit
+NP-272-T,18951,Hyundai,Kona,oranje
+FG-517-N,91172,Ford,Kuga,blauw
+XJ-252-G,39165,Skoda,Fabia,rood
+S-909-VL,17697,BMW,3 Series,bruin
+FHS-90-R,44105,Renault,Clio,zwart
+DLS-66-H,27768,Volkswagen,Passat,zwart
+35-RJH-4,43238,Peugeot,3008,bruin
+FJ-571-S,62818,BMW,1 Series,wit
+HJV-16-G,60811,Renault,Clio,zilver
+51-GHD-3,18170,Kia,Niro,zwart
+F-884-NL,22264,Hyundai,Kona,grijs
+BB-862-S,15713,Audi,Q3,zwart
+80-HPX-4,99665,Hyundai,Kona,grijs
+P-293-NX,35232,Fiat,Panda,zwart
+FX-049-J,45963,Volkswagen,Golf,grijs
+40-HPS-5,10660,Toyota,Prius,grijs
+N-071-VP,59062,Kia,Niro,rood
+G-401-DS,62047,Peugeot,208,geel
+05-VPX-3,76857,Ford,Fiesta,grijs
+G-503-HB,60807,Mercedes-Benz,GLA,blauw
+KX-694-G,31160,Volkswagen,Polo,grijs
+JTJ-28-H,82487,Renault,Megane,rood
+HT-079-H,34512,BMW,1 Series,rood
+KVD-20-H,43793,BMW,3 Series,wit
+S-455-TP,82188,Hyundai,Tucson,blauw
+47-BGS-6,35557,Hyundai,Kona,grijs
+66-JVK-3,92335,Hyundai,Kona,grijs
+B-360-FV,63961,Volvo,V40,zilver
+73-ZTL-4,72779,BMW,3 Series,grijs
+TD-083-G,27328,Skoda,Octavia,zwart
+GZ-486-H,60387,Volvo,V40,blauw
+T-976-KR,96662,Renault,Clio,zilver
+K-392-GF,36750,Volkswagen,ID.3,zwart
+X-782-GS,53170,Fiat,500,wit
+HP-155-D,82813,Peugeot,3008,zwart
+63-JPT-4,96929,BMW,1 Series,rood
+PT-201-Z,50028,Ford,Focus,grijs
+RHT-04-T,27044,Toyota,RAV4,wit
+23-KSN-5,14347,Tesla,Model Y,grijs
+G-278-XX,89064,Tesla,Model Y,rood
+DVL-15-K,92772,Mercedes-Benz,C-Class,grijs
+Z-008-SD,43372,Mercedes-Benz,GLA,zwart
+XZH-57-F,64127,Hyundai,i20,grijs
+LG-208-H,93130,Mercedes-Benz,GLA,blauw
+X-296-NK,51569,Volvo,XC60,wit
+32-NGJ-5,56924,Kia,Sportage,zwart
+04-LLL-1,85092,Peugeot,208,zwart
+BT-321-F,73518,Hyundai,i10,wit
+FL-395-B,84620,Toyota,Aygo,zilver
+68-XRT-4,61993,Tesla,Model 3,zilver
+RKF-89-V,84938,Skoda,Fabia,zwart
+LBP-38-X,87103,Renault,Captur,zilver
+XJ-100-B,69749,Mercedes-Benz,C-Class,zwart
+L-430-SF,63171,Skoda,Fabia,bruin
+JX-185-B,90401,Renault,Clio,zilver
+03-PHK-0,94734,Skoda,Octavia,blauw
+22-KKV-3,19242,Opel,Mokka,grijs
+NG-494-X,59698,Volvo,V60,wit
+JRN-88-P,95356,Fiat,Panda,wit
+S-555-JZ,80843,Kia,Picanto,zwart
+PLZ-71-L,98125,Mercedes-Benz,GLA,zilver
+LNH-78-S,95101,Opel,Astra,blauw
+XK-969-X,73509,Opel,Mokka,zwart
+ZBV-91-T,96503,Kia,Sportage,blauw
+LZ-285-J,63862,Tesla,Model Y,blauw
+FL-707-L,12085,Kia,Picanto,grijs
+Z-143-FJ,50759,Kia,Niro,wit
+S-909-VX,43423,Toyota,Aygo,oranje
+G-559-NV,94526,Fiat,Tipo,wit
+LHN-67-R,51942,Skoda,Kodiaq,blauw
+KNP-57-S,63582,Hyundai,Tucson,rood
+PSP-37-B,80270,Fiat,Tipo,zwart
+LNB-66-X,23722,Renault,Clio,zilver
+NR-106-T,73606,BMW,X1,zwart
+JZP-85-S,59800,Peugeot,208,grijs
+LBX-08-X,41354,Renault,Clio,blauw
+XZ-229-S,96330,Hyundai,Tucson,grijs
+HD-414-P,46515,Mercedes-Benz,GLA,blauw
+79-DKF-8,33903,Peugeot,3008,wit
+G-312-VP,47351,Skoda,Octavia,blauw
+DD-161-T,87223,Audi,Q3,grijs
+PHS-88-B,23224,Fiat,500,zilver
+F-009-GN,56919,Mercedes-Benz,C-Class,blauw
+LX-133-S,86826,Audi,A4,grijs
+SS-125-F,95027,Opel,Mokka,blauw
+JGN-99-J,95584,Renault,Clio,grijs
+HH-165-G,34929,Tesla,Model Y,blauw
+XJ-611-F,61270,Opel,Mokka,blauw
+LG-802-G,67951,BMW,X1,grijs
+83-KNG-5,71085,Volvo,XC60,zilver
+NKH-55-H,39269,Opel,Astra,zilver
+34-FKG-4,98896,Fiat,Tipo,zilver
+93-DZS-9,98643,Mercedes-Benz,A-Class,zilver
+DBZ-11-P,75912,Toyota,Aygo,zilver
+BT-856-Z,11983,Mercedes-Benz,GLA,zwart
+T-703-PJ,31833,Audi,A1,zilver
+79-FVV-0,92764,Hyundai,i20,grijs
+H-412-NG,31056,Mercedes-Benz,A-Class,blauw
+X-386-XK,15026,Kia,Ceed,bruin
+63-LGV-2,67488,Audi,A3,grijs
+Z-477-JZ,16435,Peugeot,208,grijs
+XDR-75-Z,47622,Peugeot,3008,grijs
+HKP-30-H,23405,Toyota,Prius,grijs
+H-910-GN,78197,Mercedes-Benz,A-Class,blauw
+13-VPX-8,49521,Kia,Niro,wit
+JVB-54-D,67075,Opel,Corsa,grijs
+JR-279-R,29679,Hyundai,i10,grijs
+D-020-GR,90740,Audi,A1,zilver
+FD-702-N,18357,Ford,Fiesta,geel
+47-ZGP-4,59997,Volvo,V60,groen
+V-721-FK,34067,Opel,Astra,rood
+DVV-11-J,29997,Volkswagen,Up,blauw
+BV-998-N,77454,Fiat,Panda,zilver
+GFJ-42-P,96321,Fiat,Tipo,blauw
+ZS-268-R,41055,Hyundai,i10,groen
+PB-234-L,40053,Volkswagen,Passat,rood
+S-400-ZJ,96004,Tesla,Model Y,zilver
+53-BTL-3,76747,Fiat,500,zwart
+KR-775-T,68654,Opel,Mokka,wit
+S-861-NB,46073,Peugeot,2008,zwart
+S-037-LH,39278,Mercedes-Benz,A-Class,bruin
+RK-922-B,83091,Ford,Kuga,wit
+RP-046-D,48654,Renault,Clio,wit
+96-VDH-8,48876,Volvo,V40,zilver
+SBJ-71-N,62058,Toyota,Corolla,rood
+XXV-66-T,34629,Fiat,Panda,zilver
+KFD-16-X,52270,Audi,Q3,zilver
+VBX-44-L,98515,BMW,X1,bruin
+SRF-33-K,94222,Ford,Kuga,zilver
+N-255-VH,38907,Peugeot,2008,wit
+JSG-33-S,67630,Peugeot,3008,blauw
+NS-709-L,63711,Volkswagen,Up,grijs
+LLZ-62-N,75078,Ford,Focus,wit
+29-BNL-6,57449,Tesla,Model Y,zwart
+H-014-NF,77307,Skoda,Kodiaq,rood
+95-BFT-6,16414,Ford,Fiesta,grijs
+21-FRT-7,66838,Skoda,Kodiaq,zwart
+P-858-DR,60814,Volkswagen,Polo,bruin
+94-RNG-5,30310,Kia,Sportage,groen
+N-279-KB,38426,Tesla,Model 3,wit
+X-178-JB,66247,Fiat,Tipo,rood
+TJ-198-R,38571,Toyota,Aygo,zilver
+PR-578-B,76872,Fiat,Panda,zilver
+PLR-83-X,29576,Mercedes-Benz,A-Class,rood
+PR-068-F,54197,Renault,Captur,geel
+STF-48-S,78045,Hyundai,i10,grijs
+VGX-57-P,67859,Fiat,500,zwart
+VDF-96-V,35416,BMW,X1,grijs
+PGJ-52-H,84395,Skoda,Fabia,blauw
+K-206-JF,86010,Tesla,Model Y,rood
+BZJ-70-P,87350,Peugeot,208,wit
+Z-752-KV,14859,Audi,Q3,grijs
+DFR-27-F,31733,Audi,A1,geel
+FZ-882-X,82225,Renault,Captur,wit
+PL-561-V,50595,Fiat,Tipo,blauw
+BHV-01-X,52989,BMW,X1,wit
+V-658-JJ,85933,Fiat,500,wit
+NP-478-B,22185,Opel,Mokka,groen
+01-SBS-1,29720,Toyota,Yaris,zilver
+D-926-TS,35731,Ford,Kuga,wit
+09-ZZP-6,70692,Audi,A3,grijs
+SP-462-P,75301,Skoda,Kodiaq,oranje
+PT-508-T,38159,Renault,Twingo,zwart
+FZ-855-L,75011,Peugeot,308,zilver
+FJS-81-K,95032,Renault,Captur,wit
+HBP-21-L,15370,Volkswagen,Golf,zwart
+PP-650-D,53784,Audi,A4,grijs
+96-GZF-1,58526,Hyundai,i10,wit
+PV-910-X,43161,Peugeot,2008,wit
+ZPS-12-K,78137,Ford,Focus,zilver
+S-847-RP,20885,Mercedes-Benz,C-Class,blauw
+DHS-34-V,77254,Ford,Fiesta,grijs
+KHT-35-J,77463,Skoda,Octavia,geel
+GP-105-N,78476,BMW,3 Series,zwart
+35-JNX-9,24686,Mercedes-Benz,A-Class,geel
+XG-393-K,53550,Volkswagen,Passat,zwart
+16-LRN-0,96748,Tesla,Model Y,grijs
+JG-115-F,57406,Skoda,Kodiaq,zwart
+L-622-GP,23190,Kia,Niro,bruin
+GN-815-V,14265,Fiat,500,zilver
+13-GHV-5,99228,Mercedes-Benz,A-Class,wit
+67-SDH-4,35980,Mercedes-Benz,A-Class,rood
+KS-262-D,84776,Volkswagen,ID.3,oranje
+58-KTZ-9,14545,Mercedes-Benz,GLA,grijs
+F-342-PJ,85550,Tesla,Model Y,grijs
+NT-535-F,23670,Mercedes-Benz,C-Class,zilver
+KNL-43-R,39138,Ford,Fiesta,wit
+TPH-56-T,45991,Volvo,V40,wit
+ZPP-80-B,56034,Hyundai,i10,grijs
+ZS-545-R,76682,Volvo,XC40,grijs
+JH-379-N,36326,Audi,Q3,grijs
+26-BRS-7,10304,Skoda,Fabia,blauw
+DVD-41-P,61003,Peugeot,208,wit
+42-SNF-7,35395,Opel,Corsa,wit
+28-DPZ-2,32843,Mercedes-Benz,GLA,groen
+GT-245-V,57142,Volvo,V60,rood
+LR-669-G,99074,Volkswagen,Up,zilver
+KRB-08-D,30565,Audi,A4,grijs
+RXV-72-V,32609,Tesla,Model 3,blauw
+HH-533-J,52105,Fiat,Tipo,wit
+S-146-GB,98027,Volvo,V40,zilver
+NP-725-Z,47846,Volkswagen,Polo,zwart
+SD-557-V,89041,Kia,Ceed,grijs
+XTL-90-Z,24393,BMW,1 Series,zilver
+12-PLK-7,62638,Volkswagen,Polo,bruin
+P-263-KR,99085,Opel,Astra,groen
+LT-261-G,25450,Skoda,Kodiaq,oranje
+KP-614-D,11347,Volvo,XC60,blauw
+XFF-37-N,55457,Toyota,Prius,grijs
+PJD-04-Z,93830,Tesla,Model 3,blauw
+HSZ-22-D,54036,Kia,Sportage,zilver
+96-JKP-8,72083,BMW,X1,grijs
+VPS-91-B,99669,Volkswagen,Up,zilver
+NZT-17-P,14952,Hyundai,Kona,wit
+Z-941-SV,96828,BMW,X1,blauw
+53-DDP-0,60066,Opel,Corsa,rood
+K-429-RV,28022,Skoda,Octavia,rood
+S-623-KN,71520,Mercedes-Benz,C-Class,blauw
+KHK-81-Z,29030,Peugeot,208,zwart
+P-668-BX,21745,Mercedes-Benz,GLA,wit
+93-RGB-5,12794,Hyundai,i10,blauw
+V-673-KG,29881,Opel,Astra,wit
+DFX-27-H,12282,Fiat,500,grijs
+GTX-75-X,45199,Opel,Corsa,zilver
+J-874-ZT,12379,Tesla,Model Y,zwart
+TG-999-X,77659,BMW,X1,zilver
+HDV-50-N,64541,Tesla,Model Y,zilver
+83-DTB-5,40222,Audi,A1,wit
+99-SHZ-9,68067,Fiat,500,blauw
+L-372-PN,54932,Mercedes-Benz,GLA,blauw
+R-619-LV,26047,Ford,Focus,zilver
+97-FGF-9,52310,Skoda,Octavia,rood
+ZK-904-L,59420,Audi,Q3,wit
+R-617-DD,86999,Fiat,500,zwart
+XS-331-T,27765,BMW,3 Series,zwart
+J-708-DP,89633,Opel,Astra,grijs
+NT-266-K,68598,Kia,Ceed,oranje
+X-962-NF,37633,Mercedes-Benz,GLA,wit
+JVJ-01-J,60242,Audi,Q3,zwart
+DK-659-R,29712,Peugeot,208,zilver
+TB-900-B,20065,Kia,Sportage,grijs
+HHH-05-F,53153,Peugeot,2008,grijs
+ZJ-626-R,15337,Opel,Mokka,zilver
+R-422-DL,86718,Tesla,Model 3,rood
+BR-511-N,54529,Volkswagen,ID.3,blauw
+PZZ-80-R,27428,Toyota,Yaris,zilver
+PLT-21-S,64734,Kia,Ceed,zwart
+XF-534-T,19819,Fiat,500,bruin
+KN-648-J,29715,Volvo,XC60,blauw
+31-DKZ-5,14707,Volkswagen,Up,grijs
+JSP-76-H,58870,Toyota,Corolla,zwart
+B-378-GZ,19344,Hyundai,Kona,wit
+RFJ-56-P,14667,Kia,Sportage,blauw
+GJF-01-V,89217,Toyota,Prius,zwart
+64-VSL-2,54419,Peugeot,3008,rood
+42-NTZ-2,97377,Fiat,Panda,blauw
+PF-900-F,40978,BMW,1 Series,blauw
+45-GBR-1,24307,Audi,A1,zilver
+F-559-XF,62711,Kia,Sportage,blauw
+86-SLS-8,67139,Volvo,V40,wit
+TLV-89-L,54734,Ford,Focus,wit
+57-NDT-1,65960,Audi,A3,zilver
+LL-018-H,42871,Tesla,Model Y,blauw
+FF-810-G,44607,Kia,Ceed,rood
+37-PKS-6,35970,Ford,Kuga,blauw
+LHX-63-Z,80500,BMW,X1,zilver
+HSH-34-K,75845,Peugeot,2008,wit
+SGG-43-X,37363,BMW,X1,zilver
+HPF-30-R,49036,Audi,A3,zwart
+SP-366-J,48282,Tesla,Model 3,geel
+JK-546-J,39707,Mercedes-Benz,A-Class,zwart
+KDS-42-R,61664,Hyundai,i10,wit
+BJS-06-H,34474,Mercedes-Benz,A-Class,blauw
+Z-344-GD,30082,Renault,Megane,zilver
+RK-272-S,50796,Skoda,Kodiaq,zwart
+36-LTL-5,95020,Toyota,Yaris,rood
+JL-087-G,75872,Volkswagen,Polo,grijs
+J-430-FF,79416,Tesla,Model 3,rood
+86-PZT-2,58186,BMW,1 Series,blauw
+46-PPG-2,20371,Peugeot,3008,groen
+74-DTJ-2,24902,Volvo,XC40,grijs
+ZZ-113-K,59800,Fiat,500,wit
+SPL-27-R,88206,Fiat,Panda,wit
+T-442-LR,34697,BMW,X1,blauw
+KRG-81-X,98706,BMW,1 Series,zwart
+34-ZRK-7,66681,Renault,Megane,zwart
+68-TDS-6,29356,Hyundai,Kona,grijs
+TFF-64-N,25939,Ford,Focus,rood
+TD-763-V,14603,Volvo,XC60,zilver
+KZ-459-N,65287,Volkswagen,Up,grijs
+66-VRB-1,71477,Renault,Twingo,blauw
+G-961-VL,11349,Tesla,Model 3,zilver
+H-637-TR,82165,Kia,Picanto,bruin
+99-BGZ-5,86486,Fiat,Tipo,groen
+P-513-DK,35987,Tesla,Model 3,zwart
+81-RZG-1,82798,Fiat,Tipo,grijs
+J-094-RV,82985,Ford,Kuga,zilver
+KSF-92-T,23459,Opel,Mokka,zilver
+KP-338-T,50987,Mercedes-Benz,C-Class,oranje
+FZR-11-D,87081,Audi,A3,geel
+HZN-18-J,85420,Tesla,Model 3,wit
+V-819-FG,86939,Kia,Niro,zwart
+VZ-181-H,50342,Volkswagen,Golf,wit
+SZD-57-K,94207,Peugeot,308,grijs
+GHF-86-X,55369,Mercedes-Benz,GLA,blauw
+L-145-LT,60443,Tesla,Model Y,wit
+01-TRL-4,24749,BMW,X1,blauw
+DJK-86-R,32481,Kia,Sportage,zilver
+66-PDS-1,96399,Renault,Megane,grijs
+NTT-14-R,27425,Mercedes-Benz,C-Class,grijs
+P-400-LJ,45259,Peugeot,308,zilver
+LHK-45-N,22526,Toyota,RAV4,wit
+DNF-24-D,36731,BMW,3 Series,zwart
+SN-818-T,96639,Volkswagen,ID.3,geel
+NS-396-N,62119,BMW,3 Series,grijs
+TLS-73-V,72063,Ford,Kuga,grijs
+PT-378-J,52882,BMW,3 Series,blauw
+V-088-FV,22694,Mercedes-Benz,GLA,grijs
+96-VFJ-9,17415,Toyota,Prius,grijs
+NKG-13-L,17971,Toyota,Aygo,zilver
+61-XBR-4,80798,Renault,Twingo,blauw
+VD-726-T,21625,Hyundai,i20,zilver
+N-637-VN,66177,Fiat,500,blauw
+K-150-FK,21457,Toyota,Aygo,zilver
+TK-256-V,77693,Opel,Corsa,grijs
+PLS-71-G,52507,Volkswagen,Passat,grijs
+ZDD-73-K,15696,Peugeot,3008,wit
+S-170-VL,91228,Toyota,Corolla,zwart
+62-HXK-6,21825,Audi,A1,blauw
+H-441-HG,97600,Audi,A4,wit
+12-DSX-4,11830,Mercedes-Benz,GLA,grijs
+XT-305-L,41939,Fiat,Panda,bruin
+P-390-XN,97961,Ford,Focus,zwart
+GBX-92-P,12240,BMW,1 Series,blauw
+J-200-JG,69648,Mercedes-Benz,A-Class,zilver
+27-VKN-3,25823,Skoda,Octavia,wit
+FLZ-48-J,72465,BMW,X1,oranje
+13-FFJ-6,78299,Kia,Niro,geel
+74-JTN-1,82046,Mercedes-Benz,A-Class,rood
+GG-822-S,58342,Volvo,XC40,zwart
+GBL-60-J,42485,Toyota,Aygo,geel
+54-GKB-9,29117,Fiat,Panda,oranje
+P-049-BX,82565,Skoda,Octavia,zwart
+GR-456-K,83192,Volvo,V60,groen
+TZS-00-L,10415,Renault,Clio,blauw
+BKR-74-J,69399,Skoda,Fabia,wit
+PV-920-G,20927,Audi,Q3,grijs
+T-825-GB,63308,BMW,3 Series,grijs
+XD-266-F,71613,Toyota,RAV4,blauw
+RDN-01-Z,17326,Toyota,Corolla,zilver
+27-BHK-4,53517,Volkswagen,ID.3,blauw
+PGP-23-N,63668,Volvo,V60,blauw
+36-KVZ-8,48603,Renault,Twingo,blauw
+18-HNL-8,82994,Volkswagen,Passat,zilver
+NS-204-V,98718,Tesla,Model Y,zilver
+DK-019-K,61984,BMW,3 Series,zwart
+56-LGG-5,19062,Volkswagen,Up,wit
+G-458-ZL,65205,Ford,Kuga,blauw
+VNF-82-B,61794,Audi,A3,blauw
+VXX-22-H,83797,Toyota,RAV4,zilver
+BFL-44-B,81331,Mercedes-Benz,A-Class,wit
+R-495-XP,33528,Mercedes-Benz,GLA,rood
+K-237-FZ,76708,Kia,Sportage,blauw
+ZGL-13-N,75865,Skoda,Fabia,grijs
+T-828-VX,99846,Audi,A4,grijs
+SLG-85-S,57772,Audi,A4,zilver
+TPS-76-D,60149,Kia,Sportage,wit
+R-577-KN,22250,BMW,3 Series,blauw
+Z-599-ZF,54343,Skoda,Fabia,grijs
+02-ZPJ-2,49142,Mercedes-Benz,A-Class,zwart
+G-257-JF,11535,Hyundai,Tucson,zilver
+83-FND-0,91117,Skoda,Kodiaq,zwart
+TJ-350-D,61196,Skoda,Kodiaq,grijs
+PFP-29-V,77108,Fiat,Tipo,grijs
+59-XJX-0,15947,Fiat,500,rood
+74-FJV-8,42034,Renault,Captur,zwart
+P-266-PV,54301,Opel,Mokka,groen
+BB-676-V,38898,Volvo,V40,zwart
+GGB-28-V,88058,Mercedes-Benz,C-Class,grijs
+BZ-214-D,78311,Opel,Mokka,zilver
+FS-316-D,87938,Hyundai,Tucson,grijs
+19-RNV-2,93815,Kia,Sportage,zilver
+TS-974-X,50790,Mercedes-Benz,GLA,wit
+PB-481-X,92345,Fiat,500,wit
+HTV-85-S,26624,Opel,Corsa,blauw
+PLD-14-F,24145,Fiat,Tipo,wit
+KNP-94-S,52804,Tesla,Model 3,grijs
+GJH-17-R,42468,Volkswagen,Up,grijs
+02-LXP-2,24462,Volkswagen,Golf,zwart
+G-136-LV,99014,Mercedes-Benz,GLA,blauw
+HD-836-J,96907,BMW,3 Series,grijs
+37-LLB-1,66554,Volkswagen,ID.3,blauw
+F-454-GG,51824,Volkswagen,Golf,zilver
+SN-206-D,86724,Opel,Astra,geel
+H-526-KR,85130,Skoda,Kodiaq,zilver
+KB-603-Z,63512,Hyundai,i20,groen
+33-FDL-5,34748,Audi,Q3,wit
+ZBX-22-K,60602,Kia,Sportage,zilver
+RK-470-J,64173,Peugeot,308,zwart
+P-594-RK,97071,Tesla,Model Y,zilver
+DSZ-81-T,88949,Fiat,500,blauw
+00-LKZ-3,57388,Audi,A3,grijs
+S-018-FG,67103,Peugeot,308,zilver
+86-ZVZ-7,26511,Renault,Twingo,wit
+JN-018-R,92226,Audi,A3,zwart
+GG-014-D,42251,Opel,Mokka,grijs
+36-NJP-2,46155,Mercedes-Benz,GLA,blauw
+47-GFX-4,60454,BMW,1 Series,zilver
+HV-412-L,15026,Volkswagen,Up,zilver
+GF-458-R,25393,BMW,1 Series,zilver
+32-FSJ-3,38283,Toyota,Prius,zilver
+LK-365-S,20754,Tesla,Model 3,zilver
+V-855-GR,41449,Toyota,Corolla,zwart
+41-LRG-4,40884,Hyundai,i20,grijs
+31-LLV-6,87631,Volvo,V40,bruin
+ZH-314-L,35664,Kia,Sportage,zwart
+87-VBH-2,89478,Opel,Mokka,blauw
+V-030-BK,10480,Peugeot,2008,blauw
+LK-105-G,17985,Toyota,Prius,wit
+73-BDX-0,63584,Skoda,Octavia,grijs
+95-GRT-6,58681,Skoda,Octavia,rood
+S-960-BV,88166,Peugeot,3008,grijs
+79-JZP-3,79403,Opel,Mokka,zilver
+41-FTZ-8,16523,Toyota,Corolla,grijs
+H-983-FD,29029,Peugeot,308,geel
+T-807-VH,53817,Skoda,Octavia,grijs
+X-017-PT,46330,Kia,Sportage,oranje
+G-334-TL,40435,Tesla,Model Y,zilver
+49-PSK-8,60864,Kia,Sportage,grijs
+BD-186-P,49954,Mercedes-Benz,GLA,zwart
+JSN-78-R,39042,Ford,Focus,bruin
+ND-810-D,62505,Ford,Fiesta,zwart
+02-SHG-6,22721,Hyundai,Tucson,groen
+93-ZLF-7,74215,Mercedes-Benz,A-Class,wit
+TBD-84-L,90870,Opel,Astra,zilver
+BG-571-V,84396,Skoda,Octavia,wit
+63-TJN-0,12646,Hyundai,i10,wit
+61-LNN-3,52053,Tesla,Model 3,zilver
+X-867-FV,15209,Volkswagen,Golf,rood
+SF-547-N,73611,Hyundai,Tucson,zwart
+PH-018-L,21753,Opel,Corsa,zilver
+66-FJX-5,49931,Renault,Clio,grijs
+57-PRT-6,39796,BMW,X1,grijs
+N-124-NB,46097,Hyundai,i20,zilver
+69-GFD-6,84596,Tesla,Model 3,zwart
+31-BTG-2,46887,Audi,A4,rood
+G-679-DS,40898,Mercedes-Benz,C-Class,zilver
+NR-118-P,55202,Volkswagen,Golf,wit
+FXP-45-L,46404,Kia,Sportage,grijs
+S-949-SJ,76945,Volvo,XC60,bruin
+55-FLL-4,97693,Mercedes-Benz,A-Class,zwart
+XDB-24-R,53682,Mercedes-Benz,GLA,zwart
+LG-628-J,74520,Ford,Kuga,blauw
+PBL-65-X,74306,Ford,Kuga,grijs
+FJ-605-H,22828,Tesla,Model Y,grijs
+LSV-47-T,38776,Toyota,RAV4,geel
+GLF-10-X,66544,Opel,Astra,zilver
+BTT-48-R,57355,Mercedes-Benz,GLA,grijs
+FX-570-Z,82243,Volvo,V60,grijs
+V-604-FJ,24155,BMW,3 Series,zwart
+ZXV-56-T,24407,Volkswagen,Polo,grijs
+64-SSR-4,63167,Volvo,XC40,grijs
+LLV-36-K,65305,Peugeot,3008,wit
+BFL-56-P,77321,Skoda,Kodiaq,zilver
+X-886-KR,90923,Skoda,Kodiaq,blauw
+54-ZSF-3,31527,Skoda,Fabia,blauw
+07-RPP-2,76276,BMW,3 Series,groen
+L-730-XB,24664,Peugeot,308,wit
+FL-774-N,66923,Renault,Megane,grijs
+36-NDB-1,83905,Volkswagen,Passat,wit
+20-XND-2,70046,Volkswagen,Up,blauw
+08-ZPJ-6,90204,Audi,A3,zwart
+LD-139-Z,17916,Renault,Clio,zwart
+PD-447-L,34499,Kia,Niro,rood
+X-676-KG,27123,Renault,Captur,wit
+KLV-57-J,93272,Fiat,500,rood
+XP-237-D,57609,Kia,Niro,blauw
+FR-102-N,59098,Peugeot,3008,wit
+DL-488-Z,38860,Mercedes-Benz,A-Class,zilver
+LKT-69-J,33755,Opel,Astra,blauw
+51-BPH-5,68668,Volvo,V40,wit
+92-LRV-7,92875,Fiat,Tipo,rood
+B-135-NV,28815,BMW,X1,rood
+KSB-10-F,51282,Renault,Captur,zilver
+KG-965-J,66795,Ford,Focus,blauw
+43-SNS-5,96113,Volkswagen,Passat,rood
+ZR-646-X,34212,Ford,Kuga,grijs
+RJ-636-K,46372,Skoda,Fabia,groen
+B-490-SJ,67920,Tesla,Model 3,zilver
+96-XRK-1,70957,Volvo,XC40,blauw
+JH-576-B,62617,Hyundai,Tucson,grijs
+TDJ-73-V,43098,Skoda,Kodiaq,zwart
+89-ZBH-4,31142,Peugeot,3008,blauw
+JPN-59-J,62502,Kia,Picanto,zilver
+VB-284-P,21604,Volvo,V40,groen
+PV-685-Z,29939,BMW,3 Series,zwart
+JHT-66-V,61913,Ford,Focus,rood
+DHB-51-Z,65731,BMW,X1,blauw
+ZSN-07-J,67369,Tesla,Model 3,grijs
+24-DBL-6,98053,Volkswagen,ID.3,blauw
+B-707-ND,81200,Peugeot,208,zilver
+ZB-904-H,40953,Tesla,Model Y,zilver
+N-422-VL,84994,Kia,Niro,rood
+L-443-VZ,78037,Hyundai,Tucson,grijs
+39-VSL-7,98128,Ford,Kuga,zilver
+GL-808-N,34908,Fiat,Panda,wit
+FH-252-Z,70666,Ford,Kuga,wit
+L-465-FV,89481,Volkswagen,Polo,rood
+NFH-67-G,57687,BMW,3 Series,zwart
+HNS-97-J,87090,Mercedes-Benz,A-Class,grijs
+P-452-GN,80868,Hyundai,i20,zwart
+T-920-KH,72698,Volkswagen,Up,blauw
+74-RDX-0,25648,Volkswagen,Polo,geel
+38-TRH-3,72613,BMW,1 Series,grijs
+PD-183-B,23006,Kia,Sportage,wit
+22-LVL-0,55462,Ford,Focus,zilver
+RK-452-V,14121,Hyundai,Tucson,wit
+VRK-36-X,47544,Opel,Corsa,zwart
+57-XDR-6,35291,Renault,Captur,zwart

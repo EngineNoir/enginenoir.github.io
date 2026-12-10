@@ -1,0 +1,52 @@
+/*
+ * js/sql/text.js: interface texts of the SQL murder mysteries, in English and Dutch.
+ * Use them with SQ.t("key", { name: value }).
+ */
+window.SQ = window.SQ || {};
+
+Object.assign((SQ.TEXT = SQ.TEXT || {}), {
+  navHome: { en: "Start", nl: "Start" },
+  navGuide: { en: "SQL guide", nl: "SQL-uitleg" },
+  navCase: { en: "Case {n}", nl: "Zaak {n}" },
+  inThisGuide: { en: "In this guide", nl: "In deze uitleg" },
+  step: { en: "Step {n}", nl: "Stap {n}" },
+  sqlNeeded: { en: "SQL", nl: "SQL" },
+  yourAnswer: { en: "Your answer", nl: "Je antwoord" },
+  check: { en: "Check", nl: "Controleer" },
+  checking: { en: "Checking…", nl: "Bezig met controleren…" },
+  correct: { en: "Correct! On to the next step.", nl: "Goed! Door naar de volgende stap." },
+  correctLast: { en: "Correct! Case closed.", nl: "Goed! De zaak is opgelost." },
+  wrong: { en: "That is not right yet. Look at your query again: are the conditions exactly right?", nl: "Dat klopt nog niet. Kijk nog eens naar je query: kloppen de voorwaarden precies?" },
+  empty: { en: "Type an answer first.", nl: "Typ eerst een antwoord." },
+  solved: { en: "Solved", nl: "Opgelost" },
+  skipped: { en: "Skipped", nl: "Overgeslagen" },
+  locked: { en: "Solve step {n} first.", nl: "Los eerst stap {n} op." },
+  hint: { en: "Hint {n}", nl: "Hint {n}" },
+  showHint: { en: "Show hint {n}", nl: "Toon hint {n}" },
+  skip: { en: "Skip this step", nl: "Sla deze stap over" },
+  skipNote: { en: "You skipped this step. You can still come back and check an answer.", nl: "Je hebt deze stap overgeslagen. Je kunt later alsnog een antwoord controleren." },
+  progress: { en: "{done} of {total} steps", nl: "{done} van {total} stappen" },
+  resetCase: { en: "Start this case again", nl: "Begin opnieuw aan deze zaak" },
+  resetConfirm: { en: "Really forget your progress in this case?", nl: "Weet je zeker dat je je voortgang in deze zaak wilt wissen?" },
+  noCrypto: {
+    en: "Answers can't be checked here: this browser blocks the secure functions that are needed (open the page via https://).",
+    nl: "Antwoorden kunnen hier niet gecontroleerd worden: deze browser blokkeert de beveiligde functies die nodig zijn (open de pagina via https://).",
+  },
+  downloads: { en: "Downloads", nl: "Downloads" },
+  table: { en: "Table", nl: "Tabel" },
+  rows: { en: "rows", nl: "rijen" },
+  columns: { en: "Columns", nl: "Kolommen" },
+  download: { en: "Download", nl: "Download" },
+  relations: { en: "How the tables are connected", nl: "Hoe de tabellen verbonden zijn" },
+  column: { en: "Column", nl: "Kolom" },
+  refersTo: { en: "refers to", nl: "verwijst naar" },
+  example: { en: "Example", nl: "Voorbeeld" },
+  result: { en: "Result", nl: "Resultaat" },
+  key: { en: "Remember", nl: "Onthoud" },
+  careful: { en: "Watch out", nl: "Let op" },
+  tip: { en: "Tip", nl: "Tip" },
+  story: { en: "The story so far", nl: "Het verhaal tot nu toe" },
+  epilogue: { en: "Case closed", nl: "Zaak gesloten" },
+  notFound: { en: "This page does not exist.", nl: "Deze pagina bestaat niet." },
+  answerFormat: { en: "Answer", nl: "Antwoord" },
+});
