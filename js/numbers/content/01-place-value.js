@@ -19,7 +19,7 @@ NB.topics.push({
         nl: "In 407 betekent de 4 niet vier: hij betekent vier honderdtallen. Waar een cijfer staat, bepaalt wat het waard is. Dat heet **plaatswaarde**. Van rechts naar links zijn de plaatsen 1, 10, 100, 1000, … waard: elke plaats is tien keer zoveel waard als de plaats rechts ervan.",
       },
     },
-    { p: { en: "`407 = 4 × 100 + 0 × 10 + 7 × 1 = 4 × 10² + 0 × 10¹ + 7 × 10⁰`", nl: "`407 = 4 × 100 + 0 × 10 + 7 × 1 = 4 × 10² + 0 × 10¹ + 7 × 10⁰`" } },
+    { formula: "407 = 4 × 100 + 0 × 10 + 7 × 1 = 4 × 10^2 + 0 × 10^1 + 7 × 10^0" },
     {
       p: {
         en: "The number 10 here is the **base** (also called the radix). We have ten digits, 0 to 9. When a place is full (after 9), it goes back to 0 and the next place goes up by one. That is what happens when 9 becomes 10, or 199 becomes 200.",
@@ -39,19 +39,19 @@ NB.topics.push({
     { h: { en: "Other bases", nl: "Andere grondtallen" } },
     {
       p: {
-        en: "Nothing about this needs ten. In **base b** you have b digits, from 0 to b − 1, and the places are worth 1, b, b², b³, …. Each place is worth b times the place to its right.",
-        nl: "Hier is niets aan dat tien nodig heeft. In **grondtal b** heb je b cijfers, van 0 tot en met b − 1, en zijn de plaatsen 1, b, b², b³, … waard. Elke plaats is b keer zoveel waard als de plaats rechts ervan.",
+        en: "Nothing about this needs ten. In **base b** you have b digits, from 0 to b − 1, and the places are worth 1, b, b^2, b^3 and so on. Each place is worth b times the place to its right.",
+        nl: "Dit werkt niet alleen met tien. In **grondtal b** heb je b cijfers, van 0 tot en met b − 1, en zijn de plaatsen 1, b, b^2, b^3 enzovoort waard. Elke plaats is b keer zoveel waard als de plaats rechts ervan.",
       },
     },
     {
       table: {
         caption: { en: "The first places in four bases", nl: "De eerste plaatsen in vier grondtallen" },
-        head: [{ en: "Base", nl: "Grondtal" }, { en: "Digits", nl: "Cijfers" }, "b³", "b²", "b¹", "b⁰"],
+        head: [{ en: "Base", nl: "Grondtal" }, { en: "Digits", nl: "Cijfers" }, "b^3", "b^2", "b^1", "b^0"],
         rows: [
           [{ en: "2 (binary)", nl: "2 (binair)" }, "0 1", "8", "4", "2", "1"],
           [{ en: "8 (octal)", nl: "8 (octaal)" }, "0 … 7", "512", "64", "8", "1"],
           [{ en: "10 (decimal)", nl: "10 (decimaal)" }, "0 … 9", "1000", "100", "10", "1"],
-          [{ en: "16 (hexadecimal)", nl: "16 (hexadecimaal)" }, "0 … 9 A … F", "4096", "256", "16", "1"],
+          [{ en: "16 (hexadecimal)", nl: "16 (hexadecimaal)" }, "0 … 9, A … F", "4096", "256", "16", "1"],
         ],
       },
     },
@@ -71,8 +71,8 @@ NB.topics.push({
     { h: { en: "Writing the base", nl: "Het grondtal opschrijven" } },
     {
       p: {
-        en: "Because `101` can mean three different numbers, we write the base as a small number below: 101_2. In program code there is no room for that, so programming languages use a **prefix**:",
-        nl: "Omdat `101` drie verschillende getallen kan zijn, schrijven we het grondtal klein eronder: 101_2. In programmacode is daar geen ruimte voor, dus programmeertalen gebruiken een **voorvoegsel**:",
+        en: "Because `101` can mean three different numbers, we write the base as a small number at the bottom right: 101_2. In program code there is no room for that, so programming languages use a **prefix**:",
+        nl: "Omdat `101` drie verschillende getallen kan zijn, schrijven we het grondtal klein rechtsonder: 101_2. In programmacode is daar geen ruimte voor, dus programmeertalen gebruiken een **voorvoegsel**:",
       },
     },
     {
@@ -80,7 +80,7 @@ NB.topics.push({
         head: [{ en: "Base", nl: "Grondtal" }, { en: "Prefix", nl: "Voorvoegsel" }, { en: "Example", nl: "Voorbeeld" }, { en: "Value", nl: "Waarde" }],
         rows: [
           ["2", "`0b`", "`0b1010`", "10"],
-          ["8", "`0o` (Python), `0` (C)", "`0o17`", "15"],
+          ["8", { en: "`0o` (Python, JavaScript), `0` (C, Java)", nl: "`0o` (Python, JavaScript), `0` (C, Java)" }, "`0o17`", "15"],
           ["16", "`0x`", "`0xFF`", "255"],
           [{ en: "16 (colours)", nl: "16 (kleuren)" }, "`#`", "`#FF8800`", { en: "3 bytes", nl: "3 bytes" }],
         ],
@@ -89,8 +89,8 @@ NB.topics.push({
     { h: { en: "From any base to decimal", nl: "Van elk grondtal naar decimaal" } },
     {
       p: {
-        en: "To find what a number is worth, do what you did with 407: multiply every digit by the value of its place, then add everything up. Number the places from the right, starting at 0.",
-        nl: "Om te weten wat een getal waard is, doe je hetzelfde als bij 407: vermenigvuldig elk cijfer met de waarde van zijn plaats en tel alles op. Nummer de plaatsen van rechts, beginnend bij 0.",
+        en: "To find what a number is worth, do what you did with 407: multiply every digit by the value of its place, then add everything up. Number the places from the right, starting at 0: place n is worth base^n.",
+        nl: "Om te weten wat een getal waard is, doe je hetzelfde als bij 407: vermenigvuldig elk cijfer met de waarde van zijn plaats en tel alles op. Nummer de plaatsen van rechts, beginnend bij 0: plaats n is grondtal^n waard.",
       },
     },
     { steps: () => NB.num.toDecimal("1011", 2), title: { en: "1011_2 to decimal", nl: "1011_2 naar decimaal" } },
@@ -101,9 +101,9 @@ NB.topics.push({
       title: { en: "Place values of any number", nl: "Plaatswaarden van elk getal" },
       options: { base: 2, value: "101101" },
       tryThis: [
-        { en: "Type `11111111` in base 2. Does 255 look familiar?", nl: "Typ `11111111` in grondtal 2. Komt 255 je bekend voor?" },
+        { en: "Type `11111111` in base 2: eight 1s. You will meet this number again and again.", nl: "Typ `11111111` in grondtal 2: acht enen. Dit getal kom je nog vaak tegen." },
         { en: "Type `100` in base 2, 8, 10 and 16. What do you notice?", nl: "Typ `100` in grondtal 2, 8, 10 en 16. Wat valt je op?" },
-        { en: "Type `ZZ` in base 36.", nl: "Typ `ZZ` in grondtal 36." },
+        { en: "Type `ZZ` in base 36. Which number is it?", nl: "Typ `ZZ` in grondtal 36. Welk getal is het?" },
       ],
     },
     {

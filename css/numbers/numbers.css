@@ -304,6 +304,7 @@ code {
 .nb-stats strong { font-family: var(--nb-mono); color: var(--text); font-weight: 600; }
 
 .nb-stat { min-height: 1.5em; color: var(--text); }
+.nb-stat:empty { display: none; }
 
 .nb-details summary { cursor: pointer; color: var(--text-dim); }
 
@@ -327,6 +328,11 @@ code {
 .nb-table td { overflow-wrap: anywhere; }
 .nb-table td code,
 .nb-table th code { overflow-wrap: normal; white-space: nowrap; }
+
+/* Powers and bases: 2^10 and 1011_2 in the texts. line-height 0 keeps the lines evenly spaced. */
+.nb-app sup,
+.nb-app sub { font-size: 0.7em; line-height: 0; }
+.nb-formula { font-size: 1.05rem; font-variant-numeric: tabular-nums; padding: 0.5rem 0.8rem; background: var(--surface); border-left: 2px solid var(--line-strong); max-width: 44rem; overflow-wrap: anywhere; }
 
 /* A number with its base: 1011₂ */
 .nb-num { font-family: var(--nb-mono); font-size: 0.95em; white-space: nowrap; }
@@ -412,12 +418,14 @@ code {
 @keyframes nb-roll { from { transform: translateY(-0.35rem); opacity: 0.4; } to { transform: none; opacity: 1; } }
 
 /* Bits you can click */
-.nb-bits { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.nb-bits { display: flex; flex-wrap: nowrap; gap: 0.25rem; width: max-content; }
 .nb-bit {
   display: grid;
   justify-items: center;
   gap: 0.15rem;
-  min-width: 2.6rem;
+  flex: none;
+  /* the same width for every bit: room for the longest weight (set by the widget) */
+  width: max(2.6rem, calc(var(--nb-bit-chars, 3) * 0.45rem + 0.9rem));
   padding: 0.35rem 0.2rem;
   font: inherit;
   color: var(--text-dim);
@@ -538,7 +546,7 @@ code {
   .nb-example { padding: 0.8rem; margin-left: -0.5rem !important; margin-right: -0.5rem !important; }
   .nb-exercises { padding-left: 1.2rem; }
   .nb-exercise { padding: 0.6rem; }
-  .nb-bit { min-width: 2.2rem; }
+  .nb-bit { width: max(2.2rem, calc(var(--nb-bit-chars, 3) * 0.45rem + 0.6rem)); }
   .nb-bit.is-nibble { margin-right: 0.25rem; }
 }
 

@@ -32,10 +32,11 @@ NB.addText({
   stAddColCarry: { en: ", carry {carry}", nl: ", onthoud {carry}" },
   stAddColIn: { en: " + {c} (carried)", nl: " + {c} (onthouden)" },
   stAddBig: { en: " ({sum} = {q} × {base} + {digit})", nl: " ({sum} = {q} × {base} + {digit})" },
-  stSubCol: { en: "Column {n}: {x}{b} − {y}{lend} = {diff}", nl: "Kolom {n}: {x}{b} − {y}{lend} = {diff}" },
-  stSubColIn: { en: " − 1 (lent to the right)", nl: " − 1 (uitgeleend naar rechts)" },
-  stSubLend: { en: " → too small: borrow {base} from the next column, so {used} − {y}", nl: " → te klein: leen {base} van de volgende kolom, dus {used} − {y}" },
-  stInDecimal: { en: "(numbers in this column written in decimal)", nl: "(getallen in deze kolom in het decimaal geschreven)" },
+  stSubCol: { en: "Column {n}: {lent}{rest}", nl: "Kolom {n}: {lent}{rest}" },
+  stSubColIn: { en: "{x} − 1 (lent to the column on the right) = {top}; ", nl: "{x} − 1 (uitgeleend aan de kolom rechts) = {top}; " },
+  stSubLend: { en: "{top} is smaller than {y}, so borrow 1 from the next column, worth {base} here: {top} + {base} − {y} = {diff}", nl: "{top} is kleiner dan {y}, dus leen 1 van de volgende kolom, hier {base} waard: {top} + {base} − {y} = {diff}" },
+  stSubPlain: { en: "{top} − {y} = {diff}", nl: "{top} − {y} = {diff}" },
+  stInDecimal: { en: "The sums in these steps are written in decimal.", nl: "De sommen in deze stappen staan in het decimaal." },
   stMultiply: { en: "Multiply by each digit of the bottom number, shifted one place to the left each time, then add the rows:", nl: "Vermenigvuldig met elk cijfer van het onderste getal, elke keer één plaats naar links verschoven, en tel de rijen op:" },
   stMulBinary: { en: "In binary this is easy: a 1 copies the top number, a 0 gives nothing.", nl: "In het binair is dit makkelijk: een 1 kopieert het bovenste getal, een 0 geeft niets." },
   stRow: { en: "× {digit}, shifted {shift}", nl: "× {digit}, {shift} verschoven" },
@@ -50,24 +51,27 @@ NB.addText({
   stDecodeNegative: { en: "The first bit is 1, so the number is negative. Flip all bits and add 1 to find how negative:", nl: "Het eerste bit is 1, dus het getal is negatief. Draai alle bits om en tel 1 op om te vinden hoe negatief:" },
   stDecodeResult: { en: "So the value is −{magnitude}.", nl: "De waarde is dus −{magnitude}." },
   stDecodeWeights: { en: "Or: the first bit counts negative ({weight}), the others positive:", nl: "Of: het eerste bit telt negatief ({weight}), de andere positief:" },
-  stUtfRange: { en: "{cp} is at most {max}, so UTF-8 uses {n} byte(s) with this pattern:", nl: "{cp} is hoogstens {max}, dus UTF-8 gebruikt {n} byte(s) met dit patroon:" },
+  stUtfRange: { en: "{cp} is between {min} and {max}, so UTF-8 uses {n} with this pattern:", nl: "{cp} ligt tussen {min} en {max}, dus UTF-8 gebruikt {n} met dit patroon:" },
+  stOneByte: { en: "1 byte", nl: "1 byte" },
+  stBytes: { en: "{n} bytes", nl: "{n} bytes" },
   stUtfBits: { en: "Write the code point in binary with {n} bits:", nl: "Schrijf het codepunt binair met {n} bits:" },
   stUtfFill: { en: "Fill the x's from left to right with these bits:", nl: "Vul de x'en van links naar rechts met deze bits:" },
-  stUtfBytes: { en: "The bytes in hex: {answer}", nl: "De bytes in hex: {answer}" },
   stHexToRgb: { en: "Split into three pairs (red, green, blue). Each pair is one byte: first digit × 16 + second digit.", nl: "Splits in drie paren (rood, groen, blauw). Elk paar is één byte: eerste cijfer × 16 + tweede cijfer." },
   stRgbToHex: { en: "Each channel is one byte (0–255) = two hex digits: divide by 16; the quotient is the first digit, the remainder the second.", nl: "Elk kanaal is één byte (0–255) = twee hexcijfers: deel door 16; het quotiënt is het eerste cijfer, de rest het tweede." },
   stRed: { en: "red", nl: "rood" },
   stGreen: { en: "green", nl: "groen" },
   stBlue: { en: "blue", nl: "blauw" },
   stAnswer: { en: "Answer", nl: "Antwoord" },
+  stBetween: { en: "Result of this step", nl: "Uitkomst van deze stap" },
 });
 
 NB.steps = function (solution) {
   const N = NB.num;
   const code = (text) => NB.el("code", { text: String(text) });
   const num = (value, base) => NB.el("span", { class: "nb-num" }, String(value), NB.el("sub", { text: String(base) }));
-  const answer = (value, base) => NB.el("p", { class: "nb-step-answer" }, NB.el("strong", { text: NB.t("stAnswer") + ": " }), base ? num(value, base) : code(value));
-  const p = (key, vars) => NB.el("p", null, NB.t(key, vars));
+  const answer = (value, base) => NB.el("p", { class: "nb-step-answer" }, NB.el("strong", { text: NB.t("stAnswer") + ": " }), base ? num(value, base) : code(String(value).replace(/^-/, "−")));
+  const p = (key, vars) => NB.el("p", null, NB.rich(NB.t(key, vars))); // rich: 2^4 becomes 2⁴
+  const minus = (v) => String(v).replace(/-/g, "−"); // a real minus sign, not a hyphen
   const table = (head, rows, cls) =>
     NB.el(
       "div",
@@ -91,7 +95,13 @@ NB.steps = function (solution) {
     const row = NB.el(
       "div",
       { class: "nb-groups" },
-      s.groups.map((g) => NB.el("div", { class: "nb-group" }, NB.el("code", { class: "nb-group-bits", text: g.bits }), NB.el("span", { class: "nb-group-arrow", text: s.direction === "pack" ? "↓" : "↑" }), NB.el("code", { class: "nb-group-digit", text: g.digit + (g.value > 9n ? ` (${g.value})` : "") })))
+      s.groups.map((g) => {
+        // Always read from top to bottom: bits ↓ digit when packing, digit ↓ bits when unpacking.
+        const bits = NB.el("code", { class: "nb-group-bits", text: g.bits });
+        const digit = NB.el("code", { class: "nb-group-digit", text: g.digit + (g.value > 9n ? ` (${g.value})` : "") });
+        const arrow = NB.el("span", { class: "nb-group-arrow", text: "↓" });
+        return NB.el("div", { class: "nb-group" }, s.direction === "pack" ? [bits, arrow, digit] : [digit, arrow, bits]);
+      })
     );
     return [intro, row, p("stJoined", { answer: s.answer }), answer(s.answer, s.to)];
   }
@@ -123,7 +133,7 @@ NB.steps = function (solution) {
       )
     );
     const n = s.cols.length;
-    const big = s.base > 10;
+    const big = s.base !== 10;
     const explain = s.cols
       .map((c, i) => {
         const nr = n - i;
@@ -139,7 +149,13 @@ NB.steps = function (solution) {
             carry: c.carryOut ? NB.t("stAddColCarry", { carry: c.carryOut }) : "",
           });
         }
-        return NB.t("stSubCol", { n: nr, x: c.x, b: c.borrowIn ? NB.t("stSubColIn") : "", y: c.y, lend: c.borrowOut ? NB.t("stSubLend", { base: s.base, used: c.used, y: c.y }) : "", diff: `${c.diff}` + (c.diff > 9n ? ` → ${c.digit}` : "") });
+        const top = String(c.x - c.borrowIn).replace("-", "−");
+        const diff = `${c.diff}` + (c.diff > 9n ? ` → ${c.digit}` : "");
+        return NB.t("stSubCol", {
+          n: nr,
+          lent: c.borrowIn ? NB.t("stSubColIn", { x: c.x, top }) : "",
+          rest: NB.t(c.borrowOut ? "stSubLend" : "stSubPlain", { top, y: c.y, base: s.base, diff }),
+        });
       })
       .reverse();
     return [p("stColumns"), NB.el("div", { class: "nb-scroll" }, grid), NB.el("ol", { class: "nb-explain" }, explain.map((x) => NB.el("li", { text: x }))), big ? NB.el("p", { class: "nb-muted", text: NB.t("stInDecimal") }) : null, answer(s.answer, s.base)];
@@ -159,7 +175,7 @@ NB.steps = function (solution) {
 
   function twos(s) {
     if (s.mode === "encode") {
-      if (s.overflow) return [p("stTwosOverflow", { value: s.value, bits: s.bits, min: s.min, max: s.max })];
+      if (s.overflow) return [p("stTwosOverflow", { value: minus(s.value), bits: s.bits, min: minus(s.min), max: s.max })];
       if (s.positive) return [p("stTwosPositive", { value: s.value, bits: s.bits }), answer(s.answer)];
       const row = (label, bits) => NB.el("tr", null, NB.el("th", { scope: "row", text: label }), NB.el("td", null, code(bits)));
       return [
@@ -167,18 +183,20 @@ NB.steps = function (solution) {
         answer(s.answer),
       ];
     }
-    const weights = NB.el("p", { class: "nb-mono nb-small" }, s.weights.filter((w) => w.bit === "1").map((w) => String(w.weight)).join(" + ").replace(/\+ -/g, "− ") + ` = ${s.value}`);
+    const weights = NB.el("p", { class: "nb-mono nb-small" }, s.weights.filter((w) => w.bit === "1").map((w) => String(w.weight)).join(" + ").replace(/\+ -/g, "− ").replace(/^-/, "−") + ` = ${minus(s.value)}`);
     if (!s.negative) return [p("stDecodePositive", { value: s.value }), answer(s.answer)];
     const row = (label, bits) => NB.el("tr", null, NB.el("th", { scope: "row", text: label }), NB.el("td", null, code(bits)));
     return [
       p("stDecodeNegative"),
       table(null, [row(NB.t("stTwosBack1"), s.inverted), row(NB.t("stTwosBack2"), N.format(s.magnitude, 2, { width: s.bits }) + ` = ${s.magnitude}`)], "is-twos"),
       p("stDecodeResult", { magnitude: s.magnitude }),
-      p("stDecodeWeights", { weight: s.weights[0].weight }),
+      p("stDecodeWeights", { weight: minus(s.weights[0].weight) }),
       weights,
       answer(s.answer),
     ];
   }
+
+  const UTF8_MIN = { 1: 0, 2: 0x80, 3: 0x800, 4: 0x10000 }; // first code point of each row of the UTF-8 table
 
   function utf8(s) {
     const range = s.range;
@@ -188,12 +206,11 @@ NB.steps = function (solution) {
       s.bytes.map((b) => NB.el("div", { class: "nb-utf8-byte" }, NB.el("code", { class: "nb-utf8-pattern", text: b.pattern }), NB.el("code", null, NB.el("span", { class: "nb-prefix", text: b.prefix }), NB.el("span", { class: "nb-payload", text: b.payload })), NB.el("code", { class: "nb-utf8-hex", text: b.hex })))
     );
     return [
-      p("stUtfRange", { cp: N.hexCode(s.codePoint), max: N.hexCode(range.max), n: range.bytes }),
+      p("stUtfRange", { cp: N.hexCode(s.codePoint), min: N.hexCode(UTF8_MIN[range.bytes]), max: N.hexCode(range.max), n: range.bytes === 1 ? NB.t("stOneByte") : NB.t("stBytes", { n: range.bytes }) }),
       p("stUtfBits", { n: range.payload }),
       NB.el("p", null, code(s.bitsText)),
       p("stUtfFill"),
       bytes,
-      p("stUtfBytes", { answer: s.answer }),
       answer(s.answer),
     ];
   }
@@ -239,7 +256,11 @@ NB.steps = function (solution) {
       solution.parts.map((part, i) => {
         const from = part.kind === "places" || part.direction === "unpack" ? part.from || part.base : part.from || 10;
         const to = part.kind === "division" ? part.base : part.kind === "places" ? 10 : part.to;
-        return NB.el("section", { class: "nb-step-part" }, NB.el("h4", { text: NB.t("stVia", { n: i + 1, from: part.kind === "places" ? part.base : from, to }) }), one(part));
+        const node = NB.el("section", { class: "nb-step-part" }, NB.el("h4", { text: NB.t("stVia", { n: i + 1, from: part.kind === "places" ? part.base : from, to }) }), one(part));
+        // Only the last step gives the answer; the step before it gives an in-between result.
+        const label = i < solution.parts.length - 1 && node.querySelector(".nb-step-answer strong");
+        if (label) label.textContent = NB.t("stBetween") + ": ";
+        return node;
       })
     );
   }

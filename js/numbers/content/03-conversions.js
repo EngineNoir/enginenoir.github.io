@@ -70,8 +70,8 @@ NB.topics.push({
       options: { value: "157", from: 10, to: 2 },
       tryThis: [
         { en: "Convert your year of birth to binary and to hexadecimal.", nl: "Reken je geboortejaar om naar binair en naar hexadecimaal." },
-        { en: "Convert `ZZ` from base 36 to base 10. Which number is it, and why?", nl: "Reken `ZZ` om van grondtal 36 naar grondtal 10. Welk getal is het, en waarom?" },
-        { en: "Convert 1000 to base 7, then press swap.", nl: "Reken 1000 om naar grondtal 7 en druk dan op omdraaien." },
+        { en: "Convert 255 to base 2, base 4 and base 16. What do you notice?", nl: "Reken 255 om naar grondtal 2, grondtal 4 en grondtal 16. Wat valt je op?" },
+        { en: "Convert 1000 to base 7, then press swap. What happens?", nl: "Reken 1000 om naar grondtal 7 en druk dan op omdraaien. Wat gebeurt er?" },
       ],
     },
     { exercises: { types: ["convert"], options: { convert: { from: "common", to: "common" } }, count: 4, level: 2 }, title: { en: "Mixed conversions", nl: "Gemengd omrekenen" } },

@@ -59,7 +59,7 @@ NB.widgets.colour = function (options) {
         { class: "nb-steps-table nb-colour-table" },
         NB.el("tbody", null, s.channels.map((c, i) => NB.el("tr", null, NB.el("th", { scope: "row", text: names[i] }), NB.el("td", { class: "nb-mono", text: String(c.value) }), NB.el("td", { class: "nb-mono", text: N.format(c.value, 2, { width: 8, group: 4 }) }), NB.el("td", { class: "nb-mono", text: c.pair }))))
       ),
-      NB.el("p", { class: "nb-muted nb-small", text: NB.t("colourBytes", { count: (2 ** 24).toLocaleString(NB.lang === "nl" ? "nl-NL" : "en-GB") }) })
+      NB.el("p", { class: "nb-muted nb-small", text: NB.t("colourBytes", { count: "16 777 216" }) })
     );
     NB.fill(steps, NB.el("details", { class: "nb-details" }, NB.el("summary", { text: NB.t("showSteps") }), NB.steps(s)));
   }

@@ -15,8 +15,8 @@ NB.topics.push({
     { h: { en: "Three bytes", nl: "Drie bytes" } },
     {
       p: {
-        en: "Each **channel** (red, green, blue) is one byte: a number from 0 (off) to 255 (as bright as possible). Together that is 3 bytes = 24 bits, which gives 2²⁴ = 16 777 216 different colours. This is the RGB colour model.",
-        nl: "Elk **kanaal** (rood, groen, blauw) is één byte: een getal van 0 (uit) tot en met 255 (zo fel mogelijk). Samen is dat 3 bytes = 24 bits, en dat geeft 2²⁴ = 16 777 216 verschillende kleuren. Dit is het RGB-kleurmodel.",
+        en: "Each **channel** (red, green, blue) is one byte: a number from 0 (off) to 255 (as bright as possible). Together that is 3 bytes = 24 bits, which gives 2^24 = 16 777 216 different colours. This is the RGB colour model.",
+        nl: "Elk **kanaal** (rood, groen, blauw) is één byte: een getal van 0 (uit) tot en met 255 (zo fel mogelijk). Samen is dat 3 bytes = 24 bits, en dat geeft 2^24 = 16 777 216 verschillende kleuren. Dit is het RGB-kleurmodel.",
       },
     },
     {
@@ -34,8 +34,8 @@ NB.topics.push({
       tryThis: [
         { en: "Make yellow. Which two lights do you need? (Light mixes differently from paint.)", nl: "Maak geel. Welke twee lampjes heb je nodig? (Licht mengt anders dan verf.)" },
         { en: "Set all three channels to the same value. What kind of colour do you always get?", nl: "Zet alle drie de kanalen op dezelfde waarde. Wat voor kleur krijg je altijd?" },
-        { en: "Type `#F80`. Which 6-digit code does it become?", nl: "Typ `#F80`. Welke code van 6 cijfers wordt het?" },
-        { en: "Change red from 255 to 254. Can you see the difference?", nl: "Verander rood van 255 naar 254. Zie je het verschil?" },
+        { en: "Type `#F80`. Which 6-digit code does it become?", nl: "Typ `#F80`. Welke code van 6 hexcijfers wordt het?" },
+        { en: "Make a colour, then change one channel by 1. Can you see the difference?", nl: "Maak een kleur en verander dan één kanaal met 1. Zie je het verschil?" },
       ],
     },
     {
@@ -57,8 +57,8 @@ NB.topics.push({
     },
     {
       note: {
-        en: "You can often guess a colour from its code: look at which pair is biggest. `#E0F0FF` has three high values, so it is very light, with a little more blue: a pale blue. `#203040` has three low values, so it is dark.",
-        nl: "Vaak kun je een kleur raden uit de code: kijk welk paar het grootst is. `#E0F0FF` heeft drie hoge waarden, dus het is heel licht, met iets meer blauw: lichtblauw. `#203040` heeft drie lage waarden, dus het is donker.",
+        en: "You can often guess a colour from its code: look at how big the three pairs are, and which one is biggest. `#E0F0FF` has three high values, so it is very light, with a little more blue: a pale blue. `#203040` has three low values, so it is dark.",
+        nl: "Vaak kun je een kleur raden uit de code: kijk hoe groot de drie paren zijn, en welk paar het grootst is. `#E0F0FF` heeft drie hoge waarden, dus het is heel licht, met iets meer blauw: lichtblauw. `#203040` heeft drie lage waarden, dus het is donker.",
       },
       kind: "think",
       title: { en: "Reading a code", nl: "Een code lezen" },
@@ -67,8 +67,8 @@ NB.topics.push({
     { h: { en: "Short codes and transparency", nl: "Korte codes en transparantie" } },
     {
       p: {
-        en: "**Short codes:** `#F80` is short for `#FF8800`: every digit is written twice. This only works for colours whose pairs are two of the same digit, so it can make 16 × 16 × 16 = 4096 colours.",
-        nl: "**Korte codes:** `#F80` is kort voor `#FF8800`: elk cijfer wordt twee keer geschreven. Dat kan alleen bij kleuren waarvan elk paar uit twee dezelfde cijfers bestaat, dus het kan 16 × 16 × 16 = 4096 kleuren maken.",
+        en: "**Short codes:** `#F80` is short for `#FF8800`: every digit is written twice. This only works for colours whose pairs are two of the same digit, so only 16 × 16 × 16 = 4096 colours can be written this way.",
+        nl: "**Korte codes:** `#F80` is kort voor `#FF8800`: elk cijfer wordt twee keer geschreven. Dat kan alleen bij kleuren waarvan elk paar uit twee dezelfde cijfers bestaat, dus zo kun je maar 16 × 16 × 16 = 4096 kleuren schrijven.",
       },
     },
     {
@@ -79,8 +79,8 @@ NB.topics.push({
     },
     {
       p: {
-        en: "**How big is a photo?** A full-HD screen has 1920 × 1080 = 2 073 600 pixels. At 3 bytes per pixel, one image is 6 220 800 bytes ≈ 6.2 MB. A film at 30 images per second would need about 187 MB per second. That is why images and video are compressed (for example as JPEG, PNG or H.264).",
-        nl: "**Hoe groot is een foto?** Een full-hd-scherm heeft 1920 × 1080 = 2 073 600 pixels. Met 3 bytes per pixel is één beeld 6 220 800 bytes ≈ 6,2 MB. Een film met 30 beelden per seconde zou ongeveer 187 MB per seconde nodig hebben. Daarom worden beelden en video gecomprimeerd (bijvoorbeeld als JPEG, PNG of H.264).",
+        en: "**How big is one screen image?** A full-HD screen has 1920 × 1080 = 2 073 600 pixels. At 3 bytes per pixel, one image is 6 220 800 bytes ≈ 6.2 MB. A film at 30 images per second would need about 187 MB per second. That is why images and video are compressed (for example as JPEG, PNG or H.264).",
+        nl: "**Hoe groot is één schermbeeld?** Een full-hd-scherm heeft 1920 × 1080 = 2 073 600 pixels. Met 3 bytes per pixel is één beeld 6 220 800 bytes ≈ 6,2 MB. Een film met 30 beelden per seconde zou ongeveer 187 MB per seconde nodig hebben. Daarom worden beelden en video gecomprimeerd (bijvoorbeeld als JPEG, PNG of H.264).",
       },
     },
     { exercises: { types: ["hexToRgb", "rgbToHex"], count: 4, level: 3 }, title: { en: "Harder colours", nl: "Moeilijkere kleuren" } },

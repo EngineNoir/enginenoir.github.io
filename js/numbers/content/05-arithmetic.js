@@ -16,7 +16,7 @@ NB.topics.push({
     {
       p: {
         en: "Write the numbers under each other, lined up on the right. Add column by column, from right to left. If a column adds up to the base or more, write down what is left after subtracting the base, and **carry** 1 to the next column. (A column can carry more than 1 when you add more than two numbers.)",
-        nl: "Schrijf de getallen onder elkaar, rechts uitgelijnd. Tel kolom voor kolom op, van rechts naar links. Is een kolom samen het grondtal of meer, schrijf dan op wat er overblijft na het grondtal eraf te halen, en **onthoud** 1 voor de volgende kolom. (Een kolom kan meer dan 1 doorgeven als je meer dan twee getallen optelt.)",
+        nl: "Schrijf de getallen onder elkaar, rechts uitgelijnd. Tel kolom voor kolom op, van rechts naar links. Is een kolom samen het grondtal of meer, schrijf dan op wat er overblijft na het grondtal eraf te halen, en **onthoud** 1 voor de volgende kolom. (Je kunt meer dan 1 moeten onthouden als je meer dan twee getallen optelt.)",
       },
     },
     {
@@ -34,8 +34,8 @@ NB.topics.push({
     { steps: () => NB.num.add(NB.num.parse("1011", 2), NB.num.parse("111", 2), 2), title: { en: "1011_2 + 111_2", nl: "1011_2 + 111_2" } },
     {
       p: {
-        en: "In hexadecimal you carry at 16. It helps to think of the digits in decimal: A + 7 = 10 + 7 = 17 = 16 + 1, so you write 1 and carry 1.",
-        nl: "In het hexadecimaal onthoud je bij 16. Het helpt om de cijfers decimaal te denken: A + 7 = 10 + 7 = 17 = 16 + 1, dus je schrijft 1 en onthoudt 1.",
+        en: "In hexadecimal you carry at 16. It helps to think of the digits in decimal: A + F = 10 + 15 = 25 = 16 + 9, so you write 9 and carry 1.",
+        nl: "In het hexadecimaal onthoud je bij 16. Het helpt om de cijfers decimaal te denken: A + F = 10 + 15 = 25 = 16 + 9, dus je schrijft 9 en onthoudt 1.",
       },
     },
     { steps: () => NB.num.add(0x3an, 0x2fn, 16), title: { en: "3A_16 + 2F_16", nl: "3A_16 + 2F_16" } },
@@ -59,15 +59,15 @@ NB.topics.push({
     { h: { en: "Multiplying", nl: "Vermenigvuldigen" } },
     {
       p: {
-        en: "Long multiplication also works in any base. In binary it is even easier, because you only ever multiply by 0 or 1: for every 1 in the second number, write down the first number shifted to the left; then add up those rows.",
-        nl: "Cijferend vermenigvuldigen werkt ook in elk grondtal. In het binair is het nog makkelijker, want je vermenigvuldigt alleen met 0 of 1: schrijf voor elke 1 in het tweede getal het eerste getal op, naar links geschoven; tel die rijen daarna op.",
+        en: "Long multiplication also works in any base. In binary it is even easier, because you only ever multiply by 0 or 1: for every 1 in the second number, write down the first number, shifted left by as many places as that 1 stands from the right end; then add up those rows.",
+        nl: "Cijferend vermenigvuldigen werkt ook in elk grondtal. In het binair is het nog makkelijker, want je vermenigvuldigt alleen met 0 of 1: schrijf voor elke 1 in het tweede getal het eerste getal op, zoveel plaatsen naar links geschoven als die 1 van de rechterkant af staat; tel die rijen daarna op.",
       },
     },
     { steps: () => NB.num.mul(NB.num.parse("1011", 2), NB.num.parse("101", 2), 2), title: { en: "1011_2 × 101_2", nl: "1011_2 × 101_2" } },
     {
       note: {
-        en: "Multiplying by the base adds a 0 at the end: 37 × 10 = 370, and 101_2 × 10_2 = 1010_2. In binary that is the same as shifting all bits one place to the left. Dividing by the base removes the last digit.",
-        nl: "Vermenigvuldigen met het grondtal zet een 0 achteraan: 37 × 10 = 370, en 101_2 × 10_2 = 1010_2. In het binair is dat hetzelfde als alle bits één plaats naar links schuiven. Delen door het grondtal haalt het laatste cijfer weg.",
+        en: "Multiplying by the base adds a 0 at the end: 37 × 10 = 370, and 101_2 × 10_2 = 1010_2. In binary that is the same as shifting all bits one place to the left. Dividing by the base and dropping the remainder removes the last digit: 375 ÷ 10 = 37, remainder 5.",
+        nl: "Vermenigvuldigen met het grondtal zet een 0 achteraan: 37 × 10 = 370, en 101_2 × 10_2 = 1010_2. In het binair is dat hetzelfde als alle bits één plaats naar links schuiven. Delen door het grondtal zonder de rest haalt het laatste cijfer weg: 375 ÷ 10 = 37, rest 5.",
       },
       kind: "think",
     },

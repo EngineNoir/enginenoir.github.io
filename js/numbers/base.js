@@ -28,7 +28,7 @@ window.NB = window.NB || {};
   function clean(text) {
     let s = String(text == null ? "" : text).trim().replace(/[\s_]/g, "").toUpperCase();
     let negative = false;
-    if (s.startsWith("-")) {
+    if (s.startsWith("-") || s.startsWith("−")) { // a hyphen or a real minus sign
       negative = true;
       s = s.slice(1);
     }
@@ -40,7 +40,7 @@ window.NB = window.NB || {};
   function parse(text, base) {
     let s = clean(text);
     let negative = false;
-    if (s.startsWith("-")) {
+    if (s.startsWith("-") || s.startsWith("−")) { // a hyphen or a real minus sign
       negative = true;
       s = s.slice(1);
     }
