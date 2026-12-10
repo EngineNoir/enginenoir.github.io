@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: de pagina (en de Python-worker, die dit beleid erft) mag alleen
+      scripts van deze site en de Pyodide-CDN uitvoeren, en alleen daarvandaan downloaden.
+      'wasm-unsafe-eval' laat de browser Pythons WebAssembly compileren; gewone JavaScript-eval blijft uit.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; worker-src blob:; connect-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python leren · EngineNoir</title>
+    <meta name="description" content="Leer Python stap voor stap: uitleg, uitvoerbare voorbeelden, een stap-voor-stap-tracer, quizzen, oefeningen met directe feedback en projectideeën." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="alternate" hreflang="en" href="learn.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/python/python.css" />
+  </head>
+
+  <!--
+    Python leren (Nederlandse versie). De andere taal: learn.html
+    Deze pagina bevat alleen het kader. Alles binnen #py-view wordt getekend door js/python/app.js
+    uit de lessen in js/python/content/. Zie README.md, "Learn Python".
+  -->
+  <body>
+    <a class="skip-link" href="#py-view">Naar de inhoud</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">EngineNoir</a>
+        <nav class="site-nav" aria-label="Hoofdmenu">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="learn.html" hreflang="en" lang="en" data-keep-hash>English</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="py-app">
+      <aside class="py-side" aria-label="Lessen">
+        <button class="py-menu-toggle btn btn-outline" type="button" aria-expanded="false" aria-controls="py-nav">Menu</button>
+        <nav id="py-nav" class="py-nav"></nav>
+        <p class="py-engine" id="py-engine" role="status" aria-live="polite"></p>
+      </aside>
+
+      <div id="py-view" class="py-view" tabindex="-1">
+        <noscript><p>Deze pagina heeft JavaScript nodig om Python in je browser uit te voeren.</p></noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Python draait in je eigen browser met <a href="https://pyodide.org" target="_blank" rel="noopener">Pyodide</a>. Je voortgang wordt alleen op dit apparaat bewaard.</p>
+      </div>
+    </footer>
+
+    <script src="../js/python/core.js" defer></script>
+    <script src="../js/python/text.js" defer></script>
+    <script src="../js/python/store.js" defer></script>
+    <script src="../js/python/highlight.js" defer></script>
+    <script src="../js/python/editor.js" defer></script>
+    <script src="../js/python/errors.js" defer></script>
+    <script src="../js/python/sandbox/runner.js" defer></script>
+    <script src="../js/python/widgets/console.js" defer></script>
+    <script src="../js/python/widgets/runnable.js" defer></script>
+    <script src="../js/python/widgets/tracer.js" defer></script>
+    <script src="../js/python/widgets/predict.js" defer></script>
+    <script src="../js/python/widgets/quiz.js" defer></script>
+    <script src="../js/python/widgets/parsons.js" defer></script>
+    <script src="../js/python/widgets/exercise.js" defer></script>
+    <script src="../js/python/content/lessons-basics.js" defer></script>
+    <script src="../js/python/content/lessons-intermediate.js" defer></script>
+    <script src="../js/python/content/lessons-advanced.js" defer></script>
+    <script src="../js/python/content/projects.js" defer></script>
+    <script src="../js/python/export.js" defer></script>
+    <script src="../js/python/views/home.js" defer></script>
+    <script src="../js/python/views/lesson.js" defer></script>
+    <script src="../js/python/views/playground.js" defer></script>
+    <script src="../js/python/views/projects.js" defer></script>
+    <script src="../js/python/views/review.js" defer></script>
+    <script src="../js/python/views/progress.js" defer></script>
+    <script src="../js/python/app.js" defer></script>
+  </body>
+</html>

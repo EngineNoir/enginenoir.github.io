@@ -1,0 +1,203 @@
+/*
+ * store.js: the student's progress, saved in localStorage on this device only.
+ *
+ *   PY.store.activity(key)               → { done, attempts, help, ... } for an exercise, Parsons puzzle or prediction
+ *   PY.store.setActivity(key, patch)
+ *   PY.store.answer(qid, correct, confidence)   a quiz answer: moves the question between review boxes
+ *   PY.store.question(qid)               → { box, due, right, wrong, last, confidence }
+ *   PY.store.isDue(qid)                  should this question come back in "Review"?
+ *   PY.store.noteMisconception(tag) / PY.store.clearMisconception(tag)
+ *   PY.store.draft(key) / PY.store.setDraft(key, code)     code typed in editors
+ *   PY.store.mastery(lesson)             → { score 0..1, level, done, total }
+ *   PY.store.exportText() / PY.store.importText(text) / PY.store.reset()
+ *
+ * Review boxes (Leitner system): a question answered wrong goes back to box 1 and returns
+ * the next day; each right answer moves it up one box and doubles the wait.
+ */
+window.PY = window.PY || {};
+
+(function () {
+  const KEY = "py-learn-v1";
+  const WAIT_DAYS = [0, 0, 1, 3, 7, 16]; // index = box (1..5)
+  const today = () => Math.floor(Date.now() / 86400000);
+
+  function empty() {
+    return { activities: {}, questions: {}, misconceptions: {}, drafts: {}, projects: {}, visited: {} };
+  }
+
+  let data = empty();
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (saved && typeof saved === "object") data = Object.assign(empty(), saved);
+  } catch (e) {
+    data = empty();
+  }
+
+  let timer = null;
+  function save() {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      try {
+        localStorage.setItem(KEY, JSON.stringify(data));
+      } catch (e) {
+        /* storage full or blocked: progress just isn't kept */
+      }
+    }, 150);
+  }
+
+  const listeners = new Set();
+  function changed() {
+    save();
+    listeners.forEach((fn) => fn());
+  }
+
+  PY.store = {
+    onChange(fn) {
+      listeners.add(fn);
+      return () => listeners.delete(fn);
+    },
+
+    activity(key) {
+      return data.activities[key] || { done: false, attempts: 0 };
+    },
+
+    setActivity(key, patch) {
+      data.activities[key] = Object.assign({ done: false, attempts: 0 }, data.activities[key], patch, { at: Date.now() });
+      changed();
+    },
+
+    question(qid) {
+      return data.questions[qid] || null;
+    },
+
+    answer(qid, correct, confidence) {
+      const q = data.questions[qid] || { box: 1, right: 0, wrong: 0 };
+      if (correct) {
+        q.right += 1;
+        // A lucky guess doesn't move a question up: it should come back soon.
+        if (confidence !== "guess") q.box = Math.min(5, q.box + 1);
+      } else {
+        q.wrong += 1;
+        q.box = 1;
+      }
+      q.last = correct ? "right" : "wrong";
+      q.confidence = confidence || null;
+      q.due = today() + WAIT_DAYS[q.box];
+      q.at = Date.now();
+      data.questions[qid] = q;
+      changed();
+      return q;
+    },
+
+    isDue(qid) {
+      const q = data.questions[qid];
+      return Boolean(q) && q.due <= today() && !(q.box === 5 && q.last === "right");
+    },
+
+    noteMisconception(tag) {
+      if (!tag) return;
+      const m = data.misconceptions[tag] || { count: 0, cleared: 0 };
+      m.count += 1;
+      m.at = Date.now();
+      data.misconceptions[tag] = m;
+      changed();
+    },
+
+    clearMisconception(tag) {
+      const m = data.misconceptions[tag];
+      if (!m) return;
+      m.cleared = (m.cleared || 0) + 1;
+      changed();
+    },
+
+    /* Misconceptions that still need attention, worst first: [{ tag, count, cleared }] */
+    misconceptions() {
+      return Object.entries(data.misconceptions)
+        .map(([tag, m]) => ({ tag, count: m.count, cleared: m.cleared || 0, at: m.at }))
+        .filter((m) => m.count > m.cleared)
+        .sort((a, b) => b.count - b.cleared - (a.count - a.cleared) || b.at - a.at);
+    },
+
+    draft(key) {
+      return data.drafts[key];
+    },
+
+    setDraft(key, code) {
+      if (code == null) delete data.drafts[key];
+      else data.drafts[key] = code;
+      save();
+    },
+
+    project(id) {
+      return data.projects[id] || {};
+    },
+
+    setProject(id, step, done) {
+      data.projects[id] = Object.assign({}, data.projects[id], { [step]: done });
+      changed();
+    },
+
+    visit(lessonId) {
+      data.visited[lessonId] = Date.now();
+      save();
+    },
+
+    visited(lessonId) {
+      return data.visited[lessonId] || 0;
+    },
+
+    lastVisited() {
+      const entries = Object.entries(data.visited).sort((a, b) => b[1] - a[1]);
+      return entries.length ? entries[0][0] : null;
+    },
+
+    /* How well a lesson is mastered, from its exercises, puzzles, predictions and quiz answers. */
+    mastery(lesson) {
+      let total = 0;
+      let earned = 0;
+      let done = 0;
+      let parts = 0;
+      for (const block of lesson.blocks) {
+        if (block.t === "exercise" || block.t === "parsons" || block.t === "predict") {
+          const weight = block.t === "exercise" ? 3 : block.t === "parsons" ? 2 : 1;
+          const a = this.activity(`${lesson.id}/${block.id}`);
+          total += weight;
+          parts += 1;
+          if (a.done) {
+            done += 1;
+            earned += a.help ? weight * 0.6 : weight;
+          }
+        } else if (block.t === "quiz") {
+          for (const q of block.questions) {
+            const state = this.question(q.id);
+            total += 1;
+            parts += 1;
+            if (state && state.last === "right") {
+              done += 1;
+              earned += state.confidence === "guess" ? 0.5 : 1;
+            }
+          }
+        }
+      }
+      const score = total ? earned / total : 0;
+      const level = score >= 0.8 ? 3 : score >= 0.4 ? 2 : score > 0 || this.visited(lesson.id) ? 1 : 0;
+      return { score, level, done, total: parts };
+    },
+
+    exportText() {
+      return JSON.stringify({ app: "py-learn", version: 1, data }, null, 1);
+    },
+
+    importText(text) {
+      const parsed = JSON.parse(text);
+      if (!parsed || parsed.app !== "py-learn" || typeof parsed.data !== "object") throw new Error("not a progress file");
+      data = Object.assign(empty(), parsed.data);
+      changed();
+    },
+
+    reset() {
+      data = empty();
+      changed();
+    },
+  };
+})();
