@@ -1,0 +1,4102 @@
+lidmaatschap_id,persoon_id,club,niveau,lid_sinds
+1,34687,Fitness 24/7 Lindevoort,zilver,2003
+2,77939,Hockeyclub Lindevoort,standaard,2022
+3,91087,Tennisclub Lindevoort,brons,2012
+4,35448,Fitness 24/7 Lindevoort,zilver,2012
+5,73718,Tennisclub Lindevoort,brons,2023
+6,80977,Golfclub De Linde,brons,2024
+7,10574,Golfclub De Linde,zilver,2010
+8,66009,Schaakclub De Toren,standaard,2004
+9,64435,Hockeyclub Lindevoort,standaard,1997
+10,13528,Tennisclub Lindevoort,brons,2010
+11,96379,Roeivereniging De Eem,standaard,2020
+12,34246,Fitness 24/7 Lindevoort,zilver,2004
+13,39158,Tennisclub Lindevoort,brons,2010
+14,52858,Wandelclub De Stappers,standaard,2010
+15,95377,Bibliotheek Lindevoort,standaard,2019
+16,80500,Golfclub De Linde,zilver,2007
+17,44026,Tennisclub Lindevoort,brons,2012
+18,85320,Hockeyclub Lindevoort,standaard,2012
+19,78281,Golfclub De Linde,brons,2020
+20,56771,Tennisclub Lindevoort,brons,2009
+21,52670,Roeivereniging De Eem,standaard,2000
+22,55347,Wandelclub De Stappers,standaard,1993
+23,39407,Schaakclub De Toren,standaard,1991
+24,10867,Tennisclub Lindevoort,brons,2001
+25,20371,Wandelclub De Stappers,standaard,2010
+26,88640,Roeivereniging De Eem,standaard,2002
+27,93737,Tennisclub Lindevoort,brons,2018
+28,36262,Bibliotheek Lindevoort,standaard,2005
+29,43714,Fitness 24/7 Lindevoort,zilver,2015
+30,22586,Golfclub De Linde,brons,2000
+31,62412,Roeivereniging De Eem,standaard,2014
+32,25315,Roeivereniging De Eem,standaard,2016
+33,78137,Hockeyclub Lindevoort,standaard,2017
+34,55378,Schaakclub De Toren,standaard,2013
+35,81740,Wandelclub De Stappers,standaard,2019
+36,59067,Fitness 24/7 Lindevoort,brons,2018
+37,96722,Golfclub De Linde,brons,2024
+38,50175,Bibliotheek Lindevoort,standaard,2003
+39,54749,Fitness 24/7 Lindevoort,brons,2014
+40,68663,Tennisclub Lindevoort,jeugd,2023
+41,31556,Roeivereniging De Eem,standaard,2015
+42,93512,Bibliotheek Lindevoort,standaard,2008
+43,27186,Bibliotheek Lindevoort,standaard,1993
+44,43793,Fitness 24/7 Lindevoort,brons,2023
+45,10304,Tennisclub Lindevoort,zilver,2019
+46,71613,Bibliotheek Lindevoort,standaard,1993
+47,84596,Golfclub De Linde,brons,1995
+48,53644,Golfclub De Linde,goud,2013
+49,39165,Tennisclub Lindevoort,brons,1999
+50,63066,Bibliotheek Lindevoort,standaard,1999
+51,73494,Roeivereniging De Eem,standaard,1990
+52,65305,Wandelclub De Stappers,standaard,2017
+53,60236,Roeivereniging De Eem,standaard,2018
+54,86290,Tennisclub Lindevoort,zilver,2020
+55,22694,Roeivereniging De Eem,standaard,2017
+56,24264,Hockeyclub Lindevoort,standaard,2013
+57,54063,Wandelclub De Stappers,standaard,2013
+58,86541,Tennisclub Lindevoort,brons,1992
+59,68663,Golfclub De Linde,jeugd,2016
+60,64060,Golfclub De Linde,jeugd,2017
+61,24940,Hockeyclub Lindevoort,standaard,2017
+62,82046,Schaakclub De Toren,standaard,2008
+63,80850,Schaakclub De Toren,standaard,1991
+64,88895,Tennisclub Lindevoort,brons,2020
+65,88925,Wandelclub De Stappers,standaard,2017
+66,39604,Roeivereniging De Eem,standaard,1996
+67,69004,Wandelclub De Stappers,standaard,2000
+68,99549,Tennisclub Lindevoort,zilver,2014
+69,91357,Bibliotheek Lindevoort,standaard,2013
+70,17467,Roeivereniging De Eem,standaard,1990
+71,61689,Bibliotheek Lindevoort,standaard,1992
+72,95884,Hockeyclub Lindevoort,standaard,2017
+73,38230,Golfclub De Linde,zilver,2010
+74,52390,Golfclub De Linde,zilver,2011
+75,34125,Schaakclub De Toren,standaard,1999
+76,33290,Schaakclub De Toren,standaard,1996
+77,30356,Tennisclub Lindevoort,zilver,2015
+78,75704,Fitness 24/7 Lindevoort,jeugd,2017
+79,50621,Hockeyclub Lindevoort,standaard,2014
+80,45191,Golfclub De Linde,zilver,2012
+81,69399,Schaakclub De Toren,standaard,2022
+82,81096,Bibliotheek Lindevoort,standaard,2005
+83,34512,Schaakclub De Toren,standaard,2024
+84,33903,Golfclub De Linde,zilver,1995
+85,53866,Golfclub De Linde,brons,2023
+86,31759,Fitness 24/7 Lindevoort,goud,2011
+87,60230,Roeivereniging De Eem,standaard,2008
+88,13899,Hockeyclub Lindevoort,standaard,2001
+89,65814,Fitness 24/7 Lindevoort,zilver,1996
+90,47540,Tennisclub Lindevoort,zilver,1999
+91,50546,Wandelclub De Stappers,standaard,2016
+92,40651,Wandelclub De Stappers,standaard,2000
+93,59221,Bibliotheek Lindevoort,standaard,2013
+94,29993,Roeivereniging De Eem,standaard,1999
+95,83557,Roeivereniging De Eem,standaard,2021
+96,14936,Fitness 24/7 Lindevoort,brons,2015
+97,50469,Schaakclub De Toren,standaard,2021
+98,88617,Bibliotheek Lindevoort,jeugd,2024
+99,75865,Wandelclub De Stappers,standaard,1995
+100,73842,Bibliotheek Lindevoort,standaard,2015
+101,33736,Schaakclub De Toren,standaard,2004
+102,93219,Golfclub De Linde,brons,2002
+103,74587,Hockeyclub Lindevoort,standaard,2024
+104,74520,Fitness 24/7 Lindevoort,brons,2021
+105,71420,Fitness 24/7 Lindevoort,zilver,1995
+106,86892,Tennisclub Lindevoort,brons,2009
+107,81768,Schaakclub De Toren,standaard,2006
+108,44788,Bibliotheek Lindevoort,standaard,2002
+109,86599,Roeivereniging De Eem,standaard,2012
+110,11126,Wandelclub De Stappers,standaard,2022
+111,96812,Bibliotheek Lindevoort,standaard,2011
+112,66904,Wandelclub De Stappers,standaard,2021
+113,97901,Golfclub De Linde,zilver,2020
+114,34908,Tennisclub Lindevoort,zilver,2020
+115,70009,Golfclub De Linde,brons,2019
+116,93219,Fitness 24/7 Lindevoort,goud,1994
+117,75886,Schaakclub De Toren,standaard,1996
+118,78514,Wandelclub De Stappers,standaard,2015
+119,50888,Tennisclub Lindevoort,goud,2024
+120,92085,Tennisclub Lindevoort,brons,2018
+121,70603,Roeivereniging De Eem,standaard,2010
+122,23703,Bibliotheek Lindevoort,standaard,1996
+123,88771,Tennisclub Lindevoort,brons,2007
+124,29679,Golfclub De Linde,goud,1991
+125,45883,Roeivereniging De Eem,standaard,2006
+126,60800,Roeivereniging De Eem,standaard,2005
+127,93126,Fitness 24/7 Lindevoort,zilver,2005
+128,45726,Schaakclub De Toren,standaard,2013
+129,44607,Hockeyclub Lindevoort,standaard,2016
+130,75468,Wandelclub De Stappers,standaard,2018
+131,63582,Roeivereniging De Eem,standaard,2013
+132,56028,Schaakclub De Toren,standaard,1992
+133,35814,Tennisclub Lindevoort,zilver,2008
+134,16427,Fitness 24/7 Lindevoort,brons,2020
+135,69673,Bibliotheek Lindevoort,standaard,2005
+136,91237,Golfclub De Linde,goud,1990
+137,66728,Hockeyclub Lindevoort,standaard,2004
+138,97095,Fitness 24/7 Lindevoort,zilver,2004
+139,67043,Roeivereniging De Eem,standaard,2005
+140,13378,Schaakclub De Toren,standaard,2013
+141,33837,Roeivereniging De Eem,standaard,1995
+142,88166,Wandelclub De Stappers,standaard,2008
+143,60097,Roeivereniging De Eem,standaard,2018
+144,81768,Tennisclub Lindevoort,zilver,2011
+145,83272,Hockeyclub Lindevoort,standaard,2007
+146,16620,Fitness 24/7 Lindevoort,brons,2010
+147,34174,Roeivereniging De Eem,standaard,2001
+148,29707,Roeivereniging De Eem,standaard,2010
+149,78127,Wandelclub De Stappers,standaard,2017
+150,64798,Wandelclub De Stappers,standaard,1993
+151,70957,Golfclub De Linde,zilver,2002
+152,95510,Bibliotheek Lindevoort,standaard,1996
+153,40888,Wandelclub De Stappers,standaard,1995
+154,44187,Wandelclub De Stappers,standaard,2003
+155,47015,Fitness 24/7 Lindevoort,goud,2006
+156,86328,Schaakclub De Toren,standaard,2011
+157,56138,Hockeyclub Lindevoort,standaard,2011
+158,31853,Fitness 24/7 Lindevoort,brons,1997
+159,22344,Bibliotheek Lindevoort,standaard,1994
+160,95868,Roeivereniging De Eem,standaard,2021
+161,37338,Bibliotheek Lindevoort,standaard,2005
+162,47001,Golfclub De Linde,brons,1994
+163,17388,Wandelclub De Stappers,standaard,2006
+164,29811,Hockeyclub Lindevoort,standaard,2007
+165,38082,Schaakclub De Toren,standaard,2013
+166,29030,Schaakclub De Toren,standaard,2000
+167,50155,Roeivereniging De Eem,standaard,2017
+168,40242,Tennisclub Lindevoort,brons,2023
+169,75037,Golfclub De Linde,goud,2021
+170,59629,Hockeyclub Lindevoort,standaard,2023
+171,47841,Hockeyclub Lindevoort,standaard,2001
+172,19708,Fitness 24/7 Lindevoort,brons,2004
+173,82566,Golfclub De Linde,goud,2008
+174,53977,Schaakclub De Toren,standaard,1994
+175,39779,Hockeyclub Lindevoort,standaard,2018
+176,29679,Roeivereniging De Eem,standaard,2023
+177,73578,Fitness 24/7 Lindevoort,brons,2011
+178,47846,Schaakclub De Toren,standaard,1995
+179,80500,Roeivereniging De Eem,standaard,2022
+180,48075,Golfclub De Linde,brons,2018
+181,57237,Roeivereniging De Eem,standaard,2024
+182,32353,Golfclub De Linde,brons,2019
+183,72127,Tennisclub Lindevoort,goud,2011
+184,59339,Hockeyclub Lindevoort,standaard,2004
+185,79085,Bibliotheek Lindevoort,standaard,2004
+186,13292,Wandelclub De Stappers,standaard,2011
+187,80149,Golfclub De Linde,zilver,1994
+188,40133,Fitness 24/7 Lindevoort,zilver,2023
+189,54257,Bibliotheek Lindevoort,standaard,2012
+190,84776,Hockeyclub Lindevoort,standaard,1990
+191,29672,Golfclub De Linde,brons,2017
+192,73718,Roeivereniging De Eem,standaard,2002
+193,52056,Schaakclub De Toren,standaard,1991
+194,95202,Schaakclub De Toren,standaard,2015
+195,36731,Golfclub De Linde,zilver,2009
+196,46977,Wandelclub De Stappers,standaard,2014
+197,10669,Hockeyclub Lindevoort,standaard,1992
+198,47776,Golfclub De Linde,brons,2021
+199,68284,Hockeyclub Lindevoort,standaard,2014
+200,24664,Fitness 24/7 Lindevoort,brons,2010
+201,93899,Hockeyclub Lindevoort,standaard,1993
+202,55633,Schaakclub De Toren,standaard,2000
+203,40600,Fitness 24/7 Lindevoort,jeugd,2013
+204,18429,Wandelclub De Stappers,standaard,1994
+205,18089,Fitness 24/7 Lindevoort,brons,1999
+206,84385,Golfclub De Linde,brons,1999
+207,88506,Hockeyclub Lindevoort,standaard,1993
+208,61967,Tennisclub Lindevoort,brons,1995
+209,24581,Roeivereniging De Eem,standaard,2016
+210,96693,Roeivereniging De Eem,standaard,1999
+211,86521,Tennisclub Lindevoort,brons,2001
+212,38767,Golfclub De Linde,zilver,1999
+213,50060,Golfclub De Linde,zilver,2018
+214,42038,Golfclub De Linde,zilver,2022
+215,72855,Fitness 24/7 Lindevoort,goud,2021
+216,92829,Wandelclub De Stappers,standaard,2008
+217,33809,Wandelclub De Stappers,standaard,2020
+218,53786,Wandelclub De Stappers,standaard,2010
+219,37969,Bibliotheek Lindevoort,standaard,2007
+220,77157,Hockeyclub Lindevoort,standaard,2010
+221,96562,Bibliotheek Lindevoort,standaard,2007
+222,87787,Bibliotheek Lindevoort,standaard,2019
+223,22586,Tennisclub Lindevoort,brons,2015
+224,81768,Bibliotheek Lindevoort,standaard,2022
+225,53038,Roeivereniging De Eem,standaard,1993
+226,18501,Roeivereniging De Eem,standaard,2024
+227,28940,Roeivereniging De Eem,standaard,2015
+228,76349,Golfclub De Linde,brons,2017
+229,80762,Golfclub De Linde,zilver,2010
+230,19904,Roeivereniging De Eem,standaard,2011
+231,80865,Wandelclub De Stappers,standaard,2003
+232,83415,Hockeyclub Lindevoort,standaard,2008
+233,64250,Roeivereniging De Eem,standaard,2001
+234,27248,Tennisclub Lindevoort,zilver,2018
+235,18227,Golfclub De Linde,brons,2014
+236,94060,Golfclub De Linde,brons,2010
+237,15422,Schaakclub De Toren,standaard,2008
+238,27850,Wandelclub De Stappers,standaard,2006
+239,24206,Schaakclub De Toren,standaard,2018
+240,45199,Fitness 24/7 Lindevoort,zilver,2009
+241,58470,Fitness 24/7 Lindevoort,zilver,2014
+242,62802,Roeivereniging De Eem,standaard,1990
+243,84408,Wandelclub De Stappers,standaard,2021
+244,60066,Golfclub De Linde,goud,1996
+245,79085,Hockeyclub Lindevoort,standaard,2019
+246,14977,Golfclub De Linde,brons,2004
+247,77982,Hockeyclub Lindevoort,standaard,2002
+248,33290,Golfclub De Linde,zilver,2014
+249,16025,Fitness 24/7 Lindevoort,brons,2010
+250,31322,Schaakclub De Toren,standaard,2002
+251,40563,Schaakclub De Toren,standaard,1995
+252,58016,Hockeyclub Lindevoort,standaard,2004
+253,46353,Schaakclub De Toren,standaard,1995
+254,88867,Schaakclub De Toren,standaard,2019
+255,88385,Bibliotheek Lindevoort,standaard,2000
+256,27053,Roeivereniging De Eem,standaard,2014
+257,35970,Wandelclub De Stappers,standaard,2010
+258,32840,Tennisclub Lindevoort,brons,1995
+259,72633,Fitness 24/7 Lindevoort,goud,2001
+260,35989,Hockeyclub Lindevoort,standaard,2000
+261,24843,Fitness 24/7 Lindevoort,brons,1993
+262,29560,Wandelclub De Stappers,standaard,2022
+263,22136,Fitness 24/7 Lindevoort,goud,1996
+264,73062,Wandelclub De Stappers,standaard,2021
+265,28541,Tennisclub Lindevoort,zilver,1999
+266,83656,Tennisclub Lindevoort,brons,2021
+267,33017,Fitness 24/7 Lindevoort,brons,2001
+268,34714,Wandelclub De Stappers,standaard,1992
+269,91627,Tennisclub Lindevoort,zilver,2014
+270,44754,Wandelclub De Stappers,standaard,1991
+271,31239,Hockeyclub Lindevoort,standaard,2008
+272,70334,Wandelclub De Stappers,standaard,2000
+273,22394,Golfclub De Linde,brons,2012
+274,22250,Fitness 24/7 Lindevoort,zilver,2005
+275,65335,Roeivereniging De Eem,standaard,1999
+276,49575,Roeivereniging De Eem,standaard,2009
+277,15997,Hockeyclub Lindevoort,standaard,2005
+278,51699,Schaakclub De Toren,jeugd,2020
+279,22732,Tennisclub Lindevoort,brons,2013
+280,90146,Hockeyclub Lindevoort,standaard,2013
+281,78358,Hockeyclub Lindevoort,standaard,2000
+282,70587,Roeivereniging De Eem,standaard,2006
+283,68729,Schaakclub De Toren,standaard,2019
+284,18764,Schaakclub De Toren,standaard,2013
+285,48098,Tennisclub Lindevoort,zilver,2023
+286,69520,Tennisclub Lindevoort,goud,2010
+287,66200,Golfclub De Linde,zilver,2019
+288,59112,Golfclub De Linde,brons,2001
+289,50112,Fitness 24/7 Lindevoort,brons,2022
+290,50761,Bibliotheek Lindevoort,jeugd,2023
+291,22888,Schaakclub De Toren,jeugd,2021
+292,23981,Wandelclub De Stappers,standaard,2004
+293,41551,Bibliotheek Lindevoort,standaard,2004
+294,84836,Bibliotheek Lindevoort,standaard,2019
+295,82897,Schaakclub De Toren,standaard,2000
+296,51594,Golfclub De Linde,brons,2001
+297,79988,Roeivereniging De Eem,standaard,1991
+298,23492,Hockeyclub Lindevoort,standaard,1992
+299,52839,Golfclub De Linde,goud,2011
+300,29433,Wandelclub De Stappers,standaard,2006
+301,84938,Roeivereniging De Eem,standaard,1999
+302,44281,Bibliotheek Lindevoort,standaard,2001
+303,25647,Wandelclub De Stappers,standaard,2010
+304,31271,Wandelclub De Stappers,standaard,2020
+305,95858,Tennisclub Lindevoort,brons,2003
+306,52389,Roeivereniging De Eem,standaard,1990
+307,70249,Hockeyclub Lindevoort,standaard,2002
+308,34366,Bibliotheek Lindevoort,standaard,2017
+309,78392,Tennisclub Lindevoort,brons,1992
+310,76278,Wandelclub De Stappers,standaard,2004
+311,16848,Roeivereniging De Eem,standaard,2010
+312,50428,Golfclub De Linde,zilver,2007
+313,21576,Roeivereniging De Eem,standaard,1992
+314,85706,Golfclub De Linde,goud,1994
+315,33490,Tennisclub Lindevoort,goud,1995
+316,49272,Bibliotheek Lindevoort,standaard,2012
+317,62126,Roeivereniging De Eem,standaard,2017
+318,60617,Fitness 24/7 Lindevoort,goud,2013
+319,28416,Wandelclub De Stappers,standaard,2021
+320,55795,Roeivereniging De Eem,standaard,2014
+321,71420,Tennisclub Lindevoort,brons,2004
+322,95010,Roeivereniging De Eem,standaard,2019
+323,23305,Roeivereniging De Eem,standaard,2023
+324,21137,Tennisclub Lindevoort,jeugd,2022
+325,90527,Roeivereniging De Eem,standaard,2014
+326,24060,Roeivereniging De Eem,standaard,2016
+327,59551,Schaakclub De Toren,standaard,2016
+328,81770,Tennisclub Lindevoort,zilver,1993
+329,38509,Bibliotheek Lindevoort,standaard,2015
+330,71822,Wandelclub De Stappers,standaard,2024
+331,37530,Golfclub De Linde,brons,1993
+332,58526,Wandelclub De Stappers,standaard,2008
+333,87380,Fitness 24/7 Lindevoort,goud,2011
+334,82893,Fitness 24/7 Lindevoort,zilver,2004
+335,42269,Golfclub De Linde,goud,1990
+336,85224,Golfclub De Linde,goud,2013
+337,47521,Schaakclub De Toren,standaard,2014
+338,62700,Wandelclub De Stappers,standaard,2022
+339,32473,Hockeyclub Lindevoort,standaard,2020
+340,68441,Fitness 24/7 Lindevoort,zilver,1995
+341,17934,Roeivereniging De Eem,standaard,2016
+342,34687,Wandelclub De Stappers,standaard,2021
+343,53578,Fitness 24/7 Lindevoort,brons,2021
+344,54671,Fitness 24/7 Lindevoort,brons,1999
+345,87245,Fitness 24/7 Lindevoort,brons,2021
+346,62192,Wandelclub De Stappers,standaard,1996
+347,75341,Tennisclub Lindevoort,jeugd,2015
+348,25813,Roeivereniging De Eem,standaard,2014
+349,51579,Tennisclub Lindevoort,brons,2009
+350,82188,Tennisclub Lindevoort,brons,2023
+351,46659,Bibliotheek Lindevoort,standaard,2004
+352,43474,Fitness 24/7 Lindevoort,zilver,2010
+353,74477,Tennisclub Lindevoort,brons,2023
+354,35395,Hockeyclub Lindevoort,standaard,1999
+355,84338,Fitness 24/7 Lindevoort,brons,1990
+356,89972,Roeivereniging De Eem,standaard,2015
+357,66142,Bibliotheek Lindevoort,standaard,1994
+358,24393,Wandelclub De Stappers,standaard,2008
+359,82798,Roeivereniging De Eem,standaard,2018
+360,11897,Golfclub De Linde,zilver,2005
+361,31528,Wandelclub De Stappers,standaard,2006
+362,54732,Hockeyclub Lindevoort,standaard,2020
+363,24849,Tennisclub Lindevoort,brons,2005
+364,97357,Bibliotheek Lindevoort,standaard,1991
+365,41487,Golfclub De Linde,brons,2020
+366,17820,Fitness 24/7 Lindevoort,brons,2023
+367,31796,Bibliotheek Lindevoort,standaard,1995
+368,37363,Schaakclub De Toren,standaard,2005
+369,98083,Wandelclub De Stappers,standaard,2009
+370,76091,Bibliotheek Lindevoort,standaard,2021
+371,20845,Schaakclub De Toren,standaard,2003
+372,97175,Wandelclub De Stappers,standaard,2018
+373,36166,Wandelclub De Stappers,jeugd,2019
+374,37302,Golfclub De Linde,zilver,2017
+375,99547,Hockeyclub Lindevoort,standaard,2013
+376,53038,Schaakclub De Toren,standaard,2009
+377,52864,Bibliotheek Lindevoort,standaard,1997
+378,73415,Fitness 24/7 Lindevoort,brons,2001
+379,28515,Bibliotheek Lindevoort,standaard,2017
+380,23622,Tennisclub Lindevoort,brons,2006
+381,82292,Golfclub De Linde,zilver,2008
+382,56663,Wandelclub De Stappers,standaard,1990
+383,79980,Schaakclub De Toren,standaard,2010
+384,95326,Tennisclub Lindevoort,brons,2008
+385,26759,Hockeyclub Lindevoort,standaard,2021
+386,86342,Roeivereniging De Eem,standaard,2014
+387,29382,Bibliotheek Lindevoort,standaard,2009
+388,18067,Golfclub De Linde,brons,2021
+389,69450,Tennisclub Lindevoort,zilver,1990
+390,51801,Wandelclub De Stappers,standaard,2010
+391,39131,Bibliotheek Lindevoort,standaard,1990
+392,74657,Fitness 24/7 Lindevoort,zilver,2006
+393,65905,Bibliotheek Lindevoort,standaard,1999
+394,49521,Tennisclub Lindevoort,zilver,2012
+395,19858,Hockeyclub Lindevoort,standaard,2004
+396,79024,Fitness 24/7 Lindevoort,brons,2013
+397,25525,Bibliotheek Lindevoort,standaard,2007
+398,48665,Fitness 24/7 Lindevoort,brons,2002
+399,21017,Hockeyclub Lindevoort,standaard,2007
+400,99489,Wandelclub De Stappers,standaard,2002
+401,43713,Tennisclub Lindevoort,brons,2008
+402,64541,Golfclub De Linde,zilver,2016
+403,16122,Golfclub De Linde,brons,2006
+404,47194,Tennisclub Lindevoort,brons,2024
+405,13339,Bibliotheek Lindevoort,standaard,2014
+406,75557,Wandelclub De Stappers,standaard,2021
+407,53450,Bibliotheek Lindevoort,standaard,2023
+408,86328,Bibliotheek Lindevoort,standaard,2008
+409,95884,Tennisclub Lindevoort,brons,1998
+410,68013,Bibliotheek Lindevoort,standaard,2007
+411,35819,Hockeyclub Lindevoort,standaard,2017
+412,81205,Bibliotheek Lindevoort,standaard,2007
+413,65335,Schaakclub De Toren,standaard,2001
+414,33903,Wandelclub De Stappers,standaard,2010
+415,95925,Golfclub De Linde,zilver,2022
+416,84354,Bibliotheek Lindevoort,standaard,1999
+417,44281,Golfclub De Linde,zilver,2005
+418,53459,Golfclub De Linde,jeugd,2017
+419,10174,Hockeyclub Lindevoort,standaard,2010
+420,42779,Roeivereniging De Eem,standaard,2008
+421,33794,Wandelclub De Stappers,standaard,2020
+422,31400,Schaakclub De Toren,standaard,2000
+423,12444,Fitness 24/7 Lindevoort,goud,2017
+424,42025,Bibliotheek Lindevoort,standaard,2017
+425,93736,Hockeyclub Lindevoort,standaard,2003
+426,27319,Bibliotheek Lindevoort,standaard,2010
+427,36037,Bibliotheek Lindevoort,standaard,2019
+428,46353,Golfclub De Linde,brons,2014
+429,67222,Schaakclub De Toren,standaard,1997
+430,61668,Hockeyclub Lindevoort,standaard,2017
+431,87667,Roeivereniging De Eem,standaard,2013
+432,31692,Golfclub De Linde,goud,2009
+433,34762,Hockeyclub Lindevoort,standaard,2019
+434,58569,Wandelclub De Stappers,standaard,2019
+435,63869,Roeivereniging De Eem,standaard,1991
+436,65735,Bibliotheek Lindevoort,jeugd,2022
+437,30650,Tennisclub Lindevoort,brons,2004
+438,40474,Tennisclub Lindevoort,brons,2011
+439,72209,Golfclub De Linde,brons,2011
+440,93952,Bibliotheek Lindevoort,standaard,1993
+441,12155,Hockeyclub Lindevoort,standaard,2019
+442,34796,Schaakclub De Toren,standaard,1995
+443,96907,Golfclub De Linde,brons,2022
+444,25689,Roeivereniging De Eem,standaard,1995
+445,80083,Golfclub De Linde,zilver,2023
+446,72085,Wandelclub De Stappers,standaard,2000
+447,18951,Roeivereniging De Eem,standaard,2014
+448,99091,Hockeyclub Lindevoort,standaard,2008
+449,86342,Golfclub De Linde,goud,2006
+450,11357,Roeivereniging De Eem,standaard,2014
+451,59098,Roeivereniging De Eem,standaard,2018
+452,17934,Golfclub De Linde,zilver,2004
+453,96503,Fitness 24/7 Lindevoort,zilver,2015
+454,50983,Tennisclub Lindevoort,goud,1998
+455,25166,Bibliotheek Lindevoort,standaard,2004
+456,25921,Tennisclub Lindevoort,brons,2024
+457,74578,Tennisclub Lindevoort,brons,1990
+458,74013,Hockeyclub Lindevoort,jeugd,2020
+459,78256,Golfclub De Linde,zilver,2009
+460,11393,Schaakclub De Toren,standaard,1991
+461,33765,Tennisclub Lindevoort,brons,1999
+462,30464,Bibliotheek Lindevoort,standaard,2012
+463,67402,Wandelclub De Stappers,standaard,1993
+464,37363,Wandelclub De Stappers,standaard,1995
+465,75103,Golfclub De Linde,goud,1992
+466,68486,Fitness 24/7 Lindevoort,brons,1994
+467,61525,Bibliotheek Lindevoort,standaard,2022
+468,68830,Schaakclub De Toren,standaard,2004
+469,46515,Bibliotheek Lindevoort,standaard,2020
+470,22379,Fitness 24/7 Lindevoort,zilver,2013
+471,77639,Wandelclub De Stappers,standaard,2010
+472,95102,Bibliotheek Lindevoort,standaard,1997
+473,59040,Fitness 24/7 Lindevoort,zilver,2024
+474,17385,Roeivereniging De Eem,standaard,2009
+475,11848,Hockeyclub Lindevoort,standaard,2012
+476,42870,Golfclub De Linde,goud,2023
+477,99522,Golfclub De Linde,brons,2022
+478,98042,Golfclub De Linde,zilver,2022
+479,72750,Fitness 24/7 Lindevoort,brons,2006
+480,87770,Hockeyclub Lindevoort,standaard,1994
+481,49751,Wandelclub De Stappers,standaard,2002
+482,32995,Bibliotheek Lindevoort,standaard,1997
+483,46659,Tennisclub Lindevoort,goud,2009
+484,68184,Golfclub De Linde,brons,2016
+485,67622,Hockeyclub Lindevoort,standaard,2019
+486,78734,Roeivereniging De Eem,standaard,2002
+487,31108,Schaakclub De Toren,standaard,2001
+488,65595,Hockeyclub Lindevoort,standaard,1998
+489,26150,Golfclub De Linde,brons,1997
+490,66369,Bibliotheek Lindevoort,standaard,2016
+491,93257,Golfclub De Linde,jeugd,2017
+492,84697,Wandelclub De Stappers,standaard,2024
+493,61051,Bibliotheek Lindevoort,standaard,1998
+494,26740,Schaakclub De Toren,standaard,2004
+495,86503,Fitness 24/7 Lindevoort,zilver,2006
+496,45792,Schaakclub De Toren,standaard,1996
+497,47692,Hockeyclub Lindevoort,standaard,2008
+498,43727,Golfclub De Linde,brons,2016
+499,28022,Golfclub De Linde,zilver,2005
+500,96117,Fitness 24/7 Lindevoort,brons,2019
+501,87968,Hockeyclub Lindevoort,standaard,2015
+502,23492,Bibliotheek Lindevoort,standaard,2003
+503,15494,Schaakclub De Toren,standaard,1991
+504,10867,Bibliotheek Lindevoort,standaard,2016
+505,21914,Wandelclub De Stappers,standaard,2020
+506,98053,Wandelclub De Stappers,standaard,2012
+507,38137,Golfclub De Linde,zilver,2002
+508,82127,Roeivereniging De Eem,standaard,1990
+509,32995,Golfclub De Linde,brons,2010
+510,34103,Schaakclub De Toren,standaard,1990
+511,48974,Wandelclub De Stappers,standaard,2023
+512,87568,Hockeyclub Lindevoort,standaard,1995
+513,19755,Fitness 24/7 Lindevoort,goud,2023
+514,18505,Roeivereniging De Eem,jeugd,2022
+515,12916,Wandelclub De Stappers,standaard,2006
+516,86816,Golfclub De Linde,brons,2022
+517,70650,Golfclub De Linde,brons,1993
+518,31593,Golfclub De Linde,zilver,2010
+519,59147,Tennisclub Lindevoort,brons,2008
+520,95010,Bibliotheek Lindevoort,standaard,2011
+521,31160,Roeivereniging De Eem,standaard,2002
+522,12945,Bibliotheek Lindevoort,standaard,2004
+523,86142,Roeivereniging De Eem,standaard,2004
+524,80991,Hockeyclub Lindevoort,standaard,1990
+525,87631,Schaakclub De Toren,standaard,2021
+526,88828,Golfclub De Linde,zilver,1997
+527,86406,Fitness 24/7 Lindevoort,zilver,2007
+528,49386,Roeivereniging De Eem,standaard,1997
+529,10929,Fitness 24/7 Lindevoort,brons,2003
+530,83108,Roeivereniging De Eem,standaard,2017
+531,80868,Bibliotheek Lindevoort,standaard,1999
+532,54720,Fitness 24/7 Lindevoort,zilver,1999
+533,33707,Hockeyclub Lindevoort,standaard,1999
+534,30508,Tennisclub Lindevoort,zilver,1999
+535,58651,Fitness 24/7 Lindevoort,goud,2012
+536,21201,Roeivereniging De Eem,standaard,2017
+537,39310,Wandelclub De Stappers,standaard,2008
+538,64734,Bibliotheek Lindevoort,standaard,2015
+539,66027,Fitness 24/7 Lindevoort,zilver,2018
+540,87380,Tennisclub Lindevoort,brons,2013
+541,63159,Roeivereniging De Eem,standaard,2017
+542,79133,Hockeyclub Lindevoort,standaard,2022
+543,47255,Fitness 24/7 Lindevoort,brons,2015
+544,71656,Schaakclub De Toren,standaard,2003
+545,84344,Bibliotheek Lindevoort,standaard,2012
+546,81430,Roeivereniging De Eem,standaard,2012
+547,78030,Roeivereniging De Eem,standaard,1999
+548,32474,Roeivereniging De Eem,standaard,2002
+549,36038,Golfclub De Linde,brons,2005
+550,32542,Schaakclub De Toren,standaard,1998
+551,72438,Bibliotheek Lindevoort,standaard,2015
+552,71608,Tennisclub Lindevoort,goud,2024
+553,88782,Fitness 24/7 Lindevoort,brons,2011
+554,63043,Bibliotheek Lindevoort,standaard,2002
+555,90804,Fitness 24/7 Lindevoort,jeugd,2020
+556,66094,Golfclub De Linde,brons,2023
+557,77095,Fitness 24/7 Lindevoort,brons,2022
+558,28865,Schaakclub De Toren,standaard,1991
+559,98252,Golfclub De Linde,zilver,2021
+560,37332,Roeivereniging De Eem,standaard,2000
+561,18361,Hockeyclub Lindevoort,standaard,2011
+562,96307,Hockeyclub Lindevoort,standaard,2015
+563,67105,Schaakclub De Toren,standaard,2000
+564,76254,Fitness 24/7 Lindevoort,brons,2013
+565,67154,Fitness 24/7 Lindevoort,brons,2002
+566,75977,Golfclub De Linde,brons,2023
+567,98259,Roeivereniging De Eem,standaard,1992
+568,95619,Fitness 24/7 Lindevoort,brons,2022
+569,78400,Hockeyclub Lindevoort,standaard,2023
+570,82165,Fitness 24/7 Lindevoort,brons,2001
+571,73538,Roeivereniging De Eem,standaard,2020
+572,74547,Bibliotheek Lindevoort,jeugd,2022
+573,60171,Golfclub De Linde,brons,2016
+574,57532,Golfclub De Linde,goud,1996
+575,12828,Fitness 24/7 Lindevoort,zilver,2020
+576,28337,Fitness 24/7 Lindevoort,zilver,1995
+577,99143,Tennisclub Lindevoort,brons,2024
+578,32944,Hockeyclub Lindevoort,standaard,2009
+579,35386,Bibliotheek Lindevoort,standaard,2001
+580,31400,Tennisclub Lindevoort,brons,2017
+581,64173,Fitness 24/7 Lindevoort,zilver,2022
+582,55663,Hockeyclub Lindevoort,standaard,1990
+583,69450,Golfclub De Linde,brons,2018
+584,53454,Wandelclub De Stappers,standaard,2020
+585,79181,Schaakclub De Toren,jeugd,2017
+586,54257,Schaakclub De Toren,standaard,2005
+587,83234,Bibliotheek Lindevoort,standaard,1995
+588,42647,Roeivereniging De Eem,standaard,1994
+589,76682,Schaakclub De Toren,standaard,2008
+590,28580,Roeivereniging De Eem,standaard,2006
+591,20792,Roeivereniging De Eem,standaard,2002
+592,87090,Hockeyclub Lindevoort,standaard,2013
+593,42751,Roeivereniging De Eem,standaard,2016
+594,50996,Hockeyclub Lindevoort,standaard,2021
+595,74006,Fitness 24/7 Lindevoort,jeugd,2017
+596,73578,Wandelclub De Stappers,standaard,1995
+597,56344,Wandelclub De Stappers,jeugd,2014
+598,67689,Roeivereniging De Eem,standaard,2020
+599,51384,Tennisclub Lindevoort,brons,2008
+600,79216,Schaakclub De Toren,standaard,2015
+601,43591,Bibliotheek Lindevoort,standaard,2017
+602,83861,Golfclub De Linde,zilver,2008
+603,92191,Golfclub De Linde,zilver,2003
+604,67534,Schaakclub De Toren,standaard,2015
+605,10619,Roeivereniging De Eem,standaard,1996
+606,50131,Bibliotheek Lindevoort,standaard,2022
+607,79353,Schaakclub De Toren,standaard,2003
+608,93704,Hockeyclub Lindevoort,standaard,1994
+609,37363,Tennisclub Lindevoort,zilver,2021
+610,52171,Hockeyclub Lindevoort,standaard,2015
+611,93760,Fitness 24/7 Lindevoort,brons,1998
+612,81639,Wandelclub De Stappers,standaard,1997
+613,80954,Fitness 24/7 Lindevoort,zilver,2016
+614,69457,Schaakclub De Toren,standaard,1998
+615,47001,Schaakclub De Toren,standaard,2016
+616,40964,Hockeyclub Lindevoort,standaard,2010
+617,82566,Hockeyclub Lindevoort,standaard,2003
+618,74021,Schaakclub De Toren,standaard,1999
+619,27996,Golfclub De Linde,brons,2020
+620,91087,Schaakclub De Toren,standaard,1995
+621,39129,Tennisclub Lindevoort,zilver,2013
+622,29714,Bibliotheek Lindevoort,standaard,1997
+623,15921,Hockeyclub Lindevoort,standaard,2015
+624,13940,Golfclub De Linde,brons,2022
+625,96133,Schaakclub De Toren,standaard,2014
+626,18864,Bibliotheek Lindevoort,standaard,2023
+627,48864,Bibliotheek Lindevoort,jeugd,2024
+628,41480,Roeivereniging De Eem,jeugd,2016
+629,15805,Tennisclub Lindevoort,zilver,2009
+630,76940,Schaakclub De Toren,standaard,2018
+631,22083,Schaakclub De Toren,standaard,2003
+632,81630,Tennisclub Lindevoort,brons,1999
+633,43963,Hockeyclub Lindevoort,standaard,1994
+634,11513,Schaakclub De Toren,standaard,2004
+635,72980,Wandelclub De Stappers,standaard,2024
+636,41402,Roeivereniging De Eem,standaard,2009
+637,28211,Roeivereniging De Eem,standaard,2014
+638,47019,Fitness 24/7 Lindevoort,brons,2019
+639,93438,Fitness 24/7 Lindevoort,brons,2023
+640,95247,Hockeyclub Lindevoort,jeugd,2015
+641,51909,Golfclub De Linde,brons,2008
+642,55560,Wandelclub De Stappers,standaard,2014
+643,51619,Bibliotheek Lindevoort,standaard,2007
+644,50417,Wandelclub De Stappers,standaard,2011
+645,89353,Bibliotheek Lindevoort,standaard,2012
+646,58182,Bibliotheek Lindevoort,jeugd,2018
+647,51876,Roeivereniging De Eem,standaard,2015
+648,99091,Tennisclub Lindevoort,brons,2006
+649,70692,Fitness 24/7 Lindevoort,zilver,1996
+650,81774,Roeivereniging De Eem,standaard,2004
+651,12533,Golfclub De Linde,goud,2017
+652,30365,Golfclub De Linde,goud,2009
+653,19022,Schaakclub De Toren,standaard,2007
+654,51083,Golfclub De Linde,zilver,1998
+655,27602,Golfclub De Linde,zilver,1998
+656,92353,Schaakclub De Toren,standaard,1993
+657,23169,Hockeyclub Lindevoort,standaard,1999
+658,69944,Roeivereniging De Eem,standaard,1999
+659,57202,Wandelclub De Stappers,standaard,2009
+660,78627,Wandelclub De Stappers,standaard,2023
+661,82992,Hockeyclub Lindevoort,standaard,1998
+662,72262,Schaakclub De Toren,standaard,2006
+663,57286,Hockeyclub Lindevoort,standaard,2007
+664,77632,Roeivereniging De Eem,standaard,2011
+665,90557,Bibliotheek Lindevoort,standaard,2014
+666,67076,Schaakclub De Toren,standaard,2008
+667,47015,Hockeyclub Lindevoort,standaard,2012
+668,24790,Golfclub De Linde,zilver,2023
+669,74126,Schaakclub De Toren,standaard,2014
+670,49832,Fitness 24/7 Lindevoort,jeugd,2020
+671,87006,Bibliotheek Lindevoort,standaard,2006
+672,55244,Wandelclub De Stappers,standaard,2020
+673,90267,Schaakclub De Toren,standaard,2021
+674,49954,Tennisclub Lindevoort,brons,2010
+675,38807,Tennisclub Lindevoort,brons,1999
+676,15982,Hockeyclub Lindevoort,standaard,2010
+677,96969,Wandelclub De Stappers,standaard,2008
+678,95101,Bibliotheek Lindevoort,standaard,2008
+679,14290,Hockeyclub Lindevoort,standaard,1997
+680,53268,Hockeyclub Lindevoort,standaard,2012
+681,37249,Fitness 24/7 Lindevoort,brons,2022
+682,53602,Wandelclub De Stappers,standaard,2003
+683,54749,Schaakclub De Toren,standaard,2022
+684,49602,Tennisclub Lindevoort,brons,2020
+685,11889,Tennisclub Lindevoort,brons,2020
+686,44584,Fitness 24/7 Lindevoort,brons,2020
+687,12240,Hockeyclub Lindevoort,standaard,2024
+688,84945,Bibliotheek Lindevoort,standaard,1990
+689,33837,Golfclub De Linde,brons,1997
+690,18951,Bibliotheek Lindevoort,standaard,2017
+691,25644,Roeivereniging De Eem,standaard,2020
+692,51408,Wandelclub De Stappers,standaard,2013
+693,20117,Tennisclub Lindevoort,brons,2006
+694,97683,Wandelclub De Stappers,standaard,1992
+695,20755,Bibliotheek Lindevoort,standaard,2013
+696,48108,Wandelclub De Stappers,jeugd,2017
+697,48083,Hockeyclub Lindevoort,standaard,2023
+698,67729,Roeivereniging De Eem,standaard,2011
+699,93126,Bibliotheek Lindevoort,standaard,2004
+700,99053,Golfclub De Linde,zilver,2012
+701,77962,Golfclub De Linde,brons,1994
+702,89008,Schaakclub De Toren,standaard,2008
+703,47521,Hockeyclub Lindevoort,standaard,2011
+704,13333,Bibliotheek Lindevoort,jeugd,2021
+705,90204,Golfclub De Linde,brons,2015
+706,48268,Hockeyclub Lindevoort,standaard,2013
+707,16831,Hockeyclub Lindevoort,standaard,2004
+708,98051,Roeivereniging De Eem,standaard,2014
+709,21957,Roeivereniging De Eem,standaard,2004
+710,41495,Bibliotheek Lindevoort,standaard,1991
+711,35124,Bibliotheek Lindevoort,standaard,2022
+712,87904,Schaakclub De Toren,standaard,2005
+713,95604,Wandelclub De Stappers,standaard,1999
+714,48282,Bibliotheek Lindevoort,standaard,2006
+715,96133,Bibliotheek Lindevoort,standaard,2013
+716,11293,Golfclub De Linde,brons,2014
+717,78555,Golfclub De Linde,zilver,2006
+718,26118,Bibliotheek Lindevoort,standaard,2010
+719,51282,Wandelclub De Stappers,standaard,2014
+720,82522,Hockeyclub Lindevoort,jeugd,2022
+721,32071,Golfclub De Linde,brons,1992
+722,24516,Fitness 24/7 Lindevoort,brons,2018
+723,25152,Hockeyclub Lindevoort,standaard,2012
+724,53669,Roeivereniging De Eem,standaard,2014
+725,92217,Hockeyclub Lindevoort,standaard,2006
+726,78893,Roeivereniging De Eem,jeugd,2023
+727,70650,Hockeyclub Lindevoort,standaard,2004
+728,29997,Tennisclub Lindevoort,goud,2024
+729,31450,Fitness 24/7 Lindevoort,brons,2000
+730,47808,Roeivereniging De Eem,standaard,2003
+731,43234,Hockeyclub Lindevoort,standaard,2021
+732,18227,Fitness 24/7 Lindevoort,zilver,2019
+733,90551,Golfclub De Linde,brons,1993
+734,88789,Fitness 24/7 Lindevoort,brons,2002
+735,91103,Hockeyclub Lindevoort,standaard,2004
+736,55202,Bibliotheek Lindevoort,standaard,2022
+737,51457,Golfclub De Linde,zilver,1993
+738,63512,Hockeyclub Lindevoort,standaard,1990
+739,92109,Schaakclub De Toren,standaard,2023
+740,21119,Bibliotheek Lindevoort,standaard,2010
+741,93205,Golfclub De Linde,goud,2019
+742,24730,Hockeyclub Lindevoort,standaard,2009
+743,22549,Bibliotheek Lindevoort,standaard,2022
+744,57407,Golfclub De Linde,brons,2009
+745,23670,Tennisclub Lindevoort,brons,2017
+746,60160,Hockeyclub Lindevoort,standaard,2019
+747,60252,Golfclub De Linde,brons,2015
+748,61519,Golfclub De Linde,brons,1991
+749,79198,Roeivereniging De Eem,standaard,2010
+750,13167,Bibliotheek Lindevoort,standaard,2006
+751,17440,Hockeyclub Lindevoort,standaard,2015
+752,29433,Fitness 24/7 Lindevoort,brons,2006
+753,74828,Wandelclub De Stappers,standaard,2000
+754,96969,Schaakclub De Toren,standaard,2011
+755,88636,Wandelclub De Stappers,standaard,1992
+756,99604,Wandelclub De Stappers,standaard,2012
+757,31865,Roeivereniging De Eem,standaard,1992
+758,95858,Schaakclub De Toren,standaard,2018
+759,80977,Tennisclub Lindevoort,brons,2018
+760,15176,Fitness 24/7 Lindevoort,goud,2021
+761,38214,Fitness 24/7 Lindevoort,zilver,2020
+762,99669,Bibliotheek Lindevoort,standaard,2006
+763,42094,Roeivereniging De Eem,standaard,2013
+764,39068,Wandelclub De Stappers,standaard,2013
+765,97335,Fitness 24/7 Lindevoort,zilver,1991
+766,43165,Roeivereniging De Eem,standaard,2017
+767,91627,Bibliotheek Lindevoort,standaard,1992
+768,25152,Bibliotheek Lindevoort,standaard,2020
+769,27065,Wandelclub De Stappers,jeugd,2013
+770,38940,Bibliotheek Lindevoort,standaard,2008
+771,71328,Fitness 24/7 Lindevoort,brons,2021
+772,47227,Bibliotheek Lindevoort,standaard,2024
+773,36772,Wandelclub De Stappers,standaard,2007
+774,78570,Hockeyclub Lindevoort,standaard,2018
+775,59360,Wandelclub De Stappers,standaard,2021
+776,80215,Bibliotheek Lindevoort,standaard,2021
+777,86521,Hockeyclub Lindevoort,standaard,2021
+778,15549,Schaakclub De Toren,standaard,2005
+779,90367,Bibliotheek Lindevoort,standaard,2000
+780,57883,Wandelclub De Stappers,standaard,1990
+781,93233,Hockeyclub Lindevoort,standaard,2024
+782,54036,Fitness 24/7 Lindevoort,brons,2022
+783,28865,Roeivereniging De Eem,standaard,2018
+784,51244,Golfclub De Linde,zilver,1994
+785,24169,Schaakclub De Toren,standaard,2020
+786,39595,Fitness 24/7 Lindevoort,goud,2011
+787,11460,Golfclub De Linde,brons,1992
+788,17887,Roeivereniging De Eem,jeugd,2020
+789,77342,Hockeyclub Lindevoort,standaard,2004
+790,95831,Tennisclub Lindevoort,brons,2006
+791,21624,Bibliotheek Lindevoort,standaard,1996
+792,74576,Golfclub De Linde,zilver,2013
+793,46775,Roeivereniging De Eem,standaard,2013
+794,19644,Golfclub De Linde,brons,2016
+795,62870,Tennisclub Lindevoort,goud,2005
+796,98398,Fitness 24/7 Lindevoort,zilver,1999
+797,96617,Bibliotheek Lindevoort,standaard,1993
+798,61051,Hockeyclub Lindevoort,standaard,2017
+799,98876,Hockeyclub Lindevoort,standaard,1995
+800,97112,Golfclub De Linde,zilver,2020
+801,26478,Hockeyclub Lindevoort,standaard,1996
+802,57331,Golfclub De Linde,brons,1999
+803,25257,Wandelclub De Stappers,standaard,1999
+804,19648,Wandelclub De Stappers,standaard,2017
+805,39904,Fitness 24/7 Lindevoort,zilver,2008
+806,66448,Fitness 24/7 Lindevoort,zilver,1997
+807,92806,Bibliotheek Lindevoort,standaard,2014
+808,87113,Hockeyclub Lindevoort,standaard,1996
+809,84494,Golfclub De Linde,zilver,2020
+810,95942,Fitness 24/7 Lindevoort,brons,2020
+811,97179,Golfclub De Linde,brons,2019
+812,18835,Hockeyclub Lindevoort,standaard,2004
+813,68830,Golfclub De Linde,goud,2012
+814,60049,Hockeyclub Lindevoort,jeugd,2020
+815,53578,Tennisclub Lindevoort,brons,2006
+816,84603,Hockeyclub Lindevoort,standaard,2000
+817,30286,Hockeyclub Lindevoort,standaard,2020
+818,58077,Fitness 24/7 Lindevoort,brons,2017
+819,82660,Fitness 24/7 Lindevoort,brons,2001
+820,40021,Hockeyclub Lindevoort,standaard,2000
+821,46213,Tennisclub Lindevoort,jeugd,2021
+822,69369,Bibliotheek Lindevoort,standaard,1997
+823,42269,Wandelclub De Stappers,standaard,2009
+824,41411,Hockeyclub Lindevoort,standaard,2024
+825,63303,Hockeyclub Lindevoort,standaard,2004
+826,88026,Roeivereniging De Eem,standaard,1998
+827,69082,Roeivereniging De Eem,standaard,2002
+828,73753,Golfclub De Linde,zilver,2010
+829,43729,Schaakclub De Toren,standaard,2009
+830,52221,Roeivereniging De Eem,standaard,2001
+831,93672,Golfclub De Linde,goud,1998
+832,77495,Fitness 24/7 Lindevoort,brons,2012
+833,72511,Roeivereniging De Eem,standaard,2004
+834,63416,Golfclub De Linde,brons,2016
+835,79216,Roeivereniging De Eem,standaard,1999
+836,34070,Fitness 24/7 Lindevoort,jeugd,2021
+837,61640,Bibliotheek Lindevoort,standaard,2011
+838,99846,Bibliotheek Lindevoort,standaard,1999
+839,91027,Golfclub De Linde,goud,1990
+840,32370,Fitness 24/7 Lindevoort,brons,2012
+841,93222,Golfclub De Linde,brons,2013
+842,16586,Wandelclub De Stappers,standaard,2001
+843,46053,Tennisclub Lindevoort,brons,2022
+844,34738,Schaakclub De Toren,standaard,2024
+845,80913,Schaakclub De Toren,standaard,2011
+846,85653,Schaakclub De Toren,standaard,2019
+847,92654,Schaakclub De Toren,standaard,2021
+848,38408,Roeivereniging De Eem,standaard,2020
+849,61475,Golfclub De Linde,brons,2012
+850,16102,Fitness 24/7 Lindevoort,jeugd,2019
+851,66369,Schaakclub De Toren,standaard,1994
+852,59878,Schaakclub De Toren,standaard,2007
+853,68751,Schaakclub De Toren,standaard,2010
+854,61184,Hockeyclub Lindevoort,standaard,2012
+855,62592,Fitness 24/7 Lindevoort,brons,2013
+856,18309,Fitness 24/7 Lindevoort,brons,2024
+857,61213,Fitness 24/7 Lindevoort,jeugd,2017
+858,33211,Hockeyclub Lindevoort,standaard,2015
+859,54235,Hockeyclub Lindevoort,standaard,2019
+860,63577,Roeivereniging De Eem,standaard,2022
+861,41404,Wandelclub De Stappers,standaard,2005
+862,90877,Fitness 24/7 Lindevoort,brons,2006
+863,91001,Fitness 24/7 Lindevoort,zilver,2014
+864,92187,Wandelclub De Stappers,standaard,2005
+865,49344,Wandelclub De Stappers,standaard,2007
+866,97801,Wandelclub De Stappers,standaard,2006
+867,71455,Bibliotheek Lindevoort,standaard,2014
+868,83010,Fitness 24/7 Lindevoort,brons,1999
+869,46390,Tennisclub Lindevoort,brons,2009
+870,58008,Hockeyclub Lindevoort,standaard,2000
+871,65867,Roeivereniging De Eem,standaard,1995
+872,38230,Tennisclub Lindevoort,goud,2001
+873,82772,Tennisclub Lindevoort,brons,2003
+874,68067,Tennisclub Lindevoort,brons,2008
+875,39568,Roeivereniging De Eem,standaard,2020
+876,47917,Roeivereniging De Eem,standaard,1999
+877,46669,Schaakclub De Toren,standaard,2013
+878,36262,Roeivereniging De Eem,standaard,1996
+879,67076,Fitness 24/7 Lindevoort,zilver,2013
+880,96133,Wandelclub De Stappers,standaard,2015
+881,61913,Schaakclub De Toren,standaard,1999
+882,24223,Schaakclub De Toren,standaard,2008
+883,38159,Roeivereniging De Eem,standaard,2004
+884,34070,Hockeyclub Lindevoort,jeugd,2015
+885,30508,Wandelclub De Stappers,standaard,2013
+886,46659,Schaakclub De Toren,standaard,2008
+887,19272,Fitness 24/7 Lindevoort,goud,2022
+888,61886,Bibliotheek Lindevoort,jeugd,2023
+889,13459,Roeivereniging De Eem,standaard,2016
+890,58917,Roeivereniging De Eem,standaard,1996
+891,90828,Fitness 24/7 Lindevoort,brons,2009
+892,48844,Wandelclub De Stappers,standaard,1999
+893,82884,Bibliotheek Lindevoort,standaard,1995
+894,55923,Schaakclub De Toren,standaard,2010
+895,51821,Schaakclub De Toren,standaard,1995
+896,98001,Golfclub De Linde,zilver,2000
+897,56252,Golfclub De Linde,brons,2019
+898,76590,Golfclub De Linde,goud,2010
+899,47550,Schaakclub De Toren,standaard,2003
+900,16830,Roeivereniging De Eem,standaard,2009
+901,59179,Tennisclub Lindevoort,brons,2001
+902,88889,Bibliotheek Lindevoort,standaard,2005
+903,35688,Hockeyclub Lindevoort,jeugd,2023
+904,50080,Bibliotheek Lindevoort,standaard,2024
+905,52858,Golfclub De Linde,brons,2014
+906,59162,Hockeyclub Lindevoort,standaard,2015
+907,19360,Hockeyclub Lindevoort,standaard,1990
+908,97901,Tennisclub Lindevoort,zilver,2013
+909,55430,Roeivereniging De Eem,standaard,2013
+910,82566,Wandelclub De Stappers,standaard,2004
+911,63628,Fitness 24/7 Lindevoort,brons,1994
+912,81356,Golfclub De Linde,jeugd,2014
+913,63223,Fitness 24/7 Lindevoort,brons,2012
+914,48410,Bibliotheek Lindevoort,standaard,2009
+915,97060,Golfclub De Linde,brons,2009
+916,74943,Schaakclub De Toren,standaard,1992
+917,54054,Bibliotheek Lindevoort,standaard,1990
+918,57435,Hockeyclub Lindevoort,standaard,2021
+919,65992,Golfclub De Linde,brons,2022
+920,12336,Tennisclub Lindevoort,zilver,2013
+921,97019,Wandelclub De Stappers,standaard,1999
+922,36721,Golfclub De Linde,brons,1999
+923,10645,Golfclub De Linde,jeugd,2016
+924,23333,Tennisclub Lindevoort,brons,1992
+925,20134,Wandelclub De Stappers,standaard,1999
+926,74374,Schaakclub De Toren,standaard,1999
+927,64435,Wandelclub De Stappers,standaard,1998
+928,80683,Hockeyclub Lindevoort,standaard,1995
+929,98218,Wandelclub De Stappers,standaard,2024
+930,42386,Schaakclub De Toren,standaard,2014
+931,50441,Tennisclub Lindevoort,goud,1996
+932,30365,Wandelclub De Stappers,standaard,2015
+933,99218,Golfclub De Linde,brons,1994
+934,38451,Schaakclub De Toren,standaard,2005
+935,34129,Tennisclub Lindevoort,brons,2009
+936,25766,Fitness 24/7 Lindevoort,zilver,2017
+937,29150,Schaakclub De Toren,standaard,2014
+938,68250,Golfclub De Linde,zilver,1999
+939,50361,Tennisclub Lindevoort,zilver,2014
+940,60614,Schaakclub De Toren,standaard,2022
+941,67520,Fitness 24/7 Lindevoort,brons,2009
+942,44638,Schaakclub De Toren,standaard,2017
+943,50996,Schaakclub De Toren,standaard,2023
+944,30234,Hockeyclub Lindevoort,standaard,2005
+945,68120,Roeivereniging De Eem,standaard,1992
+946,46330,Hockeyclub Lindevoort,standaard,2009
+947,67043,Tennisclub Lindevoort,brons,2017
+948,62372,Tennisclub Lindevoort,goud,2016
+949,89556,Fitness 24/7 Lindevoort,jeugd,2020
+950,93278,Tennisclub Lindevoort,brons,2018
+951,84069,Schaakclub De Toren,standaard,2023
+952,88325,Golfclub De Linde,zilver,2005
+953,46413,Golfclub De Linde,brons,2009
+954,80215,Fitness 24/7 Lindevoort,brons,1999
+955,84338,Roeivereniging De Eem,standaard,1998
+956,50112,Wandelclub De Stappers,standaard,2011
+957,92209,Roeivereniging De Eem,standaard,2001
+958,42095,Roeivereniging De Eem,standaard,2019
+959,32056,Hockeyclub Lindevoort,standaard,1995
+960,27535,Hockeyclub Lindevoort,standaard,2001
+961,49963,Bibliotheek Lindevoort,standaard,2013
+962,25545,Hockeyclub Lindevoort,standaard,2007
+963,19225,Golfclub De Linde,zilver,1995
+964,76428,Tennisclub Lindevoort,brons,1995
+965,90119,Golfclub De Linde,zilver,2024
+966,32944,Schaakclub De Toren,standaard,2012
+967,94081,Wandelclub De Stappers,standaard,2008
+968,96693,Golfclub De Linde,goud,2020
+969,72060,Tennisclub Lindevoort,brons,2019
+970,77548,Golfclub De Linde,goud,2001
+971,90548,Hockeyclub Lindevoort,standaard,1999
+972,14713,Roeivereniging De Eem,standaard,2024
+973,28827,Roeivereniging De Eem,standaard,2024
+974,29993,Hockeyclub Lindevoort,standaard,2004
+975,87350,Tennisclub Lindevoort,zilver,2023
+976,60617,Wandelclub De Stappers,standaard,2012
+977,89742,Fitness 24/7 Lindevoort,brons,2015
+978,40624,Wandelclub De Stappers,standaard,1993
+979,47515,Hockeyclub Lindevoort,standaard,2023
+980,70313,Tennisclub Lindevoort,zilver,2021
+981,63862,Roeivereniging De Eem,standaard,1997
+982,68071,Tennisclub Lindevoort,brons,2007
+983,21797,Hockeyclub Lindevoort,standaard,1998
+984,75312,Golfclub De Linde,brons,2020
+985,89236,Schaakclub De Toren,standaard,1991
+986,66949,Schaakclub De Toren,jeugd,2016
+987,18837,Golfclub De Linde,goud,2017
+988,68453,Schaakclub De Toren,standaard,2002
+989,91103,Roeivereniging De Eem,standaard,2022
+990,38857,Roeivereniging De Eem,standaard,2019
+991,70122,Bibliotheek Lindevoort,standaard,2013
+992,38456,Tennisclub Lindevoort,goud,1991
+993,99819,Schaakclub De Toren,standaard,2022
+994,85778,Bibliotheek Lindevoort,standaard,2023
+995,34059,Fitness 24/7 Lindevoort,goud,2001
+996,91100,Golfclub De Linde,brons,2024
+997,76175,Tennisclub Lindevoort,brons,2000
+998,76297,Bibliotheek Lindevoort,standaard,2019
+999,46467,Roeivereniging De Eem,standaard,2020
+1000,40053,Golfclub De Linde,brons,2010
+1001,55412,Roeivereniging De Eem,standaard,2011
+1002,67705,Bibliotheek Lindevoort,standaard,2021
+1003,30038,Roeivereniging De Eem,standaard,2021
+1004,14881,Hockeyclub Lindevoort,standaard,2022
+1005,62050,Golfclub De Linde,brons,2015
+1006,64487,Bibliotheek Lindevoort,jeugd,2018
+1007,80644,Fitness 24/7 Lindevoort,brons,2014
+1008,58692,Golfclub De Linde,goud,2006
+1009,94237,Tennisclub Lindevoort,zilver,2003
+1010,85840,Wandelclub De Stappers,standaard,2015
+1011,49931,Golfclub De Linde,brons,2020
+1012,55261,Fitness 24/7 Lindevoort,brons,2001
+1013,67075,Golfclub De Linde,brons,2022
+1014,54129,Golfclub De Linde,zilver,2001
+1015,41908,Wandelclub De Stappers,standaard,1992
+1016,50131,Fitness 24/7 Lindevoort,goud,1995
+1017,74094,Roeivereniging De Eem,standaard,2013
+1018,85515,Fitness 24/7 Lindevoort,zilver,2005
+1019,15551,Hockeyclub Lindevoort,standaard,2016
+1020,61886,Golfclub De Linde,jeugd,2018
+1021,98891,Golfclub De Linde,brons,2012
+1022,29533,Fitness 24/7 Lindevoort,goud,2005
+1023,52366,Roeivereniging De Eem,standaard,2020
+1024,66247,Hockeyclub Lindevoort,standaard,2002
+1025,59807,Wandelclub De Stappers,standaard,2022
+1026,26724,Fitness 24/7 Lindevoort,zilver,2003
+1027,23389,Hockeyclub Lindevoort,standaard,2012
+1028,90213,Tennisclub Lindevoort,brons,2009
+1029,38721,Bibliotheek Lindevoort,standaard,2008
+1030,64300,Tennisclub Lindevoort,zilver,2011
+1031,70202,Golfclub De Linde,brons,2018
+1032,32935,Bibliotheek Lindevoort,standaard,2024
+1033,60408,Roeivereniging De Eem,standaard,2013
+1034,11358,Roeivereniging De Eem,standaard,2019
+1035,79815,Golfclub De Linde,zilver,2021
+1036,81885,Hockeyclub Lindevoort,standaard,2004
+1037,21237,Fitness 24/7 Lindevoort,goud,2009
+1038,37636,Wandelclub De Stappers,standaard,2016
+1039,37598,Wandelclub De Stappers,standaard,1999
+1040,71720,Golfclub De Linde,brons,2009
+1041,54671,Golfclub De Linde,zilver,2004
+1042,31108,Fitness 24/7 Lindevoort,goud,1990
+1043,72951,Tennisclub Lindevoort,zilver,2016
+1044,44367,Hockeyclub Lindevoort,standaard,2008
+1045,49371,Wandelclub De Stappers,standaard,1998
+1046,43781,Roeivereniging De Eem,standaard,2008
+1047,34089,Schaakclub De Toren,standaard,2020
+1048,48007,Roeivereniging De Eem,standaard,2001
+1049,59715,Wandelclub De Stappers,standaard,1999
+1050,12828,Golfclub De Linde,goud,2015
+1051,57642,Fitness 24/7 Lindevoort,zilver,1993
+1052,81760,Hockeyclub Lindevoort,standaard,2021
+1053,74842,Roeivereniging De Eem,standaard,1996
+1054,82842,Wandelclub De Stappers,standaard,2009
+1055,53038,Hockeyclub Lindevoort,standaard,1992
+1056,89917,Schaakclub De Toren,standaard,1998
+1057,59503,Schaakclub De Toren,standaard,2011
+1058,88791,Schaakclub De Toren,standaard,2015
+1059,41121,Schaakclub De Toren,standaard,1990
+1060,50742,Fitness 24/7 Lindevoort,zilver,2024
+1061,34087,Golfclub De Linde,zilver,1990
+1062,54625,Wandelclub De Stappers,standaard,2010
+1063,78110,Hockeyclub Lindevoort,standaard,2019
+1064,70865,Golfclub De Linde,brons,2018
+1065,95712,Roeivereniging De Eem,standaard,2021
+1066,46199,Golfclub De Linde,brons,2024
+1067,73970,Fitness 24/7 Lindevoort,zilver,2020
+1068,46010,Wandelclub De Stappers,standaard,1996
+1069,57556,Schaakclub De Toren,standaard,2021
+1070,65735,Wandelclub De Stappers,jeugd,2016
+1071,74006,Schaakclub De Toren,jeugd,2016
+1072,14665,Roeivereniging De Eem,standaard,2012
+1073,37686,Golfclub De Linde,brons,1997
+1074,47220,Hockeyclub Lindevoort,standaard,2015
+1075,62103,Bibliotheek Lindevoort,standaard,1998
+1076,53385,Golfclub De Linde,goud,2006
+1077,32561,Roeivereniging De Eem,standaard,2003
+1078,37068,Wandelclub De Stappers,standaard,1995
+1079,61817,Golfclub De Linde,brons,2004
+1080,20004,Tennisclub Lindevoort,zilver,2002
+1081,24574,Wandelclub De Stappers,standaard,2005
+1082,99665,Schaakclub De Toren,standaard,2003
+1083,50742,Golfclub De Linde,brons,2024
+1084,82857,Golfclub De Linde,brons,2024
+1085,40316,Roeivereniging De Eem,standaard,1998
+1086,42792,Wandelclub De Stappers,standaard,2012
+1087,17068,Golfclub De Linde,brons,2012
+1088,90190,Wandelclub De Stappers,standaard,2019
+1089,50080,Schaakclub De Toren,standaard,2022
+1090,95122,Bibliotheek Lindevoort,standaard,2007
+1091,64199,Fitness 24/7 Lindevoort,brons,2010
+1092,71400,Schaakclub De Toren,standaard,1996
+1093,24902,Fitness 24/7 Lindevoort,zilver,2005
+1094,20829,Tennisclub Lindevoort,brons,2012
+1095,77017,Wandelclub De Stappers,standaard,2024
+1096,50761,Fitness 24/7 Lindevoort,jeugd,2020
+1097,25646,Tennisclub Lindevoort,goud,2011
+1098,49272,Tennisclub Lindevoort,zilver,2018
+1099,62283,Schaakclub De Toren,standaard,1999
+1100,12201,Wandelclub De Stappers,standaard,1991
+1101,61229,Wandelclub De Stappers,standaard,2023
+1102,30236,Hockeyclub Lindevoort,standaard,2019
+1103,55587,Schaakclub De Toren,standaard,2019
+1104,66604,Schaakclub De Toren,standaard,2005
+1105,38230,Bibliotheek Lindevoort,standaard,2021
+1106,85227,Fitness 24/7 Lindevoort,zilver,2016
+1107,65085,Tennisclub Lindevoort,zilver,2023
+1108,57903,Schaakclub De Toren,standaard,2013
+1109,37591,Fitness 24/7 Lindevoort,brons,2003
+1110,41428,Wandelclub De Stappers,standaard,2021
+1111,48072,Schaakclub De Toren,standaard,2005
+1112,74303,Fitness 24/7 Lindevoort,brons,2016
+1113,81764,Tennisclub Lindevoort,zilver,2015
+1114,46870,Tennisclub Lindevoort,jeugd,2023
+1115,95960,Hockeyclub Lindevoort,standaard,1992
+1116,22427,Schaakclub De Toren,standaard,2003
+1117,25681,Schaakclub De Toren,standaard,1994
+1118,81227,Tennisclub Lindevoort,jeugd,2013
+1119,80762,Wandelclub De Stappers,standaard,2022
+1120,45792,Golfclub De Linde,brons,2012
+1121,93794,Golfclub De Linde,jeugd,2021
+1122,14707,Schaakclub De Toren,standaard,2007
+1123,71822,Tennisclub Lindevoort,zilver,2023
+1124,92015,Tennisclub Lindevoort,zilver,2001
+1125,34669,Wandelclub De Stappers,standaard,2006
+1126,98600,Bibliotheek Lindevoort,standaard,2004
+1127,21945,Schaakclub De Toren,standaard,2000
+1128,50314,Schaakclub De Toren,standaard,2013
+1129,11974,Golfclub De Linde,zilver,2022
+1130,21333,Schaakclub De Toren,standaard,2023
+1131,61503,Roeivereniging De Eem,standaard,2006
+1132,33293,Bibliotheek Lindevoort,standaard,2022
+1133,27734,Wandelclub De Stappers,standaard,1998
+1134,23138,Hockeyclub Lindevoort,standaard,2016
+1135,16271,Hockeyclub Lindevoort,standaard,1996
+1136,25608,Tennisclub Lindevoort,zilver,2011
+1137,11653,Hockeyclub Lindevoort,standaard,2021
+1138,49066,Schaakclub De Toren,standaard,1993
+1139,67152,Roeivereniging De Eem,standaard,2006
+1140,43476,Tennisclub Lindevoort,zilver,1996
+1141,98308,Roeivereniging De Eem,standaard,2016
+1142,32473,Fitness 24/7 Lindevoort,brons,2022
+1143,38126,Tennisclub Lindevoort,brons,2004
+1144,42251,Hockeyclub Lindevoort,standaard,1996
+1145,60956,Hockeyclub Lindevoort,standaard,2021
+1146,30709,Wandelclub De Stappers,standaard,2000
+1147,59092,Fitness 24/7 Lindevoort,brons,2016
+1148,89144,Hockeyclub Lindevoort,standaard,2013
+1149,69048,Roeivereniging De Eem,jeugd,2023
+1150,60156,Golfclub De Linde,jeugd,2021
+1151,78310,Golfclub De Linde,brons,1998
+1152,13906,Tennisclub Lindevoort,brons,2024
+1153,10480,Bibliotheek Lindevoort,standaard,2003
+1154,83540,Bibliotheek Lindevoort,standaard,2023
+1155,24866,Wandelclub De Stappers,standaard,2007
+1156,36584,Bibliotheek Lindevoort,standaard,1996
+1157,44105,Roeivereniging De Eem,standaard,2003
+1158,60277,Tennisclub Lindevoort,zilver,2001
+1159,74383,Tennisclub Lindevoort,zilver,2011
+1160,64986,Schaakclub De Toren,standaard,2009
+1161,23459,Wandelclub De Stappers,standaard,2004
+1162,34562,Roeivereniging De Eem,standaard,2010
+1163,92721,Bibliotheek Lindevoort,standaard,2013
+1164,45826,Roeivereniging De Eem,standaard,2003
+1165,95223,Bibliotheek Lindevoort,standaard,2009
+1166,53079,Golfclub De Linde,zilver,1994
+1167,79128,Wandelclub De Stappers,standaard,1991
+1168,45678,Bibliotheek Lindevoort,standaard,2020
+1169,49694,Wandelclub De Stappers,standaard,2020
+1170,41474,Golfclub De Linde,zilver,2016
+1171,92601,Bibliotheek Lindevoort,standaard,1997
+1172,84344,Golfclub De Linde,zilver,1997
+1173,23950,Wandelclub De Stappers,jeugd,2020
+1174,83106,Golfclub De Linde,brons,2023
+1175,82568,Bibliotheek Lindevoort,standaard,2013
+1176,63167,Schaakclub De Toren,standaard,2012
+1177,31450,Schaakclub De Toren,standaard,2015
+1178,61229,Golfclub De Linde,brons,2005
+1179,20178,Tennisclub Lindevoort,zilver,1990
+1180,32624,Golfclub De Linde,brons,2012
+1181,34768,Golfclub De Linde,brons,2021
+1182,13226,Fitness 24/7 Lindevoort,brons,2016
+1183,79368,Roeivereniging De Eem,standaard,1993
+1184,56059,Tennisclub Lindevoort,brons,2016
+1185,34901,Bibliotheek Lindevoort,standaard,2004
+1186,63737,Bibliotheek Lindevoort,standaard,2009
+1187,96562,Schaakclub De Toren,standaard,2008
+1188,31610,Fitness 24/7 Lindevoort,brons,2021
+1189,33958,Fitness 24/7 Lindevoort,brons,2016
+1190,92820,Schaakclub De Toren,standaard,1991
+1191,93706,Tennisclub Lindevoort,brons,2004
+1192,41119,Golfclub De Linde,zilver,2009
+1193,52634,Fitness 24/7 Lindevoort,brons,2014
+1194,86101,Wandelclub De Stappers,standaard,1997
+1195,27921,Hockeyclub Lindevoort,standaard,1991
+1196,84284,Bibliotheek Lindevoort,standaard,2023
+1197,11465,Schaakclub De Toren,standaard,2000
+1198,15959,Golfclub De Linde,zilver,2017
+1199,92911,Golfclub De Linde,zilver,1992
+1200,60836,Hockeyclub Lindevoort,standaard,2018
+1201,76463,Fitness 24/7 Lindevoort,brons,2019
+1202,94306,Roeivereniging De Eem,standaard,2010
+1203,71322,Bibliotheek Lindevoort,standaard,1997
+1204,90256,Fitness 24/7 Lindevoort,brons,2022
+1205,37036,Schaakclub De Toren,standaard,2007
+1206,80798,Wandelclub De Stappers,standaard,1994
+1207,23299,Hockeyclub Lindevoort,standaard,2022
+1208,30096,Golfclub De Linde,zilver,2007
+1209,11557,Bibliotheek Lindevoort,standaard,2001
+1210,84302,Tennisclub Lindevoort,brons,2016
+1211,76264,Bibliotheek Lindevoort,standaard,2017
+1212,14440,Wandelclub De Stappers,standaard,2021
+1213,68332,Golfclub De Linde,goud,1999
+1214,19407,Roeivereniging De Eem,jeugd,2017
+1215,25572,Golfclub De Linde,brons,2006
+1216,24730,Schaakclub De Toren,standaard,2008
+1217,52403,Fitness 24/7 Lindevoort,brons,1998
+1218,94543,Schaakclub De Toren,standaard,2012
+1219,48108,Bibliotheek Lindevoort,jeugd,2021
+1220,70098,Bibliotheek Lindevoort,standaard,2012
+1221,69815,Tennisclub Lindevoort,zilver,2012
+1222,45035,Bibliotheek Lindevoort,standaard,2013
+1223,67701,Golfclub De Linde,brons,1993
+1224,29021,Tennisclub Lindevoort,zilver,2008
+1225,94652,Tennisclub Lindevoort,brons,1996
+1226,24511,Roeivereniging De Eem,standaard,1994
+1227,71479,Wandelclub De Stappers,standaard,1997
+1228,44320,Fitness 24/7 Lindevoort,brons,2024
+1229,37931,Bibliotheek Lindevoort,standaard,2016
+1230,19979,Bibliotheek Lindevoort,standaard,2024
+1231,86726,Schaakclub De Toren,standaard,2003
+1232,90551,Bibliotheek Lindevoort,standaard,1995
+1233,50796,Schaakclub De Toren,standaard,2002
+1234,87634,Schaakclub De Toren,standaard,2017
+1235,51490,Roeivereniging De Eem,standaard,1998
+1236,98090,Tennisclub Lindevoort,zilver,2009
+1237,39339,Golfclub De Linde,zilver,2021
+1238,56511,Schaakclub De Toren,jeugd,2012
+1239,58467,Golfclub De Linde,brons,2023
+1240,60181,Golfclub De Linde,brons,2013
+1241,89458,Hockeyclub Lindevoort,standaard,2024
+1242,88187,Fitness 24/7 Lindevoort,brons,2011
+1243,72871,Hockeyclub Lindevoort,standaard,1991
+1244,22136,Golfclub De Linde,brons,1997
+1245,20620,Roeivereniging De Eem,standaard,2004
+1246,44902,Hockeyclub Lindevoort,standaard,2022
+1247,34796,Roeivereniging De Eem,standaard,1992
+1248,23194,Wandelclub De Stappers,standaard,1995
+1249,47622,Bibliotheek Lindevoort,standaard,2012
+1250,79926,Fitness 24/7 Lindevoort,brons,2019
+1251,50065,Tennisclub Lindevoort,brons,2006
+1252,79691,Fitness 24/7 Lindevoort,jeugd,2019
+1253,80560,Hockeyclub Lindevoort,standaard,2009
+1254,15209,Wandelclub De Stappers,standaard,2023
+1255,66970,Tennisclub Lindevoort,zilver,2003
+1256,12240,Bibliotheek Lindevoort,standaard,2023
+1257,45475,Roeivereniging De Eem,standaard,2010
+1258,95166,Wandelclub De Stappers,standaard,2012
+1259,72452,Hockeyclub Lindevoort,standaard,2012
+1260,67409,Schaakclub De Toren,standaard,2008
+1261,26565,Roeivereniging De Eem,standaard,2021
+1262,54720,Tennisclub Lindevoort,zilver,1996
+1263,54257,Wandelclub De Stappers,standaard,1993
+1264,17067,Tennisclub Lindevoort,goud,1993
+1265,47613,Schaakclub De Toren,standaard,2018
+1266,31499,Tennisclub Lindevoort,brons,2005
+1267,12828,Tennisclub Lindevoort,zilver,2009
+1268,57435,Wandelclub De Stappers,standaard,2018
+1269,74332,Hockeyclub Lindevoort,jeugd,2014
+1270,61967,Schaakclub De Toren,standaard,1992
+1271,57020,Tennisclub Lindevoort,brons,2003
+1272,31984,Roeivereniging De Eem,standaard,2000
+1273,18310,Schaakclub De Toren,standaard,2008
+1274,40774,Tennisclub Lindevoort,goud,2020
+1275,54720,Roeivereniging De Eem,standaard,2018
+1276,10722,Fitness 24/7 Lindevoort,zilver,2001
+1277,93932,Wandelclub De Stappers,standaard,1999
+1278,27452,Schaakclub De Toren,standaard,1991
+1279,84019,Schaakclub De Toren,standaard,2022
+1280,93821,Schaakclub De Toren,standaard,2021
+1281,29795,Golfclub De Linde,zilver,1994
+1282,34569,Tennisclub Lindevoort,brons,2001
+1283,64340,Fitness 24/7 Lindevoort,goud,2019
+1284,10159,Fitness 24/7 Lindevoort,brons,1996
+1285,47544,Schaakclub De Toren,standaard,2001
+1286,44758,Schaakclub De Toren,standaard,2019
+1287,35871,Roeivereniging De Eem,standaard,2021
+1288,84344,Wandelclub De Stappers,standaard,2020
+1289,76714,Fitness 24/7 Lindevoort,brons,2005
+1290,54129,Wandelclub De Stappers,standaard,2009
+1291,60788,Tennisclub Lindevoort,brons,1996
+1292,49371,Tennisclub Lindevoort,zilver,2010
+1293,73530,Tennisclub Lindevoort,zilver,2011
+1294,60015,Roeivereniging De Eem,standaard,2001
+1295,52989,Golfclub De Linde,zilver,1995
+1296,32876,Fitness 24/7 Lindevoort,zilver,2014
+1297,86826,Fitness 24/7 Lindevoort,goud,2020
+1298,86553,Roeivereniging De Eem,standaard,2002
+1299,30065,Golfclub De Linde,brons,2021
+1300,26193,Wandelclub De Stappers,standaard,2008
+1301,51254,Tennisclub Lindevoort,brons,2008
+1302,22415,Tennisclub Lindevoort,brons,2021
+1303,63911,Wandelclub De Stappers,standaard,2017
+1304,72513,Hockeyclub Lindevoort,standaard,1990
+1305,42129,Roeivereniging De Eem,standaard,1996
+1306,19195,Schaakclub De Toren,standaard,2014
+1307,77756,Golfclub De Linde,zilver,2023
+1308,45259,Tennisclub Lindevoort,brons,1996
+1309,41480,Wandelclub De Stappers,jeugd,2022
+1310,53401,Bibliotheek Lindevoort,standaard,2000
+1311,73494,Bibliotheek Lindevoort,standaard,2006
+1312,84376,Roeivereniging De Eem,standaard,2007
+1313,21482,Wandelclub De Stappers,standaard,2024
+1314,81904,Golfclub De Linde,goud,2000
+1315,66400,Roeivereniging De Eem,standaard,2005
+1316,82795,Hockeyclub Lindevoort,standaard,2017
+1317,92226,Golfclub De Linde,brons,2004
+1318,96420,Wandelclub De Stappers,standaard,2012
+1319,43967,Roeivereniging De Eem,standaard,1994
+1320,82165,Hockeyclub Lindevoort,standaard,2001
+1321,31474,Fitness 24/7 Lindevoort,brons,2012
+1322,57355,Bibliotheek Lindevoort,standaard,2024
+1323,53459,Tennisclub Lindevoort,jeugd,2018
+1324,95868,Golfclub De Linde,brons,2021
+1325,56301,Bibliotheek Lindevoort,standaard,2023
+1326,50869,Fitness 24/7 Lindevoort,brons,2019
+1327,67139,Golfclub De Linde,zilver,2002
+1328,59943,Hockeyclub Lindevoort,standaard,2019
+1329,22185,Fitness 24/7 Lindevoort,zilver,2009
+1330,44068,Bibliotheek Lindevoort,standaard,2011
+1331,65764,Roeivereniging De Eem,standaard,2005
+1332,79181,Bibliotheek Lindevoort,jeugd,2016
+1333,45382,Schaakclub De Toren,standaard,2018
+1334,57142,Bibliotheek Lindevoort,standaard,2012
+1335,90828,Golfclub De Linde,zilver,1995
+1336,10099,Bibliotheek Lindevoort,standaard,2007
+1337,95571,Bibliotheek Lindevoort,standaard,2009
+1338,50983,Wandelclub De Stappers,standaard,2018
+1339,78281,Bibliotheek Lindevoort,standaard,2006
+1340,97835,Bibliotheek Lindevoort,standaard,2010
+1341,50629,Roeivereniging De Eem,standaard,2007
+1342,56138,Roeivereniging De Eem,standaard,2008
+1343,16672,Wandelclub De Stappers,standaard,2008
+1344,34714,Bibliotheek Lindevoort,standaard,1998
+1345,13081,Schaakclub De Toren,standaard,2016
+1346,16032,Wandelclub De Stappers,standaard,2011
+1347,77776,Wandelclub De Stappers,standaard,1996
+1348,22888,Tennisclub Lindevoort,jeugd,2020
+1349,97077,Wandelclub De Stappers,standaard,1991
+1350,25297,Bibliotheek Lindevoort,jeugd,2016
+1351,67351,Wandelclub De Stappers,standaard,2023
+1352,60454,Wandelclub De Stappers,standaard,1990
+1353,90059,Tennisclub Lindevoort,zilver,2019
+1354,10175,Fitness 24/7 Lindevoort,brons,1995
+1355,83932,Schaakclub De Toren,standaard,2008
+1356,54459,Fitness 24/7 Lindevoort,zilver,2013
+1357,15196,Bibliotheek Lindevoort,standaard,2010
+1358,67360,Schaakclub De Toren,standaard,2016
+1359,86502,Hockeyclub Lindevoort,standaard,2019
+1360,79988,Hockeyclub Lindevoort,standaard,2005
+1361,57532,Wandelclub De Stappers,standaard,2017
+1362,73259,Wandelclub De Stappers,standaard,2003
+1363,89289,Roeivereniging De Eem,standaard,2017
+1364,40117,Roeivereniging De Eem,standaard,2015
+1365,35884,Fitness 24/7 Lindevoort,goud,1997
+1366,53433,Tennisclub Lindevoort,goud,2019
+1367,93092,Wandelclub De Stappers,standaard,1992
+1368,69137,Fitness 24/7 Lindevoort,brons,2013
+1369,38378,Golfclub De Linde,brons,2022
+1370,32713,Golfclub De Linde,brons,1993
+1371,62003,Schaakclub De Toren,standaard,2018
+1372,83935,Fitness 24/7 Lindevoort,brons,2014
+1373,51819,Roeivereniging De Eem,standaard,1998
+1374,31654,Tennisclub Lindevoort,brons,2017
+1375,14831,Bibliotheek Lindevoort,standaard,1999
+1376,17843,Schaakclub De Toren,jeugd,2024
+1377,93438,Hockeyclub Lindevoort,standaard,2007
+1378,43399,Golfclub De Linde,goud,2011
+1379,67270,Schaakclub De Toren,standaard,2010
+1380,60669,Golfclub De Linde,zilver,2009
+1381,86596,Wandelclub De Stappers,jeugd,2013
+1382,73163,Bibliotheek Lindevoort,standaard,1999
+1383,13040,Fitness 24/7 Lindevoort,jeugd,2014
+1384,66604,Wandelclub De Stappers,standaard,1993
+1385,32153,Golfclub De Linde,brons,2023
+1386,41293,Schaakclub De Toren,standaard,2010
+1387,74398,Fitness 24/7 Lindevoort,brons,1997
+1388,96594,Schaakclub De Toren,standaard,2018
+1389,33827,Schaakclub De Toren,standaard,1997
+1390,37352,Bibliotheek Lindevoort,standaard,2007
+1391,57422,Hockeyclub Lindevoort,standaard,2017
+1392,33855,Golfclub De Linde,brons,2007
+1393,27135,Bibliotheek Lindevoort,standaard,2003
+1394,55010,Roeivereniging De Eem,standaard,2020
+1395,42494,Fitness 24/7 Lindevoort,brons,1997
+1396,95966,Wandelclub De Stappers,standaard,2013
+1397,14631,Bibliotheek Lindevoort,standaard,1995
+1398,72164,Schaakclub De Toren,standaard,2001
+1399,32109,Schaakclub De Toren,standaard,2011
+1400,16099,Tennisclub Lindevoort,brons,2017
+1401,82165,Bibliotheek Lindevoort,standaard,1991
+1402,68167,Roeivereniging De Eem,standaard,2020
+1403,48895,Schaakclub De Toren,standaard,1998
+1404,99951,Golfclub De Linde,zilver,2011
+1405,92187,Schaakclub De Toren,standaard,2009
+1406,20573,Fitness 24/7 Lindevoort,brons,2014
+1407,33651,Hockeyclub Lindevoort,standaard,1990
+1408,41242,Hockeyclub Lindevoort,standaard,1998
+1409,61360,Bibliotheek Lindevoort,standaard,2018
+1410,21897,Tennisclub Lindevoort,brons,2012
+1411,97680,Fitness 24/7 Lindevoort,zilver,2008
+1412,33628,Tennisclub Lindevoort,goud,2024
+1413,42943,Hockeyclub Lindevoort,standaard,2021
+1414,40053,Fitness 24/7 Lindevoort,zilver,2016
+1415,49395,Schaakclub De Toren,standaard,2000
+1416,81423,Golfclub De Linde,zilver,2011
+1417,19440,Golfclub De Linde,brons,2018
+1418,27116,Roeivereniging De Eem,standaard,2005
+1419,76428,Fitness 24/7 Lindevoort,brons,2015
+1420,23484,Schaakclub De Toren,standaard,2001
+1421,54285,Roeivereniging De Eem,standaard,2023
+1422,79134,Golfclub De Linde,brons,2009
+1423,19654,Hockeyclub Lindevoort,standaard,2005
+1424,11445,Tennisclub Lindevoort,brons,2016
+1425,51821,Bibliotheek Lindevoort,standaard,1996
+1426,37669,Fitness 24/7 Lindevoort,brons,2022
+1427,93811,Tennisclub Lindevoort,brons,2009
+1428,78002,Fitness 24/7 Lindevoort,brons,1990
+1429,22491,Wandelclub De Stappers,standaard,2008
+1430,55938,Tennisclub Lindevoort,zilver,2024
+1431,53454,Bibliotheek Lindevoort,standaard,2023
+1432,84091,Wandelclub De Stappers,standaard,2015
+1433,64219,Tennisclub Lindevoort,brons,1994
+1434,37061,Bibliotheek Lindevoort,standaard,2010
+1435,98259,Fitness 24/7 Lindevoort,brons,1994
+1436,91889,Schaakclub De Toren,standaard,1995
+1437,75676,Bibliotheek Lindevoort,standaard,2023
+1438,79133,Bibliotheek Lindevoort,standaard,2003
+1439,38456,Fitness 24/7 Lindevoort,goud,2003
+1440,29672,Tennisclub Lindevoort,goud,2017
+1441,20158,Tennisclub Lindevoort,zilver,1993
+1442,62990,Fitness 24/7 Lindevoort,brons,1994
+1443,66544,Bibliotheek Lindevoort,standaard,2017
+1444,27418,Golfclub De Linde,zilver,2016
+1445,70389,Hockeyclub Lindevoort,standaard,1995
+1446,97548,Wandelclub De Stappers,standaard,2001
+1447,74535,Bibliotheek Lindevoort,standaard,2021
+1448,14580,Fitness 24/7 Lindevoort,zilver,2015
+1449,75845,Wandelclub De Stappers,standaard,2005
+1450,51244,Hockeyclub Lindevoort,standaard,2019
+1451,45335,Fitness 24/7 Lindevoort,brons,1990
+1452,31449,Bibliotheek Lindevoort,standaard,2015
+1453,74237,Bibliotheek Lindevoort,standaard,2020
+1454,41942,Bibliotheek Lindevoort,standaard,2005
+1455,11848,Bibliotheek Lindevoort,standaard,1998
+1456,39721,Tennisclub Lindevoort,brons,2009
+1457,43423,Fitness 24/7 Lindevoort,zilver,2010
+1458,33751,Schaakclub De Toren,standaard,1993
+1459,38860,Hockeyclub Lindevoort,standaard,2019
+1460,38126,Fitness 24/7 Lindevoort,brons,2018
+1461,15468,Bibliotheek Lindevoort,standaard,2016
+1462,64038,Wandelclub De Stappers,standaard,2008
+1463,95565,Tennisclub Lindevoort,brons,2005
+1464,60044,Wandelclub De Stappers,standaard,1992
+1465,50080,Hockeyclub Lindevoort,standaard,2011
+1466,34291,Wandelclub De Stappers,standaard,1993
+1467,74021,Hockeyclub Lindevoort,standaard,2000
+1468,93257,Hockeyclub Lindevoort,jeugd,2016
+1469,22586,Fitness 24/7 Lindevoort,brons,2003
+1470,50595,Schaakclub De Toren,standaard,2024
+1471,15619,Tennisclub Lindevoort,brons,2022
+1472,24393,Roeivereniging De Eem,standaard,2001
+1473,66923,Schaakclub De Toren,standaard,2017
+1474,73677,Schaakclub De Toren,standaard,2021
+1475,19205,Golfclub De Linde,zilver,2004
+1476,74828,Bibliotheek Lindevoort,standaard,2003
+1477,45524,Schaakclub De Toren,standaard,2017
+1478,93815,Wandelclub De Stappers,standaard,2022
+1479,42161,Hockeyclub Lindevoort,standaard,2007
+1480,17336,Wandelclub De Stappers,jeugd,2023
+1481,98462,Wandelclub De Stappers,standaard,2000
+1482,86294,Schaakclub De Toren,standaard,2006
+1483,88782,Roeivereniging De Eem,standaard,2005
+1484,18488,Wandelclub De Stappers,standaard,2015
+1485,70800,Golfclub De Linde,jeugd,2017
+1486,30081,Schaakclub De Toren,standaard,1995
+1487,63581,Tennisclub Lindevoort,brons,2019
+1488,53113,Roeivereniging De Eem,standaard,2005
+1489,57523,Roeivereniging De Eem,standaard,2013
+1490,94596,Golfclub De Linde,goud,2014
+1491,83272,Tennisclub Lindevoort,zilver,1995
+1492,31654,Golfclub De Linde,brons,2019
+1493,89591,Bibliotheek Lindevoort,standaard,2018
+1494,96321,Wandelclub De Stappers,standaard,2012
+1495,55309,Hockeyclub Lindevoort,standaard,2018
+1496,38019,Schaakclub De Toren,standaard,2017
+1497,25660,Fitness 24/7 Lindevoort,brons,2018
+1498,45991,Bibliotheek Lindevoort,standaard,1998
+1499,81278,Hockeyclub Lindevoort,standaard,2003
+1500,33809,Roeivereniging De Eem,standaard,2011
+1501,41343,Tennisclub Lindevoort,brons,1994
+1502,75468,Hockeyclub Lindevoort,standaard,2016
+1503,41474,Roeivereniging De Eem,standaard,2009
+1504,81848,Wandelclub De Stappers,standaard,2012
+1505,64540,Hockeyclub Lindevoort,standaard,2000
+1506,69082,Schaakclub De Toren,standaard,2004
+1507,72871,Tennisclub Lindevoort,brons,2005
+1508,60836,Wandelclub De Stappers,standaard,2010
+1509,56402,Bibliotheek Lindevoort,standaard,2008
+1510,39538,Wandelclub De Stappers,standaard,1997
+1511,53397,Fitness 24/7 Lindevoort,brons,2011
+1512,53147,Golfclub De Linde,goud,1990
+1513,42670,Hockeyclub Lindevoort,standaard,2015
+1514,43591,Tennisclub Lindevoort,zilver,2019
+1515,86820,Wandelclub De Stappers,standaard,2005
+1516,14498,Golfclub De Linde,brons,2024
+1517,94222,Golfclub De Linde,brons,2017
+1518,99908,Golfclub De Linde,goud,2012
+1519,24978,Fitness 24/7 Lindevoort,brons,2019
+1520,53239,Schaakclub De Toren,standaard,2017
+1521,46010,Roeivereniging De Eem,standaard,2008
+1522,93008,Fitness 24/7 Lindevoort,zilver,2000
+1523,79830,Schaakclub De Toren,standaard,2012
+1524,95122,Golfclub De Linde,brons,2021
+1525,56797,Fitness 24/7 Lindevoort,brons,2005
+1526,87968,Golfclub De Linde,goud,2014
+1527,38786,Fitness 24/7 Lindevoort,zilver,2009
+1528,15370,Roeivereniging De Eem,standaard,2008
+1529,69041,Fitness 24/7 Lindevoort,brons,2002
+1530,21931,Wandelclub De Stappers,standaard,2002
+1531,94492,Hockeyclub Lindevoort,standaard,2000
+1532,29997,Fitness 24/7 Lindevoort,brons,1999
+1533,69457,Bibliotheek Lindevoort,standaard,2013
+1534,63716,Wandelclub De Stappers,standaard,1992
+1535,60580,Fitness 24/7 Lindevoort,zilver,2005
+1536,22385,Bibliotheek Lindevoort,standaard,2020
+1537,57034,Schaakclub De Toren,standaard,2023
+1538,99669,Roeivereniging De Eem,standaard,2007
+1539,94492,Roeivereniging De Eem,standaard,2020
+1540,45991,Golfclub De Linde,zilver,2010
+1541,44655,Tennisclub Lindevoort,zilver,2019
+1542,96722,Fitness 24/7 Lindevoort,brons,2018
+1543,93830,Golfclub De Linde,brons,2020
+1544,15110,Golfclub De Linde,brons,2019
+1545,48574,Fitness 24/7 Lindevoort,zilver,2020
+1546,97944,Bibliotheek Lindevoort,standaard,2014
+1547,46248,Hockeyclub Lindevoort,standaard,2005
+1548,86044,Golfclub De Linde,zilver,1990
+1549,20134,Hockeyclub Lindevoort,standaard,1996
+1550,96379,Golfclub De Linde,zilver,2002
+1551,68828,Fitness 24/7 Lindevoort,brons,2022
+1552,40254,Schaakclub De Toren,standaard,2001
+1553,77145,Wandelclub De Stappers,standaard,2011
+1554,55938,Bibliotheek Lindevoort,standaard,1994
+1555,77303,Bibliotheek Lindevoort,standaard,2011
+1556,62350,Schaakclub De Toren,standaard,2017
+1557,29232,Wandelclub De Stappers,standaard,2020
+1558,32094,Wandelclub De Stappers,standaard,2004
+1559,69520,Golfclub De Linde,zilver,2012
+1560,47220,Tennisclub Lindevoort,zilver,2021
+1561,25647,Golfclub De Linde,goud,2016
+1562,67103,Wandelclub De Stappers,standaard,2012
+1563,21457,Tennisclub Lindevoort,goud,1991
+1564,80133,Wandelclub De Stappers,standaard,2016
+1565,18824,Tennisclub Lindevoort,zilver,2016
+1566,90898,Bibliotheek Lindevoort,standaard,2010
+1567,46803,Golfclub De Linde,zilver,2005
+1568,14193,Bibliotheek Lindevoort,standaard,2002
+1569,82126,Golfclub De Linde,zilver,1998
+1570,88356,Bibliotheek Lindevoort,standaard,2023
+1571,78367,Wandelclub De Stappers,standaard,2023
+1572,22891,Fitness 24/7 Lindevoort,brons,2021
+1573,53937,Schaakclub De Toren,standaard,2017
+1574,59855,Bibliotheek Lindevoort,standaard,2003
+1575,64659,Tennisclub Lindevoort,zilver,2024
+1576,35980,Tennisclub Lindevoort,brons,2018
+1577,83165,Schaakclub De Toren,standaard,1990
+1578,87515,Wandelclub De Stappers,standaard,2023
+1579,20528,Hockeyclub Lindevoort,standaard,1990
+1580,90828,Roeivereniging De Eem,standaard,2003
+1581,23519,Roeivereniging De Eem,standaard,2004
+1582,69726,Tennisclub Lindevoort,goud,1998
+1583,86651,Roeivereniging De Eem,standaard,1995
+1584,16130,Golfclub De Linde,brons,2000
+1585,26500,Hockeyclub Lindevoort,standaard,2014
+1586,23405,Hockeyclub Lindevoort,standaard,2009
+1587,69622,Golfclub De Linde,zilver,2014
+1588,38923,Roeivereniging De Eem,standaard,2007
+1589,60300,Golfclub De Linde,brons,1996
+1590,41495,Tennisclub Lindevoort,zilver,1990
+1591,47459,Golfclub De Linde,brons,2011
+1592,30365,Bibliotheek Lindevoort,standaard,1993
+1593,13355,Fitness 24/7 Lindevoort,brons,2021
+1594,57025,Tennisclub Lindevoort,zilver,2012
+1595,31527,Hockeyclub Lindevoort,standaard,2003
+1596,62923,Tennisclub Lindevoort,brons,2007
+1597,92505,Schaakclub De Toren,standaard,1993
+1598,28515,Hockeyclub Lindevoort,standaard,2022
+1599,97743,Golfclub De Linde,zilver,2024
+1600,19840,Wandelclub De Stappers,standaard,2019
+1601,90154,Fitness 24/7 Lindevoort,brons,2021
+1602,74013,Fitness 24/7 Lindevoort,jeugd,2017
+1603,39138,Golfclub De Linde,goud,2008
+1604,88332,Golfclub De Linde,goud,2024
+1605,48764,Schaakclub De Toren,standaard,2003
+1606,56789,Tennisclub Lindevoort,zilver,2003
+1607,11126,Bibliotheek Lindevoort,standaard,2010
+1608,63159,Schaakclub De Toren,standaard,2011
+1609,52101,Bibliotheek Lindevoort,standaard,2014
+1610,10771,Schaakclub De Toren,standaard,2001
+1611,57687,Schaakclub De Toren,standaard,2015
+1612,84082,Fitness 24/7 Lindevoort,brons,1997
+1613,52804,Fitness 24/7 Lindevoort,zilver,2020
+1614,83229,Golfclub De Linde,brons,2003
+1615,61739,Tennisclub Lindevoort,brons,1999
+1616,20496,Hockeyclub Lindevoort,standaard,2004
+1617,91100,Fitness 24/7 Lindevoort,brons,2015
+1618,68729,Tennisclub Lindevoort,brons,1991
+1619,34998,Tennisclub Lindevoort,brons,1999
+1620,94111,Schaakclub De Toren,standaard,2011
+1621,32082,Wandelclub De Stappers,standaard,2018
+1622,35232,Wandelclub De Stappers,standaard,1996
+1623,29501,Golfclub De Linde,brons,2021
+1624,50790,Fitness 24/7 Lindevoort,zilver,2004
+1625,66665,Roeivereniging De Eem,standaard,1993
+1626,99000,Tennisclub Lindevoort,zilver,2002
+1627,29241,Schaakclub De Toren,standaard,2017
+1628,24843,Wandelclub De Stappers,standaard,2017
+1629,98515,Schaakclub De Toren,standaard,2005
+1630,75092,Hockeyclub Lindevoort,standaard,1994
+1631,98643,Hockeyclub Lindevoort,standaard,2002
+1632,34697,Wandelclub De Stappers,standaard,2013
+1633,76704,Tennisclub Lindevoort,zilver,2009
+1634,63070,Tennisclub Lindevoort,brons,2005
+1635,88714,Roeivereniging De Eem,standaard,1995
+1636,37794,Wandelclub De Stappers,standaard,1994
+1637,14393,Roeivereniging De Eem,standaard,1990
+1638,46402,Golfclub De Linde,zilver,1994
+1639,30288,Fitness 24/7 Lindevoort,brons,1998
+1640,22004,Golfclub De Linde,brons,2024
+1641,74601,Hockeyclub Lindevoort,standaard,2024
+1642,69648,Bibliotheek Lindevoort,standaard,2010
+1643,91237,Fitness 24/7 Lindevoort,goud,2000
+1644,21477,Bibliotheek Lindevoort,standaard,1992
+1645,12996,Wandelclub De Stappers,standaard,2013
+1646,37061,Fitness 24/7 Lindevoort,brons,2002
+1647,29937,Bibliotheek Lindevoort,standaard,2022
+1648,59629,Golfclub De Linde,zilver,2011
+1649,84126,Roeivereniging De Eem,standaard,2014
+1650,26753,Hockeyclub Lindevoort,standaard,2014
+1651,67613,Wandelclub De Stappers,standaard,2015
+1652,69520,Fitness 24/7 Lindevoort,brons,2013
+1653,10645,Fitness 24/7 Lindevoort,jeugd,2018
+1654,37036,Fitness 24/7 Lindevoort,brons,2005
+1655,74215,Bibliotheek Lindevoort,standaard,2024
+1656,69339,Golfclub De Linde,brons,2013
+1657,83935,Schaakclub De Toren,standaard,2000
+1658,78475,Schaakclub De Toren,standaard,2020
+1659,99434,Tennisclub Lindevoort,goud,2015
+1660,22791,Schaakclub De Toren,standaard,1997
+1661,63584,Wandelclub De Stappers,standaard,2023
+1662,82998,Bibliotheek Lindevoort,standaard,1993
+1663,44201,Schaakclub De Toren,standaard,2008
+1664,64009,Roeivereniging De Eem,standaard,2010
+1665,96312,Hockeyclub Lindevoort,standaard,2008
+1666,76226,Tennisclub Lindevoort,brons,2012
+1667,17176,Golfclub De Linde,zilver,2021
+1668,46871,Fitness 24/7 Lindevoort,brons,2002
+1669,44105,Tennisclub Lindevoort,brons,2021
+1670,27044,Fitness 24/7 Lindevoort,brons,2018
+1671,77659,Hockeyclub Lindevoort,standaard,1990
+1672,22415,Roeivereniging De Eem,standaard,2009
+1673,68043,Bibliotheek Lindevoort,standaard,2003
+1674,86644,Roeivereniging De Eem,jeugd,2015
+1675,44691,Roeivereniging De Eem,standaard,2007
+1676,87614,Fitness 24/7 Lindevoort,zilver,2010
+1677,70126,Fitness 24/7 Lindevoort,brons,1997
+1678,42419,Hockeyclub Lindevoort,standaard,2008
+1679,82336,Roeivereniging De Eem,standaard,1990
+1680,72915,Roeivereniging De Eem,standaard,2005
+1681,77050,Golfclub De Linde,brons,1994
+1682,20163,Bibliotheek Lindevoort,standaard,2016
+1683,38240,Bibliotheek Lindevoort,standaard,2022
+1684,39073,Wandelclub De Stappers,standaard,2019
+1685,90431,Schaakclub De Toren,standaard,2019
+1686,22004,Bibliotheek Lindevoort,standaard,1998
+1687,25152,Golfclub De Linde,brons,1999
+1688,42385,Tennisclub Lindevoort,brons,2013
+1689,84836,Wandelclub De Stappers,standaard,1998
+1690,90623,Hockeyclub Lindevoort,standaard,2015
+1691,71757,Bibliotheek Lindevoort,standaard,2012
+1692,39873,Bibliotheek Lindevoort,standaard,2021
+1693,30960,Hockeyclub Lindevoort,standaard,2014
+1694,49995,Wandelclub De Stappers,standaard,2017
+1695,28022,Hockeyclub Lindevoort,standaard,2002
+1696,31474,Roeivereniging De Eem,standaard,1995
+1697,54064,Roeivereniging De Eem,standaard,2014
+1698,90969,Hockeyclub Lindevoort,standaard,2001
+1699,43897,Golfclub De Linde,brons,2019
+1700,45542,Hockeyclub Lindevoort,standaard,2024
+1701,73196,Tennisclub Lindevoort,zilver,2023
+1702,63170,Hockeyclub Lindevoort,standaard,2010
+1703,81269,Golfclub De Linde,zilver,2004
+1704,67711,Schaakclub De Toren,standaard,2010
+1705,86406,Schaakclub De Toren,standaard,2019
+1706,58500,Fitness 24/7 Lindevoort,jeugd,2020
+1707,97754,Fitness 24/7 Lindevoort,brons,2018
+1708,84997,Hockeyclub Lindevoort,standaard,1996
+1709,50155,Golfclub De Linde,brons,1996
+1710,19246,Golfclub De Linde,brons,2010
+1711,14974,Golfclub De Linde,zilver,2008
+1712,11138,Hockeyclub Lindevoort,standaard,2023
+1713,13405,Hockeyclub Lindevoort,standaard,2022
+1714,42695,Golfclub De Linde,brons,2019
+1715,41104,Roeivereniging De Eem,standaard,2014
+1716,70014,Golfclub De Linde,brons,2006
+1717,38082,Wandelclub De Stappers,standaard,2022
+1718,95176,Roeivereniging De Eem,standaard,1992
+1719,60236,Wandelclub De Stappers,standaard,2003
+1720,32619,Golfclub De Linde,zilver,2022
+1721,80798,Fitness 24/7 Lindevoort,zilver,1999
+1722,28483,Wandelclub De Stappers,standaard,2018
+1723,20170,Wandelclub De Stappers,standaard,2000
+1724,27186,Golfclub De Linde,brons,2017
+1725,92796,Golfclub De Linde,brons,2011
+1726,88895,Roeivereniging De Eem,standaard,2006
+1727,27098,Roeivereniging De Eem,standaard,2023
+1728,16427,Bibliotheek Lindevoort,standaard,2003
+1729,71310,Wandelclub De Stappers,standaard,2006
+1730,90821,Golfclub De Linde,brons,2010
+1731,28977,Tennisclub Lindevoort,goud,2012
+1732,88524,Fitness 24/7 Lindevoort,brons,2023
+1733,94149,Bibliotheek Lindevoort,standaard,2009
+1734,26361,Golfclub De Linde,jeugd,2020
+1735,68926,Fitness 24/7 Lindevoort,brons,2012
+1736,72613,Bibliotheek Lindevoort,standaard,2014
+1737,29937,Golfclub De Linde,brons,2022
+1738,39168,Schaakclub De Toren,standaard,2011
+1739,52100,Fitness 24/7 Lindevoort,zilver,2011
+1740,29977,Fitness 24/7 Lindevoort,brons,2014
+1741,34796,Tennisclub Lindevoort,zilver,1995
+1742,69393,Fitness 24/7 Lindevoort,brons,1994
+1743,84652,Schaakclub De Toren,standaard,2021
+1744,26118,Hockeyclub Lindevoort,standaard,2020
+1745,93923,Fitness 24/7 Lindevoort,brons,2016
+1746,99012,Golfclub De Linde,brons,2021
+1747,42426,Wandelclub De Stappers,standaard,2005
+1748,29907,Tennisclub Lindevoort,zilver,2001
+1749,66904,Tennisclub Lindevoort,brons,2009
+1750,52787,Wandelclub De Stappers,standaard,2021
+1751,37972,Wandelclub De Stappers,standaard,2021
+1752,64487,Schaakclub De Toren,jeugd,2021
+1753,18837,Tennisclub Lindevoort,brons,2001
+1754,19979,Tennisclub Lindevoort,brons,1993
+1755,19904,Fitness 24/7 Lindevoort,brons,2008
+1756,88237,Roeivereniging De Eem,standaard,2017
+1757,35268,Bibliotheek Lindevoort,standaard,1992
+1758,69773,Hockeyclub Lindevoort,jeugd,2015
+1759,72926,Tennisclub Lindevoort,brons,2004
+1760,53550,Wandelclub De Stappers,standaard,2007
+1761,58658,Roeivereniging De Eem,standaard,2014
+1762,59989,Bibliotheek Lindevoort,standaard,2005
+1763,57985,Golfclub De Linde,brons,2021
+1764,30254,Schaakclub De Toren,standaard,2008
+1765,12919,Tennisclub Lindevoort,zilver,2019
+1766,86379,Schaakclub De Toren,standaard,2010
+1767,60303,Wandelclub De Stappers,standaard,2007
+1768,59907,Wandelclub De Stappers,standaard,2024
+1769,39930,Tennisclub Lindevoort,brons,2005
+1770,56402,Hockeyclub Lindevoort,standaard,2007
+1771,96379,Wandelclub De Stappers,standaard,1999
+1772,40063,Golfclub De Linde,zilver,2005
+1773,51384,Fitness 24/7 Lindevoort,brons,2024
+1774,34366,Wandelclub De Stappers,standaard,2022
+1775,87813,Golfclub De Linde,brons,2016
+1776,35745,Golfclub De Linde,goud,2020
+1777,46404,Golfclub De Linde,brons,2022
+1778,40107,Schaakclub De Toren,standaard,1997
+1779,15975,Hockeyclub Lindevoort,standaard,2016
+1780,60944,Fitness 24/7 Lindevoort,zilver,2021
+1781,19242,Fitness 24/7 Lindevoort,brons,1992
+1782,44636,Tennisclub Lindevoort,brons,2014
+1783,75275,Bibliotheek Lindevoort,standaard,2004
+1784,65814,Hockeyclub Lindevoort,standaard,2001
+1785,48103,Schaakclub De Toren,standaard,2003
+1786,50196,Schaakclub De Toren,standaard,2023
+1787,64060,Hockeyclub Lindevoort,jeugd,2015
+1788,22385,Roeivereniging De Eem,standaard,2009
+1789,38456,Schaakclub De Toren,standaard,2021
+1790,57662,Bibliotheek Lindevoort,standaard,1992
+1791,54610,Golfclub De Linde,brons,2020
+1792,77716,Wandelclub De Stappers,standaard,2013
+1793,30252,Tennisclub Lindevoort,brons,2018
+1794,37732,Wandelclub De Stappers,standaard,1990
+1795,90567,Tennisclub Lindevoort,goud,2011
+1796,67807,Hockeyclub Lindevoort,standaard,2000
+1797,93272,Wandelclub De Stappers,standaard,2015
+1798,84596,Tennisclub Lindevoort,goud,1993
+1799,70603,Wandelclub De Stappers,standaard,1993
+1800,23508,Bibliotheek Lindevoort,standaard,2009
+1801,45487,Hockeyclub Lindevoort,standaard,2017
+1802,38647,Roeivereniging De Eem,standaard,2017
+1803,88434,Wandelclub De Stappers,standaard,2009
+1804,38916,Bibliotheek Lindevoort,standaard,2015
+1805,73737,Roeivereniging De Eem,standaard,2003
+1806,60811,Roeivereniging De Eem,standaard,2019
+1807,99074,Fitness 24/7 Lindevoort,goud,2013
+1808,50869,Roeivereniging De Eem,standaard,2017
+1809,20387,Hockeyclub Lindevoort,standaard,1998
+1810,10660,Schaakclub De Toren,standaard,2005
+1811,34697,Fitness 24/7 Lindevoort,brons,2010
+1812,28563,Bibliotheek Lindevoort,standaard,2013
+1813,89049,Bibliotheek Lindevoort,standaard,2018
+1814,81626,Wandelclub De Stappers,standaard,2014
+1815,67103,Tennisclub Lindevoort,zilver,2019
+1816,47660,Wandelclub De Stappers,standaard,2022
+1817,29216,Golfclub De Linde,zilver,2012
+1818,15494,Tennisclub Lindevoort,brons,2005
+1819,40592,Golfclub De Linde,brons,2015
+1820,94111,Roeivereniging De Eem,standaard,2012
+1821,84385,Wandelclub De Stappers,standaard,2006
+1822,47142,Fitness 24/7 Lindevoort,zilver,2009
+1823,59866,Roeivereniging De Eem,standaard,2005
+1824,56945,Golfclub De Linde,brons,1994
+1825,92601,Schaakclub De Toren,standaard,1992
+1826,64757,Roeivereniging De Eem,standaard,2021
+1827,98105,Wandelclub De Stappers,standaard,2002
+1828,63839,Golfclub De Linde,zilver,2007
+1829,23484,Wandelclub De Stappers,standaard,2017
+1830,12507,Wandelclub De Stappers,jeugd,2012
+1831,32353,Bibliotheek Lindevoort,standaard,2000
+1832,74330,Fitness 24/7 Lindevoort,brons,2014
+1833,86726,Wandelclub De Stappers,standaard,2018
+1834,88237,Schaakclub De Toren,standaard,2020
+1835,80991,Fitness 24/7 Lindevoort,brons,2004
+1836,67527,Schaakclub De Toren,standaard,2014
+1837,48705,Fitness 24/7 Lindevoort,brons,2022
+1838,41163,Wandelclub De Stappers,standaard,2010
+1839,75977,Fitness 24/7 Lindevoort,brons,2021
+1840,50921,Schaakclub De Toren,standaard,2014
+1841,19178,Schaakclub De Toren,standaard,2024
+1842,11318,Golfclub De Linde,brons,1999
+1843,21746,Tennisclub Lindevoort,jeugd,2015
+1844,60290,Wandelclub De Stappers,standaard,2016
+1845,53247,Bibliotheek Lindevoort,standaard,1998
+1846,85632,Fitness 24/7 Lindevoort,brons,2017
+1847,89687,Golfclub De Linde,zilver,2024
+1848,60602,Wandelclub De Stappers,standaard,2024
+1849,46390,Bibliotheek Lindevoort,standaard,2021
+1850,90490,Schaakclub De Toren,standaard,1997
+1851,66766,Golfclub De Linde,jeugd,2017
+1852,64301,Fitness 24/7 Lindevoort,zilver,2009
+1853,69424,Fitness 24/7 Lindevoort,zilver,2008
+1854,15476,Roeivereniging De Eem,standaard,2012
+1855,60526,Hockeyclub Lindevoort,standaard,1996
+1856,21738,Roeivereniging De Eem,standaard,1998
+1857,95896,Golfclub De Linde,brons,1995
+1858,25818,Golfclub De Linde,zilver,2012
+1859,32955,Tennisclub Lindevoort,brons,2010
+1860,83442,Bibliotheek Lindevoort,standaard,2023
+1861,81256,Schaakclub De Toren,standaard,1997
+1862,74588,Roeivereniging De Eem,standaard,2017
+1863,76268,Wandelclub De Stappers,standaard,2022
+1864,61403,Fitness 24/7 Lindevoort,goud,2015
+1865,63289,Wandelclub De Stappers,jeugd,2015
+1866,44543,Hockeyclub Lindevoort,standaard,1999
+1867,66728,Fitness 24/7 Lindevoort,brons,2016
+1868,78299,Wandelclub De Stappers,standaard,2004
+1869,90907,Fitness 24/7 Lindevoort,brons,2015
+1870,65845,Schaakclub De Toren,standaard,2021
+1871,29656,Hockeyclub Lindevoort,standaard,2017
+1872,33988,Bibliotheek Lindevoort,standaard,2013
+1873,65450,Wandelclub De Stappers,standaard,2013
+1874,48216,Wandelclub De Stappers,standaard,2000
+1875,62586,Golfclub De Linde,brons,2012
+1876,23960,Wandelclub De Stappers,standaard,2011
+1877,79353,Bibliotheek Lindevoort,standaard,1995
+1878,14502,Roeivereniging De Eem,standaard,2012
+1879,51400,Golfclub De Linde,zilver,2001
+1880,43098,Golfclub De Linde,zilver,2011
+1881,35890,Wandelclub De Stappers,standaard,2019
+1882,12817,Fitness 24/7 Lindevoort,zilver,2001
+1883,55275,Schaakclub De Toren,standaard,1993
+1884,18764,Roeivereniging De Eem,standaard,1991
+1885,93821,Wandelclub De Stappers,standaard,2010
+1886,30559,Tennisclub Lindevoort,zilver,2018
+1887,51117,Wandelclub De Stappers,standaard,2007
+1888,68250,Roeivereniging De Eem,standaard,1998
+1889,65226,Fitness 24/7 Lindevoort,goud,1990
+1890,83303,Roeivereniging De Eem,standaard,2001
+1891,35258,Golfclub De Linde,brons,1997
+1892,48930,Fitness 24/7 Lindevoort,zilver,2013
+1893,53853,Schaakclub De Toren,standaard,2000
+1894,77982,Bibliotheek Lindevoort,standaard,2005
+1895,17373,Schaakclub De Toren,standaard,2008
+1896,12776,Fitness 24/7 Lindevoort,brons,2023
+1897,65992,Wandelclub De Stappers,standaard,2010
+1898,67683,Schaakclub De Toren,standaard,2003
+1899,58915,Wandelclub De Stappers,standaard,1998
+1900,17290,Schaakclub De Toren,standaard,1994
+1901,51084,Golfclub De Linde,brons,1992
+1902,75394,Roeivereniging De Eem,standaard,2003
+1903,62285,Schaakclub De Toren,standaard,1998
+1904,68120,Tennisclub Lindevoort,zilver,2011
+1905,24343,Roeivereniging De Eem,standaard,2009
+1906,80448,Hockeyclub Lindevoort,standaard,2011
+1907,72127,Wandelclub De Stappers,standaard,2022
+1908,34140,Roeivereniging De Eem,standaard,2024
+1909,60237,Fitness 24/7 Lindevoort,brons,1996
+1910,31271,Hockeyclub Lindevoort,standaard,2013
+1911,87223,Golfclub De Linde,brons,2015
+1912,46745,Tennisclub Lindevoort,zilver,2020
+1913,12590,Fitness 24/7 Lindevoort,jeugd,2024
+1914,15139,Tennisclub Lindevoort,goud,1990
+1915,52366,Tennisclub Lindevoort,goud,2022
+1916,63456,Schaakclub De Toren,standaard,2022
+1917,88122,Schaakclub De Toren,standaard,1990
+1918,31529,Roeivereniging De Eem,standaard,2021
+1919,58968,Bibliotheek Lindevoort,standaard,2006
+1920,54656,Wandelclub De Stappers,standaard,2023
+1921,74371,Hockeyclub Lindevoort,standaard,2004
+1922,73753,Fitness 24/7 Lindevoort,zilver,2000
+1923,95565,Golfclub De Linde,zilver,2024
+1924,71322,Tennisclub Lindevoort,brons,1995
+1925,40117,Bibliotheek Lindevoort,standaard,2023
+1926,68217,Golfclub De Linde,zilver,1992
+1927,15997,Wandelclub De Stappers,standaard,2006
+1928,54197,Golfclub De Linde,brons,2018
+1929,73595,Tennisclub Lindevoort,goud,2024
+1930,64343,Hockeyclub Lindevoort,standaard,2007
+1931,96068,Wandelclub De Stappers,standaard,2022
+1932,54734,Roeivereniging De Eem,standaard,1996
+1933,68585,Golfclub De Linde,zilver,2013
+1934,56344,Golfclub De Linde,jeugd,2017
+1935,32370,Roeivereniging De Eem,standaard,2015
+1936,85515,Wandelclub De Stappers,standaard,2010
+1937,31833,Golfclub De Linde,zilver,1996
+1938,93335,Bibliotheek Lindevoort,standaard,2006
+1939,61395,Schaakclub De Toren,standaard,1997
+1940,96469,Roeivereniging De Eem,standaard,2015
+1941,74554,Fitness 24/7 Lindevoort,brons,2011
+1942,39873,Hockeyclub Lindevoort,standaard,2020
+1943,38767,Wandelclub De Stappers,standaard,2009
+1944,93928,Wandelclub De Stappers,standaard,2022
+1945,44731,Wandelclub De Stappers,standaard,2014
+1946,34499,Fitness 24/7 Lindevoort,goud,2018
+1947,87253,Schaakclub De Toren,standaard,2024
+1948,57069,Tennisclub Lindevoort,zilver,2010
+1949,68719,Wandelclub De Stappers,standaard,2003
+1950,17779,Schaakclub De Toren,standaard,2003
+1951,98016,Golfclub De Linde,brons,2018
+1952,81678,Fitness 24/7 Lindevoort,brons,2000
+1953,31733,Hockeyclub Lindevoort,standaard,1990
+1954,91330,Golfclub De Linde,brons,2015
+1955,95456,Golfclub De Linde,brons,2004
+1956,42297,Wandelclub De Stappers,standaard,2020
+1957,57478,Wandelclub De Stappers,standaard,2022
+1958,82046,Wandelclub De Stappers,standaard,2003
+1959,94488,Schaakclub De Toren,standaard,2012
+1960,75886,Golfclub De Linde,brons,2013
+1961,95619,Roeivereniging De Eem,standaard,2006
+1962,32193,Bibliotheek Lindevoort,standaard,2021
+1963,83708,Tennisclub Lindevoort,brons,2009
+1964,51696,Wandelclub De Stappers,standaard,2006
+1965,98718,Hockeyclub Lindevoort,standaard,2022
+1966,39859,Roeivereniging De Eem,standaard,2013
+1967,21479,Wandelclub De Stappers,standaard,1991
+1968,13175,Fitness 24/7 Lindevoort,brons,1990
+1969,88184,Fitness 24/7 Lindevoort,goud,2022
+1970,59671,Wandelclub De Stappers,standaard,2008
+1971,90155,Hockeyclub Lindevoort,standaard,2023
+1972,59572,Schaakclub De Toren,standaard,2009
+1973,22294,Wandelclub De Stappers,standaard,1997
+1974,42663,Schaakclub De Toren,standaard,2021
+1975,64032,Schaakclub De Toren,standaard,2019
+1976,81271,Hockeyclub Lindevoort,standaard,1990
+1977,78475,Bibliotheek Lindevoort,standaard,2014
+1978,44691,Golfclub De Linde,brons,1992
+1979,21435,Roeivereniging De Eem,standaard,2008
+1980,75349,Bibliotheek Lindevoort,standaard,2005
+1981,15444,Schaakclub De Toren,standaard,2017
+1982,68587,Golfclub De Linde,zilver,2012
+1983,14831,Roeivereniging De Eem,standaard,1995
+1984,38233,Roeivereniging De Eem,jeugd,2018
+1985,45259,Wandelclub De Stappers,standaard,2021
+1986,34922,Roeivereniging De Eem,standaard,2018
+1987,44579,Schaakclub De Toren,standaard,1990
+1988,41847,Fitness 24/7 Lindevoort,zilver,2012
+1989,69749,Fitness 24/7 Lindevoort,brons,2000
+1990,29560,Schaakclub De Toren,standaard,2000
+1991,67096,Fitness 24/7 Lindevoort,brons,2022
+1992,39896,Hockeyclub Lindevoort,standaard,2002
+1993,85103,Hockeyclub Lindevoort,standaard,2002
+1994,74711,Wandelclub De Stappers,standaard,2023
+1995,22236,Hockeyclub Lindevoort,standaard,2012
+1996,10686,Fitness 24/7 Lindevoort,zilver,2006
+1997,56059,Wandelclub De Stappers,standaard,2012
+1998,29756,Tennisclub Lindevoort,zilver,2017
+1999,62625,Roeivereniging De Eem,standaard,2021
+2000,63628,Wandelclub De Stappers,standaard,2016
+2001,31975,Golfclub De Linde,brons,2016
+2002,61991,Bibliotheek Lindevoort,standaard,1997
+2003,78199,Wandelclub De Stappers,jeugd,2022
+2004,52576,Bibliotheek Lindevoort,standaard,1997
+2005,56580,Schaakclub De Toren,standaard,2009
+2006,13045,Roeivereniging De Eem,standaard,2023
+2007,66841,Roeivereniging De Eem,standaard,2023
+2008,68489,Hockeyclub Lindevoort,standaard,2024
+2009,31108,Bibliotheek Lindevoort,standaard,2003
+2010,37986,Wandelclub De Stappers,standaard,1999
+2011,11182,Wandelclub De Stappers,standaard,2006
+2012,43759,Hockeyclub Lindevoort,standaard,2022
+2013,75103,Fitness 24/7 Lindevoort,brons,2005
+2014,92015,Hockeyclub Lindevoort,standaard,2005
+2015,66544,Fitness 24/7 Lindevoort,brons,2011
+2016,90367,Hockeyclub Lindevoort,standaard,1997
+2017,99218,Tennisclub Lindevoort,brons,1998
+2018,66423,Hockeyclub Lindevoort,standaard,2000
+2019,44602,Golfclub De Linde,brons,2015
+2020,52003,Wandelclub De Stappers,standaard,1990
+2021,48679,Fitness 24/7 Lindevoort,jeugd,2016
+2022,48855,Hockeyclub Lindevoort,standaard,2010
+2023,71682,Hockeyclub Lindevoort,standaard,2016
+2024,37068,Fitness 24/7 Lindevoort,zilver,1998
+2025,45731,Tennisclub Lindevoort,brons,2008
+2026,14722,Roeivereniging De Eem,standaard,2016
+2027,70040,Schaakclub De Toren,standaard,1996
+2028,68881,Bibliotheek Lindevoort,standaard,1996
+2029,68242,Schaakclub De Toren,standaard,1994
+2030,48665,Tennisclub Lindevoort,brons,2017
+2031,99992,Bibliotheek Lindevoort,standaard,2001
+2032,14985,Schaakclub De Toren,standaard,1997
+2033,69085,Golfclub De Linde,brons,2023
+2034,92675,Golfclub De Linde,brons,2015
+2035,30234,Roeivereniging De Eem,standaard,2011
+2036,66262,Golfclub De Linde,brons,2002
+2037,29579,Fitness 24/7 Lindevoort,zilver,2006
+2038,12451,Hockeyclub Lindevoort,jeugd,2017
+2039,47521,Bibliotheek Lindevoort,standaard,2015
+2040,79347,Schaakclub De Toren,standaard,2002
+2041,32516,Hockeyclub Lindevoort,standaard,2005
+2042,96231,Schaakclub De Toren,standaard,2020
+2043,40316,Schaakclub De Toren,standaard,2021
+2044,71531,Fitness 24/7 Lindevoort,brons,2012
+2045,34748,Hockeyclub Lindevoort,standaard,2012
+2046,45259,Golfclub De Linde,zilver,2008
+2047,22063,Bibliotheek Lindevoort,standaard,1990
+2048,56864,Hockeyclub Lindevoort,standaard,1998
+2049,82856,Wandelclub De Stappers,standaard,1992
+2050,86118,Hockeyclub Lindevoort,standaard,1993
+2051,76009,Schaakclub De Toren,standaard,2015
+2052,76534,Schaakclub De Toren,standaard,1993
+2053,90101,Hockeyclub Lindevoort,standaard,1993
+2054,77828,Wandelclub De Stappers,standaard,2010
+2055,23229,Bibliotheek Lindevoort,standaard,2002
+2056,15619,Wandelclub De Stappers,standaard,2005
+2057,66618,Tennisclub Lindevoort,goud,1997
+2058,44607,Fitness 24/7 Lindevoort,zilver,2009
+2059,27788,Bibliotheek Lindevoort,standaard,2023
+2060,57551,Roeivereniging De Eem,standaard,2010
+2061,86651,Hockeyclub Lindevoort,standaard,2001
+2062,23079,Tennisclub Lindevoort,zilver,2010
+2063,71757,Golfclub De Linde,zilver,2004
+2064,61612,Schaakclub De Toren,standaard,2004
+2065,61542,Fitness 24/7 Lindevoort,brons,2017
+2066,28523,Tennisclub Lindevoort,zilver,2023
+2067,18461,Golfclub De Linde,brons,2017
+2068,23412,Bibliotheek Lindevoort,standaard,2000
+2069,94109,Hockeyclub Lindevoort,standaard,2018
+2070,41358,Schaakclub De Toren,standaard,2016
+2071,62561,Schaakclub De Toren,standaard,2002
+2072,63062,Fitness 24/7 Lindevoort,brons,2016
+2073,21457,Golfclub De Linde,zilver,2008
+2074,20371,Tennisclub Lindevoort,zilver,2008
+2075,33939,Hockeyclub Lindevoort,standaard,2021
+2076,81520,Roeivereniging De Eem,standaard,2015
+2077,29795,Hockeyclub Lindevoort,standaard,2023
+2078,81770,Hockeyclub Lindevoort,standaard,2019
+2079,25456,Tennisclub Lindevoort,zilver,2011
+2080,12018,Roeivereniging De Eem,standaard,2007
+2081,89060,Golfclub De Linde,brons,2006
+2082,59663,Golfclub De Linde,brons,2009
+2083,30236,Golfclub De Linde,brons,1993
+2084,80939,Golfclub De Linde,brons,2002
+2085,72209,Wandelclub De Stappers,standaard,2022
+2086,12366,Hockeyclub Lindevoort,standaard,1997
+2087,27302,Wandelclub De Stappers,standaard,2018
+2088,16919,Wandelclub De Stappers,jeugd,2023
+2089,95829,Schaakclub De Toren,standaard,1992
+2090,45084,Roeivereniging De Eem,standaard,2008
+2091,28340,Hockeyclub Lindevoort,standaard,2011
+2092,20263,Roeivereniging De Eem,standaard,2022
+2093,90240,Hockeyclub Lindevoort,standaard,2018
+2094,39505,Wandelclub De Stappers,standaard,2002
+2095,90987,Schaakclub De Toren,standaard,2006
+2096,63914,Golfclub De Linde,brons,2004
+2097,59800,Schaakclub De Toren,standaard,2023
+2098,53614,Schaakclub De Toren,standaard,2013
+2099,63220,Bibliotheek Lindevoort,standaard,1992
+2100,71720,Roeivereniging De Eem,standaard,1997
+2101,45826,Hockeyclub Lindevoort,standaard,1992
+2102,39568,Hockeyclub Lindevoort,standaard,1992
+2103,16604,Golfclub De Linde,brons,1994
+2104,10450,Schaakclub De Toren,standaard,2022
+2105,16435,Roeivereniging De Eem,standaard,2023
+2106,65764,Hockeyclub Lindevoort,standaard,2011
+2107,16406,Bibliotheek Lindevoort,standaard,2001
+2108,69004,Bibliotheek Lindevoort,standaard,2008
+2109,89737,Golfclub De Linde,brons,2009
+2110,23099,Bibliotheek Lindevoort,standaard,2003
+2111,41354,Golfclub De Linde,goud,2015
+2112,54508,Roeivereniging De Eem,standaard,2008
+2113,93741,Roeivereniging De Eem,standaard,2001
+2114,48585,Fitness 24/7 Lindevoort,brons,1990
+2115,24155,Fitness 24/7 Lindevoort,brons,2006
+2116,21201,Fitness 24/7 Lindevoort,goud,2014
+2117,95165,Tennisclub Lindevoort,brons,1998
+2118,92085,Bibliotheek Lindevoort,standaard,2015
+2119,61304,Roeivereniging De Eem,standaard,1994
+2120,48844,Schaakclub De Toren,standaard,2018
+2121,16830,Hockeyclub Lindevoort,standaard,2006
+2122,56589,Golfclub De Linde,brons,1996
+2123,30356,Hockeyclub Lindevoort,standaard,2002
+2124,75676,Hockeyclub Lindevoort,standaard,2000
+2125,16964,Bibliotheek Lindevoort,standaard,2008
+2126,34768,Tennisclub Lindevoort,brons,2023
+2127,67445,Golfclub De Linde,zilver,2013
+2128,92753,Bibliotheek Lindevoort,standaard,2024
+2129,33064,Bibliotheek Lindevoort,standaard,2023
+2130,61009,Wandelclub De Stappers,standaard,2003
+2131,17415,Wandelclub De Stappers,standaard,2014
+2132,71398,Schaakclub De Toren,standaard,2001
+2133,74842,Tennisclub Lindevoort,brons,2019
+2134,58016,Fitness 24/7 Lindevoort,zilver,1997
+2135,66505,Wandelclub De Stappers,jeugd,2023
+2136,62802,Bibliotheek Lindevoort,standaard,2008
+2137,90040,Schaakclub De Toren,standaard,2020
+2138,80799,Bibliotheek Lindevoort,standaard,2013
+2139,55769,Bibliotheek Lindevoort,standaard,2009
+2140,61592,Hockeyclub Lindevoort,standaard,2000
+2141,38940,Wandelclub De Stappers,standaard,2006
+2142,62561,Fitness 24/7 Lindevoort,brons,2018
+2143,84428,Schaakclub De Toren,standaard,1995
+2144,76122,Wandelclub De Stappers,standaard,2015
+2145,50337,Tennisclub Lindevoort,goud,2011
+2146,60242,Schaakclub De Toren,standaard,2016
+2147,92764,Roeivereniging De Eem,standaard,2005
+2148,70389,Fitness 24/7 Lindevoort,brons,2009
+2149,15778,Schaakclub De Toren,standaard,2000
+2150,52270,Bibliotheek Lindevoort,standaard,2021
+2151,26261,Hockeyclub Lindevoort,standaard,2000
+2152,76066,Wandelclub De Stappers,jeugd,2013
+2153,26736,Fitness 24/7 Lindevoort,brons,1991
+2154,38245,Tennisclub Lindevoort,brons,1997
+2155,64435,Roeivereniging De Eem,standaard,2022
+2156,36316,Schaakclub De Toren,standaard,2011
+2157,38746,Wandelclub De Stappers,standaard,2017
+2158,54806,Wandelclub De Stappers,standaard,2009
+2159,65573,Hockeyclub Lindevoort,standaard,1998
+2160,90234,Golfclub De Linde,brons,2010
+2161,57849,Wandelclub De Stappers,standaard,2001
+2162,98090,Fitness 24/7 Lindevoort,zilver,2000
+2163,12504,Roeivereniging De Eem,standaard,2004
+2164,25370,Tennisclub Lindevoort,goud,2013
+2165,42426,Hockeyclub Lindevoort,standaard,2023
+2166,23067,Wandelclub De Stappers,standaard,2024
+2167,82487,Tennisclub Lindevoort,zilver,2006
+2168,86495,Tennisclub Lindevoort,zilver,2008
+2169,90441,Golfclub De Linde,zilver,2007
+2170,49395,Hockeyclub Lindevoort,standaard,2022
+2171,18951,Hockeyclub Lindevoort,standaard,2011
+2172,78123,Tennisclub Lindevoort,zilver,2013
+2173,79050,Roeivereniging De Eem,standaard,2006
+2174,32160,Fitness 24/7 Lindevoort,brons,2018
+2175,69095,Bibliotheek Lindevoort,standaard,1994
+2176,47200,Fitness 24/7 Lindevoort,zilver,2017
+2177,51831,Golfclub De Linde,brons,2021
+2178,86927,Roeivereniging De Eem,standaard,2017
+2179,80443,Bibliotheek Lindevoort,standaard,2005
+2180,53038,Tennisclub Lindevoort,goud,1998
+2181,73062,Tennisclub Lindevoort,brons,2011
+2182,82229,Wandelclub De Stappers,standaard,2008
+2183,40624,Bibliotheek Lindevoort,standaard,2017
+2184,97759,Bibliotheek Lindevoort,standaard,2008
+2185,57556,Wandelclub De Stappers,standaard,2023
+2186,85241,Bibliotheek Lindevoort,standaard,1996
+2187,56573,Roeivereniging De Eem,standaard,2012
+2188,63223,Bibliotheek Lindevoort,standaard,2008
+2189,33493,Wandelclub De Stappers,standaard,2003
+2190,84354,Roeivereniging De Eem,standaard,2008
+2191,69850,Hockeyclub Lindevoort,standaard,2010
+2192,22029,Bibliotheek Lindevoort,standaard,2007
+2193,22375,Fitness 24/7 Lindevoort,brons,2010
+2194,59964,Bibliotheek Lindevoort,standaard,2021
+2195,10030,Golfclub De Linde,goud,2019
+2196,12473,Golfclub De Linde,brons,2010
+2197,63308,Bibliotheek Lindevoort,standaard,2009
+2198,13486,Schaakclub De Toren,standaard,1995
+2199,78045,Golfclub De Linde,zilver,2019
+2200,77757,Golfclub De Linde,brons,1996
+2201,32481,Bibliotheek Lindevoort,standaard,2011
+2202,13045,Wandelclub De Stappers,standaard,2023
+2203,96596,Bibliotheek Lindevoort,standaard,2019
+2204,82570,Golfclub De Linde,brons,2008
+2205,68642,Roeivereniging De Eem,standaard,2008
+2206,42543,Tennisclub Lindevoort,brons,1998
+2207,39812,Schaakclub De Toren,standaard,2008
+2208,94883,Golfclub De Linde,brons,1990
+2209,12018,Tennisclub Lindevoort,zilver,2007
+2210,55938,Hockeyclub Lindevoort,standaard,1996
+2211,62810,Schaakclub De Toren,standaard,2016
+2212,27065,Tennisclub Lindevoort,jeugd,2024
+2213,19439,Hockeyclub Lindevoort,standaard,2020
+2214,97950,Wandelclub De Stappers,standaard,1991
+2215,56580,Roeivereniging De Eem,standaard,2021
+2216,61184,Fitness 24/7 Lindevoort,brons,2018
+2217,32473,Roeivereniging De Eem,standaard,2005
+2218,70674,Golfclub De Linde,brons,2013
+2219,73196,Fitness 24/7 Lindevoort,brons,2018
+2220,21681,Bibliotheek Lindevoort,standaard,2007
+2221,66146,Wandelclub De Stappers,standaard,2018
+2222,14382,Tennisclub Lindevoort,brons,1996
+2223,44834,Bibliotheek Lindevoort,standaard,2024
+2224,82450,Schaakclub De Toren,standaard,2024
+2225,51371,Schaakclub De Toren,standaard,2013
+2226,28489,Tennisclub Lindevoort,brons,2009
+2227,39184,Wandelclub De Stappers,standaard,2011
+2228,11689,Wandelclub De Stappers,standaard,2024
+2229,26047,Tennisclub Lindevoort,brons,2016
+2230,40149,Golfclub De Linde,brons,1993
+2231,63308,Fitness 24/7 Lindevoort,zilver,2010
+2232,53644,Schaakclub De Toren,standaard,1993
+2233,26368,Tennisclub Lindevoort,brons,2003
+2234,95165,Schaakclub De Toren,standaard,2021
+2235,95112,Roeivereniging De Eem,standaard,2018
+2236,69517,Golfclub De Linde,brons,2007
+2237,35035,Bibliotheek Lindevoort,standaard,2014
+2238,33712,Hockeyclub Lindevoort,standaard,2014
+2239,81795,Roeivereniging De Eem,standaard,1999
+2240,17171,Roeivereniging De Eem,standaard,2024
+2241,72926,Roeivereniging De Eem,standaard,2014
+2242,44543,Bibliotheek Lindevoort,standaard,2020
+2243,79085,Roeivereniging De Eem,standaard,2021
+2244,85760,Bibliotheek Lindevoort,standaard,2022
+2245,69189,Fitness 24/7 Lindevoort,brons,2004
+2246,88911,Schaakclub De Toren,standaard,2021
+2247,93205,Tennisclub Lindevoort,zilver,2016
+2248,88392,Wandelclub De Stappers,standaard,2017
+2249,87614,Tennisclub Lindevoort,brons,2008
+2250,48461,Wandelclub De Stappers,standaard,2010
+2251,74822,Golfclub De Linde,goud,1999
+2252,83313,Wandelclub De Stappers,standaard,1993
+2253,29811,Golfclub De Linde,brons,2017
+2254,78137,Wandelclub De Stappers,standaard,1990
+2255,23190,Bibliotheek Lindevoort,standaard,2015
+2256,62990,Wandelclub De Stappers,standaard,2024
+2257,54276,Roeivereniging De Eem,standaard,2011
+2258,12050,Hockeyclub Lindevoort,jeugd,2018
+2259,15959,Wandelclub De Stappers,standaard,2022
+2260,14545,Golfclub De Linde,goud,2015
+2261,18227,Hockeyclub Lindevoort,standaard,2022
+2262,22805,Schaakclub De Toren,standaard,1992
+2263,80256,Fitness 24/7 Lindevoort,jeugd,2018
+2264,46549,Bibliotheek Lindevoort,standaard,1992
+2265,90610,Tennisclub Lindevoort,zilver,2024
+2266,84227,Tennisclub Lindevoort,brons,2018
+2267,64017,Tennisclub Lindevoort,zilver,2004
+2268,52074,Wandelclub De Stappers,standaard,1991
+2269,80873,Schaakclub De Toren,standaard,2018
+2270,54947,Fitness 24/7 Lindevoort,zilver,2014
+2271,77548,Fitness 24/7 Lindevoort,brons,1997
+2272,23722,Schaakclub De Toren,standaard,2004
+2273,64540,Tennisclub Lindevoort,zilver,2024
+2274,16404,Golfclub De Linde,brons,2019
+2275,11536,Golfclub De Linde,goud,2020
+2276,69453,Bibliotheek Lindevoort,standaard,2002
+2277,77693,Roeivereniging De Eem,standaard,1999
+2278,23067,Schaakclub De Toren,standaard,2020
+2279,68587,Roeivereniging De Eem,standaard,2021
+2280,45097,Schaakclub De Toren,standaard,1991
+2281,35948,Wandelclub De Stappers,standaard,2023
+2282,80118,Tennisclub Lindevoort,brons,1993
+2283,80387,Bibliotheek Lindevoort,standaard,2011
+2284,59874,Schaakclub De Toren,standaard,2021
+2285,56663,Hockeyclub Lindevoort,standaard,1990
+2286,79736,Fitness 24/7 Lindevoort,zilver,2008
+2287,32955,Bibliotheek Lindevoort,standaard,2024
+2288,19458,Hockeyclub Lindevoort,standaard,2019
+2289,68583,Roeivereniging De Eem,standaard,2022
+2290,87454,Golfclub De Linde,zilver,1997
+2291,15196,Wandelclub De Stappers,standaard,2006
+2292,61058,Fitness 24/7 Lindevoort,goud,2016
+2293,41903,Golfclub De Linde,goud,2021
+2294,83434,Schaakclub De Toren,standaard,2023
+2295,60242,Wandelclub De Stappers,standaard,1997
+2296,26531,Golfclub De Linde,zilver,2008
+2297,63130,Bibliotheek Lindevoort,standaard,2024
+2298,91054,Roeivereniging De Eem,standaard,2006
+2299,59943,Schaakclub De Toren,standaard,2008
+2300,78164,Hockeyclub Lindevoort,standaard,2022
+2301,18557,Schaakclub De Toren,standaard,2018
+2302,21159,Schaakclub De Toren,standaard,2019
+2303,73509,Golfclub De Linde,zilver,1996
+2304,29381,Tennisclub Lindevoort,brons,2005
+2305,78097,Schaakclub De Toren,standaard,2004
+2306,66983,Wandelclub De Stappers,standaard,2014
+2307,14663,Tennisclub Lindevoort,brons,2011
+2308,77590,Wandelclub De Stappers,standaard,1998
+2309,25213,Wandelclub De Stappers,standaard,2015
+2310,31076,Bibliotheek Lindevoort,standaard,2016
+2311,69399,Roeivereniging De Eem,standaard,2018
+2312,88898,Hockeyclub Lindevoort,standaard,2024
+2313,14607,Wandelclub De Stappers,standaard,2006
+2314,92234,Schaakclub De Toren,standaard,2005
+2315,84852,Fitness 24/7 Lindevoort,goud,2016
+2316,59835,Roeivereniging De Eem,standaard,1990
+2317,82855,Roeivereniging De Eem,standaard,2007
+2318,36319,Tennisclub Lindevoort,zilver,1999
+2319,80843,Roeivereniging De Eem,standaard,2022
+2320,33707,Tennisclub Lindevoort,brons,2005
+2321,97417,Fitness 24/7 Lindevoort,brons,2005
+2322,53113,Fitness 24/7 Lindevoort,brons,2001
+2323,15177,Golfclub De Linde,brons,1996
+2324,39071,Roeivereniging De Eem,standaard,2018
+2325,65917,Golfclub De Linde,brons,2023
+2326,61664,Wandelclub De Stappers,standaard,2018
+2327,34629,Golfclub De Linde,brons,2016
+2328,15433,Hockeyclub Lindevoort,standaard,2008
+2329,34366,Tennisclub Lindevoort,zilver,2015
+2330,44259,Golfclub De Linde,brons,2003
+2331,98610,Golfclub De Linde,zilver,2000
+2332,58909,Schaakclub De Toren,standaard,2015
+2333,99383,Wandelclub De Stappers,jeugd,2016
+2334,52252,Golfclub De Linde,zilver,2008
+2335,10660,Bibliotheek Lindevoort,standaard,2021
+2336,69118,Schaakclub De Toren,standaard,1994
+2337,50057,Hockeyclub Lindevoort,standaard,2009
+2338,56138,Schaakclub De Toren,standaard,2020
+2339,68346,Hockeyclub Lindevoort,standaard,2021
+2340,39212,Bibliotheek Lindevoort,standaard,2000
+2341,11239,Tennisclub Lindevoort,brons,2011
+2342,29656,Schaakclub De Toren,standaard,2023
+2343,32301,Hockeyclub Lindevoort,standaard,2001
+2344,66728,Golfclub De Linde,zilver,2007
+2345,92191,Tennisclub Lindevoort,brons,1998
+2346,89109,Schaakclub De Toren,standaard,2003
+2347,73776,Roeivereniging De Eem,standaard,2018
+2348,20178,Fitness 24/7 Lindevoort,zilver,2005
+2349,80865,Fitness 24/7 Lindevoort,brons,2006
+2350,64219,Schaakclub De Toren,standaard,1996
+2351,19654,Fitness 24/7 Lindevoort,zilver,2009
+2352,76393,Roeivereniging De Eem,standaard,2020
+2353,51824,Tennisclub Lindevoort,brons,1999
+2354,53833,Golfclub De Linde,brons,2011
+2355,42209,Golfclub De Linde,zilver,2014
+2356,51008,Roeivereniging De Eem,standaard,1991
+2357,52171,Tennisclub Lindevoort,zilver,2024
+2358,89556,Tennisclub Lindevoort,jeugd,2018
+2359,71328,Schaakclub De Toren,standaard,2015
+2360,82994,Roeivereniging De Eem,standaard,2014
+2361,35653,Golfclub De Linde,goud,2001
+2362,85420,Schaakclub De Toren,standaard,2016
+2363,22732,Wandelclub De Stappers,standaard,1991
+2364,46850,Golfclub De Linde,brons,2010
+2365,60814,Hockeyclub Lindevoort,standaard,2008
+2366,73058,Fitness 24/7 Lindevoort,jeugd,2022
+2367,74303,Wandelclub De Stappers,standaard,1991
+2368,67227,Golfclub De Linde,brons,1991
+2369,29360,Roeivereniging De Eem,standaard,2023
+2370,25250,Hockeyclub Lindevoort,jeugd,2017
+2371,36163,Wandelclub De Stappers,standaard,2019
+2372,24741,Schaakclub De Toren,standaard,2016
+2373,59943,Tennisclub Lindevoort,brons,2024
+2374,15696,Wandelclub De Stappers,standaard,2017
+2375,21931,Schaakclub De Toren,standaard,2023
+2376,84376,Wandelclub De Stappers,standaard,2004
+2377,90993,Fitness 24/7 Lindevoort,zilver,1997
+2378,43530,Tennisclub Lindevoort,brons,2019
+2379,36520,Schaakclub De Toren,jeugd,2018
+2380,39479,Roeivereniging De Eem,standaard,2024
+2381,25271,Hockeyclub Lindevoort,standaard,2014
+2382,66779,Roeivereniging De Eem,standaard,2015
+2383,53177,Golfclub De Linde,brons,1992
+2384,40086,Golfclub De Linde,zilver,2010
+2385,54263,Schaakclub De Toren,standaard,2013
+2386,31322,Hockeyclub Lindevoort,standaard,2001
+2387,18170,Fitness 24/7 Lindevoort,zilver,2019
+2388,29346,Fitness 24/7 Lindevoort,zilver,1996
+2389,34723,Golfclub De Linde,brons,2011
+2390,37892,Fitness 24/7 Lindevoort,brons,2009
+2391,66247,Schaakclub De Toren,standaard,2001
+2392,77303,Fitness 24/7 Lindevoort,brons,1997
+2393,94202,Golfclub De Linde,zilver,2020
+2394,15778,Golfclub De Linde,brons,1999
+2395,90614,Tennisclub Lindevoort,goud,2022
+2396,70830,Schaakclub De Toren,standaard,2011
+2397,94021,Roeivereniging De Eem,standaard,2011
+2398,71500,Roeivereniging De Eem,standaard,2014
+2399,92513,Golfclub De Linde,zilver,2000
+2400,26345,Bibliotheek Lindevoort,standaard,2020
+2401,66423,Schaakclub De Toren,standaard,1999
+2402,78296,Fitness 24/7 Lindevoort,zilver,2016
+2403,48429,Hockeyclub Lindevoort,standaard,2008
+2404,82225,Hockeyclub Lindevoort,standaard,2000
+2405,84708,Golfclub De Linde,brons,2013
+2406,79852,Tennisclub Lindevoort,zilver,2022
+2407,60811,Golfclub De Linde,brons,2013
+2408,45970,Golfclub De Linde,zilver,2019
+2409,86673,Bibliotheek Lindevoort,standaard,2018
+2410,57174,Bibliotheek Lindevoort,standaard,2005
+2411,55412,Schaakclub De Toren,standaard,1994
+2412,82772,Schaakclub De Toren,standaard,2021
+2413,13167,Tennisclub Lindevoort,brons,2015
+2414,39269,Wandelclub De Stappers,standaard,2010
+2415,24382,Tennisclub Lindevoort,zilver,2009
+2416,43096,Wandelclub De Stappers,standaard,2001
+2417,17602,Golfclub De Linde,goud,2012
+2418,87515,Bibliotheek Lindevoort,standaard,1997
+2419,49995,Golfclub De Linde,zilver,2012
+2420,79691,Schaakclub De Toren,jeugd,2024
+2421,25008,Fitness 24/7 Lindevoort,zilver,2016
+2422,84376,Fitness 24/7 Lindevoort,brons,1991
+2423,42078,Wandelclub De Stappers,standaard,2023
+2424,75769,Tennisclub Lindevoort,brons,2014
+2425,25608,Schaakclub De Toren,standaard,2010
+2426,57162,Bibliotheek Lindevoort,standaard,1990
+2427,89435,Tennisclub Lindevoort,brons,2012
+2428,53433,Wandelclub De Stappers,standaard,2017
+2429,56327,Schaakclub De Toren,standaard,2022
+2430,59459,Roeivereniging De Eem,standaard,1995
+2431,25762,Wandelclub De Stappers,jeugd,2020
+2432,91188,Hockeyclub Lindevoort,standaard,1998
+2433,45000,Roeivereniging De Eem,standaard,1998
+2434,91258,Golfclub De Linde,brons,2015
+2435,20253,Golfclub De Linde,brons,2023
+2436,47169,Tennisclub Lindevoort,goud,2009
+2437,42385,Fitness 24/7 Lindevoort,brons,2021
+2438,20163,Golfclub De Linde,brons,2013
+2439,78284,Bibliotheek Lindevoort,standaard,2023
+2440,72465,Wandelclub De Stappers,standaard,2017
+2441,26616,Tennisclub Lindevoort,jeugd,2016
+2442,14193,Tennisclub Lindevoort,brons,2006
+2443,60890,Schaakclub De Toren,standaard,2005
+2444,12504,Wandelclub De Stappers,standaard,2009
+2445,35800,Hockeyclub Lindevoort,standaard,2018
+2446,34497,Hockeyclub Lindevoort,standaard,2002
+2447,36750,Schaakclub De Toren,standaard,2020
+2448,30264,Tennisclub Lindevoort,brons,2015
+2449,63330,Roeivereniging De Eem,standaard,1998
+2450,72212,Wandelclub De Stappers,standaard,1997
+2451,36319,Fitness 24/7 Lindevoort,zilver,2019
+2452,60861,Hockeyclub Lindevoort,standaard,2000
+2453,68587,Tennisclub Lindevoort,zilver,2010
+2454,56301,Hockeyclub Lindevoort,standaard,1995
+2455,15992,Schaakclub De Toren,standaard,2013
+2456,54735,Hockeyclub Lindevoort,standaard,1996
+2457,60835,Fitness 24/7 Lindevoort,brons,1998
+2458,67768,Roeivereniging De Eem,standaard,1999
+2459,34444,Roeivereniging De Eem,standaard,1995
+2460,95213,Schaakclub De Toren,standaard,2004
+2461,59503,Wandelclub De Stappers,standaard,2015
+2462,19439,Bibliotheek Lindevoort,standaard,2011
+2463,71720,Fitness 24/7 Lindevoort,brons,2013
+2464,66554,Fitness 24/7 Lindevoort,brons,2004
+2465,11889,Hockeyclub Lindevoort,standaard,2022
+2466,52293,Roeivereniging De Eem,standaard,2012
+2467,50717,Schaakclub De Toren,standaard,1995
+2468,98053,Bibliotheek Lindevoort,standaard,2006
+2469,33019,Schaakclub De Toren,standaard,2000
+2470,19182,Roeivereniging De Eem,standaard,2009
+2471,22586,Wandelclub De Stappers,standaard,2016
+2472,63258,Tennisclub Lindevoort,brons,2017
+2473,61826,Hockeyclub Lindevoort,standaard,2012
+2474,13437,Golfclub De Linde,zilver,2024
+2475,21753,Fitness 24/7 Lindevoort,zilver,2002
+2476,53177,Bibliotheek Lindevoort,standaard,2002
+2477,86552,Tennisclub Lindevoort,zilver,1995
+2478,49694,Tennisclub Lindevoort,zilver,2004
+2479,18429,Hockeyclub Lindevoort,standaard,1999
+2480,43897,Hockeyclub Lindevoort,standaard,2012
+2481,60857,Bibliotheek Lindevoort,standaard,2009
+2482,72212,Bibliotheek Lindevoort,standaard,2008
+2483,36439,Fitness 24/7 Lindevoort,zilver,2010
+2484,66982,Fitness 24/7 Lindevoort,zilver,2009
+2485,40053,Wandelclub De Stappers,standaard,1997
+2486,11293,Tennisclub Lindevoort,zilver,2020
+2487,72513,Roeivereniging De Eem,standaard,2019
+2488,64401,Tennisclub Lindevoort,brons,2005
+2489,95356,Roeivereniging De Eem,standaard,2000
+2490,41942,Wandelclub De Stappers,standaard,2016
+2491,82522,Schaakclub De Toren,jeugd,2019
+2492,12085,Fitness 24/7 Lindevoort,zilver,2016
+2493,53517,Roeivereniging De Eem,standaard,2018
+2494,92359,Tennisclub Lindevoort,zilver,2005
+2495,88828,Wandelclub De Stappers,standaard,2021
+2496,60300,Hockeyclub Lindevoort,standaard,2001
+2497,36212,Fitness 24/7 Lindevoort,goud,2003
+2498,66665,Tennisclub Lindevoort,brons,2012
+2499,53027,Wandelclub De Stappers,standaard,1994
+2500,33855,Schaakclub De Toren,standaard,2000
+2501,17702,Schaakclub De Toren,standaard,2016
+2502,82114,Golfclub De Linde,zilver,2001
+2503,11696,Schaakclub De Toren,standaard,2022
+2504,46408,Schaakclub De Toren,standaard,1996
+2505,42751,Fitness 24/7 Lindevoort,zilver,2008
+2506,18951,Wandelclub De Stappers,standaard,1993
+2507,55457,Tennisclub Lindevoort,zilver,2023
+2508,88889,Hockeyclub Lindevoort,standaard,2018
+2509,28815,Wandelclub De Stappers,standaard,2022
+2510,94711,Bibliotheek Lindevoort,standaard,2014
+2511,70456,Golfclub De Linde,brons,2024
+2512,83892,Wandelclub De Stappers,standaard,2002
+2513,92265,Bibliotheek Lindevoort,standaard,2010
+2514,31566,Hockeyclub Lindevoort,jeugd,2021
+2515,20248,Fitness 24/7 Lindevoort,zilver,2015
+2516,39656,Tennisclub Lindevoort,zilver,2000
+2517,95032,Bibliotheek Lindevoort,standaard,1997
+2518,20144,Bibliotheek Lindevoort,standaard,1992
+2519,38907,Wandelclub De Stappers,standaard,2002
+2520,19344,Golfclub De Linde,brons,1994
+2521,14039,Tennisclub Lindevoort,zilver,1992
+2522,61317,Roeivereniging De Eem,standaard,2013
+2523,52071,Bibliotheek Lindevoort,standaard,1998
+2524,69048,Bibliotheek Lindevoort,jeugd,2015
+2525,47158,Bibliotheek Lindevoort,standaard,2020
+2526,20170,Golfclub De Linde,goud,2002
+2527,93502,Tennisclub Lindevoort,brons,2018
+2528,94432,Bibliotheek Lindevoort,standaard,2011
+2529,73967,Golfclub De Linde,brons,1992
+2530,96420,Golfclub De Linde,brons,2010
+2531,63438,Wandelclub De Stappers,standaard,2008
+2532,68926,Hockeyclub Lindevoort,standaard,2016
+2533,47846,Wandelclub De Stappers,standaard,1996
+2534,37210,Bibliotheek Lindevoort,standaard,2015
+2535,65192,Wandelclub De Stappers,standaard,2014
+2536,59701,Hockeyclub Lindevoort,standaard,2006
+2537,91499,Fitness 24/7 Lindevoort,brons,2018
+2538,26260,Wandelclub De Stappers,standaard,1994
+2539,86966,Tennisclub Lindevoort,brons,2007
+2540,85130,Fitness 24/7 Lindevoort,brons,1996
+2541,99513,Bibliotheek Lindevoort,standaard,2005
+2542,71554,Roeivereniging De Eem,standaard,2011
+2543,85630,Schaakclub De Toren,standaard,1995
+2544,40633,Tennisclub Lindevoort,goud,2009
+2545,58940,Tennisclub Lindevoort,brons,1995
+2546,91728,Wandelclub De Stappers,standaard,1995
+2547,21053,Bibliotheek Lindevoort,standaard,2015
+2548,62990,Hockeyclub Lindevoort,standaard,2003
+2549,25646,Schaakclub De Toren,standaard,1993
+2550,77893,Tennisclub Lindevoort,goud,2005
+2551,63839,Bibliotheek Lindevoort,standaard,2015
+2552,98163,Golfclub De Linde,brons,2000
+2553,12466,Schaakclub De Toren,jeugd,2015
+2554,38853,Fitness 24/7 Lindevoort,brons,1990
+2555,49669,Hockeyclub Lindevoort,standaard,2016
+2556,21338,Tennisclub Lindevoort,zilver,1994
+2557,35065,Golfclub De Linde,brons,2003
+2558,89633,Tennisclub Lindevoort,brons,1998
+2559,69761,Wandelclub De Stappers,standaard,2017
+2560,96287,Wandelclub De Stappers,standaard,2018
+2561,22017,Hockeyclub Lindevoort,standaard,2013
+2562,44607,Schaakclub De Toren,standaard,2017
+2563,13981,Wandelclub De Stappers,standaard,1995
+2564,97085,Hockeyclub Lindevoort,standaard,1993
+2565,37338,Hockeyclub Lindevoort,standaard,2014
+2566,66027,Schaakclub De Toren,standaard,2023
+2567,68870,Hockeyclub Lindevoort,standaard,2018
+2568,19524,Schaakclub De Toren,standaard,2021
+2569,72750,Schaakclub De Toren,standaard,2018
+2570,22721,Fitness 24/7 Lindevoort,zilver,1998
+2571,30310,Tennisclub Lindevoort,brons,2005
+2572,67043,Wandelclub De Stappers,standaard,2020
+2573,90762,Hockeyclub Lindevoort,standaard,2016
+2574,35291,Hockeyclub Lindevoort,standaard,1992
+2575,69648,Roeivereniging De Eem,standaard,2006
+2576,49381,Schaakclub De Toren,standaard,2020
+2577,28883,Tennisclub Lindevoort,brons,2022
+2578,37701,Hockeyclub Lindevoort,standaard,2023
+2579,23138,Tennisclub Lindevoort,zilver,2002
+2580,42543,Wandelclub De Stappers,standaard,2016
+2581,59989,Wandelclub De Stappers,standaard,2023
+2582,27381,Wandelclub De Stappers,standaard,1997
+2583,62114,Tennisclub Lindevoort,brons,1999
+2584,12314,Roeivereniging De Eem,standaard,2009
+2585,94701,Fitness 24/7 Lindevoort,brons,2002
+2586,74021,Tennisclub Lindevoort,zilver,2015
+2587,91724,Fitness 24/7 Lindevoort,brons,1990
+2588,18876,Wandelclub De Stappers,standaard,2017
+2589,65917,Schaakclub De Toren,standaard,2017
+2590,52175,Wandelclub De Stappers,standaard,2021
+2591,21257,Schaakclub De Toren,standaard,1994
+2592,83891,Bibliotheek Lindevoort,standaard,2008
+2593,57037,Wandelclub De Stappers,standaard,2009
+2594,71782,Bibliotheek Lindevoort,standaard,2018
+2595,20368,Hockeyclub Lindevoort,standaard,2006
+2596,89202,Roeivereniging De Eem,standaard,2017
+2597,86552,Golfclub De Linde,brons,1999
+2598,95020,Bibliotheek Lindevoort,standaard,2004
+2599,57286,Schaakclub De Toren,standaard,2022
+2600,59163,Fitness 24/7 Lindevoort,goud,2022
+2601,16675,Bibliotheek Lindevoort,standaard,2011
+2602,93111,Tennisclub Lindevoort,brons,2023
+2603,83434,Bibliotheek Lindevoort,standaard,2011
+2604,84636,Bibliotheek Lindevoort,standaard,2023
+2605,50175,Roeivereniging De Eem,standaard,1999
+2606,53158,Wandelclub De Stappers,standaard,2006
+2607,40038,Tennisclub Lindevoort,zilver,2004
+2608,60696,Bibliotheek Lindevoort,standaard,2006
+2609,93737,Roeivereniging De Eem,standaard,2014
+2610,99669,Hockeyclub Lindevoort,standaard,2016
+2611,13567,Hockeyclub Lindevoort,standaard,2017
+2612,20249,Schaakclub De Toren,standaard,1993
+2613,28541,Bibliotheek Lindevoort,standaard,2020
+2614,63132,Bibliotheek Lindevoort,standaard,1995
+2615,33404,Schaakclub De Toren,standaard,2018
+2616,54235,Bibliotheek Lindevoort,standaard,2006
+2617,42390,Schaakclub De Toren,standaard,1998
+2618,14838,Schaakclub De Toren,standaard,2006
+2619,42239,Fitness 24/7 Lindevoort,brons,2005
+2620,57772,Bibliotheek Lindevoort,standaard,2012
+2621,37931,Golfclub De Linde,brons,2017
+2622,43318,Tennisclub Lindevoort,zilver,2000
+2623,35890,Schaakclub De Toren,standaard,2014
+2624,88325,Bibliotheek Lindevoort,standaard,1999
+2625,16111,Wandelclub De Stappers,standaard,2023
+2626,14994,Roeivereniging De Eem,standaard,2019
+2627,26469,Hockeyclub Lindevoort,standaard,2018
+2628,81828,Roeivereniging De Eem,standaard,2022
+2629,95824,Roeivereniging De Eem,standaard,1991
+2630,53705,Roeivereniging De Eem,standaard,2016
+2631,60478,Hockeyclub Lindevoort,standaard,1998
+2632,18357,Roeivereniging De Eem,standaard,1999
+2633,93948,Golfclub De Linde,jeugd,2022
+2634,73518,Hockeyclub Lindevoort,standaard,2005
+2635,14121,Tennisclub Lindevoort,brons,2016
+2636,97950,Fitness 24/7 Lindevoort,zilver,2007
+2637,93830,Fitness 24/7 Lindevoort,zilver,2001
+2638,74083,Tennisclub Lindevoort,brons,1997
+2639,50059,Schaakclub De Toren,standaard,2002
+2640,74894,Roeivereniging De Eem,standaard,2004
+2641,10408,Fitness 24/7 Lindevoort,brons,2012
+2642,80428,Schaakclub De Toren,standaard,2005
+2643,25132,Fitness 24/7 Lindevoort,zilver,2021
+2644,54947,Golfclub De Linde,goud,2012
+2645,44971,Tennisclub Lindevoort,brons,2009
+2646,66779,Hockeyclub Lindevoort,standaard,2020
+2647,11354,Golfclub De Linde,brons,2002
+2648,22526,Golfclub De Linde,brons,2012
+2649,80124,Roeivereniging De Eem,standaard,2020
+2650,82121,Bibliotheek Lindevoort,standaard,2009
+2651,73319,Bibliotheek Lindevoort,standaard,2001
+2652,37892,Golfclub De Linde,brons,2003
+2653,95176,Golfclub De Linde,brons,2018
+2654,68242,Hockeyclub Lindevoort,standaard,2011
+2655,14874,Hockeyclub Lindevoort,standaard,1997
+2656,66766,Hockeyclub Lindevoort,jeugd,2015
+2657,28316,Tennisclub Lindevoort,goud,2024
+2658,35466,Schaakclub De Toren,standaard,2006
+2659,53934,Tennisclub Lindevoort,zilver,2000
+2660,98095,Hockeyclub Lindevoort,standaard,2016
+2661,12473,Wandelclub De Stappers,standaard,2024
+2662,36512,Hockeyclub Lindevoort,standaard,1993
+2663,10503,Schaakclub De Toren,standaard,2006
+2664,56517,Fitness 24/7 Lindevoort,brons,1992
+2665,37071,Tennisclub Lindevoort,brons,2020
+2666,13143,Schaakclub De Toren,standaard,2008
+2667,85671,Roeivereniging De Eem,standaard,2003
+2668,50621,Schaakclub De Toren,standaard,2020
+2669,18430,Bibliotheek Lindevoort,standaard,2007
+2670,81621,Golfclub De Linde,brons,2004
+2671,68706,Schaakclub De Toren,standaard,1992
+2672,89813,Bibliotheek Lindevoort,standaard,2014
+2673,31363,Roeivereniging De Eem,standaard,1993
+2674,51699,Golfclub De Linde,jeugd,2023
+2675,15798,Golfclub De Linde,brons,1997
+2676,24307,Tennisclub Lindevoort,zilver,2022
+2677,50875,Roeivereniging De Eem,standaard,2003
+2678,65814,Schaakclub De Toren,standaard,2022
+2679,95975,Schaakclub De Toren,standaard,2012
+2680,48435,Bibliotheek Lindevoort,standaard,2002
+2681,20550,Roeivereniging De Eem,standaard,2024
+2682,88416,Roeivereniging De Eem,standaard,2010
+2683,84385,Fitness 24/7 Lindevoort,goud,2023
+2684,95884,Wandelclub De Stappers,standaard,2001
+2685,41551,Tennisclub Lindevoort,zilver,2019
+2686,47660,Fitness 24/7 Lindevoort,brons,2005
+2687,26348,Hockeyclub Lindevoort,standaard,1995
+2688,80940,Golfclub De Linde,brons,1994
+2689,25829,Roeivereniging De Eem,standaard,2006
+2690,75989,Golfclub De Linde,goud,1997
+2691,53833,Fitness 24/7 Lindevoort,brons,2011
+2692,34512,Tennisclub Lindevoort,brons,2020
+2693,96292,Wandelclub De Stappers,standaard,2001
+2694,59835,Tennisclub Lindevoort,brons,1990
+2695,14952,Fitness 24/7 Lindevoort,brons,1990
+2696,56517,Tennisclub Lindevoort,brons,2007
+2697,59459,Tennisclub Lindevoort,brons,2017
+2698,34497,Golfclub De Linde,brons,2023
+2699,37461,Golfclub De Linde,zilver,2014
+2700,16688,Hockeyclub Lindevoort,standaard,2016
+2701,62592,Tennisclub Lindevoort,brons,2001
+2702,98663,Hockeyclub Lindevoort,standaard,2013
+2703,35216,Hockeyclub Lindevoort,standaard,2004
+2704,69189,Wandelclub De Stappers,standaard,2001
+2705,91889,Hockeyclub Lindevoort,standaard,2004
+2706,39873,Wandelclub De Stappers,standaard,2018
+2707,96787,Schaakclub De Toren,standaard,2010
+2708,35394,Golfclub De Linde,brons,1996
+2709,39859,Wandelclub De Stappers,standaard,2002
+2710,36652,Golfclub De Linde,brons,2016
+2711,99135,Bibliotheek Lindevoort,standaard,2007
+2712,24873,Fitness 24/7 Lindevoort,zilver,2023
+2713,31593,Bibliotheek Lindevoort,standaard,2016
+2714,52389,Golfclub De Linde,zilver,1997
+2715,76205,Tennisclub Lindevoort,goud,2012
+2716,11368,Schaakclub De Toren,standaard,2005
+2717,17327,Bibliotheek Lindevoort,standaard,1998
+2718,13040,Hockeyclub Lindevoort,jeugd,2021
+2719,48897,Schaakclub De Toren,standaard,2001
+2720,82229,Fitness 24/7 Lindevoort,brons,2021
+2721,68642,Schaakclub De Toren,standaard,1993
+2722,70491,Tennisclub Lindevoort,brons,2007
+2723,12338,Fitness 24/7 Lindevoort,brons,2013
+2724,38916,Fitness 24/7 Lindevoort,brons,2007
+2725,17037,Bibliotheek Lindevoort,standaard,1998
+2726,57331,Wandelclub De Stappers,standaard,2011
+2727,46868,Tennisclub Lindevoort,brons,1991
+2728,63343,Golfclub De Linde,brons,2016
+2729,54057,Wandelclub De Stappers,standaard,2015
+2730,89049,Golfclub De Linde,brons,2023
+2731,24410,Fitness 24/7 Lindevoort,brons,2000
+2732,41242,Bibliotheek Lindevoort,standaard,2019
+2733,24223,Tennisclub Lindevoort,brons,1992
+2734,42219,Schaakclub De Toren,standaard,2011
+2735,38807,Roeivereniging De Eem,standaard,2020
+2736,15459,Tennisclub Lindevoort,brons,2021
+2737,45063,Bibliotheek Lindevoort,standaard,1996
+2738,32326,Fitness 24/7 Lindevoort,brons,1991
+2739,80341,Schaakclub De Toren,standaard,2003
+2740,78281,Wandelclub De Stappers,standaard,2017
+2741,20927,Hockeyclub Lindevoort,standaard,2011
+2742,83010,Bibliotheek Lindevoort,standaard,2008
+2743,54272,Wandelclub De Stappers,jeugd,2017
+2744,11674,Tennisclub Lindevoort,zilver,2013
+2745,39707,Tennisclub Lindevoort,zilver,2012
+2746,43098,Wandelclub De Stappers,standaard,2024
+2747,10588,Roeivereniging De Eem,standaard,1996
+2748,22583,Golfclub De Linde,brons,2021
+2749,35263,Fitness 24/7 Lindevoort,brons,2015
+2750,56174,Fitness 24/7 Lindevoort,brons,2010
+2751,56909,Bibliotheek Lindevoort,standaard,2015
+2752,14563,Schaakclub De Toren,standaard,2013
+2753,67745,Hockeyclub Lindevoort,standaard,2017
+2754,65693,Wandelclub De Stappers,standaard,1992
+2755,15800,Bibliotheek Lindevoort,standaard,2005
+2756,71608,Wandelclub De Stappers,standaard,2011
+2757,19629,Golfclub De Linde,brons,2009
+2758,99018,Tennisclub Lindevoort,brons,1992
+2759,62604,Bibliotheek Lindevoort,standaard,2016
+2760,79852,Golfclub De Linde,zilver,2013
+2761,97693,Bibliotheek Lindevoort,standaard,2005
+2762,39049,Tennisclub Lindevoort,zilver,2011
+2763,95781,Schaakclub De Toren,standaard,2018
+2764,40556,Wandelclub De Stappers,standaard,2006
+2765,30065,Wandelclub De Stappers,standaard,2020
+2766,51488,Schaakclub De Toren,standaard,1994
+2767,42259,Hockeyclub Lindevoort,standaard,2012
+2768,15975,Wandelclub De Stappers,standaard,2021
+2769,61542,Wandelclub De Stappers,standaard,1995
+2770,54896,Roeivereniging De Eem,standaard,2001
+2771,13143,Golfclub De Linde,zilver,2021
+2772,59413,Tennisclub Lindevoort,brons,2004
+2773,69374,Hockeyclub Lindevoort,standaard,1999
+2774,60602,Golfclub De Linde,brons,1999
+2775,43946,Roeivereniging De Eem,jeugd,2019
+2776,63869,Tennisclub Lindevoort,brons,2016
+2777,74436,Hockeyclub Lindevoort,standaard,2018
+2778,55212,Bibliotheek Lindevoort,standaard,2008
+2779,48974,Hockeyclub Lindevoort,standaard,2002
+2780,71492,Golfclub De Linde,jeugd,2015
+2781,25619,Schaakclub De Toren,standaard,2006
+2782,40491,Hockeyclub Lindevoort,standaard,2021
+2783,56145,Schaakclub De Toren,standaard,2002
+2784,90804,Golfclub De Linde,jeugd,2022
+2785,56000,Roeivereniging De Eem,standaard,2009
+2786,30684,Roeivereniging De Eem,standaard,2007
+2787,84155,Hockeyclub Lindevoort,standaard,2001
+2788,10406,Fitness 24/7 Lindevoort,goud,2005
+2789,88445,Fitness 24/7 Lindevoort,brons,2004
+2790,23067,Golfclub De Linde,zilver,1996
+2791,13293,Golfclub De Linde,zilver,2019
+2792,96107,Golfclub De Linde,goud,2020
+2793,54777,Roeivereniging De Eem,standaard,1998
+2794,37853,Bibliotheek Lindevoort,standaard,2007
+2795,40335,Tennisclub Lindevoort,brons,2007
+2796,70865,Bibliotheek Lindevoort,standaard,2004
+2797,28503,Schaakclub De Toren,standaard,2022
+2798,70521,Golfclub De Linde,brons,2009
+2799,21570,Bibliotheek Lindevoort,standaard,2021
+2800,24703,Schaakclub De Toren,standaard,2003
+2801,52310,Bibliotheek Lindevoort,standaard,2011
+2802,97301,Tennisclub Lindevoort,brons,2007
+2803,78185,Hockeyclub Lindevoort,standaard,2022
+2804,66146,Roeivereniging De Eem,standaard,2019
+2805,88019,Fitness 24/7 Lindevoort,brons,1993
+2806,27454,Roeivereniging De Eem,standaard,2012
+2807,13045,Hockeyclub Lindevoort,standaard,2016
+2808,53103,Roeivereniging De Eem,standaard,2007
+2809,16260,Bibliotheek Lindevoort,standaard,2014
+2810,68874,Schaakclub De Toren,standaard,2007
+2811,38283,Wandelclub De Stappers,standaard,2020
+2812,14976,Schaakclub De Toren,standaard,2006
+2813,72175,Golfclub De Linde,brons,2010
+2814,82594,Tennisclub Lindevoort,brons,1995
+2815,72074,Fitness 24/7 Lindevoort,goud,2013
+2816,41104,Wandelclub De Stappers,standaard,2014
+2817,56059,Golfclub De Linde,zilver,2024
+2818,43372,Wandelclub De Stappers,standaard,2000
+2819,62802,Golfclub De Linde,brons,1997
+2820,28250,Schaakclub De Toren,standaard,1991
+2821,46572,Fitness 24/7 Lindevoort,goud,2016
+2822,50711,Wandelclub De Stappers,standaard,2008
+2823,39128,Fitness 24/7 Lindevoort,brons,2012
+2824,79215,Roeivereniging De Eem,standaard,2014
+2825,72513,Golfclub De Linde,zilver,2016
+2826,53363,Bibliotheek Lindevoort,standaard,2015
+2827,37210,Golfclub De Linde,brons,2001
+2828,40146,Bibliotheek Lindevoort,standaard,2007
+2829,55369,Hockeyclub Lindevoort,standaard,2016
+2830,40705,Tennisclub Lindevoort,brons,2011
+2831,13642,Roeivereniging De Eem,standaard,2018
+2832,98515,Wandelclub De Stappers,standaard,2008
+2833,46383,Bibliotheek Lindevoort,standaard,1996
+2834,43963,Tennisclub Lindevoort,goud,2008
+2835,51095,Bibliotheek Lindevoort,standaard,2024
+2836,94711,Wandelclub De Stappers,standaard,2013
+2837,12479,Schaakclub De Toren,standaard,2001
+2838,60890,Wandelclub De Stappers,standaard,2005
+2839,69617,Fitness 24/7 Lindevoort,brons,2010
+2840,22692,Roeivereniging De Eem,standaard,2008
+2841,33439,Wandelclub De Stappers,standaard,2020
+2842,39904,Golfclub De Linde,goud,2015
+2843,82046,Roeivereniging De Eem,standaard,1992
+2844,24414,Wandelclub De Stappers,standaard,2015
+2845,28827,Tennisclub Lindevoort,zilver,1998
+2846,74126,Fitness 24/7 Lindevoort,zilver,2016
+2847,26648,Tennisclub Lindevoort,brons,2011
+2848,50987,Tennisclub Lindevoort,brons,2014
+2849,39151,Fitness 24/7 Lindevoort,brons,2022
+2850,40632,Hockeyclub Lindevoort,standaard,2011
+2851,84832,Fitness 24/7 Lindevoort,zilver,2020
+2852,38227,Tennisclub Lindevoort,brons,1998
+2853,68831,Wandelclub De Stappers,standaard,2018
+2854,12943,Wandelclub De Stappers,standaard,2005
+2855,77018,Schaakclub De Toren,standaard,1997
+2856,81214,Wandelclub De Stappers,standaard,2011
+2857,20469,Bibliotheek Lindevoort,standaard,1991
+2858,39205,Roeivereniging De Eem,standaard,2010
+2859,18089,Golfclub De Linde,brons,1997
+2860,83640,Schaakclub De Toren,standaard,2002
+2861,99928,Fitness 24/7 Lindevoort,zilver,2011
+2862,88867,Bibliotheek Lindevoort,standaard,2021
+2863,77552,Schaakclub De Toren,standaard,2016
+2864,77102,Schaakclub De Toren,standaard,2009
+2865,59573,Wandelclub De Stappers,standaard,2009
+2866,93706,Golfclub De Linde,brons,2018
+2867,38245,Bibliotheek Lindevoort,standaard,2005
+2868,35065,Hockeyclub Lindevoort,standaard,2009
+2869,84023,Schaakclub De Toren,standaard,2005
+2870,60149,Bibliotheek Lindevoort,standaard,2020
+2871,80271,Tennisclub Lindevoort,brons,1992
+2872,86880,Wandelclub De Stappers,standaard,2018
+2873,77360,Tennisclub Lindevoort,zilver,2011
+2874,91577,Schaakclub De Toren,standaard,2021
+2875,25525,Golfclub De Linde,brons,2010
+2876,27184,Fitness 24/7 Lindevoort,zilver,1994
+2877,82296,Bibliotheek Lindevoort,jeugd,2023
+2878,56549,Bibliotheek Lindevoort,standaard,2011
+2879,67074,Wandelclub De Stappers,standaard,2022
+2880,54802,Wandelclub De Stappers,standaard,2016
+2881,44902,Fitness 24/7 Lindevoort,brons,2013
+2882,22347,Wandelclub De Stappers,standaard,2023
+2883,21557,Hockeyclub Lindevoort,standaard,2017
+2884,57478,Tennisclub Lindevoort,zilver,2023
+2885,39138,Bibliotheek Lindevoort,standaard,2009
+2886,86647,Roeivereniging De Eem,standaard,2008
+2887,12707,Tennisclub Lindevoort,brons,1996
+2888,39711,Schaakclub De Toren,standaard,2016
+2889,55462,Hockeyclub Lindevoort,standaard,2007
+2890,69011,Schaakclub De Toren,standaard,2000
+2891,78613,Wandelclub De Stappers,standaard,2019
+2892,20277,Hockeyclub Lindevoort,standaard,2002
+2893,13226,Roeivereniging De Eem,standaard,2023
+2894,69120,Wandelclub De Stappers,standaard,2013
+2895,29790,Hockeyclub Lindevoort,standaard,2003
+2896,92654,Tennisclub Lindevoort,zilver,2013
+2897,17330,Wandelclub De Stappers,jeugd,2021
+2898,64032,Hockeyclub Lindevoort,standaard,1998
+2899,56932,Bibliotheek Lindevoort,standaard,2019
+2900,32153,Tennisclub Lindevoort,brons,1997
+2901,61460,Bibliotheek Lindevoort,standaard,2010
+2902,10303,Tennisclub Lindevoort,brons,2002
+2903,37009,Golfclub De Linde,zilver,2020
+2904,29054,Fitness 24/7 Lindevoort,brons,2018
+2905,80880,Golfclub De Linde,zilver,2016
+2906,53432,Tennisclub Lindevoort,brons,1996
+2907,11637,Fitness 24/7 Lindevoort,zilver,2016
+2908,92042,Wandelclub De Stappers,standaard,2016
+2909,79372,Golfclub De Linde,zilver,2024
+2910,61803,Wandelclub De Stappers,jeugd,2019
+2911,56576,Roeivereniging De Eem,standaard,2022
+2912,93575,Tennisclub Lindevoort,goud,1991
+2913,69360,Golfclub De Linde,zilver,2015
+2914,27186,Schaakclub De Toren,standaard,1990
+2915,88332,Hockeyclub Lindevoort,standaard,2024
+2916,67768,Golfclub De Linde,brons,2024
+2917,27123,Fitness 24/7 Lindevoort,zilver,2016
+2918,92855,Fitness 24/7 Lindevoort,brons,1991
+2919,86189,Golfclub De Linde,zilver,1995
+2920,56511,Golfclub De Linde,jeugd,2018
+2921,63790,Tennisclub Lindevoort,zilver,2001
+2922,90311,Tennisclub Lindevoort,zilver,1998
+2923,76344,Tennisclub Lindevoort,brons,2013
+2924,97906,Hockeyclub Lindevoort,standaard,2024
+2925,29054,Wandelclub De Stappers,standaard,2004
+2926,54222,Roeivereniging De Eem,standaard,2000
+2927,36204,Fitness 24/7 Lindevoort,brons,2021
+2928,91103,Wandelclub De Stappers,standaard,1995
+2929,76423,Fitness 24/7 Lindevoort,goud,2023
+2930,44956,Tennisclub Lindevoort,brons,2018
+2931,33809,Tennisclub Lindevoort,brons,2024
+2932,60003,Fitness 24/7 Lindevoort,brons,2002
+2933,92764,Schaakclub De Toren,standaard,1993
+2934,22525,Wandelclub De Stappers,standaard,2024
+2935,97906,Schaakclub De Toren,standaard,2010
+2936,98259,Hockeyclub Lindevoort,standaard,2014
+2937,47174,Fitness 24/7 Lindevoort,brons,2010
+2938,44187,Bibliotheek Lindevoort,standaard,2013
+2939,66091,Bibliotheek Lindevoort,standaard,2015
+2940,23946,Fitness 24/7 Lindevoort,brons,1995
+2941,82813,Golfclub De Linde,goud,2010
+2942,43318,Bibliotheek Lindevoort,standaard,2014
+2943,95417,Wandelclub De Stappers,standaard,1995
+2944,95101,Schaakclub De Toren,standaard,2005
+2945,15252,Schaakclub De Toren,standaard,2020
+2946,72236,Bibliotheek Lindevoort,standaard,2017
+2947,89273,Wandelclub De Stappers,standaard,2009
+2948,82534,Golfclub De Linde,zilver,2001
+2949,23472,Hockeyclub Lindevoort,standaard,2017
+2950,24306,Fitness 24/7 Lindevoort,brons,2016
+2951,18488,Roeivereniging De Eem,standaard,2008
+2952,90821,Bibliotheek Lindevoort,standaard,2004
+2953,38746,Golfclub De Linde,brons,2020
+2954,53273,Wandelclub De Stappers,standaard,1990
+2955,88713,Schaakclub De Toren,standaard,2019
+2956,12479,Golfclub De Linde,goud,2011
+2957,76046,Hockeyclub Lindevoort,standaard,1994
+2958,98615,Fitness 24/7 Lindevoort,zilver,1991
+2959,21338,Schaakclub De Toren,standaard,2009
+2960,76708,Hockeyclub Lindevoort,standaard,2016
+2961,18228,Bibliotheek Lindevoort,standaard,2020
+2962,87770,Schaakclub De Toren,standaard,2008
+2963,89041,Wandelclub De Stappers,standaard,1992
+2964,56842,Schaakclub De Toren,standaard,2008
+2965,52056,Bibliotheek Lindevoort,standaard,2021
+2966,74021,Fitness 24/7 Lindevoort,brons,2007
+2967,38856,Bibliotheek Lindevoort,standaard,2015
+2968,63062,Schaakclub De Toren,standaard,2007
+2969,18116,Wandelclub De Stappers,standaard,2001
+2970,45993,Golfclub De Linde,zilver,2015
+2971,60230,Fitness 24/7 Lindevoort,brons,2010
+2972,68167,Wandelclub De Stappers,standaard,2011
+2973,85579,Golfclub De Linde,brons,1997
+2974,92001,Fitness 24/7 Lindevoort,goud,2002
+2975,60149,Hockeyclub Lindevoort,standaard,2014
+2976,41125,Schaakclub De Toren,standaard,2021
+2977,14204,Hockeyclub Lindevoort,standaard,1998
+2978,34049,Tennisclub Lindevoort,zilver,1998
+2979,68654,Fitness 24/7 Lindevoort,brons,1999
+2980,40385,Bibliotheek Lindevoort,standaard,2008
+2981,72633,Tennisclub Lindevoort,brons,2010
+2982,24442,Roeivereniging De Eem,standaard,2011
+2983,95166,Schaakclub De Toren,standaard,2021
+2984,84945,Tennisclub Lindevoort,brons,2017
+2985,24060,Hockeyclub Lindevoort,standaard,2019
+2986,44068,Tennisclub Lindevoort,brons,1999
+2987,87085,Schaakclub De Toren,standaard,2018
+2988,60775,Golfclub De Linde,zilver,2018
+2989,93671,Golfclub De Linde,brons,2023
+2990,14881,Tennisclub Lindevoort,brons,2014
+2991,59640,Roeivereniging De Eem,standaard,2011
+2992,24278,Fitness 24/7 Lindevoort,goud,1990
+2993,22516,Tennisclub Lindevoort,jeugd,2017
+2994,75450,Schaakclub De Toren,standaard,2010
+2995,99225,Wandelclub De Stappers,standaard,2007
+2996,15947,Wandelclub De Stappers,standaard,1997
+2997,58914,Hockeyclub Lindevoort,standaard,1998
+2998,14976,Roeivereniging De Eem,standaard,2003
+2999,29993,Schaakclub De Toren,standaard,1991
+3000,25646,Golfclub De Linde,brons,2002
+3001,53027,Bibliotheek Lindevoort,standaard,1997
+3002,20170,Bibliotheek Lindevoort,standaard,2012
+3003,18174,Schaakclub De Toren,standaard,2011
+3004,98027,Tennisclub Lindevoort,brons,2002
+3005,50414,Bibliotheek Lindevoort,standaard,2010
+3006,53079,Schaakclub De Toren,standaard,2003
+3007,21800,Hockeyclub Lindevoort,standaard,2007
+3008,82565,Bibliotheek Lindevoort,standaard,2020
+3009,87904,Bibliotheek Lindevoort,standaard,2014
+3010,58071,Fitness 24/7 Lindevoort,zilver,2016
+3011,46462,Hockeyclub Lindevoort,standaard,2006
+3012,63737,Wandelclub De Stappers,standaard,2011
+3013,38501,Wandelclub De Stappers,standaard,2013
+3014,16102,Schaakclub De Toren,jeugd,2018
+3015,46549,Roeivereniging De Eem,standaard,2024
+3016,89737,Hockeyclub Lindevoort,standaard,1994
+3017,80959,Tennisclub Lindevoort,brons,2018
+3018,32520,Bibliotheek Lindevoort,standaard,2013
+3019,62648,Bibliotheek Lindevoort,standaard,1991
+3020,56174,Bibliotheek Lindevoort,standaard,2010
+3021,85296,Bibliotheek Lindevoort,standaard,2000
+3022,53602,Roeivereniging De Eem,standaard,2015
+3023,67841,Wandelclub De Stappers,standaard,2017
+3024,37267,Tennisclub Lindevoort,zilver,2020
+3025,25055,Golfclub De Linde,brons,2005
+3026,92505,Hockeyclub Lindevoort,standaard,1998
+3027,71827,Hockeyclub Lindevoort,standaard,2023
+3028,35528,Fitness 24/7 Lindevoort,brons,2010
+3029,68845,Fitness 24/7 Lindevoort,zilver,2019
+3030,51327,Wandelclub De Stappers,standaard,2011
+3031,56264,Golfclub De Linde,goud,2007
+3032,50619,Tennisclub Lindevoort,brons,2013
+3033,37591,Wandelclub De Stappers,standaard,2019
+3034,28022,Schaakclub De Toren,standaard,1990
+3035,98706,Hockeyclub Lindevoort,standaard,2014
+3036,43759,Golfclub De Linde,brons,2010
+3037,33578,Golfclub De Linde,brons,2007
+3038,57767,Hockeyclub Lindevoort,standaard,2005
+3039,38586,Roeivereniging De Eem,standaard,2017
+3040,44685,Roeivereniging De Eem,standaard,2021
+3041,54370,Roeivereniging De Eem,standaard,2024
+3042,50546,Fitness 24/7 Lindevoort,brons,2001
+3043,50974,Schaakclub De Toren,standaard,2023
+3044,88889,Tennisclub Lindevoort,brons,2002
+3045,85216,Fitness 24/7 Lindevoort,goud,2019
+3046,13466,Wandelclub De Stappers,jeugd,2020
+3047,80012,Wandelclub De Stappers,standaard,2000
+3048,58909,Tennisclub Lindevoort,brons,2005
+3049,39811,Golfclub De Linde,zilver,2002
+3050,27116,Wandelclub De Stappers,standaard,2002
+3051,76274,Golfclub De Linde,jeugd,2017
+3052,80644,Hockeyclub Lindevoort,standaard,1997
+3053,59459,Schaakclub De Toren,standaard,1991
+3054,56143,Schaakclub De Toren,standaard,2008
+3055,14021,Bibliotheek Lindevoort,standaard,2008
+3056,38334,Bibliotheek Lindevoort,jeugd,2014
+3057,42954,Bibliotheek Lindevoort,standaard,2011
+3058,28241,Schaakclub De Toren,standaard,2010
+3059,51065,Golfclub De Linde,brons,2018
+3060,43733,Golfclub De Linde,brons,1998
+3061,71025,Roeivereniging De Eem,standaard,2002
+3062,90144,Schaakclub De Toren,standaard,2009
+3063,63352,Tennisclub Lindevoort,zilver,2023
+3064,56255,Hockeyclub Lindevoort,standaard,1994
+3065,80799,Roeivereniging De Eem,standaard,2015
+3066,77639,Roeivereniging De Eem,standaard,2019
+3067,64399,Schaakclub De Toren,standaard,2014
+3068,96259,Wandelclub De Stappers,standaard,1999
+3069,86670,Bibliotheek Lindevoort,standaard,2014
+3070,19112,Wandelclub De Stappers,standaard,2021
+3071,75874,Hockeyclub Lindevoort,standaard,2018
+3072,29567,Bibliotheek Lindevoort,standaard,2002
+3073,49073,Hockeyclub Lindevoort,standaard,2019
+3074,95668,Fitness 24/7 Lindevoort,zilver,2017
+3075,41529,Roeivereniging De Eem,standaard,2017
+3076,81722,Fitness 24/7 Lindevoort,brons,2006
+3077,53550,Roeivereniging De Eem,standaard,2007
+3078,65573,Tennisclub Lindevoort,brons,2009
+3079,47515,Wandelclub De Stappers,standaard,1993
+3080,85236,Roeivereniging De Eem,standaard,2015
+3081,99998,Tennisclub Lindevoort,zilver,2012
+3082,57388,Wandelclub De Stappers,standaard,2020
+3083,74211,Hockeyclub Lindevoort,standaard,1994
+3084,56947,Wandelclub De Stappers,standaard,2012
+3085,80644,Golfclub De Linde,brons,2007
+3086,55663,Tennisclub Lindevoort,goud,2000
+3087,26853,Wandelclub De Stappers,standaard,2022
+3088,43165,Fitness 24/7 Lindevoort,brons,2007
+3089,93662,Schaakclub De Toren,standaard,2016
+3090,71822,Roeivereniging De Eem,standaard,2012
+3091,52052,Golfclub De Linde,brons,1995
+3092,51801,Tennisclub Lindevoort,brons,2020
+3093,76274,Hockeyclub Lindevoort,jeugd,2021
+3094,61383,Golfclub De Linde,zilver,2014
+3095,53459,Roeivereniging De Eem,jeugd,2015
+3096,95565,Bibliotheek Lindevoort,standaard,2023
+3097,48686,Schaakclub De Toren,standaard,1993
+3098,14115,Hockeyclub Lindevoort,standaard,2023
+3099,81096,Tennisclub Lindevoort,brons,2005
+3100,51126,Wandelclub De Stappers,standaard,2015
+3101,39811,Schaakclub De Toren,standaard,1998
+3102,36578,Golfclub De Linde,brons,1992
+3103,34497,Tennisclub Lindevoort,zilver,2003
+3104,23946,Bibliotheek Lindevoort,standaard,1990
+3105,30960,Fitness 24/7 Lindevoort,brons,2015
+3106,62648,Fitness 24/7 Lindevoort,zilver,1999
+3107,44788,Tennisclub Lindevoort,brons,2007
+3108,69457,Wandelclub De Stappers,standaard,1999
+3109,12704,Wandelclub De Stappers,standaard,2003
+3110,53672,Tennisclub Lindevoort,goud,2021
+3111,74554,Wandelclub De Stappers,standaard,2011
+3112,35394,Hockeyclub Lindevoort,standaard,2001
+3113,93008,Bibliotheek Lindevoort,standaard,2012
+3114,79685,Schaakclub De Toren,standaard,2008
+3115,62305,Hockeyclub Lindevoort,standaard,2018
+3116,38334,Wandelclub De Stappers,jeugd,2018
+3117,48930,Schaakclub De Toren,standaard,2019
+3118,76789,Tennisclub Lindevoort,zilver,2006
+3119,58470,Golfclub De Linde,brons,2024
+3120,17971,Hockeyclub Lindevoort,standaard,2012
+3121,91357,Roeivereniging De Eem,standaard,1993
+3122,66809,Roeivereniging De Eem,standaard,2018
+3123,48435,Schaakclub De Toren,standaard,2018
+3124,22371,Wandelclub De Stappers,standaard,2006
+3125,73886,Fitness 24/7 Lindevoort,brons,2022
+3126,13852,Schaakclub De Toren,standaard,2017
+3127,82308,Hockeyclub Lindevoort,jeugd,2024
+3128,72212,Hockeyclub Lindevoort,standaard,2004
+3129,68221,Hockeyclub Lindevoort,standaard,2022
+3130,60580,Golfclub De Linde,brons,1993
+3131,20620,Tennisclub Lindevoort,brons,1991
+3132,88032,Golfclub De Linde,brons,2021
+3133,25823,Fitness 24/7 Lindevoort,zilver,2017
+3134,71269,Tennisclub Lindevoort,jeugd,2017
+3135,42239,Tennisclub Lindevoort,brons,1991
+3136,17702,Bibliotheek Lindevoort,standaard,2006
+3137,32026,Wandelclub De Stappers,standaard,1996
+3138,49896,Fitness 24/7 Lindevoort,brons,2002
+3139,54720,Schaakclub De Toren,standaard,2011
+3140,50811,Wandelclub De Stappers,standaard,2018
+3141,34990,Fitness 24/7 Lindevoort,zilver,2015
+3142,95604,Bibliotheek Lindevoort,standaard,2004
+3143,67328,Roeivereniging De Eem,standaard,2001
+3144,66812,Wandelclub De Stappers,standaard,2004
+3145,80873,Hockeyclub Lindevoort,standaard,2015
+3146,19465,Roeivereniging De Eem,standaard,1992
+3147,30559,Wandelclub De Stappers,standaard,1992
+3148,15959,Schaakclub De Toren,standaard,2017
+3149,62229,Roeivereniging De Eem,standaard,2004
+3150,58680,Hockeyclub Lindevoort,standaard,2014
+3151,51353,Tennisclub Lindevoort,zilver,2005
+3152,62003,Bibliotheek Lindevoort,standaard,2020
+3153,48864,Fitness 24/7 Lindevoort,jeugd,2019
+3154,89643,Bibliotheek Lindevoort,standaard,2011
+3155,93899,Roeivereniging De Eem,standaard,1990
+3156,33293,Hockeyclub Lindevoort,standaard,1994
+3157,12335,Roeivereniging De Eem,standaard,2018
+3158,36908,Roeivereniging De Eem,standaard,1998
+3159,74828,Hockeyclub Lindevoort,standaard,2020
+3160,68843,Hockeyclub Lindevoort,standaard,1994
+3161,67534,Fitness 24/7 Lindevoort,brons,1997
+3162,91859,Schaakclub De Toren,standaard,2009
+3163,75373,Tennisclub Lindevoort,brons,1999
+3164,99944,Schaakclub De Toren,standaard,2001
+3165,73246,Golfclub De Linde,brons,2020
+3166,31450,Wandelclub De Stappers,standaard,2020
+3167,71682,Golfclub De Linde,goud,2010
+3168,15619,Hockeyclub Lindevoort,standaard,1995
+3169,19225,Schaakclub De Toren,standaard,1996
+3170,70674,Schaakclub De Toren,standaard,2011
+3171,59700,Bibliotheek Lindevoort,standaard,2021
+3172,21898,Roeivereniging De Eem,standaard,2015
+3173,51066,Bibliotheek Lindevoort,standaard,2010
+3174,44731,Fitness 24/7 Lindevoort,zilver,2009
+3175,67986,Golfclub De Linde,brons,2006
+3176,89037,Schaakclub De Toren,standaard,2015
+3177,99587,Tennisclub Lindevoort,brons,2022
+3178,76226,Schaakclub De Toren,standaard,2008
+3179,49602,Schaakclub De Toren,standaard,2010
+3180,73753,Tennisclub Lindevoort,brons,2012
+3181,92187,Bibliotheek Lindevoort,standaard,1995
+3182,14824,Fitness 24/7 Lindevoort,brons,1991
+3183,58090,Tennisclub Lindevoort,brons,1993
+3184,82884,Schaakclub De Toren,standaard,2017
+3185,98053,Golfclub De Linde,zilver,2021
+3186,68034,Bibliotheek Lindevoort,standaard,2009
+3187,63911,Fitness 24/7 Lindevoort,brons,2010
+3188,29560,Fitness 24/7 Lindevoort,brons,2007
+3189,47227,Schaakclub De Toren,standaard,2010
+3190,33431,Roeivereniging De Eem,standaard,2003
+3191,40192,Wandelclub De Stappers,standaard,2000
+3192,39622,Hockeyclub Lindevoort,standaard,2007
+3193,25907,Bibliotheek Lindevoort,standaard,2009
+3194,80880,Wandelclub De Stappers,standaard,2021
+3195,60788,Hockeyclub Lindevoort,standaard,2020
+3196,54102,Golfclub De Linde,zilver,2015
+3197,73606,Bibliotheek Lindevoort,standaard,2015
+3198,21386,Golfclub De Linde,zilver,2016
+3199,94456,Tennisclub Lindevoort,brons,2023
+3200,11816,Bibliotheek Lindevoort,standaard,1998
+3201,45838,Roeivereniging De Eem,standaard,2009
+3202,92736,Golfclub De Linde,zilver,2017
+3203,59968,Fitness 24/7 Lindevoort,zilver,2020
+3204,39188,Schaakclub De Toren,standaard,2000
+3205,78045,Bibliotheek Lindevoort,standaard,2015
+3206,32560,Wandelclub De Stappers,standaard,2016
+3207,58430,Schaakclub De Toren,standaard,2018
+3208,25171,Golfclub De Linde,goud,2020
+3209,58182,Golfclub De Linde,jeugd,2015
+3210,93932,Golfclub De Linde,brons,2010
+3211,77960,Bibliotheek Lindevoort,standaard,2022
+3212,58651,Schaakclub De Toren,standaard,2004
+3213,93020,Golfclub De Linde,brons,1993
+3214,81678,Wandelclub De Stappers,standaard,2002
+3215,38179,Schaakclub De Toren,standaard,2022
+3216,81423,Fitness 24/7 Lindevoort,brons,2020
+3217,21065,Roeivereniging De Eem,standaard,1995
+3218,79316,Wandelclub De Stappers,standaard,1996
+3219,35884,Golfclub De Linde,zilver,2011
+3220,68323,Tennisclub Lindevoort,zilver,2012
+3221,31259,Schaakclub De Toren,standaard,1992
+3222,29255,Bibliotheek Lindevoort,standaard,2001
+3223,38700,Fitness 24/7 Lindevoort,goud,1998
+3224,55447,Roeivereniging De Eem,standaard,2001
+3225,98205,Schaakclub De Toren,standaard,2004
+3226,33837,Bibliotheek Lindevoort,standaard,2021
+3227,60377,Golfclub De Linde,brons,2006
+3228,60573,Tennisclub Lindevoort,brons,2021
+3229,16831,Bibliotheek Lindevoort,standaard,2008
+3230,63241,Tennisclub Lindevoort,brons,2001
+3231,93771,Roeivereniging De Eem,standaard,2000
+3232,15551,Golfclub De Linde,brons,1993
+3233,83622,Wandelclub De Stappers,standaard,1999
+3234,87951,Hockeyclub Lindevoort,standaard,2009
+3235,25055,Bibliotheek Lindevoort,standaard,2009
+3236,20253,Fitness 24/7 Lindevoort,brons,1994
+3237,19988,Hockeyclub Lindevoort,standaard,2019
+3238,56549,Fitness 24/7 Lindevoort,brons,1990
+3239,48111,Fitness 24/7 Lindevoort,brons,2006
+3240,21863,Golfclub De Linde,brons,2011
+3241,63200,Fitness 24/7 Lindevoort,brons,2019
+3242,36448,Bibliotheek Lindevoort,standaard,2013
+3243,89328,Schaakclub De Toren,standaard,1994
+3244,43133,Hockeyclub Lindevoort,standaard,2017
+3245,50595,Hockeyclub Lindevoort,standaard,2019
+3246,95100,Hockeyclub Lindevoort,standaard,2017
+3247,31984,Fitness 24/7 Lindevoort,brons,1996
+3248,74907,Schaakclub De Toren,standaard,2010
+3249,63389,Golfclub De Linde,zilver,2007
+3250,39707,Wandelclub De Stappers,standaard,2016
+3251,76066,Bibliotheek Lindevoort,jeugd,2017
+3252,81848,Bibliotheek Lindevoort,standaard,2020
+3253,67001,Hockeyclub Lindevoort,standaard,1999
+3254,97693,Roeivereniging De Eem,standaard,2014
+3255,62047,Bibliotheek Lindevoort,standaard,2022
+3256,78318,Golfclub De Linde,brons,2010
+3257,44061,Fitness 24/7 Lindevoort,brons,2014
+3258,17562,Roeivereniging De Eem,standaard,2016
+3259,38587,Wandelclub De Stappers,standaard,2020
+3260,50759,Tennisclub Lindevoort,goud,1997
+3261,74142,Golfclub De Linde,brons,2021
+3262,74057,Schaakclub De Toren,standaard,1992
+3263,46076,Wandelclub De Stappers,standaard,2006
+3264,79155,Golfclub De Linde,zilver,1996
+3265,66082,Bibliotheek Lindevoort,standaard,2017
+3266,44638,Roeivereniging De Eem,standaard,2016
+3267,12321,Roeivereniging De Eem,standaard,1999
+3268,61064,Tennisclub Lindevoort,brons,2015
+3269,98693,Roeivereniging De Eem,standaard,2015
+3270,98896,Wandelclub De Stappers,standaard,1995
+3271,62720,Roeivereniging De Eem,standaard,2016
+3272,10417,Tennisclub Lindevoort,brons,1996
+3273,69082,Golfclub De Linde,brons,2008
+3274,80118,Golfclub De Linde,goud,1998
+3275,41529,Fitness 24/7 Lindevoort,brons,2021
+3276,50175,Fitness 24/7 Lindevoort,brons,2014
+3277,87516,Golfclub De Linde,brons,2021
+3278,70325,Tennisclub Lindevoort,zilver,2007
+3279,61304,Hockeyclub Lindevoort,standaard,1994
+3280,21119,Hockeyclub Lindevoort,standaard,2018
+3281,98441,Schaakclub De Toren,standaard,2008
+3282,80913,Golfclub De Linde,brons,1995
+3283,37470,Tennisclub Lindevoort,zilver,2016
+3284,18430,Fitness 24/7 Lindevoort,brons,2002
+3285,92601,Golfclub De Linde,brons,2015
+3286,62114,Schaakclub De Toren,standaard,2010
+3287,26321,Golfclub De Linde,goud,1999
+3288,93815,Tennisclub Lindevoort,brons,1998
+3289,57927,Tennisclub Lindevoort,brons,1998
+3290,56771,Wandelclub De Stappers,standaard,2013
+3291,50921,Wandelclub De Stappers,standaard,2023
+3292,79130,Bibliotheek Lindevoort,standaard,2002
+3293,26133,Golfclub De Linde,zilver,1999
+3294,71128,Hockeyclub Lindevoort,standaard,2018
+3295,64205,Schaakclub De Toren,standaard,1991
+3296,40514,Schaakclub De Toren,standaard,1992
+3297,28333,Tennisclub Lindevoort,brons,1998
+3298,93704,Roeivereniging De Eem,standaard,1997
+3299,54094,Roeivereniging De Eem,standaard,1998
+3300,82733,Bibliotheek Lindevoort,standaard,1995
+3301,29265,Roeivereniging De Eem,standaard,1995
+3302,27508,Tennisclub Lindevoort,jeugd,2019
+3303,71827,Roeivereniging De Eem,standaard,2012
+3304,77454,Wandelclub De Stappers,standaard,1999
+3305,17440,Roeivereniging De Eem,standaard,2015
+3306,19364,Schaakclub De Toren,standaard,2004
+3307,65731,Roeivereniging De Eem,standaard,1997
+3308,15696,Schaakclub De Toren,standaard,2017
+3309,97330,Roeivereniging De Eem,standaard,2014
+3310,46977,Roeivereniging De Eem,standaard,1992
+3311,91256,Wandelclub De Stappers,standaard,2024
+3312,98813,Roeivereniging De Eem,standaard,2008
+3313,55261,Roeivereniging De Eem,standaard,2004
+3314,68828,Tennisclub Lindevoort,brons,1995
+3315,88506,Roeivereniging De Eem,standaard,1992
+3316,96929,Schaakclub De Toren,standaard,2008
+3317,46979,Tennisclub Lindevoort,brons,1990
+3318,78322,Schaakclub De Toren,standaard,1997
+3319,22375,Roeivereniging De Eem,standaard,2004
+3320,55587,Bibliotheek Lindevoort,standaard,2020
+3321,66262,Fitness 24/7 Lindevoort,brons,2001
+3322,52101,Roeivereniging De Eem,standaard,2019
+3323,38273,Hockeyclub Lindevoort,standaard,2011
+3324,38939,Roeivereniging De Eem,standaard,2008
+3325,12470,Schaakclub De Toren,standaard,1994
+3326,89202,Fitness 24/7 Lindevoort,zilver,2021
+3327,49449,Golfclub De Linde,zilver,1996
+3328,37895,Bibliotheek Lindevoort,standaard,1991
+3329,32694,Golfclub De Linde,brons,2022
+3330,43149,Golfclub De Linde,goud,2017
+3331,98090,Roeivereniging De Eem,standaard,2000
+3332,84942,Roeivereniging De Eem,standaard,1999
+3333,52369,Golfclub De Linde,zilver,2019
+3334,91232,Fitness 24/7 Lindevoort,goud,1997
+3335,98430,Bibliotheek Lindevoort,standaard,2020
+3336,29937,Fitness 24/7 Lindevoort,zilver,2017
+3337,25921,Hockeyclub Lindevoort,standaard,2015
+3338,73286,Fitness 24/7 Lindevoort,brons,2004
+3339,82722,Roeivereniging De Eem,standaard,1998
+3340,73021,Roeivereniging De Eem,standaard,2005
+3341,73006,Bibliotheek Lindevoort,standaard,2018
+3342,54063,Bibliotheek Lindevoort,standaard,2001
+3343,39873,Schaakclub De Toren,standaard,2024
+3344,66186,Hockeyclub Lindevoort,standaard,2015
+3345,90644,Fitness 24/7 Lindevoort,jeugd,2020
+3346,52450,Wandelclub De Stappers,standaard,2020
+3347,10958,Schaakclub De Toren,standaard,2006
+3348,53150,Tennisclub Lindevoort,zilver,2023
+3349,56255,Wandelclub De Stappers,standaard,2009
+3350,19858,Bibliotheek Lindevoort,standaard,2000
+3351,93907,Fitness 24/7 Lindevoort,zilver,2000
+3352,10688,Tennisclub Lindevoort,goud,1992
+3353,40021,Tennisclub Lindevoort,brons,2012
+3354,89015,Wandelclub De Stappers,standaard,2016
+3355,26193,Roeivereniging De Eem,standaard,1996
+3356,20065,Fitness 24/7 Lindevoort,zilver,2021
+3357,34990,Tennisclub Lindevoort,zilver,2017
+3358,69399,Hockeyclub Lindevoort,standaard,2015
+3359,59914,Roeivereniging De Eem,jeugd,2014
+3360,19648,Hockeyclub Lindevoort,standaard,1998
+3361,58090,Roeivereniging De Eem,standaard,2010
+3362,41847,Hockeyclub Lindevoort,standaard,2019
+3363,88806,Fitness 24/7 Lindevoort,brons,1992
+3364,89818,Golfclub De Linde,brons,2006
+3365,32935,Golfclub De Linde,brons,1992
+3366,74207,Bibliotheek Lindevoort,standaard,2017
+3367,86502,Golfclub De Linde,zilver,2015
+3368,12479,Roeivereniging De Eem,standaard,1998
+3369,68269,Bibliotheek Lindevoort,standaard,2008
+3370,48140,Tennisclub Lindevoort,zilver,2000
+3371,73578,Golfclub De Linde,zilver,2000
+3372,32058,Tennisclub Lindevoort,zilver,2019
+3373,85236,Hockeyclub Lindevoort,standaard,1996
+3374,93294,Roeivereniging De Eem,standaard,2001
+3375,92820,Hockeyclub Lindevoort,standaard,2010
+3376,83892,Schaakclub De Toren,standaard,1995
+3377,59067,Hockeyclub Lindevoort,standaard,2019
+3378,85224,Tennisclub Lindevoort,zilver,2017
+3379,93130,Fitness 24/7 Lindevoort,zilver,1997
+3380,26555,Bibliotheek Lindevoort,standaard,2012
+3381,49219,Hockeyclub Lindevoort,standaard,2020
+3382,42100,Golfclub De Linde,brons,1990
+3383,96658,Golfclub De Linde,brons,2002
+3384,66258,Hockeyclub Lindevoort,standaard,2001
+3385,61383,Schaakclub De Toren,standaard,2019
+3386,60704,Fitness 24/7 Lindevoort,zilver,2002
+3387,79294,Hockeyclub Lindevoort,standaard,2001
+3388,33651,Roeivereniging De Eem,standaard,2001
+3389,26714,Tennisclub Lindevoort,brons,1998
+3390,14204,Bibliotheek Lindevoort,standaard,2014
+3391,96308,Hockeyclub Lindevoort,standaard,2008
+3392,48410,Wandelclub De Stappers,standaard,2014
+3393,70066,Golfclub De Linde,brons,2018
+3394,51060,Bibliotheek Lindevoort,standaard,2022
+3395,73897,Golfclub De Linde,zilver,2013
+3396,89335,Bibliotheek Lindevoort,standaard,2018
+3397,30123,Hockeyclub Lindevoort,standaard,1997
+3398,23950,Bibliotheek Lindevoort,jeugd,2019
+3399,17695,Hockeyclub Lindevoort,standaard,2018
+3400,48654,Golfclub De Linde,brons,2015
+3401,78358,Golfclub De Linde,brons,2023
+3402,23589,Wandelclub De Stappers,standaard,2004
+3403,43729,Tennisclub Lindevoort,zilver,1999
+3404,30333,Hockeyclub Lindevoort,standaard,2022
+3405,23905,Golfclub De Linde,zilver,2008
+3406,97626,Fitness 24/7 Lindevoort,brons,2007
+3407,77962,Fitness 24/7 Lindevoort,zilver,2003
+3408,14250,Golfclub De Linde,zilver,2016
+3409,16036,Bibliotheek Lindevoort,standaard,2012
+3410,89430,Roeivereniging De Eem,standaard,2021
+3411,89037,Bibliotheek Lindevoort,standaard,2013
+3412,16122,Tennisclub Lindevoort,zilver,2002
+3413,30707,Golfclub De Linde,brons,2000
+3414,86503,Bibliotheek Lindevoort,standaard,2022
+3415,92109,Bibliotheek Lindevoort,standaard,2022
+3416,95450,Golfclub De Linde,jeugd,2021
+3417,44731,Schaakclub De Toren,standaard,2023
+3418,32082,Fitness 24/7 Lindevoort,brons,1999
+3419,67360,Golfclub De Linde,brons,2013
+3420,27637,Wandelclub De Stappers,standaard,2016
+3421,29720,Roeivereniging De Eem,standaard,1995
+3422,65693,Bibliotheek Lindevoort,standaard,2003
+3423,84468,Fitness 24/7 Lindevoort,goud,2016
+3424,70521,Bibliotheek Lindevoort,standaard,2016
+3425,67622,Schaakclub De Toren,standaard,1997
+3426,15619,Bibliotheek Lindevoort,standaard,1991
+3427,96898,Wandelclub De Stappers,standaard,2002
+3428,88347,Hockeyclub Lindevoort,standaard,2020
+3429,60443,Hockeyclub Lindevoort,standaard,2012
+3430,29972,Bibliotheek Lindevoort,standaard,2006
+3431,42568,Tennisclub Lindevoort,brons,2024
+3432,52212,Hockeyclub Lindevoort,standaard,1996
+3433,36591,Schaakclub De Toren,standaard,1990
+3434,68029,Bibliotheek Lindevoort,standaard,2012
+3435,63629,Roeivereniging De Eem,standaard,1990
+3436,81969,Wandelclub De Stappers,standaard,2021
+3437,60303,Bibliotheek Lindevoort,standaard,1997
+3438,52628,Fitness 24/7 Lindevoort,brons,2008
+3439,61592,Schaakclub De Toren,standaard,1991
+3440,16998,Bibliotheek Lindevoort,standaard,2023
+3441,41892,Tennisclub Lindevoort,zilver,2018
+3442,35258,Roeivereniging De Eem,standaard,1996
+3443,56612,Wandelclub De Stappers,standaard,2013
+3444,78318,Tennisclub Lindevoort,brons,2003
+3445,76009,Golfclub De Linde,zilver,2005
+3446,62949,Fitness 24/7 Lindevoort,brons,2005
+3447,35731,Bibliotheek Lindevoort,standaard,2015
+3448,42370,Fitness 24/7 Lindevoort,goud,1998
+3449,91359,Tennisclub Lindevoort,zilver,1992
+3450,22828,Schaakclub De Toren,standaard,2001
+3451,21825,Hockeyclub Lindevoort,standaard,2021
+3452,71682,Schaakclub De Toren,standaard,2005
+3453,86486,Fitness 24/7 Lindevoort,zilver,2017
+3454,26959,Golfclub De Linde,zilver,2018
+3455,73165,Tennisclub Lindevoort,brons,2002
+3456,38252,Tennisclub Lindevoort,brons,1996
+3457,76007,Bibliotheek Lindevoort,standaard,1995
+3458,44015,Hockeyclub Lindevoort,standaard,2010
+3459,59663,Fitness 24/7 Lindevoort,goud,1998
+3460,25970,Bibliotheek Lindevoort,standaard,1990
+3461,78115,Bibliotheek Lindevoort,standaard,1994
+3462,49282,Tennisclub Lindevoort,goud,2015
+3463,69399,Fitness 24/7 Lindevoort,zilver,2016
+3464,98051,Fitness 24/7 Lindevoort,brons,2006
+3465,10958,Bibliotheek Lindevoort,standaard,1996
+3466,22427,Bibliotheek Lindevoort,standaard,2016
+3467,82304,Bibliotheek Lindevoort,jeugd,2023
+3468,67157,Bibliotheek Lindevoort,standaard,2020
+3469,51159,Bibliotheek Lindevoort,standaard,1993
+3470,63889,Tennisclub Lindevoort,brons,2006
+3471,45191,Wandelclub De Stappers,standaard,1995
+3472,73979,Fitness 24/7 Lindevoort,brons,2013
+3473,14952,Hockeyclub Lindevoort,standaard,2011
+3474,97005,Roeivereniging De Eem,standaard,2021
+3475,26740,Hockeyclub Lindevoort,standaard,2004
+3476,46803,Tennisclub Lindevoort,brons,1996
+3477,12085,Bibliotheek Lindevoort,standaard,2015
+3478,61739,Golfclub De Linde,brons,2005
+3479,62541,Bibliotheek Lindevoort,standaard,2023
+3480,94488,Golfclub De Linde,zilver,2011
+3481,81621,Tennisclub Lindevoort,goud,1993
+3482,74576,Wandelclub De Stappers,standaard,2014
+3483,53817,Tennisclub Lindevoort,zilver,2016
+3484,13867,Bibliotheek Lindevoort,standaard,2013
+3485,63241,Roeivereniging De Eem,standaard,2007
+3486,41939,Wandelclub De Stappers,standaard,2011
+3487,22385,Wandelclub De Stappers,standaard,2013
+3488,61229,Fitness 24/7 Lindevoort,brons,2019
+3489,95020,Schaakclub De Toren,standaard,2005
+3490,68101,Hockeyclub Lindevoort,standaard,2007
+3491,24306,Schaakclub De Toren,standaard,1999
+3492,80270,Wandelclub De Stappers,standaard,2019
+3493,83899,Bibliotheek Lindevoort,standaard,2021
+3494,90507,Golfclub De Linde,brons,2011
+3495,63171,Golfclub De Linde,zilver,2013
+3496,29313,Tennisclub Lindevoort,brons,2005
+3497,15585,Tennisclub Lindevoort,brons,2010
+3498,40772,Roeivereniging De Eem,standaard,2005
+3499,24241,Wandelclub De Stappers,standaard,2009
+3500,47104,Fitness 24/7 Lindevoort,zilver,2022
+3501,87245,Schaakclub De Toren,standaard,2014
+3502,75468,Bibliotheek Lindevoort,standaard,2020
+3503,38647,Golfclub De Linde,brons,2012
+3504,99091,Bibliotheek Lindevoort,standaard,2019
+3505,10952,Tennisclub Lindevoort,brons,2018
+3506,27328,Roeivereniging De Eem,standaard,1992
+3507,83891,Golfclub De Linde,zilver,1991
+3508,95165,Roeivereniging De Eem,standaard,2022
+3509,41770,Tennisclub Lindevoort,brons,1990
+3510,92916,Bibliotheek Lindevoort,standaard,2019
+3511,31853,Roeivereniging De Eem,standaard,2016
+3512,56434,Golfclub De Linde,jeugd,2021
+3513,29328,Tennisclub Lindevoort,zilver,2012
+3514,70163,Wandelclub De Stappers,standaard,2007
+3515,67848,Fitness 24/7 Lindevoort,zilver,2014
+3516,88270,Hockeyclub Lindevoort,standaard,2000
+3517,20301,Wandelclub De Stappers,standaard,2012
+3518,11247,Roeivereniging De Eem,standaard,2021
+3519,47351,Roeivereniging De Eem,standaard,2022
+3520,48679,Hockeyclub Lindevoort,jeugd,2019
+3521,77360,Wandelclub De Stappers,standaard,2009
+3522,68581,Bibliotheek Lindevoort,standaard,2013
+3523,76175,Fitness 24/7 Lindevoort,zilver,2015
+3524,32542,Roeivereniging De Eem,standaard,2018
+3525,11540,Bibliotheek Lindevoort,standaard,2002
+3526,38099,Bibliotheek Lindevoort,standaard,2021
+3527,17674,Golfclub De Linde,zilver,1999
+3528,44367,Schaakclub De Toren,standaard,2001
+3529,65796,Bibliotheek Lindevoort,standaard,2023
+3530,18743,Bibliotheek Lindevoort,standaard,2021
+3531,88805,Tennisclub Lindevoort,brons,2012
+3532,31995,Bibliotheek Lindevoort,standaard,1994
+3533,84559,Hockeyclub Lindevoort,standaard,2015
+3534,20239,Roeivereniging De Eem,standaard,2010
+3535,54671,Schaakclub De Toren,standaard,1998
+3536,87571,Schaakclub De Toren,standaard,2009
+3537,67807,Golfclub De Linde,brons,1998
+3538,82437,Wandelclub De Stappers,standaard,2009
+3539,84603,Schaakclub De Toren,standaard,2022
+3540,90960,Golfclub De Linde,brons,1990
+3541,19708,Bibliotheek Lindevoort,standaard,2016
+3542,80560,Schaakclub De Toren,standaard,2003
+3543,69964,Roeivereniging De Eem,standaard,2021
+3544,17499,Bibliotheek Lindevoort,standaard,2015
+3545,25008,Roeivereniging De Eem,standaard,2012
+3546,52389,Wandelclub De Stappers,standaard,1993
+3547,39721,Fitness 24/7 Lindevoort,brons,2020
+3548,35948,Golfclub De Linde,zilver,2002
+3549,63241,Schaakclub De Toren,standaard,2017
+3550,93899,Golfclub De Linde,zilver,2008
+3551,15468,Tennisclub Lindevoort,zilver,2019
+3552,39131,Schaakclub De Toren,standaard,1991
+3553,57642,Schaakclub De Toren,standaard,2019
+3554,67476,Schaakclub De Toren,standaard,2020
+3555,24074,Fitness 24/7 Lindevoort,zilver,2017
+3556,12088,Golfclub De Linde,brons,2012
+3557,59112,Roeivereniging De Eem,standaard,1993
+3558,37852,Fitness 24/7 Lindevoort,goud,1999
+3559,37732,Hockeyclub Lindevoort,standaard,2019
+3560,85034,Bibliotheek Lindevoort,standaard,2002
+3561,11717,Bibliotheek Lindevoort,standaard,2015
+3562,13175,Schaakclub De Toren,standaard,2006
+3563,33093,Golfclub De Linde,brons,1990
+3564,16347,Golfclub De Linde,zilver,2009
+3565,24414,Roeivereniging De Eem,standaard,2019
+3566,19395,Roeivereniging De Eem,standaard,1991
+3567,18898,Tennisclub Lindevoort,brons,2011
+3568,68034,Wandelclub De Stappers,standaard,2018
+3569,98677,Schaakclub De Toren,standaard,2018
+3570,63866,Golfclub De Linde,brons,2007
+3571,39959,Schaakclub De Toren,standaard,2013
+3572,96465,Schaakclub De Toren,standaard,2019
+3573,85758,Tennisclub Lindevoort,zilver,2010
+3574,63737,Tennisclub Lindevoort,brons,2016
+3575,46062,Wandelclub De Stappers,standaard,2024
+3576,58025,Golfclub De Linde,zilver,2005
+3577,53268,Bibliotheek Lindevoort,standaard,2010
+3578,15415,Fitness 24/7 Lindevoort,goud,2003
+3579,87253,Fitness 24/7 Lindevoort,brons,2020
+3580,94337,Roeivereniging De Eem,standaard,1995
+3581,94110,Schaakclub De Toren,standaard,2001
+3582,33806,Roeivereniging De Eem,standaard,1998
+3583,35590,Fitness 24/7 Lindevoort,brons,2014
+3584,22721,Golfclub De Linde,brons,1999
+3585,37320,Fitness 24/7 Lindevoort,brons,2015
+3586,39656,Bibliotheek Lindevoort,standaard,2018
+3587,94060,Schaakclub De Toren,standaard,2021
+3588,37865,Golfclub De Linde,jeugd,2023
+3589,31344,Hockeyclub Lindevoort,standaard,2004
+3590,43589,Hockeyclub Lindevoort,standaard,2013
+3591,79691,Golfclub De Linde,jeugd,2019
+3592,76274,Schaakclub De Toren,jeugd,2014
+3593,54036,Wandelclub De Stappers,standaard,2009
+3594,13293,Tennisclub Lindevoort,brons,2011
+3595,64659,Fitness 24/7 Lindevoort,goud,2002
+3596,66765,Bibliotheek Lindevoort,standaard,2000
+3597,13131,Hockeyclub Lindevoort,standaard,2023
+3598,67835,Bibliotheek Lindevoort,standaard,2002
+3599,44710,Schaakclub De Toren,standaard,2014
+3600,38721,Hockeyclub Lindevoort,standaard,2016
+3601,65814,Wandelclub De Stappers,standaard,1999
+3602,62910,Golfclub De Linde,zilver,2023
+3603,82308,Golfclub De Linde,jeugd,2018
+3604,61872,Hockeyclub Lindevoort,standaard,2007
+3605,19221,Fitness 24/7 Lindevoort,jeugd,2017
+3606,35006,Golfclub De Linde,goud,2006
+3607,51619,Tennisclub Lindevoort,zilver,2008
+3608,12619,Hockeyclub Lindevoort,standaard,2015
+3609,89386,Schaakclub De Toren,standaard,2014
+3610,25689,Wandelclub De Stappers,standaard,1995
+3611,91392,Hockeyclub Lindevoort,standaard,2016
+3612,14427,Wandelclub De Stappers,standaard,2024
+3613,50629,Schaakclub De Toren,standaard,1996
+3614,50939,Hockeyclub Lindevoort,standaard,1995
+3615,82893,Golfclub De Linde,zilver,2007
+3616,38040,Schaakclub De Toren,standaard,2024
+3617,88347,Schaakclub De Toren,standaard,2009
+3618,54671,Wandelclub De Stappers,standaard,2006
+3619,71782,Schaakclub De Toren,standaard,2013
+3620,54064,Hockeyclub Lindevoort,standaard,2015
+3621,14838,Fitness 24/7 Lindevoort,brons,2002
+3622,88175,Golfclub De Linde,zilver,2006
+3623,66578,Hockeyclub Lindevoort,standaard,2013
+3624,97857,Golfclub De Linde,brons,1992
+3625,10304,Schaakclub De Toren,standaard,1994
+3626,30558,Bibliotheek Lindevoort,standaard,1992
+3627,41204,Tennisclub Lindevoort,brons,2021
+3628,17957,Roeivereniging De Eem,standaard,2016
+3629,32783,Fitness 24/7 Lindevoort,brons,2021
+3630,17336,Schaakclub De Toren,jeugd,2016
+3631,15177,Bibliotheek Lindevoort,standaard,1995
+3632,37972,Bibliotheek Lindevoort,standaard,1997
+3633,82418,Schaakclub De Toren,standaard,2022
+3634,72010,Hockeyclub Lindevoort,standaard,1996
+3635,64659,Schaakclub De Toren,standaard,1991
+3636,44105,Bibliotheek Lindevoort,standaard,2007
+3637,46977,Tennisclub Lindevoort,brons,1997
+3638,83899,Fitness 24/7 Lindevoort,goud,2013
+3639,86101,Roeivereniging De Eem,standaard,2009
+3640,23960,Hockeyclub Lindevoort,standaard,1998
+3641,27580,Roeivereniging De Eem,standaard,1993
+3642,23484,Hockeyclub Lindevoort,standaard,2007
+3643,75037,Hockeyclub Lindevoort,standaard,2012
+3644,92359,Golfclub De Linde,goud,2006
+3645,28938,Tennisclub Lindevoort,brons,2000
+3646,27184,Bibliotheek Lindevoort,standaard,2007
+3647,53714,Wandelclub De Stappers,jeugd,2022
+3648,85056,Hockeyclub Lindevoort,standaard,2023
+3649,61159,Wandelclub De Stappers,standaard,2023
+3650,13643,Bibliotheek Lindevoort,jeugd,2021
+3651,20485,Tennisclub Lindevoort,jeugd,2012
+3652,35185,Roeivereniging De Eem,standaard,1995
+3653,25907,Roeivereniging De Eem,standaard,1994
+3654,73970,Hockeyclub Lindevoort,standaard,1996
+3655,74306,Golfclub De Linde,goud,2004
+3656,18481,Fitness 24/7 Lindevoort,zilver,2004
+3657,39455,Roeivereniging De Eem,standaard,2016
+3658,55276,Bibliotheek Lindevoort,standaard,2010
+3659,51065,Fitness 24/7 Lindevoort,brons,1992
+3660,97743,Wandelclub De Stappers,standaard,2021
+3661,12160,Golfclub De Linde,brons,2006
+3662,47479,Fitness 24/7 Lindevoort,goud,2008
+3663,74332,Wandelclub De Stappers,jeugd,2024
+3664,57174,Fitness 24/7 Lindevoort,zilver,2016
+3665,32056,Golfclub De Linde,brons,2024
+3666,71512,Golfclub De Linde,brons,2008
+3667,83698,Schaakclub De Toren,standaard,2022
+3668,54263,Tennisclub Lindevoort,zilver,2014
+3669,87968,Schaakclub De Toren,standaard,2004
+3670,78563,Schaakclub De Toren,standaard,2001
+3671,38456,Wandelclub De Stappers,standaard,2000
+3672,23508,Schaakclub De Toren,standaard,2011
+3673,91692,Wandelclub De Stappers,standaard,2007
+3674,84608,Hockeyclub Lindevoort,standaard,2004
+3675,96004,Schaakclub De Toren,standaard,2007
+3676,75313,Tennisclub Lindevoort,zilver,2006
+3677,74142,Tennisclub Lindevoort,brons,2014
+3678,81519,Hockeyclub Lindevoort,standaard,1997
+3679,51084,Schaakclub De Toren,standaard,2011
+3680,43405,Roeivereniging De Eem,standaard,2021
+3681,87743,Bibliotheek Lindevoort,standaard,2020
+3682,61913,Bibliotheek Lindevoort,standaard,2020
+3683,35607,Golfclub De Linde,brons,2017
+3684,26205,Roeivereniging De Eem,standaard,2011
+3685,41164,Bibliotheek Lindevoort,standaard,2014
+3686,76276,Schaakclub De Toren,standaard,2017
+3687,74907,Roeivereniging De Eem,standaard,2003
+3688,93324,Golfclub De Linde,brons,2016
+3689,16445,Hockeyclub Lindevoort,standaard,2024
+3690,80737,Bibliotheek Lindevoort,standaard,2007
+3691,22136,Schaakclub De Toren,standaard,2024
+3692,66262,Bibliotheek Lindevoort,standaard,2021
+3693,12704,Golfclub De Linde,goud,1999
+3694,26679,Wandelclub De Stappers,standaard,2010
+3695,29672,Wandelclub De Stappers,standaard,2024
+3696,46462,Wandelclub De Stappers,standaard,2000
+3697,92042,Tennisclub Lindevoort,zilver,2000
+3698,35807,Wandelclub De Stappers,standaard,2022
+3699,81096,Fitness 24/7 Lindevoort,brons,2008
+3700,81929,Fitness 24/7 Lindevoort,brons,2010
+3701,83766,Fitness 24/7 Lindevoort,brons,2007
+3702,16562,Hockeyclub Lindevoort,standaard,2010
+3703,24407,Bibliotheek Lindevoort,standaard,2019
+3704,95874,Fitness 24/7 Lindevoort,brons,2008
+3705,46515,Golfclub De Linde,brons,2018
+3706,75631,Wandelclub De Stappers,standaard,1996
+3707,10771,Golfclub De Linde,brons,1998
+3708,13225,Schaakclub De Toren,standaard,2000
+3709,46081,Fitness 24/7 Lindevoort,brons,2016
+3710,61519,Wandelclub De Stappers,standaard,2019
+3711,16090,Wandelclub De Stappers,standaard,2020
+3712,19121,Wandelclub De Stappers,standaard,2010
+3713,11830,Wandelclub De Stappers,standaard,2023
+3714,26352,Tennisclub Lindevoort,brons,2005
+3715,91001,Hockeyclub Lindevoort,standaard,1998
+3716,44607,Golfclub De Linde,brons,2015
+3717,67752,Bibliotheek Lindevoort,standaard,2011
+3718,33925,Wandelclub De Stappers,standaard,2010
+3719,99261,Schaakclub De Toren,standaard,2016
+3720,16790,Hockeyclub Lindevoort,standaard,2005
+3721,90828,Bibliotheek Lindevoort,standaard,2014
+3722,51228,Roeivereniging De Eem,standaard,2023
+3723,47457,Schaakclub De Toren,standaard,2010
+3724,20927,Roeivereniging De Eem,standaard,2004
+3725,47169,Schaakclub De Toren,standaard,2013
+3726,36512,Bibliotheek Lindevoort,standaard,2017
+3727,13293,Hockeyclub Lindevoort,standaard,2015
+3728,61917,Fitness 24/7 Lindevoort,zilver,2016
+3729,53079,Roeivereniging De Eem,standaard,2010
+3730,38700,Bibliotheek Lindevoort,standaard,2001
+3731,43733,Wandelclub De Stappers,standaard,2008
+3732,92764,Hockeyclub Lindevoort,standaard,1998
+3733,16025,Tennisclub Lindevoort,brons,2019
+3734,70666,Schaakclub De Toren,standaard,2013
+3735,96244,Roeivereniging De Eem,standaard,2015
+3736,31108,Tennisclub Lindevoort,zilver,1999
+3737,46862,Schaakclub De Toren,standaard,2011
+3738,78893,Wandelclub De Stappers,jeugd,2022
+3739,84344,Tennisclub Lindevoort,brons,1997
+3740,68115,Schaakclub De Toren,standaard,2018
+3741,88325,Schaakclub De Toren,standaard,1998
+3742,99444,Wandelclub De Stappers,standaard,2002
+3743,32353,Wandelclub De Stappers,standaard,2009
+3744,38856,Wandelclub De Stappers,standaard,2021
+3745,11067,Roeivereniging De Eem,standaard,2016
+3746,40588,Fitness 24/7 Lindevoort,goud,2017
+3747,15921,Fitness 24/7 Lindevoort,brons,2024
+3748,88617,Schaakclub De Toren,jeugd,2020
+3749,40456,Tennisclub Lindevoort,brons,2021
+3750,22565,Wandelclub De Stappers,standaard,2021
+3751,62592,Bibliotheek Lindevoort,standaard,2021
+3752,54978,Golfclub De Linde,goud,2016
+3753,14727,Fitness 24/7 Lindevoort,zilver,2018
+3754,52318,Fitness 24/7 Lindevoort,brons,2006
+3755,21931,Bibliotheek Lindevoort,standaard,2000
+3756,84494,Hockeyclub Lindevoort,standaard,2015
+3757,31833,Schaakclub De Toren,standaard,2001
+3758,80099,Fitness 24/7 Lindevoort,zilver,2006
+3759,24306,Roeivereniging De Eem,standaard,2017
+3760,90610,Fitness 24/7 Lindevoort,zilver,1992
+3761,15178,Wandelclub De Stappers,jeugd,2016
+3762,92686,Schaakclub De Toren,standaard,2011
+3763,11354,Schaakclub De Toren,standaard,2001
+3764,27023,Golfclub De Linde,brons,2015
+3765,14952,Schaakclub De Toren,standaard,2010
+3766,76708,Wandelclub De Stappers,standaard,2021
+3767,15919,Bibliotheek Lindevoort,standaard,2010
+3768,57372,Golfclub De Linde,zilver,2019
+3769,51363,Roeivereniging De Eem,standaard,1999
+3770,45344,Tennisclub Lindevoort,zilver,2008
+3771,92513,Schaakclub De Toren,standaard,2014
+3772,88713,Wandelclub De Stappers,standaard,2008
+3773,33736,Fitness 24/7 Lindevoort,brons,2013
+3774,15266,Tennisclub Lindevoort,brons,2024
+3775,83905,Roeivereniging De Eem,standaard,1993
+3776,94609,Fitness 24/7 Lindevoort,zilver,1996
+3777,99669,Wandelclub De Stappers,standaard,2021
+3778,14936,Hockeyclub Lindevoort,standaard,2019
+3779,80940,Tennisclub Lindevoort,brons,2019
+3780,53247,Roeivereniging De Eem,standaard,2011
+3781,60160,Roeivereniging De Eem,standaard,2023
+3782,13405,Tennisclub Lindevoort,brons,2008
+3783,13867,Wandelclub De Stappers,standaard,1994
+3784,71807,Hockeyclub Lindevoort,standaard,2016
+3785,31160,Tennisclub Lindevoort,brons,2020
+3786,26047,Hockeyclub Lindevoort,standaard,2014
+3787,58403,Bibliotheek Lindevoort,standaard,2010
+3788,10722,Schaakclub De Toren,standaard,2005
+3789,12533,Tennisclub Lindevoort,brons,2022
+3790,71554,Wandelclub De Stappers,standaard,2003
+3791,63456,Tennisclub Lindevoort,zilver,1992
+3792,61176,Hockeyclub Lindevoort,standaard,2009
+3793,31733,Schaakclub De Toren,standaard,2014
+3794,79133,Wandelclub De Stappers,standaard,2009
+3795,95824,Fitness 24/7 Lindevoort,brons,1994
+3796,74943,Roeivereniging De Eem,standaard,1992
+3797,22845,Schaakclub De Toren,standaard,2012
+3798,69807,Schaakclub De Toren,standaard,2016
+3799,98218,Bibliotheek Lindevoort,standaard,2024
+3800,46909,Tennisclub Lindevoort,jeugd,2022
+3801,41489,Fitness 24/7 Lindevoort,goud,2013
+3802,80270,Fitness 24/7 Lindevoort,brons,2019
+3803,62789,Roeivereniging De Eem,standaard,1999
+3804,41551,Golfclub De Linde,goud,2015
+3805,30718,Bibliotheek Lindevoort,standaard,2011
+3806,89735,Schaakclub De Toren,standaard,2005
+3807,74142,Hockeyclub Lindevoort,standaard,2012
+3808,36635,Roeivereniging De Eem,jeugd,2015
+3809,10075,Roeivereniging De Eem,standaard,2016
+3810,97071,Schaakclub De Toren,standaard,2020
+3811,34998,Roeivereniging De Eem,standaard,2022
+3812,69206,Golfclub De Linde,zilver,2012
+3813,81626,Schaakclub De Toren,standaard,2011
+3814,46408,Hockeyclub Lindevoort,standaard,1992
+3815,40021,Wandelclub De Stappers,standaard,2018
+3816,14034,Wandelclub De Stappers,standaard,2017
+3817,39812,Hockeyclub Lindevoort,standaard,2017
+3818,65926,Roeivereniging De Eem,standaard,2001
+3819,90138,Golfclub De Linde,brons,2022
+3820,91040,Schaakclub De Toren,standaard,2020
+3821,86816,Tennisclub Lindevoort,brons,2022
+3822,44015,Schaakclub De Toren,standaard,2022
+3823,14115,Tennisclub Lindevoort,brons,2012
+3824,17525,Golfclub De Linde,zilver,2022
+3825,27360,Golfclub De Linde,zilver,2012
+3826,86189,Schaakclub De Toren,standaard,1993
+3827,24511,Schaakclub De Toren,standaard,1994
+3828,26648,Roeivereniging De Eem,standaard,2003
+3829,67402,Fitness 24/7 Lindevoort,zilver,2005
+3830,85028,Tennisclub Lindevoort,brons,2021
+3831,46387,Fitness 24/7 Lindevoort,brons,2015
+3832,73715,Roeivereniging De Eem,standaard,2020
+3833,21515,Hockeyclub Lindevoort,standaard,2011
+3834,12919,Hockeyclub Lindevoort,standaard,2016
+3835,11579,Tennisclub Lindevoort,zilver,1990
+3836,10075,Tennisclub Lindevoort,brons,2022
+3837,52318,Roeivereniging De Eem,standaard,2020
+3838,90473,Tennisclub Lindevoort,brons,1993
+3839,19813,Tennisclub Lindevoort,brons,2012
+3840,80072,Golfclub De Linde,brons,2011
+3841,18228,Golfclub De Linde,goud,2006
+3842,52731,Bibliotheek Lindevoort,standaard,1999
+3843,98691,Wandelclub De Stappers,standaard,2021
+3844,59156,Tennisclub Lindevoort,zilver,2017
+3845,77716,Schaakclub De Toren,standaard,2021
+3846,89742,Bibliotheek Lindevoort,standaard,2014
+3847,55212,Roeivereniging De Eem,standaard,2003
+3848,67848,Golfclub De Linde,zilver,2019
+3849,43352,Bibliotheek Lindevoort,standaard,2015
+3850,56000,Bibliotheek Lindevoort,standaard,2020
+3851,17946,Roeivereniging De Eem,standaard,2005
+3852,34983,Golfclub De Linde,brons,2008
+3853,22526,Schaakclub De Toren,standaard,2013
+3854,55275,Fitness 24/7 Lindevoort,zilver,2011
+3855,32082,Roeivereniging De Eem,standaard,2020
+3856,89430,Tennisclub Lindevoort,zilver,2010
+3857,68034,Golfclub De Linde,brons,2019
+3858,53335,Fitness 24/7 Lindevoort,brons,2006
+3859,10174,Roeivereniging De Eem,standaard,2008
+3860,56172,Wandelclub De Stappers,standaard,2000
+3861,93948,Hockeyclub Lindevoort,jeugd,2019
+3862,34908,Bibliotheek Lindevoort,standaard,2001
+3863,23492,Fitness 24/7 Lindevoort,brons,1994
+3864,84039,Tennisclub Lindevoort,zilver,2018
+3865,90740,Golfclub De Linde,goud,2020
+3866,80644,Roeivereniging De Eem,standaard,1995
+3867,13929,Wandelclub De Stappers,standaard,2013
+3868,23312,Bibliotheek Lindevoort,standaard,2019
+3869,90431,Golfclub De Linde,brons,2012
+3870,47324,Wandelclub De Stappers,standaard,1999
+3871,31271,Golfclub De Linde,brons,1992
+3872,63555,Bibliotheek Lindevoort,standaard,2022
+3873,34619,Bibliotheek Lindevoort,standaard,1992
+3874,43219,Fitness 24/7 Lindevoort,goud,1995
+3875,72626,Golfclub De Linde,goud,2023
+3876,49915,Roeivereniging De Eem,standaard,2001
+3877,24060,Tennisclub Lindevoort,brons,2015
+3878,66904,Fitness 24/7 Lindevoort,zilver,2002
+3879,76372,Hockeyclub Lindevoort,standaard,2015
+3880,57435,Golfclub De Linde,brons,2020
+3881,22371,Schaakclub De Toren,standaard,1991
+3882,22187,Bibliotheek Lindevoort,standaard,2005
+3883,88660,Schaakclub De Toren,jeugd,2017
+3884,64907,Wandelclub De Stappers,standaard,2013
+3885,52310,Roeivereniging De Eem,standaard,2011
+3886,92739,Tennisclub Lindevoort,goud,2022
+3887,62093,Schaakclub De Toren,standaard,2002
+3888,84942,Fitness 24/7 Lindevoort,zilver,2000
+3889,34769,Roeivereniging De Eem,jeugd,2019
+3890,75631,Golfclub De Linde,brons,2006
+3891,93830,Schaakclub De Toren,standaard,1991
+3892,50863,Wandelclub De Stappers,standaard,2004
+3893,62625,Tennisclub Lindevoort,zilver,2003
+3894,97821,Schaakclub De Toren,standaard,2015
+3895,77847,Hockeyclub Lindevoort,standaard,2024
+3896,24978,Roeivereniging De Eem,standaard,2005
+3897,41055,Schaakclub De Toren,standaard,2011
+3898,27308,Tennisclub Lindevoort,goud,2000
+3899,64089,Wandelclub De Stappers,standaard,2023
+3900,22549,Hockeyclub Lindevoort,standaard,2016
+3901,91561,Tennisclub Lindevoort,goud,2016
+3902,90154,Roeivereniging De Eem,standaard,2023
+3903,34087,Roeivereniging De Eem,standaard,2020
+3904,15860,Schaakclub De Toren,standaard,2006
+3905,80886,Bibliotheek Lindevoort,standaard,2018
+3906,30133,Roeivereniging De Eem,standaard,2018
+3907,38099,Schaakclub De Toren,standaard,2019
+3908,25308,Schaakclub De Toren,standaard,2007
+3909,31142,Hockeyclub Lindevoort,standaard,2005
+3910,52810,Bibliotheek Lindevoort,standaard,2005
+3911,38645,Wandelclub De Stappers,standaard,2023
+3912,51879,Fitness 24/7 Lindevoort,zilver,2003
+3913,62802,Tennisclub Lindevoort,zilver,2021
+3914,90922,Bibliotheek Lindevoort,standaard,1999
+3915,90146,Golfclub De Linde,brons,2022
+3916,93846,Hockeyclub Lindevoort,standaard,2004
+3917,88898,Golfclub De Linde,goud,2024
+3918,11663,Tennisclub Lindevoort,goud,2020
+3919,14663,Roeivereniging De Eem,standaard,2011
+3920,13326,Wandelclub De Stappers,standaard,2008
+3921,95233,Tennisclub Lindevoort,brons,2001
+3922,39278,Bibliotheek Lindevoort,standaard,2002
+3923,91439,Bibliotheek Lindevoort,standaard,2012
+3924,52343,Tennisclub Lindevoort,zilver,2015
+3925,95333,Fitness 24/7 Lindevoort,brons,2023
+3926,75895,Golfclub De Linde,brons,1996
+3927,41489,Roeivereniging De Eem,standaard,2020
+3928,43034,Hockeyclub Lindevoort,standaard,2020
+3929,86909,Schaakclub De Toren,standaard,2015
+3930,17004,Hockeyclub Lindevoort,standaard,2015
+3931,34235,Hockeyclub Lindevoort,standaard,1999
+3932,68346,Roeivereniging De Eem,standaard,2005
+3933,80118,Bibliotheek Lindevoort,standaard,1993
+3934,82188,Wandelclub De Stappers,standaard,2016
+3935,16006,Bibliotheek Lindevoort,standaard,2022
+3936,18759,Schaakclub De Toren,standaard,2011
+3937,85236,Wandelclub De Stappers,standaard,2002
+3938,52341,Tennisclub Lindevoort,goud,2015
+3939,48006,Golfclub De Linde,zilver,1991
+3940,30664,Wandelclub De Stappers,standaard,2020
+3941,73753,Schaakclub De Toren,standaard,2018
+3942,89004,Bibliotheek Lindevoort,standaard,2013
+3943,64222,Golfclub De Linde,zilver,2004
+3944,18116,Schaakclub De Toren,standaard,2006
+3945,62761,Schaakclub De Toren,standaard,2014
+3946,83907,Hockeyclub Lindevoort,standaard,2005
+3947,26321,Tennisclub Lindevoort,brons,2010
+3948,20469,Fitness 24/7 Lindevoort,zilver,2019
+3949,13548,Bibliotheek Lindevoort,standaard,2012
+3950,23186,Bibliotheek Lindevoort,standaard,2015
+3951,48599,Bibliotheek Lindevoort,jeugd,2015
+3952,67745,Wandelclub De Stappers,standaard,2017
+3953,75373,Golfclub De Linde,brons,1993
+3954,16414,Wandelclub De Stappers,standaard,2000
+3955,92226,Roeivereniging De Eem,standaard,2014
+3956,58940,Schaakclub De Toren,standaard,1991
+3957,77548,Hockeyclub Lindevoort,standaard,2016
+3958,87627,Wandelclub De Stappers,standaard,2022
+3959,49682,Hockeyclub Lindevoort,standaard,2002
+3960,85706,Wandelclub De Stappers,standaard,2017
+3961,80552,Roeivereniging De Eem,standaard,1996
+3962,93257,Bibliotheek Lindevoort,jeugd,2018
+3963,23305,Bibliotheek Lindevoort,standaard,2017
+3964,11368,Fitness 24/7 Lindevoort,brons,2015
+3965,30038,Bibliotheek Lindevoort,standaard,2012
+3966,84275,Wandelclub De Stappers,standaard,1992
+3967,64236,Fitness 24/7 Lindevoort,zilver,2005
+3968,66351,Golfclub De Linde,brons,2008
+3969,12802,Fitness 24/7 Lindevoort,brons,2023
+3970,80428,Wandelclub De Stappers,standaard,2017
+3971,45130,Bibliotheek Lindevoort,standaard,2019
+3972,92365,Golfclub De Linde,zilver,2020
+3973,19813,Wandelclub De Stappers,standaard,2001
+3974,41204,Roeivereniging De Eem,standaard,2002
+3975,91365,Schaakclub De Toren,standaard,2003
+3976,39180,Fitness 24/7 Lindevoort,zilver,2020
+3977,70224,Bibliotheek Lindevoort,standaard,2009
+3978,54370,Schaakclub De Toren,standaard,2004
+3979,71996,Bibliotheek Lindevoort,standaard,2001
+3980,72615,Roeivereniging De Eem,standaard,2012
+3981,12944,Golfclub De Linde,zilver,2020
+3982,67920,Hockeyclub Lindevoort,standaard,2002
+3983,92056,Golfclub De Linde,brons,2009
+3984,55447,Bibliotheek Lindevoort,standaard,2013
+3985,43668,Hockeyclub Lindevoort,jeugd,2020
+3986,18067,Hockeyclub Lindevoort,standaard,1994
+3987,52553,Golfclub De Linde,brons,2024
+3988,43161,Schaakclub De Toren,standaard,2005
+3989,55270,Roeivereniging De Eem,standaard,1992
+3990,59141,Golfclub De Linde,brons,2000
+3991,68029,Schaakclub De Toren,standaard,2009
+3992,23190,Golfclub De Linde,brons,2018
+3993,49219,Tennisclub Lindevoort,zilver,2008
+3994,85202,Hockeyclub Lindevoort,standaard,2012
+3995,43399,Tennisclub Lindevoort,brons,2017
+3996,39031,Hockeyclub Lindevoort,jeugd,2014
+3997,60814,Bibliotheek Lindevoort,standaard,2021
+3998,88019,Tennisclub Lindevoort,zilver,2021
+3999,10174,Schaakclub De Toren,standaard,1996
+4000,74006,Golfclub De Linde,jeugd,2016
+4001,51117,Fitness 24/7 Lindevoort,zilver,2006
+4002,73550,Hockeyclub Lindevoort,standaard,1998
+4003,40322,Schaakclub De Toren,standaard,2013
+4004,16025,Hockeyclub Lindevoort,standaard,2011
+4005,13906,Fitness 24/7 Lindevoort,zilver,2006
+4006,36939,Bibliotheek Lindevoort,standaard,2010
+4007,78256,Hockeyclub Lindevoort,standaard,2001
+4008,83415,Bibliotheek Lindevoort,standaard,2021
+4009,14265,Hockeyclub Lindevoort,standaard,2017
+4010,95837,Bibliotheek Lindevoort,standaard,2011
+4011,30064,Wandelclub De Stappers,standaard,1999
+4012,64017,Fitness 24/7 Lindevoort,brons,2012
+4013,60718,Hockeyclub Lindevoort,standaard,2024
+4014,76268,Hockeyclub Lindevoort,standaard,2011
+4015,24060,Wandelclub De Stappers,standaard,2017
+4016,13783,Bibliotheek Lindevoort,standaard,2018
+4017,92088,Hockeyclub Lindevoort,standaard,2020
+4018,33214,Golfclub De Linde,jeugd,2016
+4019,78333,Hockeyclub Lindevoort,standaard,2007
+4020,24749,Hockeyclub Lindevoort,standaard,1993
+4021,96393,Fitness 24/7 Lindevoort,brons,2010
+4022,81650,Tennisclub Lindevoort,brons,2014
+4023,89042,Wandelclub De Stappers,standaard,2010
+4024,82286,Bibliotheek Lindevoort,standaard,2011
+4025,45398,Schaakclub De Toren,standaard,2008
+4026,45487,Bibliotheek Lindevoort,standaard,1999
+4027,34512,Fitness 24/7 Lindevoort,brons,2022
+4028,67669,Fitness 24/7 Lindevoort,goud,2018
+4029,75019,Roeivereniging De Eem,standaard,2021
+4030,26320,Fitness 24/7 Lindevoort,brons,1994
+4031,94149,Tennisclub Lindevoort,brons,2023
+4032,19426,Fitness 24/7 Lindevoort,goud,2022
+4033,63581,Fitness 24/7 Lindevoort,brons,2020
+4034,81639,Bibliotheek Lindevoort,standaard,2013
+4035,61506,Hockeyclub Lindevoort,standaard,2011
+4036,57903,Hockeyclub Lindevoort,standaard,2000
+4037,95510,Golfclub De Linde,zilver,2009
+4038,67881,Hockeyclub Lindevoort,standaard,1998
+4039,40394,Hockeyclub Lindevoort,standaard,2022
+4040,14408,Golfclub De Linde,goud,1996
+4041,95715,Schaakclub De Toren,standaard,2018
+4042,60775,Wandelclub De Stappers,standaard,2009
+4043,28022,Fitness 24/7 Lindevoort,zilver,2024
+4044,29754,Golfclub De Linde,zilver,2015
+4045,89633,Hockeyclub Lindevoort,standaard,1991
+4046,51699,Wandelclub De Stappers,jeugd,2024
+4047,33093,Wandelclub De Stappers,standaard,2008
+4048,16672,Roeivereniging De Eem,standaard,2009
+4049,73979,Tennisclub Lindevoort,zilver,2012
+4050,64574,Fitness 24/7 Lindevoort,goud,2002
+4051,69945,Bibliotheek Lindevoort,standaard,2011
+4052,64436,Schaakclub De Toren,standaard,1995
+4053,99936,Wandelclub De Stappers,standaard,2016
+4054,43098,Tennisclub Lindevoort,zilver,2015
+4055,83916,Wandelclub De Stappers,standaard,2022
+4056,68209,Tennisclub Lindevoort,zilver,2023
+4057,32095,Wandelclub De Stappers,standaard,2011
+4058,23312,Tennisclub Lindevoort,zilver,2004
+4059,63258,Fitness 24/7 Lindevoort,brons,2015
+4060,18876,Hockeyclub Lindevoort,standaard,2023
+4061,34564,Fitness 24/7 Lindevoort,zilver,2012
+4062,72083,Wandelclub De Stappers,standaard,2008
+4063,35996,Roeivereniging De Eem,standaard,2019
+4064,43530,Bibliotheek Lindevoort,standaard,2023
+4065,20158,Schaakclub De Toren,standaard,1998
+4066,88048,Roeivereniging De Eem,standaard,2017
+4067,51371,Fitness 24/7 Lindevoort,goud,2000
+4068,67351,Bibliotheek Lindevoort,standaard,2011
+4069,33731,Schaakclub De Toren,standaard,1996
+4070,67001,Roeivereniging De Eem,standaard,2020
+4071,10986,Bibliotheek Lindevoort,standaard,2021
+4072,98764,Wandelclub De Stappers,standaard,2020
+4073,19648,Tennisclub Lindevoort,brons,1998
+4074,71364,Fitness 24/7 Lindevoort,brons,2021
+4075,27079,Hockeyclub Lindevoort,standaard,2018
+4076,62648,Schaakclub De Toren,standaard,1996
+4077,58093,Wandelclub De Stappers,standaard,2002
+4078,76997,Bibliotheek Lindevoort,standaard,2021
+4079,99928,Tennisclub Lindevoort,brons,2014
+4080,85028,Schaakclub De Toren,standaard,2019
+4081,48585,Hockeyclub Lindevoort,standaard,2004
+4082,86816,Schaakclub De Toren,standaard,2024
+4083,33000,Roeivereniging De Eem,standaard,2016
+4084,77344,Roeivereniging De Eem,standaard,2016
+4085,29533,Hockeyclub Lindevoort,standaard,2007
+4086,65779,Tennisclub Lindevoort,zilver,2015
+4087,59807,Schaakclub De Toren,standaard,2023
+4088,44961,Fitness 24/7 Lindevoort,zilver,2010
+4089,89150,Golfclub De Linde,brons,2013
+4090,52052,Hockeyclub Lindevoort,standaard,2015
+4091,10415,Roeivereniging De Eem,standaard,2000
+4092,39165,Fitness 24/7 Lindevoort,zilver,2006
+4093,99348,Hockeyclub Lindevoort,jeugd,2017
+4094,38585,Bibliotheek Lindevoort,standaard,2014
+4095,76708,Fitness 24/7 Lindevoort,brons,2021
+4096,92085,Schaakclub De Toren,standaard,2006
+4097,92810,Tennisclub Lindevoort,zilver,2016
+4098,46010,Schaakclub De Toren,standaard,2015
+4099,75341,Hockeyclub Lindevoort,jeugd,2023
+4100,63914,Hockeyclub Lindevoort,standaard,2015
+4101,74672,Tennisclub Lindevoort,goud,1997

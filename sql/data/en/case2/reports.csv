@@ -1,0 +1,485 @@
+report_id,date,time,city,category,description
+8981,2025-02-06,22:43,Lindevoort,accident,Two cars collided on Stationsplein.
+7530,2025-02-18,04:07,Rietmeer,vandalism,Windows smashed on Weidelaan.
+1328,2025-02-11,09:15,Lindevoort,burglary,Burglary at Duinweg; a television is missing.
+7103,2025-02-11,14:04,Lindevoort,vandalism,Windows smashed on Stationsweg.
+6696,2025-02-27,01:51,Lindevoort,noise,Party with loud music on Boslaan.
+8317,2025-02-16,03:05,Eemstede,fraud,Fake invoices sent to local shops.
+4912,2025-02-15,19:09,Rietmeer,fraud,Fake invoices sent to local shops.
+1980,2025-02-16,13:39,Rietmeer,noise,Party with loud music on Vermeerstraat.
+2859,2025-02-07,14:37,Lindevoort,vandalism,Windows smashed on Esdoornlaan.
+9484,2025-02-23,02:51,Rietmeer,accident,Two cars collided on Polderweg.
+1569,2025-02-05,23:28,Lindevoort,burglary,Burglary at Zwaluwstraat; a television is missing.
+1287,2025-02-14,01:01,Lindevoort,fraud,Fake invoices sent to local shops.
+6858,2025-02-01,10:48,Rozendijk,accident,Two cars collided on Westerstraat.
+1759,2025-02-28,20:51,Eemstede,vandalism,Windows smashed on Berkenweg.
+1880,2025-02-06,11:23,Lindevoort,burglary,Burglary at Julianastraat; a television is missing.
+5954,2025-02-21,13:41,Lindevoort,fraud,Fake invoices sent to local shops.
+2398,2025-02-17,18:45,Lindevoort,burglary,Burglary at Kastanjelaan; a television is missing.
+8490,2025-02-13,21:43,Lindevoort,theft,Bicycle stolen near Parallelweg.
+1719,2025-02-16,05:33,Rozendijk,vandalism,Windows smashed on Vondellaan.
+7459,2025-02-03,06:30,Rozendijk,theft,Bicycle stolen near Polderweg.
+1152,2025-02-12,01:52,Rozendijk,fraud,Fake invoices sent to local shops.
+2352,2025-02-22,03:43,Eemstede,theft,Bicycle stolen near Schoolstraat.
+6209,2025-02-20,02:24,Rozendijk,accident,Two cars collided on Nieuwstraat.
+6148,2025-02-17,04:59,Rietmeer,theft,Bicycle stolen near Rozenlaan.
+5052,2025-02-26,00:43,Eemstede,fraud,Fake invoices sent to local shops.
+1431,2025-02-28,03:05,Lindevoort,burglary,Burglary at Akkerweg; a television is missing.
+6866,2025-02-19,11:20,Lindevoort,theft,Bicycle stolen near Marktstraat.
+8444,2025-02-24,02:43,Rietmeer,burglary,Burglary at Zeilmakerstraat; a television is missing.
+8776,2025-02-07,17:02,Rietmeer,burglary,Burglary at Vissersstraat; a television is missing.
+6167,2025-02-25,10:33,Eemstede,vandalism,Windows smashed on Torenstraat.
+1276,2025-02-24,07:27,Rietmeer,burglary,Burglary at Zwaluwstraat; a television is missing.
+8028,2025-02-08,07:22,Rietmeer,burglary,Burglary at Rozenlaan; a television is missing.
+6978,2025-02-02,11:59,Eemstede,fraud,Fake invoices sent to local shops.
+9439,2025-02-28,02:19,Rietmeer,fraud,Fake invoices sent to local shops.
+7633,2025-02-08,07:22,Lindevoort,accident,Two cars collided on Wilgenstraat.
+5627,2025-02-23,11:10,Lindevoort,theft,Bicycle stolen near Narcisstraat.
+6879,2025-02-04,14:00,Eemstede,noise,Party with loud music on Sluisweg.
+8675,2025-02-14,19:07,Lindevoort,theft,Bicycle stolen near Narcisstraat.
+8284,2025-02-04,09:02,Rietmeer,vandalism,Windows smashed on Oosterstraat.
+4450,2025-02-26,12:24,Lindevoort,accident,Two cars collided on Lindelaan.
+6468,2025-02-24,16:59,Lindevoort,noise,Party with loud music on Merelstraat.
+5159,2025-02-22,23:00,Rozendijk,theft,Bicycle stolen near Kastanjelaan.
+2253,2025-02-18,06:24,Lindevoort,noise,Party with loud music on Torenstraat.
+3279,2025-02-07,03:03,Lindevoort,theft,Bicycle stolen near Stationsweg.
+4190,2025-02-19,07:16,Lindevoort,noise,Party with loud music on Havenstraat.
+3825,2025-02-09,15:52,Rozendijk,vandalism,Windows smashed on Oosterstraat.
+4330,2025-02-21,04:28,Lindevoort,noise,Party with loud music on Beukenlaan.
+4031,2025-02-16,23:46,Lindevoort,fraud,Fake invoices sent to local shops.
+2152,2025-02-22,04:05,Lindevoort,vandalism,Windows smashed on Hoofdstraat.
+4375,2025-02-03,17:32,Rietmeer,noise,Party with loud music on Rozenlaan.
+6232,2025-02-19,07:02,Rozendijk,vandalism,Windows smashed on Marktstraat.
+7855,2025-02-02,21:39,Rietmeer,vandalism,Windows smashed on Rozenlaan.
+3148,2025-02-03,10:58,Rozendijk,theft,Bicycle stolen near Kastanjelaan.
+1511,2025-02-20,23:01,Eemstede,noise,Party with loud music on Esdoornlaan.
+5767,2025-02-08,23:34,Rietmeer,accident,Two cars collided on Reigerweg.
+1624,2025-02-25,11:12,Lindevoort,accident,Two cars collided on Wilhelminastraat.
+5994,2025-02-21,02:57,Lindevoort,fraud,Fake invoices sent to local shops.
+9222,2025-02-09,17:27,Rozendijk,theft,Bicycle stolen near Narcisstraat.
+1623,2025-02-06,13:50,Rozendijk,noise,Party with loud music on Weidelaan.
+3312,2025-02-13,02:54,Eemstede,noise,Party with loud music on Lindelaan.
+8065,2025-02-09,04:07,Lindevoort,noise,Party with loud music on Hofweg.
+4142,2025-02-10,12:45,Lindevoort,noise,Party with loud music on Sluisweg.
+8923,2025-02-18,20:58,Lindevoort,burglary,Burglary at Parallelweg; a television is missing.
+9786,2025-02-25,14:26,Eemstede,accident,Two cars collided on Zwaluwstraat.
+6424,2025-02-17,06:55,Lindevoort,fraud,Fake invoices sent to local shops.
+6897,2025-02-15,07:56,Eemstede,noise,Party with loud music on Hoofdstraat.
+4262,2025-02-15,03:05,Lindevoort,vandalism,Windows smashed on Lelieweg.
+3991,2025-02-23,02:09,Lindevoort,noise,Party with loud music on Rembrandtstraat.
+1977,2025-02-14,18:23,Lindevoort,theft,Bicycle stolen near Berkenweg.
+2106,2025-02-24,02:03,Rozendijk,noise,Party with loud music on Merelstraat.
+3735,2025-02-16,14:05,Lindevoort,burglary,Burglary at Lindelaan; a television is missing.
+3427,2025-02-20,23:40,Eemstede,vandalism,Windows smashed on Marktstraat.
+1305,2025-02-16,11:17,Lindevoort,theft,Bicycle stolen near Esdoornlaan.
+7412,2025-02-17,00:25,Lindevoort,accident,Two cars collided on Molenweg.
+2870,2025-02-23,02:43,Lindevoort,noise,Party with loud music on Merelstraat.
+1609,2025-02-19,03:39,Lindevoort,noise,Party with loud music on Polderweg.
+9869,2025-02-09,15:27,Lindevoort,noise,Party with loud music on Zuiderweg.
+4504,2025-02-25,01:50,Lindevoort,theft,Bicycle stolen near Wilhelminastraat.
+4304,2025-02-02,13:06,Lindevoort,accident,Two cars collided on Parallelweg.
+7368,2025-02-09,04:55,Lindevoort,theft,Bicycle stolen near Zeilmakerstraat.
+1142,2025-02-09,19:31,Lindevoort,accident,Two cars collided on Hofweg.
+9519,2025-02-09,14:39,Rietmeer,fraud,Fake invoices sent to local shops.
+6138,2025-02-18,17:59,Lindevoort,theft,Bicycle stolen near Berkenweg.
+7809,2025-02-06,23:30,Lindevoort,theft,Bicycle stolen near Eikenlaan.
+7234,2025-02-17,16:58,Rozendijk,fraud,Fake invoices sent to local shops.
+8802,2025-02-18,16:50,Rietmeer,fraud,Fake invoices sent to local shops.
+1986,2025-02-18,07:23,Rozendijk,noise,Party with loud music on Reigerweg.
+8506,2025-02-09,02:38,Rozendijk,theft,Bicycle stolen near Nieuwstraat.
+4341,2025-02-11,12:42,Eemstede,fraud,Fake invoices sent to local shops.
+6320,2025-02-18,21:26,Lindevoort,theft,Bicycle stolen near Tulpstraat.
+9489,2025-02-23,00:23,Rietmeer,theft,Bicycle stolen near Westerstraat.
+8734,2025-02-11,21:14,Rozendijk,accident,Two cars collided on Lijsterlaan.
+1714,2025-02-13,20:41,Eemstede,noise,Party with loud music on Sluisweg.
+7607,2025-02-07,19:39,Lindevoort,fraud,Fake invoices sent to local shops.
+4966,2025-02-01,21:42,Lindevoort,vandalism,Windows smashed on Rozenlaan.
+8213,2025-02-16,18:43,Rietmeer,theft,Bicycle stolen near Havenstraat.
+9300,2025-02-25,05:23,Rietmeer,burglary,Burglary at Noorderweg; a television is missing.
+4505,2025-02-02,05:22,Rietmeer,vandalism,Windows smashed on Meeuwenlaan.
+3339,2025-02-03,21:36,Lindevoort,accident,Two cars collided on Merelstraat.
+4464,2025-02-21,16:41,Rozendijk,accident,Two cars collided on Meeuwenlaan.
+2624,2025-02-24,07:42,Lindevoort,noise,Party with loud music on Marktstraat.
+8815,2025-02-27,03:02,Lindevoort,burglary,Burglary at Kerkstraat; a television is missing.
+1402,2025-02-09,10:26,Lindevoort,burglary,Burglary at Wilhelminastraat; a television is missing.
+1932,2025-02-19,02:29,Rozendijk,fraud,Fake invoices sent to local shops.
+5029,2025-02-13,08:47,Lindevoort,fraud,Fake invoices sent to local shops.
+3859,2025-02-21,01:25,Lindevoort,theft,Bicycle stolen near Duinweg.
+1587,2025-02-12,22:05,Lindevoort,accident,Two cars collided on Ankerweg.
+5555,2025-02-09,16:30,Lindevoort,burglary,Burglary at Kerkstraat; a television is missing.
+6188,2025-02-27,21:35,Rietmeer,burglary,Burglary at Lelieweg; a television is missing.
+5170,2025-02-20,03:53,Rozendijk,burglary,Burglary at Lijsterlaan; a television is missing.
+6201,2025-02-20,17:18,Rietmeer,accident,Two cars collided on Zuiderweg.
+1600,2025-02-23,13:41,Rietmeer,burglary,Burglary at Rozenlaan; a television is missing.
+5019,2025-02-12,06:32,Rozendijk,theft,Bicycle stolen near Vermeerstraat.
+3913,2025-02-26,20:48,Rietmeer,burglary,Burglary at Rembrandtstraat; a television is missing.
+4092,2025-02-10,08:16,Rozendijk,accident,Two cars collided on Meeuwenlaan.
+5669,2025-02-04,08:35,Rozendijk,burglary,Burglary at Reigerweg; a television is missing.
+4331,2025-02-01,11:15,Rietmeer,fraud,Fake invoices sent to local shops.
+9299,2025-02-12,21:40,Lindevoort,fraud,Fake invoices sent to local shops.
+8998,2025-02-03,12:14,Rietmeer,accident,Two cars collided on Merelstraat.
+1294,2025-02-10,06:40,Rozendijk,theft,Bicycle stolen near Marktstraat.
+3619,2025-02-20,02:31,Lindevoort,burglary,Burglary at Boslaan; a television is missing.
+4856,2025-02-19,07:32,Rietmeer,burglary,Burglary at Boslaan; a television is missing.
+6557,2025-02-10,03:43,Eemstede,accident,Two cars collided on Kerkstraat.
+3246,2025-02-11,19:12,Rietmeer,vandalism,Windows smashed on Vondellaan.
+6348,2025-02-09,22:17,Lindevoort,noise,Party with loud music on Beatrixlaan.
+5462,2025-02-25,23:45,Rozendijk,noise,Party with loud music on Kastanjelaan.
+7134,2025-02-05,20:25,Lindevoort,accident,Two cars collided on Noorderweg.
+8446,2025-02-25,00:49,Rozendijk,accident,Two cars collided on Oosterstraat.
+1780,2025-02-28,12:08,Rietmeer,vandalism,Windows smashed on Zuiderweg.
+1664,2025-02-18,21:50,Lindevoort,fraud,Fake invoices sent to local shops.
+9820,2025-02-08,01:21,Lindevoort,vandalism,Windows smashed on Beukenlaan.
+8206,2025-02-03,02:08,Lindevoort,noise,Party with loud music on Parallelweg.
+5610,2025-02-14,23:18,Rietmeer,accident,Two cars collided on Zeilmakerstraat.
+1695,2025-02-05,22:07,Lindevoort,fraud,Fake invoices sent to local shops.
+9251,2025-02-01,07:34,Eemstede,burglary,Burglary at Oosterstraat; a television is missing.
+8914,2025-02-05,03:37,Lindevoort,theft,Bicycle stolen near Hofweg.
+7166,2025-02-14,11:43,Rietmeer,fraud,Fake invoices sent to local shops.
+6386,2025-02-28,15:25,Rozendijk,burglary,Burglary at Torenstraat; a television is missing.
+5333,2025-02-01,23:22,Lindevoort,theft,Bicycle stolen near Zeilmakerstraat.
+8984,2025-02-06,11:53,Rietmeer,fraud,Fake invoices sent to local shops.
+9560,2025-02-26,18:24,Lindevoort,vandalism,Windows smashed on Rozenlaan.
+6221,2025-02-18,14:25,Lindevoort,accident,Two cars collided on Polderweg.
+2831,2025-02-12,19:04,Rozendijk,vandalism,Windows smashed on Tulpstraat.
+6615,2025-02-01,14:46,Rietmeer,burglary,Burglary at Zwaluwstraat; a television is missing.
+1231,2025-02-28,21:01,Lindevoort,theft,Bicycle stolen near Zuiderweg.
+1160,2025-02-28,09:55,Lindevoort,vandalism,Windows smashed on Weidelaan.
+3170,2025-02-16,13:07,Rietmeer,burglary,Burglary at Westerstraat; a television is missing.
+5914,2025-02-14,05:22,Lindevoort,noise,Party with loud music on Vondellaan.
+1963,2025-02-27,09:36,Lindevoort,fraud,Fake invoices sent to local shops.
+8638,2025-02-19,18:39,Lindevoort,burglary,Burglary at Rozenlaan; a television is missing.
+2489,2025-02-05,08:42,Lindevoort,vandalism,Windows smashed on Lelieweg.
+2235,2025-02-26,18:14,Lindevoort,accident,Two cars collided on Torenstraat.
+6272,2025-02-02,19:30,Lindevoort,fraud,Fake invoices sent to local shops.
+1426,2025-02-28,04:11,Rozendijk,fraud,Fake invoices sent to local shops.
+1689,2025-02-20,00:19,Lindevoort,burglary,Burglary at Merelstraat; a television is missing.
+4601,2025-02-20,04:56,Rietmeer,vandalism,Windows smashed on Dijkweg.
+9493,2025-02-28,00:17,Eemstede,fraud,Fake invoices sent to local shops.
+2395,2025-02-01,19:46,Rietmeer,theft,Bicycle stolen near Tulpstraat.
+9066,2025-02-11,16:39,Rietmeer,burglary,Burglary at Torenstraat; a television is missing.
+2681,2025-02-08,19:07,Eemstede,theft,Bicycle stolen near Parallelweg.
+7021,2025-02-23,04:31,Eemstede,vandalism,Windows smashed on Nieuwstraat.
+9009,2025-02-05,10:49,Rietmeer,accident,Two cars collided on Meeuwenlaan.
+1391,2025-02-27,04:00,Rietmeer,vandalism,Windows smashed on Vondellaan.
+3023,2025-02-02,03:01,Lindevoort,burglary,Burglary at Lindegracht; a television is missing.
+3623,2025-02-23,18:07,Lindevoort,vandalism,Windows smashed on Hoofdstraat.
+8973,2025-02-09,15:59,Rietmeer,theft,Bicycle stolen near Zeilmakerstraat.
+2722,2025-02-13,16:33,Lindevoort,burglary,Burglary at Ankerweg; a television is missing.
+9097,2025-02-15,15:26,Eemstede,accident,Two cars collided on Parallelweg.
+1373,2025-02-15,11:18,Lindevoort,fraud,Fake invoices sent to local shops.
+4053,2025-02-01,10:59,Rietmeer,accident,Two cars collided on Tulpstraat.
+7662,2025-02-07,00:14,Lindevoort,burglary,Burglary at Molenweg; a television is missing.
+7217,2025-02-13,21:38,Lindevoort,fraud,Fake invoices sent to local shops.
+2246,2025-02-08,17:25,Eemstede,fraud,Fake invoices sent to local shops.
+3284,2025-02-12,06:24,Rietmeer,noise,Party with loud music on Lelieweg.
+1196,2025-02-19,21:08,Lindevoort,fraud,Fake invoices sent to local shops.
+5243,2025-02-24,07:00,Lindevoort,accident,Two cars collided on Lindelaan.
+4465,2025-02-15,19:34,Lindevoort,vandalism,Windows smashed on Meeuwenlaan.
+1018,2025-02-18,17:52,Rozendijk,fraud,Fake invoices sent to local shops.
+7494,2025-02-05,06:51,Rietmeer,fraud,Fake invoices sent to local shops.
+9189,2025-02-20,01:25,Eemstede,accident,Two cars collided on Kerkstraat.
+8056,2025-02-15,22:03,Rozendijk,theft,Bicycle stolen near Narcisstraat.
+6444,2025-02-27,17:57,Rietmeer,fraud,Fake invoices sent to local shops.
+5791,2025-02-14,01:07,Lindevoort,accident,Two cars collided on Esdoornlaan.
+4944,2025-02-06,23:59,Lindevoort,theft,Bicycle stolen near Boslaan.
+8450,2025-02-17,01:08,Eemstede,noise,Party with loud music on Berkenweg.
+2813,2025-02-18,01:03,Rietmeer,noise,Party with loud music on Zuiderweg.
+8829,2025-02-19,14:56,Rietmeer,burglary,Burglary at Zwaluwstraat; a television is missing.
+9047,2025-02-19,18:37,Lindevoort,theft,Bicycle stolen near Lindelaan.
+9284,2025-02-23,19:50,Lindevoort,burglary,Burglary at Kerkstraat; a television is missing.
+4318,2025-02-20,18:36,Lindevoort,burglary,Burglary at Polderweg; a television is missing.
+6829,2025-02-20,18:45,Lindevoort,vandalism,Windows smashed on Noorderweg.
+9699,2025-02-12,02:09,Lindevoort,fraud,Fake invoices sent to local shops.
+4409,2025-02-22,05:58,Lindevoort,accident,Two cars collided on Lijsterlaan.
+8461,2025-02-21,13:05,Lindevoort,fraud,Fake invoices sent to local shops.
+2326,2025-02-16,20:29,Lindevoort,noise,Party with loud music on Vondellaan.
+5012,2025-02-13,21:33,Rietmeer,theft,Bicycle stolen near Westerstraat.
+4455,2025-02-25,21:23,Lindevoort,noise,Party with loud music on Zwaluwstraat.
+8005,2025-02-12,17:07,Eemstede,noise,Party with loud music on Nieuwstraat.
+9360,2025-02-05,00:20,Rietmeer,noise,Party with loud music on Tulpstraat.
+9648,2025-02-10,00:03,Rozendijk,burglary,Burglary at Merelstraat; a television is missing.
+6041,2025-02-21,04:13,Lindevoort,vandalism,Windows smashed on Kaaistraat.
+6249,2025-02-15,02:30,Eemstede,theft,Car broken into in parking garage Marktplein; a navigation system was stolen.
+9846,2025-02-04,08:25,Lindevoort,theft,Bicycle stolen near Rozenlaan.
+8767,2025-02-15,06:20,Rietmeer,accident,Two cars collided on Kaaistraat.
+9157,2025-02-01,21:33,Rozendijk,noise,Party with loud music on Meeuwenlaan.
+8378,2025-02-14,07:38,Lindevoort,theft,Bicycle stolen near Boslaan.
+6872,2025-02-27,02:47,Eemstede,fraud,Fake invoices sent to local shops.
+2362,2025-02-18,19:44,Lindevoort,vandalism,Windows smashed on Kaaistraat.
+5600,2025-02-16,21:22,Lindevoort,accident,Two cars collided on Duinweg.
+9564,2025-02-06,11:44,Eemstede,noise,Party with loud music on Lijsterlaan.
+5772,2025-02-27,00:05,Rietmeer,noise,Party with loud music on Westerstraat.
+7949,2025-02-27,08:28,Lindevoort,theft,Bicycle stolen near Meeuwenlaan.
+3572,2025-02-25,15:47,Lindevoort,vandalism,Windows smashed on Torenstraat.
+2903,2025-02-10,09:08,Lindevoort,theft,Bicycle stolen near Industrieweg.
+1971,2025-02-11,15:01,Lindevoort,accident,Two cars collided on Boslaan.
+5161,2025-02-28,14:41,Lindevoort,burglary,Burglary at Ankerweg; a television is missing.
+8404,2025-02-13,17:03,Rozendijk,theft,Bicycle stolen near Merelstraat.
+9892,2025-02-25,08:36,Lindevoort,noise,Party with loud music on Lindelaan.
+7536,2025-02-24,14:44,Lindevoort,fraud,Fake invoices sent to local shops.
+7426,2025-02-14,15:06,Rozendijk,noise,Party with loud music on Hoofdstraat.
+6535,2025-02-11,06:59,Lindevoort,accident,Two cars collided on Vondellaan.
+5899,2025-02-16,11:20,Lindevoort,noise,Party with loud music on Nieuwstraat.
+1779,2025-02-09,16:15,Eemstede,theft,Bicycle stolen near Dijkweg.
+7322,2025-02-19,01:10,Lindevoort,accident,Two cars collided on Rozenlaan.
+9627,2025-02-03,15:50,Lindevoort,accident,Two cars collided on Parallelweg.
+3450,2025-02-24,06:19,Lindevoort,accident,Two cars collided on Zwaluwstraat.
+4013,2025-02-26,20:06,Lindevoort,fraud,Fake invoices sent to local shops.
+6509,2025-02-07,02:15,Rozendijk,burglary,Burglary at Merelstraat; a television is missing.
+1805,2025-02-14,13:20,Lindevoort,burglary,Burglary at Ankerweg; a television is missing.
+5725,2025-02-17,13:29,Eemstede,vandalism,Windows smashed on Oosterstraat.
+8585,2025-02-06,03:25,Lindevoort,burglary,Burglary at Kaaistraat; a television is missing.
+5807,2025-02-25,07:49,Lindevoort,theft,Bicycle stolen near Kerkstraat.
+4478,2025-02-23,18:36,Lindevoort,theft,Bicycle stolen near Eikenlaan.
+2932,2025-02-22,20:04,Lindevoort,noise,Party with loud music on Nieuwstraat.
+6664,2025-02-01,20:14,Lindevoort,fraud,Fake invoices sent to local shops.
+9901,2025-02-07,07:40,Lindevoort,theft,Bicycle stolen near Esdoornlaan.
+7462,2025-02-20,23:49,Rozendijk,theft,Bicycle stolen near Narcisstraat.
+9619,2025-02-08,16:50,Eemstede,noise,Party with loud music on Dijkweg.
+1879,2025-02-14,10:05,Eemstede,vandalism,Windows smashed on Dijkweg.
+5795,2025-02-21,08:55,Rozendijk,vandalism,Windows smashed on Sluisweg.
+9444,2025-02-19,13:42,Lindevoort,burglary,Burglary at Rozenlaan; a television is missing.
+9036,2025-02-16,03:16,Eemstede,vandalism,Windows smashed on Polderweg.
+7099,2025-02-14,09:43,Lindevoort,noise,Party with loud music on Havenstraat.
+3397,2025-02-19,03:24,Rietmeer,theft,Bicycle stolen near Oosterstraat.
+4642,2025-02-10,18:49,Eemstede,vandalism,Windows smashed on Kastanjelaan.
+4086,2025-02-05,19:09,Lindevoort,theft,Bicycle stolen near Eikenlaan.
+3047,2025-02-16,15:37,Lindevoort,fraud,Fake invoices sent to local shops.
+8447,2025-02-20,18:59,Rozendijk,accident,Two cars collided on Rembrandtstraat.
+6432,2025-02-21,09:58,Rozendijk,theft,Bicycle stolen near Esdoornlaan.
+8997,2025-02-03,08:45,Rietmeer,burglary,Burglary at Boslaan; a television is missing.
+1459,2025-02-02,08:24,Lindevoort,vandalism,Windows smashed on Nieuwstraat.
+5185,2025-02-10,06:20,Rozendijk,noise,Party with loud music on Industrieweg.
+7952,2025-02-04,04:52,Eemstede,burglary,Burglary at Noorderweg; a television is missing.
+9653,2025-02-28,07:10,Eemstede,noise,Party with loud music on Populierenweg.
+7034,2025-02-20,03:25,Eemstede,accident,Two cars collided on Zwaluwstraat.
+7211,2025-02-01,09:25,Lindevoort,noise,Party with loud music on Boslaan.
+4106,2025-02-05,09:39,Rietmeer,burglary,Burglary at Rozenlaan; a television is missing.
+1220,2025-02-08,10:33,Lindevoort,vandalism,Windows smashed on Rozenlaan.
+9904,2025-02-17,04:48,Rietmeer,noise,Party with loud music on Sluisweg.
+8813,2025-02-16,14:56,Rietmeer,burglary,Burglary at Torenstraat; a television is missing.
+2502,2025-02-26,10:57,Rozendijk,vandalism,Windows smashed on Duinweg.
+4027,2025-02-20,17:23,Eemstede,burglary,Burglary at Wilgenstraat; a television is missing.
+3836,2025-02-24,18:16,Eemstede,vandalism,Windows smashed on Dorpsstraat.
+2518,2025-02-01,17:21,Lindevoort,accident,Two cars collided on Berkenweg.
+1137,2025-02-12,01:09,Lindevoort,vandalism,Windows smashed on Eikenlaan.
+8306,2025-02-10,19:48,Lindevoort,fraud,Fake invoices sent to local shops.
+2764,2025-02-22,21:47,Lindevoort,theft,Bicycle stolen near Dijkweg.
+5617,2025-02-09,15:12,Lindevoort,theft,Bicycle stolen near Vondellaan.
+2967,2025-02-25,17:00,Eemstede,noise,Party with loud music on Lijsterlaan.
+7888,2025-02-28,02:49,Rozendijk,vandalism,Windows smashed on Merelstraat.
+3706,2025-02-12,09:46,Lindevoort,theft,Bicycle stolen near Sluisweg.
+1829,2025-02-05,06:57,Rozendijk,vandalism,Windows smashed on Berkenweg.
+3887,2025-02-10,18:40,Rietmeer,burglary,Burglary at Oosterstraat; a television is missing.
+6471,2025-02-23,23:57,Lindevoort,accident,Two cars collided on Schoolstraat.
+7971,2025-02-04,18:38,Eemstede,vandalism,Windows smashed on Zuiderweg.
+2091,2025-02-16,13:25,Rozendijk,theft,Bicycle stolen near Torenstraat.
+9410,2025-02-08,23:39,Rietmeer,fraud,Fake invoices sent to local shops.
+4391,2025-02-11,14:28,Lindevoort,vandalism,Windows smashed on Zwaluwstraat.
+3438,2025-02-17,18:56,Eemstede,theft,Bicycle stolen near Lijsterlaan.
+4868,2025-02-01,06:55,Lindevoort,noise,Party with loud music on Kaaistraat.
+8432,2025-02-09,07:11,Lindevoort,noise,Party with loud music on Duinweg.
+6990,2025-02-14,15:37,Lindevoort,theft,Bicycle stolen near Berkenweg.
+9452,2025-02-18,01:29,Lindevoort,vandalism,Windows smashed on Reigerweg.
+1781,2025-02-02,04:19,Eemstede,theft,Bicycle stolen near Vermeerstraat.
+4374,2025-02-26,09:54,Lindevoort,burglary,Burglary at Populierenweg; a television is missing.
+8624,2025-02-16,10:36,Lindevoort,vandalism,Windows smashed on Schoolstraat.
+7335,2025-02-06,17:26,Lindevoort,accident,Two cars collided on Boslaan.
+4468,2025-02-19,20:40,Lindevoort,fraud,Fake invoices sent to local shops.
+4883,2025-02-21,19:56,Rietmeer,burglary,Burglary at Weidelaan; a television is missing.
+9073,2025-02-24,03:31,Lindevoort,theft,Bicycle stolen near Lijsterlaan.
+4320,2025-02-14,06:41,Rietmeer,noise,Party with loud music on Sluisweg.
+4295,2025-02-05,01:31,Eemstede,vandalism,Windows smashed on Lijsterlaan.
+4087,2025-02-27,10:19,Lindevoort,vandalism,Windows smashed on Hoofdstraat.
+4100,2025-02-11,13:21,Eemstede,fraud,Fake invoices sent to local shops.
+4222,2025-02-05,09:14,Lindevoort,accident,Two cars collided on Lindelaan.
+5322,2025-02-26,12:03,Eemstede,theft,Bicycle stolen near Zwaluwstraat.
+1282,2025-02-11,15:58,Lindevoort,vandalism,Windows smashed on Vissersstraat.
+1454,2025-02-21,01:56,Eemstede,accident,Two cars collided on Vondellaan.
+5937,2025-02-04,17:05,Lindevoort,accident,Two cars collided on Westerstraat.
+7138,2025-02-22,11:56,Lindevoort,vandalism,Windows smashed on Weidelaan.
+3009,2025-02-19,23:54,Rietmeer,noise,Party with loud music on Oosterstraat.
+5760,2025-02-24,18:19,Eemstede,noise,Party with loud music on Wilhelminastraat.
+9154,2025-02-14,02:06,Rozendijk,noise,Party with loud music on Rozenlaan.
+3296,2025-02-12,11:18,Lindevoort,vandalism,Windows smashed on Nieuwstraat.
+3228,2025-02-19,01:21,Lindevoort,burglary,Burglary at Dijkweg; a television is missing.
+8480,2025-02-05,10:48,Lindevoort,theft,Bicycle stolen near Berkenweg.
+4480,2025-02-23,04:48,Rietmeer,fraud,Fake invoices sent to local shops.
+5843,2025-02-25,09:11,Eemstede,fraud,Fake invoices sent to local shops.
+5826,2025-02-05,15:05,Rozendijk,burglary,Burglary at Dijkweg; a television is missing.
+2273,2025-02-18,20:59,Rozendijk,accident,Two cars collided on Beukenlaan.
+2942,2025-02-23,03:52,Lindevoort,fraud,Fake invoices sent to local shops.
+4637,2025-02-04,17:31,Lindevoort,noise,Party with loud music on Zeilmakerstraat.
+3830,2025-02-14,16:23,Lindevoort,theft,Bicycle stolen near Lelieweg.
+7906,2025-02-15,01:15,Lindevoort,vandalism,Tyres slashed of three cars in the street next to parking garage Centrum.
+9924,2025-02-16,01:18,Rietmeer,accident,Two cars collided on Boslaan.
+8836,2025-02-08,11:56,Lindevoort,burglary,Burglary at Marktstraat; a television is missing.
+5752,2025-02-09,07:51,Rietmeer,vandalism,Windows smashed on Torenstraat.
+8786,2025-02-21,04:04,Lindevoort,accident,Two cars collided on Torenstraat.
+1947,2025-02-18,07:50,Lindevoort,theft,Bicycle stolen near Dorpsstraat.
+1440,2025-02-11,16:14,Rozendijk,vandalism,Windows smashed on Duinweg.
+8918,2025-02-28,08:12,Lindevoort,theft,Bicycle stolen near Zeilmakerstraat.
+3982,2025-02-04,13:47,Eemstede,burglary,Burglary at Rembrandtstraat; a television is missing.
+7830,2025-02-14,17:31,Eemstede,vandalism,Windows smashed on Zuiderweg.
+9467,2025-02-18,19:57,Eemstede,noise,Party with loud music on Sluisweg.
+6944,2025-02-18,14:49,Lindevoort,theft,Bicycle stolen near Kastanjelaan.
+4218,2025-02-27,01:22,Rietmeer,vandalism,Windows smashed on Havenstraat.
+2737,2025-02-08,18:30,Lindevoort,vandalism,Windows smashed on Nieuwstraat.
+4768,2025-02-19,14:33,Lindevoort,burglary,Burglary at Boslaan; a television is missing.
+4005,2025-02-15,02:10,Rozendijk,theft,Bicycle stolen near Westerstraat.
+5476,2025-02-25,19:34,Eemstede,noise,Party with loud music on Dorpsstraat.
+2807,2025-02-28,18:01,Rietmeer,noise,Party with loud music on Tulpstraat.
+7594,2025-02-01,11:58,Lindevoort,noise,Party with loud music on Hofweg.
+6793,2025-02-06,04:09,Rozendijk,burglary,Burglary at Sluisweg; a television is missing.
+6141,2025-02-05,18:43,Eemstede,burglary,Burglary at Lindelaan; a television is missing.
+1877,2025-02-23,18:03,Lindevoort,accident,Two cars collided on Torenstraat.
+5121,2025-02-10,16:39,Eemstede,accident,Two cars collided on Hoofdstraat.
+4603,2025-02-14,07:59,Eemstede,fraud,Fake invoices sent to local shops.
+2143,2025-02-18,17:49,Lindevoort,theft,Bicycle stolen near Hoofdstraat.
+9397,2025-02-09,02:48,Lindevoort,noise,Party with loud music on Industrieweg.
+9759,2025-02-01,10:56,Eemstede,vandalism,Windows smashed on Dijkweg.
+4884,2025-02-05,03:58,Eemstede,accident,Two cars collided on Polderweg.
+3709,2025-02-24,19:23,Rietmeer,vandalism,Windows smashed on Akkerweg.
+6183,2025-02-01,14:27,Lindevoort,accident,Two cars collided on Reigerweg.
+6054,2025-02-07,02:14,Lindevoort,burglary,Burglary at Duinweg; a television is missing.
+9651,2025-02-28,08:47,Lindevoort,theft,Bicycle stolen near Julianastraat.
+1182,2025-02-14,09:15,Lindevoort,burglary,Burglary at Dorpsstraat; a television is missing.
+7738,2025-02-27,00:47,Lindevoort,theft,Bicycle stolen near Westerstraat.
+6268,2025-02-12,18:28,Eemstede,vandalism,Windows smashed on Esdoornlaan.
+3188,2025-02-14,12:48,Rozendijk,noise,Party with loud music on Noorderweg.
+1997,2025-02-02,09:26,Lindevoort,burglary,Burglary at Dijkweg; a television is missing.
+2435,2025-02-23,22:09,Lindevoort,accident,Two cars collided on Zeilmakerstraat.
+1097,2025-02-20,01:04,Eemstede,fraud,Fake invoices sent to local shops.
+1378,2025-02-18,09:03,Rozendijk,vandalism,Windows smashed on Narcisstraat.
+2004,2025-02-15,00:40,Rozendijk,accident,Two cars collided on Narcisstraat.
+8227,2025-02-23,11:14,Rietmeer,accident,Two cars collided on Vondellaan.
+1155,2025-02-18,20:19,Lindevoort,vandalism,Windows smashed on Vissersstraat.
+1524,2025-02-04,05:38,Eemstede,burglary,Burglary at Oosterstraat; a television is missing.
+1652,2025-02-17,14:20,Rietmeer,noise,Party with loud music on Meeuwenlaan.
+4583,2025-02-08,19:35,Rietmeer,fraud,Fake invoices sent to local shops.
+5294,2025-02-20,12:48,Eemstede,burglary,Burglary at Nieuwstraat; a television is missing.
+1209,2025-02-18,12:25,Lindevoort,theft,Bicycle stolen near Duinweg.
+1641,2025-02-06,05:35,Lindevoort,accident,Two cars collided on Hoofdstraat.
+4710,2025-02-04,23:54,Rietmeer,theft,Bicycle stolen near Tulpstraat.
+2882,2025-02-14,16:19,Lindevoort,noise,Party with loud music on Molenweg.
+2232,2025-02-13,21:54,Lindevoort,accident,Two cars collided on Lijsterlaan.
+6938,2025-02-04,09:29,Rozendijk,burglary,Burglary at Narcisstraat; a television is missing.
+8150,2025-02-17,10:41,Lindevoort,fraud,Fake invoices sent to local shops.
+1852,2025-02-11,11:15,Lindevoort,burglary,Burglary at Duinweg; a television is missing.
+9344,2025-02-27,17:36,Lindevoort,burglary,Burglary at Westerstraat; a television is missing.
+9135,2025-02-05,07:58,Rietmeer,burglary,Burglary at Vermeerstraat; a television is missing.
+8819,2025-02-09,04:38,Rietmeer,accident,Two cars collided on Vermeerstraat.
+6029,2025-02-13,20:50,Lindevoort,theft,Bicycle stolen near Parallelweg.
+7057,2025-02-26,11:08,Rozendijk,vandalism,Windows smashed on Dijkweg.
+7381,2025-02-13,20:59,Rietmeer,noise,Party with loud music on Marktstraat.
+2747,2025-02-18,11:06,Rozendijk,theft,Bicycle stolen near Merelstraat.
+6996,2025-02-01,10:19,Eemstede,burglary,Burglary at Sluisweg; a television is missing.
+2779,2025-02-21,08:07,Rietmeer,fraud,Fake invoices sent to local shops.
+4079,2025-02-03,19:32,Rozendijk,theft,Bicycle stolen near Polderweg.
+5184,2025-02-14,07:34,Eemstede,burglary,Burglary at Westerstraat; a television is missing.
+1296,2025-02-19,08:10,Lindevoort,noise,Party with loud music on Vondellaan.
+6002,2025-02-19,21:39,Lindevoort,burglary,Burglary at Stationsplein; a television is missing.
+3448,2025-02-26,19:10,Lindevoort,accident,Two cars collided on Zwaluwstraat.
+8283,2025-02-09,21:14,Lindevoort,vandalism,Windows smashed on Kastanjelaan.
+9127,2025-02-19,13:06,Lindevoort,fraud,Fake invoices sent to local shops.
+8697,2025-02-05,20:41,Lindevoort,theft,Bicycle stolen near Reigerweg.
+7744,2025-02-01,08:38,Lindevoort,theft,Bicycle stolen near Julianastraat.
+7061,2025-02-25,07:54,Lindevoort,burglary,Burglary at Parallelweg; a television is missing.
+3793,2025-02-15,00:19,Rietmeer,theft,Bicycle stolen near Noorderweg.
+9169,2025-02-20,04:43,Lindevoort,accident,Two cars collided on Vondellaan.
+7008,2025-02-17,10:06,Eemstede,accident,Two cars collided on Zuiderweg.
+4551,2025-02-18,22:57,Eemstede,vandalism,Windows smashed on Berkenweg.
+2452,2025-02-21,03:37,Rozendijk,theft,Bicycle stolen near Weidelaan.
+8511,2025-02-08,02:39,Rietmeer,noise,Party with loud music on Westerstraat.
+1171,2025-02-21,06:18,Lindevoort,fraud,Fake invoices sent to local shops.
+1494,2025-02-20,03:14,Rietmeer,burglary,Burglary at Oosterstraat; a television is missing.
+8302,2025-02-28,03:28,Eemstede,burglary,Burglary at Molenweg; a television is missing.
+7200,2025-02-10,16:09,Lindevoort,noise,Party with loud music on Kaaistraat.
+8051,2025-02-04,03:37,Rozendijk,fraud,Fake invoices sent to local shops.
+1477,2025-02-24,17:09,Eemstede,vandalism,Windows smashed on Esdoornlaan.
+4466,2025-02-11,03:01,Eemstede,vandalism,Windows smashed on Oosterstraat.
+4414,2025-02-23,02:47,Lindevoort,burglary,Burglary at Molenweg; a television is missing.
+4236,2025-02-26,02:57,Rietmeer,vandalism,Windows smashed on Havenstraat.
+4971,2025-02-01,17:06,Lindevoort,accident,Two cars collided on Kaaistraat.
+7438,2025-02-10,06:06,Rietmeer,noise,Party with loud music on Kaaistraat.
+8531,2025-02-06,14:07,Lindevoort,vandalism,Windows smashed on Sluisweg.
+5785,2025-02-13,06:19,Lindevoort,accident,Two cars collided on Wilgenstraat.
+9940,2025-02-02,20:46,Lindevoort,noise,Party with loud music on Parallelweg.
+4314,2025-02-27,09:17,Lindevoort,accident,Two cars collided on Lijsterlaan.
+8945,2025-02-23,00:16,Rietmeer,theft,Bicycle stolen near Meeuwenlaan.
+7732,2025-02-03,13:58,Lindevoort,theft,Bicycle stolen near Merelstraat.
+9472,2025-02-04,01:42,Rietmeer,theft,Bicycle stolen near Polderweg.
+9368,2025-02-06,14:49,Rozendijk,noise,Party with loud music on Industrieweg.
+9218,2025-02-14,13:06,Eemstede,fraud,Fake invoices sent to local shops.
+4183,2025-02-13,18:09,Eemstede,fraud,Fake invoices sent to local shops.
+4215,2025-02-17,12:10,Rozendijk,burglary,Burglary at Tulpstraat; a television is missing.
+7966,2025-02-11,12:15,Eemstede,theft,Bicycle stolen near Kastanjelaan.
+9507,2025-02-23,10:26,Lindevoort,burglary,Burglary at Parallelweg; a television is missing.
+1181,2025-02-18,23:25,Lindevoort,noise,Party with loud music on Vermeerstraat.
+6309,2025-02-08,18:06,Lindevoort,burglary,Burglary at Hoofdstraat; a television is missing.
+5023,2025-02-17,00:50,Rietmeer,burglary,Burglary at Rembrandtstraat; a television is missing.
+5006,2025-02-23,20:25,Rozendijk,vandalism,Windows smashed on Berkenweg.
+5520,2025-02-17,10:01,Lindevoort,noise,Party with loud music on Rembrandtstraat.
+5214,2025-02-01,21:42,Rozendijk,theft,Bicycle stolen near Oosterstraat.
+4901,2025-02-15,00:10,Lindevoort,murder,"A woman was found dead on level -2 of parking garage Stationsplein, next to Grand Hotel Lindevoort, where a charity gala was held that evening. She is Ingrid Hoekstra. According to the coroner she died between 23:00 and 23:45 on 14 February."
+7282,2025-02-02,20:20,Lindevoort,accident,Two cars collided on Nieuwstraat.
+8689,2025-02-24,12:05,Lindevoort,theft,Bicycle stolen near Lijsterlaan.
+1256,2025-02-07,10:51,Rietmeer,accident,Two cars collided on Vondellaan.
+7303,2025-02-03,07:32,Rozendijk,noise,Party with loud music on Lijsterlaan.
+5270,2025-02-14,11:49,Rietmeer,theft,Bicycle stolen near Akkerweg.
+1047,2025-02-03,06:02,Rietmeer,theft,Bicycle stolen near Lelieweg.
+7192,2025-02-19,13:11,Lindevoort,vandalism,Windows smashed on Lelieweg.
+8425,2025-02-08,01:35,Rietmeer,theft,Bicycle stolen near Zuiderweg.
+3492,2025-02-23,18:59,Lindevoort,accident,Two cars collided on Beatrixlaan.
+8567,2025-02-15,19:34,Rietmeer,burglary,Burglary at Zwaluwstraat; a television is missing.
+8777,2025-02-10,12:31,Rietmeer,noise,Party with loud music on Westerstraat.
+8874,2025-02-10,00:10,Eemstede,burglary,Burglary at Oosterstraat; a television is missing.
+3205,2025-02-10,22:30,Rozendijk,accident,Two cars collided on Hoofdstraat.
+5969,2025-02-16,21:58,Rozendijk,vandalism,Windows smashed on Kastanjelaan.
+9688,2025-02-16,19:10,Rietmeer,fraud,Fake invoices sent to local shops.
+8295,2025-02-24,23:32,Eemstede,burglary,Burglary at Lijsterlaan; a television is missing.
+9831,2025-02-16,02:10,Eemstede,fraud,Fake invoices sent to local shops.
+7250,2025-02-14,00:49,Lindevoort,fraud,Fake invoices sent to local shops.
+9705,2025-02-15,00:12,Lindevoort,fraud,Fake invoices sent to local shops.
+9378,2025-02-20,06:08,Rozendijk,accident,Two cars collided on Lijsterlaan.
+7388,2025-02-05,15:20,Rozendijk,burglary,Burglary at Lelieweg; a television is missing.
+1161,2025-02-13,05:38,Lindevoort,accident,Two cars collided on Esdoornlaan.
+4154,2025-02-24,16:44,Eemstede,theft,Bicycle stolen near Sluisweg.
+4780,2025-02-03,23:21,Lindevoort,burglary,Burglary at Wilhelminastraat; a television is missing.
+9342,2025-02-12,08:09,Rietmeer,vandalism,Windows smashed on Havenstraat.
+6411,2025-02-02,11:46,Lindevoort,vandalism,Windows smashed on Duinweg.
+8402,2025-02-24,23:54,Lindevoort,burglary,Burglary at Noorderweg; a television is missing.
+6196,2025-02-05,16:00,Lindevoort,theft,Bicycle stolen near Meeuwenlaan.
+6365,2025-02-13,12:55,Rietmeer,fraud,Fake invoices sent to local shops.
+8720,2025-02-04,02:52,Lindevoort,vandalism,Windows smashed on Sluisweg.
+7725,2025-02-04,05:34,Eemstede,fraud,Fake invoices sent to local shops.
+9244,2025-02-11,19:58,Eemstede,theft,Bicycle stolen near Esdoornlaan.
+5196,2025-02-19,11:35,Lindevoort,fraud,Fake invoices sent to local shops.
+6838,2025-02-14,23:40,Lindevoort,noise,Complaint about the music of the gala at Grand Hotel Lindevoort.
+4488,2025-02-19,09:19,Lindevoort,fraud,Fake invoices sent to local shops.
+2617,2025-02-08,16:45,Rozendijk,theft,Bicycle stolen near Vondellaan.
+5703,2025-02-13,12:14,Rozendijk,noise,Party with loud music on Populierenweg.
+9376,2025-02-04,12:02,Eemstede,fraud,Fake invoices sent to local shops.
+2482,2025-02-18,03:00,Rietmeer,accident,Two cars collided on Tulpstraat.
+6702,2025-02-25,04:03,Rozendijk,theft,Bicycle stolen near Zwaluwstraat.
+1532,2025-02-11,00:52,Eemstede,fraud,Fake invoices sent to local shops.
+8708,2025-02-12,22:02,Rietmeer,noise,Party with loud music on Sluisweg.
+1617,2025-02-06,22:17,Lindevoort,noise,Party with loud music on Weidelaan.
+9606,2025-02-04,11:04,Rozendijk,burglary,Burglary at Berkenweg; a television is missing.
+3212,2025-02-05,20:28,Lindevoort,vandalism,Windows smashed on Ankerweg.
+2075,2025-02-11,03:43,Eemstede,burglary,Burglary at Torenstraat; a television is missing.
+3198,2025-02-18,10:09,Lindevoort,burglary,Burglary at Berkenweg; a television is missing.
+7327,2025-02-12,07:23,Rozendijk,accident,Two cars collided on Tulpstraat.
+7788,2025-02-17,15:58,Lindevoort,theft,Bicycle stolen near Rembrandtstraat.
+1428,2025-02-08,11:19,Lindevoort,fraud,Fake invoices sent to local shops.
+9087,2025-02-28,01:34,Lindevoort,accident,Two cars collided on Tulpstraat.
+4605,2025-02-09,01:42,Lindevoort,burglary,Burglary at Westerstraat; a television is missing.
+7186,2025-02-09,04:51,Lindevoort,theft,Bicycle stolen near Beukenlaan.
+7993,2025-02-06,10:47,Lindevoort,theft,Bicycle stolen near Westerstraat.
+5416,2025-02-10,22:39,Eemstede,accident,Two cars collided on Vermeerstraat.
+9110,2025-02-01,04:53,Eemstede,burglary,Burglary at Lindelaan; a television is missing.
+3858,2025-02-08,04:24,Lindevoort,vandalism,Windows smashed on Tulpstraat.
+4818,2025-02-01,17:28,Lindevoort,fraud,Fake invoices sent to local shops.
+6499,2025-02-05,14:19,Eemstede,theft,Bicycle stolen near Zuiderweg.
+3070,2025-02-07,00:30,Lindevoort,noise,Party with loud music on Hoofdstraat.
