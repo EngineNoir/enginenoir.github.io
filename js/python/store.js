@@ -11,7 +11,9 @@
  *   PY.store.mastery(lesson)             → { score 0..1, level, done, total }
  *   PY.store.snapshot() / PY.store.merge(data) / PY.store.isEmpty() / PY.store.reset()
  *   PY.store.dirty() / PY.store.savedAt() / PY.store.markSaved()   unsaved changes since the last progress file
- *   (progressfile.js turns a snapshot into a progress file and back)
+ *   PY.store.name() / PY.store.setName(name)   the student's name, put in the progress file for the teacher
+ *   (progressfile.js turns a snapshot into a progress file and back; the reading and merging
+ *    rules are in progressdata.js, which the teacher dashboard uses too)
  *
  * Review boxes (Leitner system): a question answered wrong goes back to box 1 and returns
  * the next day; each right answer moves it up one box and doubles the wait.
@@ -23,9 +25,8 @@ window.PY = window.PY || {};
   const WAIT_DAYS = [0, 0, 1, 3, 7, 16]; // index = box (1..5)
   const today = () => Math.floor(Date.now() / 86400000);
 
-  function empty() {
-    return { activities: {}, questions: {}, misconceptions: {}, drafts: {}, projects: {}, visited: {} };
-  }
+  const empty = PY.progressData.empty;
+  const read = () => PY.progressData.view(data);
 
   let data = empty();
   try {
@@ -35,9 +36,9 @@ window.PY = window.PY || {};
     data = empty();
   }
 
-  /* "meta": whether there are changes that aren't in a progress file yet (kept separately). */
+  /* "meta": the student's name, and whether there are changes that aren't in a progress file yet. */
   const META = KEY + "-meta";
-  let meta = { dirty: false, savedAt: 0 };
+  let meta = { dirty: false, savedAt: 0, name: "" };
   try {
     meta = Object.assign(meta, JSON.parse(localStorage.getItem(META) || "null"));
   } catch (e) {
@@ -91,7 +92,7 @@ window.PY = window.PY || {};
     },
 
     activity(key) {
-      return data.activities[key] || { done: false, attempts: 0 };
+      return read().activity(key);
     },
 
     setActivity(key, patch) {
@@ -100,7 +101,7 @@ window.PY = window.PY || {};
     },
 
     question(qid) {
-      return data.questions[qid] || null;
+      return read().question(qid);
     },
 
     answer(qid, correct, confidence) {
@@ -145,10 +146,7 @@ window.PY = window.PY || {};
 
     /* Misconceptions that still need attention, worst first: [{ tag, count, cleared }] */
     misconceptions() {
-      return Object.entries(data.misconceptions)
-        .map(([tag, m]) => ({ tag, count: m.count, cleared: m.cleared || 0, at: m.at }))
-        .filter((m) => m.count > m.cleared)
-        .sort((a, b) => b.count - b.cleared - (a.count - a.cleared) || b.at - a.at);
+      return read().misconceptions();
     },
 
     draft(key) {
@@ -162,7 +160,7 @@ window.PY = window.PY || {};
     },
 
     project(id) {
-      return data.projects[id] || {};
+      return read().project(id);
     },
 
     setProject(id, step, done) {
@@ -176,7 +174,7 @@ window.PY = window.PY || {};
     },
 
     visited(lessonId) {
-      return data.visited[lessonId] || 0;
+      return read().visited(lessonId);
     },
 
     lastVisited() {
@@ -184,37 +182,13 @@ window.PY = window.PY || {};
       return entries.length ? entries[0][0] : null;
     },
 
-    /* How well a lesson is mastered, from its exercises, puzzles, predictions and quiz answers. */
+    /* How well a lesson is mastered: { score 0..1, level 0..3, done, total } (see progressdata.js). */
     mastery(lesson) {
-      let total = 0;
-      let earned = 0;
-      let done = 0;
-      let parts = 0;
-      for (const block of lesson.blocks) {
-        if (block.t === "exercise" || block.t === "parsons" || block.t === "predict") {
-          const weight = block.t === "exercise" ? 3 : block.t === "parsons" ? 2 : 1;
-          const a = this.activity(`${lesson.id}/${block.id}`);
-          total += weight;
-          parts += 1;
-          if (a.done) {
-            done += 1;
-            earned += a.help ? weight * 0.6 : weight;
-          }
-        } else if (block.t === "quiz") {
-          for (const q of block.questions) {
-            const state = this.question(q.id);
-            total += 1;
-            parts += 1;
-            if (state && state.last === "right") {
-              done += 1;
-              earned += state.confidence === "guess" ? 0.5 : 1;
-            }
-          }
-        }
-      }
-      const score = total ? earned / total : 0;
-      const level = score >= 0.8 ? 3 : score >= 0.4 ? 2 : score > 0 || this.visited(lesson.id) ? 1 : 0;
-      return { score, level, done, total: parts };
+      return read().mastery(lesson);
+    },
+
+    summary() {
+      return read().summary();
     },
 
     /* A copy of all progress, for a progress file. */
@@ -231,14 +205,7 @@ window.PY = window.PY || {};
      * misconception the most recent version wins, so loading an older file loses nothing.
      */
     merge(incoming) {
-      const newer = (a, b) => (!a ? b : !b ? a : (b.at || 0) > (a.at || 0) ? b : a);
-      for (const part of ["activities", "questions", "misconceptions"]) {
-        const into = data[part];
-        for (const [k, v] of Object.entries(incoming[part] || {})) if (v && typeof v === "object") into[k] = newer(into[k], v);
-      }
-      for (const [k, v] of Object.entries(incoming.visited || {})) if (typeof v === "number") data.visited[k] = Math.max(data.visited[k] || 0, v);
-      for (const [k, v] of Object.entries(incoming.projects || {})) if (v && typeof v === "object") data.projects[k] = Object.assign({}, data.projects[k], v);
-      for (const [k, v] of Object.entries(incoming.drafts || {})) if (typeof v === "string" && !(k in data.drafts)) data.drafts[k] = v;
+      PY.progressData.merge(data, incoming);
       changed();
     },
 
@@ -250,15 +217,24 @@ window.PY = window.PY || {};
       return meta.savedAt;
     },
 
+    name() {
+      return meta.name || "";
+    },
+
+    setName(name) {
+      meta.name = String(name || "").trim().slice(0, 60);
+      writeMeta();
+    },
+
     markSaved() {
-      meta = { dirty: false, savedAt: Date.now() };
+      meta = { dirty: false, savedAt: Date.now(), name: meta.name };
       writeMeta();
       listeners.forEach((fn) => fn());
     },
 
     reset() {
       data = empty();
-      meta = { dirty: false, savedAt: 0 };
+      meta = { dirty: false, savedAt: 0, name: "" };
       writeMeta();
       changed();
       meta.dirty = false;

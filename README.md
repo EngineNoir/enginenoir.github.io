@@ -185,10 +185,13 @@ It is one page with a hash router (`#/lesson/loops`, `#/notebooks`, `#/error-hel
 
 ```
 python/learn(_nl).html          the pages (only the language texts and lang="…" differ)
+python/teacher(_nl).html        the teacher dashboard for students' progress files
+css/python/teacher.css          the dashboard's styles (classes start with tc-)
 css/python/python.css           all styles (classes start with py-)
 js/python/core.js               helpers: language ({ en, nl }), DOM building, mini-markup, downloads, copy
 js/python/text.js               every interface text, in both languages
-js/python/store.js              progress in localStorage: activities, mastery, review boxes, misconceptions
+js/python/progressdata.js       progress data without a page: mastery, summary, merging, the progress code
+js/python/store.js              progress in localStorage: activities, review boxes, misconceptions, the name
 js/python/progressfile.js       save / load progress as a .txt file with a progress code
 js/python/highlight.js          Python syntax highlighting
 js/python/editor.js             read-only code view with highlighting and line marks
@@ -202,6 +205,7 @@ js/python/content/projects.js   project ideas
 js/python/content/notebooks.js  the guide "Your own notebook": cells in VS Code, Colab and Jupyter,
                                 with links to videos (edit the links there)
 js/python/content/recorded.js   GENERATED: the output and step-by-step traces of every example
+js/python/teacher/*.js          the dashboard: texts, reading files, charts, class overview, students
 tools/python-record.js          makes recorded.js with real Python, and checks every exercise
 tools/python/recorder.py        the Python side of that tool (runs on the teacher's computer only)
 ```
@@ -221,13 +225,31 @@ writes `js/python/content/recorded.js` and lists any problem (for example an exa
 "run it in your notebook" instead.
 
 **Saving progress.** Progress is kept in the browser's localStorage, which school computers often
-wipe. *Save progress* (in the menu and on *My progress*) downloads `python-progress-DATE.txt` with
-a short summary and a progress code: `PYP1Z-<compressed JSON, base64url>-<checksum>` (`PYP1J` when
-the browser cannot compress). *Load progress* accepts the file or the pasted code, rejects damaged
+wipe. Students fill in their name in the save box; *Save progress* then downloads
+`python-progress-NAME-DATE.txt` with their name, a short summary and a progress code:
+`PYP1Z-<compressed JSON with the name, the time and the progress, base64url>-<checksum>`
+(`PYP1J` when the browser cannot compress). *Load progress* accepts the file or the pasted code, rejects damaged
 codes (checksum), and merges: for every activity and question the newest entry wins, so loading
 never loses work. The menu shows whether there are unsaved changes, and the browser warns before
 closing the page with unsaved progress. The code is not encrypted: it is for convenience, not a
-grade record.
+grade record (a student could make a code by hand).
+
+**Teacher dashboard.** `python/teacher.html` (and `teacher_nl.html`) reads the progress files that
+students hand in: choose a folder, choose files, or drop them on the page. Files are read in the
+browser only; nothing is uploaded or kept, and reloading the page forgets them. The name comes from
+the progress code (or else the file name); files with the same name (ignoring capitals, accents and
+spaces) are combined, newest work first. Files that are not progress files are listed and skipped.
+
+- *Class overview* is anonymous (only counts), for the projector: big numbers, mastery per lesson,
+  exercises solved per student, right answers by confidence, the most common open misconceptions,
+  the hardest quiz questions, and every exercise with how students say it went. Each chart has a
+  tooltip on hover or keyboard focus and a "Show as table" view.
+- *Students* is a sortable table (with "hide names" and a CSV download that opens in Excel), and a
+  page per student: mastery and exercises per lesson, quiz answers, open misconceptions, quiz
+  questions that are wrong now, and project milestones.
+
+The page is not hidden or protected (it holds no student data itself); it is linked in the footer
+of the course pages.
 
 **Teaching approach.** Every lesson follows *predict, run, investigate, modify, make* (PRIMM):
 students predict output before seeing it, step through code line by line (with the variables
