@@ -58,4 +58,8 @@ OS.addText({
   userMode: { en: "user mode", nl: "gebruikersmodus" },
   kernelMode: { en: "kernel mode", nl: "kernelmodus" },
   hardwareLevel: { en: "hardware", nl: "hardware" },
+  userSpace: { en: "User space", nl: "Gebruikersruimte" },
+  kernelSpace: { en: "Kernel space", nl: "Kernelruimte" },
+  cpuMode: { en: "The processor is in {mode}", nl: "De processor staat in {mode}" },
+  scenario: { en: "What happens?", nl: "Wat gebeurt er?" },
 });

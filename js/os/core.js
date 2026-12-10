@@ -162,3 +162,43 @@ OS.systemName = (id) => ({ linux: "Linux", windows: "Windows", macos: "macOS" })
 
 /* Respect "reduce motion": animations are then shortened to almost nothing. */
 OS.reducedMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* Things to stop when the page changes (timers of widgets). app.js calls OS.leave() on every route. */
+const leaveFns = [];
+OS.onLeave = (fn) => leaveFns.push(fn);
+OS.leave = () => leaveFns.splice(0).forEach((fn) => fn());
+
+/*
+ * A step-by-step player: previous / play / next and "step n of m".
+ *   OS.stepper({ count, show(i), speed })  → { el, go(i), reset() }
+ * show(i) draws step i. Play stops by itself on the last step, and when the page changes.
+ */
+OS.stepper = function ({ count, show, speed }) {
+  let i = 0;
+  let timer = null;
+  const label = OS.el("span", { class: "os-step-of", attrs: { "aria-live": "polite" } });
+  const prev = OS.button(OS.t("stepPrev"), () => (stop(), go(i - 1)), "btn-outline btn-small");
+  const next = OS.button(OS.t("stepNext"), () => (stop(), go(i + 1)), "btn-small");
+  const play = OS.button(OS.t("stepPlay"), () => (timer ? stop() : start()), "btn-outline btn-small");
+  const total = () => (typeof count === "function" ? count() : count);
+  function go(n) {
+    i = Math.max(0, Math.min(total() - 1, n));
+    prev.disabled = i === 0;
+    next.disabled = i === total() - 1;
+    label.textContent = OS.t("stepOf", { n: i + 1, total: total() });
+    show(i);
+  }
+  function start() {
+    if (i === total() - 1) go(0);
+    play.textContent = OS.t("stepPause");
+    timer = setInterval(() => (i < total() - 1 ? go(i + 1) : stop()), OS.reducedMotion() ? 2500 : speed || 1800);
+  }
+  function stop() {
+    clearInterval(timer);
+    timer = null;
+    play.textContent = OS.t("stepPlay");
+  }
+  OS.onLeave(stop);
+  const el = OS.el("div", { class: "os-stepper" }, prev, play, next, label);
+  return { el, go, reset: () => (stop(), go(0)), stop };
+};

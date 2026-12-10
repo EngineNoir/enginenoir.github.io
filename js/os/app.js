@@ -191,6 +191,7 @@ window.OS = window.OS || {};
     const wide = page === "desktop" || page === "compare";
     document.querySelector(".os-app").classList.toggle("is-wide", wide);
     OS.sim.cleanup(); // simulated screens of the previous page stop listening
+    OS.leave(); // timers of widgets stop
     if (!page) homeView();
     else if (page === "topic") topicView(parts[1]);
     else if (page === "desktop") desktopView(parts[1]);
