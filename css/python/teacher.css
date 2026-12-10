@@ -1,0 +1,188 @@
+/*
+ * teacher.css: the teacher dashboard (python/teacher.html), on top of site.css and python.css.
+ * Classes start with "tc-".
+ *
+ * Chart colours were checked with a colour-blindness validator against the dark surface:
+ *   --tc-s1, --tc-s2, --tc-s3   three separate hues (blue, aqua, orange) for the exercise verdicts
+ *   --tc-o1 … --tc-o3           one hue, light = more, for mastery levels
+ *   --tc-none                   grey for "nothing yet" (never a hue)
+ * Keep the order of s1-s2-s3: neighbouring colours in a bar must stay easy to tell apart.
+ */
+:root {
+  --tc-s1: #338ced;
+  --tc-s2: #00a888;
+  --tc-s3: #e76624;
+  --tc-o1: #1757ac;
+  --tc-o2: #338ced;
+  --tc-o3: #9dc8f7;
+  --tc-none: #3b3e42;
+  --tc-bar: #338ced;
+  --tc-grid: #26282b;
+}
+
+.tc-app { padding: clamp(1.5rem, 3vw, 2.5rem) 0 4rem; }
+.tc-app h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.tc-small { font-size: 0.85rem; margin: 0.5rem 0 0; }
+.tc-sub { display: block; font-size: 0.8rem; color: var(--text-dim); font-weight: 400; }
+
+/* Loading files */
+.tc-load { max-width: 60rem; }
+.tc-drop { padding: 1rem 1.25rem; border: 1px dashed var(--line-strong); background: var(--surface); }
+.tc-drop.is-over { border-color: var(--accent); }
+.tc-drop .py-actions { margin-top: 0; }
+.tc-file-input { display: none; }
+.tc-status { margin: 0.5rem 0 0; }
+.tc-status .btn { margin-left: 0.5rem; padding: 0.3rem 0.7rem; font-size: 0.75rem; }
+.tc-problems { margin-top: 0.5rem; font-size: 0.9rem; }
+.tc-problems summary { cursor: pointer; }
+
+/* Tabs */
+.tc-tabs { display: flex; gap: 0.25rem; margin: 2rem 0 1.5rem; border-bottom: 1px solid var(--line); }
+.tc-tab { padding: 0.6rem 1rem; color: var(--text-dim); text-decoration: none; border-bottom: 2px solid transparent; font-family: var(--font-display); }
+.tc-tab:hover { color: var(--text); }
+.tc-tab[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
+.tc-view:focus { outline: none; }
+.tc-empty { padding: 2rem 0; }
+.tc-warn { margin: 1rem 0; }
+
+/* Big numbers */
+.tc-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.75rem; margin: 1.25rem 0 2rem; }
+.tc-tile { padding: 0.9rem 1rem; background: var(--surface); border: 1px solid var(--line); }
+.tc-tile dt { font-size: 0.85rem; color: var(--text-dim); }
+.tc-tile dd { margin: 0.3rem 0 0; }
+.tc-tile-value { display: block; font: 600 2rem/1.15 var(--font-display); color: var(--text); }
+.tc-tile-note { font-size: 0.85rem; color: var(--text-dim); }
+
+/* Charts */
+.tc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 1.25rem; align-items: start; }
+.tc-chart { margin: 0 0 1.25rem; padding: 1.1rem 1.25rem; background: var(--surface); border: 1px solid var(--line); }
+.tc-chart-title { margin: 0; font-size: 1.15rem; }
+.tc-chart-note { margin: 0.3rem 0 0.75rem; font-size: 0.9rem; }
+
+.tc-legend { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; margin: 0 0 0.75rem; padding: 0; list-style: none; font-size: 0.85rem; color: var(--text-dim); }
+.tc-legend li { display: inline-flex; align-items: center; gap: 0.4rem; }
+.tc-swatch { width: 0.75rem; height: 0.75rem; border-radius: 3px; }
+
+.tc-hbars { display: grid; gap: 0.35rem; }
+.tc-row { display: grid; grid-template-columns: minmax(8rem, 15rem) minmax(0, 1fr); gap: 0.75rem; align-items: center; }
+.tc-label { font-size: 0.88rem; line-height: 1.3; }
+.tc-label code { font-size: 0.85em; }
+.tc-group { margin: 0.6rem 0 0; font: 600 0.75rem var(--font-display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); }
+
+/* The track carries hairline gridlines at 0, 25, 50, 75 and 100%. */
+.tc-track {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 1.5rem;
+  background-image: linear-gradient(to right, var(--tc-grid) 1px, transparent 1px);
+  background-size: 25% 100%;
+}
+
+/* Stacked bars: parts touch with a 2px gap; only the end of the bar is rounded. */
+.tc-stack { gap: 2px; }
+.tc-seg { height: 14px; min-width: 3px; cursor: default; }
+.tc-seg:last-child { border-radius: 0 4px 4px 0; }
+
+.tc-bar { height: 14px; min-width: 3px; background: var(--tc-bar); border-radius: 0 4px 4px 0; cursor: default; }
+.tc-value { margin-left: 0.5rem; font-size: 0.85rem; color: var(--text); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.tc-seg:focus-visible,
+.tc-bar:focus-visible,
+.tc-col-bar:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tc-seg:hover,
+.tc-bar:hover,
+.tc-col-bar:hover { filter: brightness(1.2); }
+
+.tc-axis { display: grid; grid-template-columns: minmax(8rem, 15rem) minmax(0, 1fr); gap: 0.75rem; font-size: 0.75rem; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+.tc-axis-ticks { display: flex; justify-content: space-between; }
+.tc-axis-ticks span:first-child { transform: translateX(-0.2rem); }
+.tc-axis-ticks span:last-child { transform: translateX(0.6rem); }
+
+/* Histogram */
+.tc-columns { display: flex; align-items: stretch; gap: 0.25rem; height: 13rem; padding-top: 0.5rem; }
+.tc-col { flex: 1; display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.tc-col-value { min-height: 1.2rem; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.tc-col-track { flex: 1; display: flex; align-items: flex-end; justify-content: center; width: 100%; border-bottom: 1px solid var(--line-strong); }
+.tc-col-bar { width: min(24px, 70%); min-height: 3px; background: var(--tc-bar); border-radius: 4px 4px 0 0; cursor: default; }
+.tc-col-label { margin-top: 0.3rem; font-size: 0.75rem; color: var(--text-dim); white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.tc-table-view { margin-top: 0.9rem; font-size: 0.9rem; }
+.tc-table-view summary { cursor: pointer; color: var(--text-dim); }
+.tc-table td { font-variant-numeric: tabular-nums; }
+
+.tc-tip {
+  position: absolute;
+  z-index: 50;
+  max-width: 22rem;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: var(--text);
+  background: #1c1e21;
+  border: 1px solid var(--line-strong);
+  pointer-events: none;
+}
+
+/* Students */
+.tc-check { display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer; }
+.tc-check input { accent-color: var(--accent); }
+.tc-sort {
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.tc-sort:hover { color: var(--accent); }
+th[aria-sort] .tc-sort::after { content: " ▲"; font-size: 0.7em; color: var(--accent); }
+th[aria-sort="descending"] .tc-sort::after { content: " ▼"; }
+.tc-students td,
+.tc-students th { white-space: nowrap; }
+
+.tc-student-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; font-size: 0.95rem; }
+.tc-student-name { margin: 1rem 0 0.2rem; font-size: clamp(1.6rem, 4vw, 2.2rem); }
+.tc-mastery { white-space: nowrap; }
+.tc-mastery .py-meter { display: inline-block; width: 5rem; vertical-align: middle; }
+.tc-lessons td:nth-child(3) { min-width: 9rem; }
+
+/* Exercise verdict chips: a symbol and a colour, so colour is never the only signal */
+.tc-ex {
+  display: inline-grid;
+  place-items: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin: 0 0.2rem 0.2rem 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 4px;
+  color: #0c0d0e;
+}
+.tc-ex.is-self { background: var(--tc-s1); }
+.tc-ex.is-help { background: var(--tc-s2); }
+.tc-ex.is-notyet { background: var(--tc-s3); }
+.tc-ex.is-untried { background: var(--tc-none); color: var(--text-dim); }
+.tc-ex-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.8rem; font-size: 0.85rem; }
+
+.tc-list { margin: 0; padding-left: 1.1rem; }
+.tc-list li { margin: 0.4rem 0; }
+.tc-files { margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-dim); }
+.tc-files summary { cursor: pointer; }
+
+@media (max-width: 640px) {
+  .tc-row,
+  .tc-axis { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; }
+  .tc-axis > span:first-child { display: none; }
+  .tc-chart { padding: 0.9rem; }
+}
+
+@media print {
+  .tc-load,
+  .tc-tabs,
+  .tc-table-view,
+  .site-header,
+  .site-footer { display: none; }
+  .tc-chart { break-inside: avoid; }
+}

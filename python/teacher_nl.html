@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: the dashboard reads files in this browser only. Scripts only come
+      from this site; no connections, so nothing can be uploaded anywhere.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python leren · docentendashboard</title>
+    <meta name="description" content="Laad een map met voortgangsbestanden van leerlingen uit Python leren: anonieme grafieken van de klas en de voortgang per leerling. Er wordt niets geüpload." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="alternate" hreflang="en" href="teacher.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/python/python.css" />
+    <link rel="stylesheet" href="../css/python/teacher.css" />
+  </head>
+
+  <!--
+    Learn Python, teacher dashboard (Dutch version). The other language: teacher.html
+    Reads the progress files students save in learn.html / learn_nl.html. Everything is drawn by
+    js/python/teacher/app.js. See README.md, "Learn Python".
+  -->
+  <body>
+    <a class="skip-link" href="#tc-view">Naar de inhoud</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">EngineNoir</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="learn_nl.html">Python leren</a></li>
+            <li><a href="teacher.html" hreflang="en" lang="en">English</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="container tc-app">
+      <p class="label">Python leren · voor docenten</p>
+      <h1>Klasdashboard</h1>
+      <section id="tc-load" class="tc-load" aria-label="Voortgangsbestanden laden">
+        <noscript><p>Deze pagina heeft JavaScript nodig.</p></noscript>
+      </section>
+      <nav id="tc-tabs" class="tc-tabs" aria-label="Dashboard"></nav>
+      <div id="tc-view" class="tc-view" tabindex="-1"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>De voortgangsbestanden worden alleen in deze browser gelezen. Er wordt niets geüpload of bewaard.</p>
+      </div>
+    </footer>
+
+    <script src="../js/python/core.js" defer></script>
+    <script src="../js/python/text.js" defer></script>
+    <script src="../js/python/teacher/text.js" defer></script>
+    <script src="../js/python/progressdata.js" defer></script>
+    <script src="../js/python/errors.js" defer></script>
+    <script src="../js/python/content/lessons-basics.js" defer></script>
+    <script src="../js/python/content/lessons-intermediate.js" defer></script>
+    <script src="../js/python/content/lessons-advanced.js" defer></script>
+    <script src="../js/python/content/projects.js" defer></script>
+    <script src="../js/python/teacher/load.js" defer></script>
+    <script src="../js/python/teacher/charts.js" defer></script>
+    <script src="../js/python/teacher/overview.js" defer></script>
+    <script src="../js/python/teacher/students.js" defer></script>
+    <script src="../js/python/teacher/app.js" defer></script>
+  </body>
+</html>
