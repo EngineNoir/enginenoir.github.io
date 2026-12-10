@@ -13,6 +13,7 @@ hardware/simulator(_nl).html     hardware simulator (English / Dutch), see "Hard
 escaperoom/escape_room(_nl).html escape room "Operation Deep Freeze" (English / Dutch), see "Escape room" below
 python/learn(_nl).html     "Learn Python" course next to the Jupyter notebooks (English / Dutch), see "Learn Python" below
 ai/learn(_nl).html         "How AI learns": interactive course on neural networks and AI (English / Dutch), see below
+numbers/learn(_nl).html    "Number systems": binary, hex, any base, bits, colours, text (English / Dutch), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
 css/site.css               look of the main site (home, videos, template)
@@ -322,4 +323,48 @@ only cite a source the chapter already cites (it is drawn later, when the questi
 **Sources.** Prefer the original paper. Court cases and other news change: the note of such a
 source says when its status was last checked; update it when you check again. Some demos use
 made-up numbers (sampling scores, attention vectors) to show an idea clearly; they say so on the page.
+
+## Number systems
+
+`numbers/learn.html` (English) and `numbers/learn_nl.html` (Dutch) are a course about binary,
+hexadecimal and any base from 2 to 36: place value, bits and bytes, conversions, arithmetic, two's
+complement, colour codes, ASCII and Unicode (UTF-8, UTF-16). Every topic has theory, worked examples
+that show each step, widgets, and exercises that are checked on the page. Everything runs in the
+browser; nothing is sent anywhere and the pages load nothing from other sites except the fonts.
+One page with a hash router: `#/` (start), `#/topic/<id>`, `#/practice?…` (exercise generator),
+`#/tools` (converter and calculators).
+
+```
+numbers/learn(_nl).html       the pages (only the language texts and lang="…" differ)
+css/numbers/numbers.css       all styles (classes start with nb-), including the print style
+                              that turns the practice page into a worksheet
+js/numbers/core.js            helpers: language ({ en, nl }), DOM building, mini-markup, seeded
+                              random numbers, sliders, inputs, toggles, panels
+js/numbers/text.js            interface texts (widgets keep their own texts at the top of their file)
+js/numbers/base.js            the maths, with BigInt so long numbers stay exact: parse and format
+                              in any base, conversions, column addition/subtraction, long
+                              multiplication, two's complement, UTF-8/UTF-16, colours. Every
+                              function returns its working steps as plain data
+js/numbers/exercises.js       exercise types: make one, check an answer, give the hint and the steps
+js/numbers/widgets/steps.js   draws the working steps (NB.steps) for any result of base.js
+js/numbers/widgets/*.js       counter, place values, clickable bits, converter, calculator, two's
+                              complement, colour mixer, ASCII table, text encoder, mojibake,
+                              exercise blocks and the practice page
+js/numbers/content/home.js    the start page
+js/numbers/content/NN-*.js    the topics, in order (the order of the <script> tags in the pages)
+js/numbers/app.js             menu, routing, topic rendering, the tools page
+```
+
+**Writing a topic.** A topic is `{ id, title, summary, minutes, intro, blocks }`, all texts
+`{ en, nl }`. The block types are listed at the top of `js/numbers/app.js`. Two are special here:
+`{ steps: () => NB.num.convert("1011", 2, 16) }` shows a worked example (any function of
+`js/numbers/base.js`), and `{ exercises: { types, options, count, level } }` adds exercises to the
+page. In texts, `**bold**`, `*italic*`, `` `code` `` and `[label](#/practice)` work, and `1011_2`
+is written as 1011 with a small 2 below it.
+
+**Exercises.** Each type in `js/numbers/exercises.js` makes `{ prompt, answer, check(input), hint,
+solution() }` from a seeded random generator, so the same set code and settings always give the
+same exercises (useful for a whole class). The practice page keeps its settings in the address,
+e.g. `#/practice?t=convert,add&l=2&n=10&s=4821`, so a set can be shared as a link. Answers are
+checked by value: `0xFF`, `ff` and `1111 1111` (in base 2) are all accepted.
 

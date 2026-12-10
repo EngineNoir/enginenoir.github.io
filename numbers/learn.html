@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: scripts only come from this site; nothing is loaded from other
+      sites except the fonts; no connections, no plugins. Everything runs in the browser.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Number systems · EngineNoir</title>
+    <meta name="description" content="Binary, hexadecimal and any base from 2 to 36: bits and bytes, conversions, arithmetic, two's complement, colour codes, ASCII and UTF-8. Theory, worked examples and an exercise generator." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="alternate" hreflang="nl" href="learn_nl.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/numbers/numbers.css" />
+  </head>
+
+  <!--
+    Number systems (en). The other language: learn_nl.html
+    This page only holds the frame. Everything inside #nb-view is drawn by js/numbers/app.js from
+    the topics in js/numbers/content/. See README.md, "Number systems".
+  -->
+  <body>
+    <a class="skip-link" href="#nb-view">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">EngineNoir</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="learn_nl.html" hreflang="nl" lang="nl" data-keep-hash>Nederlands</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="nb-app">
+      <aside class="nb-side" aria-label="Topics">
+        <button class="nb-menu-toggle btn btn-outline" type="button" aria-expanded="false" aria-controls="nb-nav">Menu</button>
+        <nav id="nb-nav" class="nb-nav"></nav>
+      </aside>
+
+      <div id="nb-view" class="nb-view" tabindex="-1">
+        <noscript><p>This page needs JavaScript.</p></noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Everything runs in your browser. Nothing you type is sent anywhere.</p>
+        <p>Made for lessons. Make your own exercise sets on the <a href="#/practice">practice page</a>.</p>
+      </div>
+    </footer>
+
+    <script src="../js/numbers/core.js" defer></script>
+    <script src="../js/numbers/text.js" defer></script>
+    <script src="../js/numbers/base.js" defer></script>
+    <script src="../js/numbers/exercises.js" defer></script>
+    <script src="../js/numbers/widgets/steps.js" defer></script>
+    <script src="../js/numbers/widgets/explore.js" defer></script>
+    <script src="../js/numbers/widgets/tools.js" defer></script>
+    <script src="../js/numbers/widgets/colour.js" defer></script>
+    <script src="../js/numbers/widgets/text.js" defer></script>
+    <script src="../js/numbers/widgets/practice.js" defer></script>
+    <script src="../js/numbers/content/home.js" defer></script>
+    <script src="../js/numbers/content/01-place-value.js" defer></script>
+    <script src="../js/numbers/content/02-bits-bytes.js" defer></script>
+    <script src="../js/numbers/content/03-conversions.js" defer></script>
+    <script src="../js/numbers/content/04-hex-octal.js" defer></script>
+    <script src="../js/numbers/content/05-arithmetic.js" defer></script>
+    <script src="../js/numbers/content/06-twos-complement.js" defer></script>
+    <script src="../js/numbers/content/07-colours.js" defer></script>
+    <script src="../js/numbers/content/08-ascii.js" defer></script>
+    <script src="../js/numbers/content/09-unicode.js" defer></script>
+    <script src="../js/numbers/app.js" defer></script>
+  </body>
+</html>
