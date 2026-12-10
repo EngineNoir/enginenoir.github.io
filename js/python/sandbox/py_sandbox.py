@@ -1,9 +1,11 @@
 """
-_sandbox.py: the Python half of the Python sandbox.
+py_sandbox.py: the Python half of the Python sandbox.
 
 worker.js loads this file once into Pyodide (CPython compiled to WebAssembly) inside
 a Web Worker, then calls run() for every program a student runs. Nothing here runs
 on a server: Python only exists inside the student's own browser tab.
+
+(The name must not start with "_": GitHub Pages leaves such files out of the published site.)
 
 What run() does for one program:
   1. Gives the program a fresh, empty working folder (plus the practice files the page sends).
@@ -47,7 +49,7 @@ MAX_FILE = 50_000                 # characters per file sent back to the page
 REPR_LIMIT = 120                  # longest value shown in the tracer
 
 # Bridges from Python to JavaScript. Blocked while student code runs.
-BLOCKED_MODULES = {"js", "pyodide", "pyodide_js", "_pyodide", "_pyodide_core", "micropip", "pyodide_http"}
+BLOCKED_MODULES = {"js", "pyodide", "pyodide_js", "_pyodide", "_pyodide_core", "micropip", "pyodide_http", "py_sandbox"}
 
 
 # ---------------------------------------------------------------- stop signals

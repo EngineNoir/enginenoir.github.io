@@ -34,16 +34,27 @@ window.PY = window.PY || {};
   }
 
   let timer = null;
+  function writeNow() {
+    clearTimeout(timer);
+    timer = null;
+    try {
+      localStorage.setItem(KEY, JSON.stringify(data));
+    } catch (e) {
+      /* storage full or blocked: progress just isn't kept */
+    }
+  }
   function save() {
     clearTimeout(timer);
-    timer = setTimeout(() => {
-      try {
-        localStorage.setItem(KEY, JSON.stringify(data));
-      } catch (e) {
-        /* storage full or blocked: progress just isn't kept */
-      }
-    }, 150);
+    timer = setTimeout(writeNow, 150);
   }
+  // Write what is still waiting when the page is closed, reloaded or hidden.
+  const flush = () => {
+    if (timer) writeNow();
+  };
+  window.addEventListener("pagehide", flush);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") flush();
+  });
 
   const listeners = new Set();
   function changed() {
