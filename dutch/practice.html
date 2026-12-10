@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: scripts only come from this site; nothing is loaded from other
+      sites except the fonts; no connections, no plugins. Everything runs in the browser.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>de, het, die, dat, deze, dit · EngineNoir</title>
+    <meta name="description" content="Practise the Dutch words de, het, die, dat, deze and dit: flash cards, fill-in sentences and the rules of thumb, with a new random set on every visit." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/dutch/practice.css" />
+  </head>
+
+  <!--
+    Dutch practice: de / het / die / dat / deze / dit.
+    The rules are written out below (tab "Rules"). The exercises are drawn by js/dutch/app.js
+    from the word pool (js/dutch/words.js) and the sentences (js/dutch/sentences.js,
+    js/dutch/phrases.js). See README.md, "Dutch practice".
+  -->
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">EngineNoir</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#personal">Personal projects</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section du-hero">
+        <div class="container">
+          <p class="label">Dutch practice</p>
+          <h1 lang="nl">de · het · die · dat · deze · dit</h1>
+          <p>
+            Six small words, used in every Dutch sentence. Practise them with flash cards and fill-in
+            sentences, and read the rules of thumb that decide which one to use.
+          </p>
+          <p class="du-pool" id="du-pool">Every visit draws a new random set from the word pool.</p>
+
+          <div class="du-tabs" role="tablist" aria-label="Exercises">
+            <button type="button" role="tab" id="tab-cards" aria-controls="panel-cards" aria-selected="true">Flash cards</button>
+            <button type="button" role="tab" id="tab-fill" aria-controls="panel-fill" aria-selected="false" tabindex="-1">Fill in</button>
+            <button type="button" role="tab" id="tab-rules" aria-controls="panel-rules" aria-selected="false" tabindex="-1">Rules</button>
+            <button type="button" role="tab" id="tab-words" aria-controls="panel-words" aria-selected="false" tabindex="-1">Word list</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Flash cards ============ -->
+      <section class="section du-panel" id="panel-cards" role="tabpanel" aria-labelledby="tab-cards">
+        <div class="container">
+          <div class="du-settings">
+            <label>Words
+              <select id="cards-kind">
+                <option value="">all words</option>
+                <option value="thing">things, food, clothes</option>
+                <option value="person">people</option>
+                <option value="animal">animals</option>
+                <option value="body">body</option>
+                <option value="building">buildings and rooms</option>
+                <option value="outside">outside, nature</option>
+                <option value="idea">abstract words</option>
+                <option value="time">time</option>
+              </select>
+            </label>
+            <label>Cards
+              <select id="cards-size">
+                <option>10</option>
+                <option selected>25</option>
+                <option>50</option>
+                <option>100</option>
+              </select>
+            </label>
+            <label class="du-check"><input type="checkbox" id="cards-focus" /> more of my mistakes</label>
+            <button type="button" class="btn btn-small" id="cards-new">New deck</button>
+          </div>
+          <div id="cards-view" class="du-stage" aria-live="polite"></div>
+          <p class="du-keys">Keys: <kbd>D</kbd> de · <kbd>H</kbd> het · <kbd>Enter</kbd> next card</p>
+        </div>
+      </section>
+
+      <!-- ============ Fill in ============ -->
+      <section class="section du-panel" id="panel-fill" role="tabpanel" aria-labelledby="tab-fill" hidden>
+        <div class="container">
+          <div class="du-settings">
+            <fieldset class="du-types">
+              <legend>Practise</legend>
+              <div id="fill-types"></div>
+            </fieldset>
+            <label>Sentences
+              <select id="fill-size">
+                <option>10</option>
+                <option selected>20</option>
+                <option>40</option>
+              </select>
+            </label>
+            <label class="du-check"><input type="checkbox" id="fill-focus" /> more of my mistakes</label>
+            <button type="button" class="btn btn-small" id="fill-new">New sentences</button>
+          </div>
+          <div id="fill-view" class="du-stage" aria-live="polite"></div>
+          <p class="du-keys">Keys: <kbd>1</kbd>–<kbd>6</kbd> pick an answer · <kbd>Enter</kbd> next sentence</p>
+        </div>
+      </section>
+
+      <!-- ============ Rules ============ -->
+      <section class="section du-panel du-rules" id="panel-rules" role="tabpanel" aria-labelledby="tab-rules" hidden>
+        <div class="container">
+          <article class="du-rule">
+            <h2>Which one? A quick check</h2>
+            <ol class="du-flow">
+              <li>Does the word join two sentences, like English <em>that</em> in <em>I think that…</em>? Then it is <strong lang="nl">dat</strong>.</li>
+              <li>Do you present or point at something with <em>is</em> / <em>zijn</em> (<em>this is my brother</em>), or refer to a whole situation (<em>that's true</em>)? Then it is <strong lang="nl">dit</strong> (near) or <strong lang="nl">dat</strong> (far), for every noun.</li>
+              <li>Otherwise, find the noun it belongs to and ask: is it a de-word, a het-word or a plural?</li>
+              <li>Then choose by meaning:
+                <table class="du-table" lang="nl">
+                  <thead>
+                    <tr><th></th><th>the</th><th>this (near)</th><th>that (far)</th><th>who / which</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th>de-word</th><td>de stoel</td><td>deze stoel</td><td>die stoel</td><td>de stoel die…</td></tr>
+                    <tr><th>het-word</th><td>het huis</td><td>dit huis</td><td>dat huis</td><td>het huis dat…</td></tr>
+                    <tr><th>plural</th><td>de huizen</td><td>deze huizen</td><td>die huizen</td><td>de huizen die…</td></tr>
+                  </tbody>
+                </table>
+              </li>
+            </ol>
+            <p class="du-tip">Memory aid: <strong lang="nl">het, dit, dat</strong> all end in a <strong>t</strong> and go together. <strong lang="nl">de, deze, die</strong> have no t and go with de-words and plurals.</p>
+          </article>
+
+          <article class="du-rule">
+            <h2>de or het?</h2>
+            <p>
+              Dutch has two words for <em>the</em>. <strong lang="nl">de</strong> is used for the old masculine and feminine nouns,
+              <strong lang="nl">het</strong> for neuter nouns. You can rarely hear it from the meaning (a girl is <em lang="nl">het meisje</em>),
+              so the best habit is to learn every noun together with its article. A few facts help:
+            </p>
+            <ul>
+              <li>About <strong>two out of three</strong> nouns are de-words. If you have to guess, guess <strong lang="nl">de</strong>.</li>
+              <li>Every <strong>plural</strong> is de: <span lang="nl">het boek → de boeken</span>.</li>
+              <li><em lang="nl">een</em> (a/an) is the same for both, so it hides the article: <span lang="nl">een huis</span> but <span lang="nl">het huis</span>.</li>
+              <li>In a <strong>compound</strong> the last part decides: <span lang="nl">het huis → het ziekenhuis</span>, <span lang="nl">de deur → de voordeur</span>, <span lang="nl">de kamer → de slaapkamer</span>.</li>
+            </ul>
+
+            <div class="du-columns">
+              <div>
+                <h3>Always or mostly <span lang="nl">het</span></h3>
+                <ul lang="nl">
+                  <li><strong>-je, -tje, -pje</strong> (diminutives), always: het meisje, het kopje, het hondje</li>
+                  <li>a <strong>verb as a noun</strong>, always: het eten, het zwemmen, het leven</li>
+                  <li><strong>languages</strong>: het Nederlands, het Engels</li>
+                  <li><strong>compass points</strong>: het noorden, het zuiden</li>
+                  <li><strong>metals and materials</strong>: het goud, het ijzer, het hout, het plastic</li>
+                  <li>a <strong>colour</strong> as a noun: het rood, het blauw</li>
+                  <li><strong>-ment</strong>: het document, het moment, het instrument</li>
+                  <li><strong>-isme</strong>: het toerisme, het racisme</li>
+                  <li><strong>-um</strong>: het museum, het centrum (but <em>de datum</em>)</li>
+                  <li>many words starting with <strong>ge-, be-, ver-, ont-</strong> without a de-ending: het gebouw, het gesprek, het begin, het verhaal, het ontbijt</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Always or mostly <span lang="nl">de</span></h3>
+                <ul lang="nl">
+                  <li><strong>people</strong>: de man, de leraar, de buurvrouw (but <em>het kind</em>, <em>het lid</em>, <em>het meisje</em>)</li>
+                  <li><strong>-heid</strong>, always: de vrijheid, de waarheid</li>
+                  <li><strong>-ing</strong>: de vergadering, de oefening, de rekening</li>
+                  <li><strong>-tie, -sie</strong>: de informatie, de televisie</li>
+                  <li><strong>-teit</strong>: de universiteit, de kwaliteit</li>
+                  <li><strong>-nis</strong>, mostly: de geschiedenis, de kennis</li>
+                  <li><strong>-schap</strong>, mostly: de vriendschap (but <em>het landschap</em>, <em>het gezelschap</em>, <em>het gereedschap</em>)</li>
+                  <li><strong>-iek</strong>: de muziek, de fabriek (but <em>het publiek</em>)</li>
+                  <li><strong>-ij</strong>: de bakkerij, de batterij (but <em>het schilderij</em>)</li>
+                  <li><strong>-tuur, -theek, -ie</strong>: de natuur, de bibliotheek, de familie</li>
+                  <li><strong>-te, -de</strong> (often from an adjective): de hoogte, de warmte, de liefde (but <em>het einde</em>)</li>
+                  <li><strong>seasons, months, days, parts of the day</strong>: de zomer, de week, de ochtend (but <em>het voorjaar</em>, <em>het najaar</em>, <em>het jaar</em>)</li>
+                  <li><strong>trees, fruit, rivers, mountains, numbers, letters</strong>: de eik, de appel, de Rijn, de drie, de a</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="du-rule">
+            <h2>deze, dit, die, dat: this and that</h2>
+            <p>
+              Choose by two things: the <strong>noun</strong> (de-word, het-word or plural) and the <strong>distance</strong>.
+              <em>Near</em> is something close to you, or now. <em>Far</em> is something further away, or in the past.
+            </p>
+            <table class="du-table" lang="nl">
+              <thead><tr><th></th><th>near (this / these)</th><th>far (that / those)</th></tr></thead>
+              <tbody>
+                <tr><th>de-word</th><td>deze fiets</td><td>die fiets</td></tr>
+                <tr><th>het-word</th><td>dit boek</td><td>dat boek</td></tr>
+                <tr><th>plural</th><td>deze fietsen, deze boeken</td><td>die fietsen, die boeken</td></tr>
+              </tbody>
+            </table>
+            <ul>
+              <li><strong>Time</strong> works the same way: <span lang="nl">deze week, dit jaar, op dit moment</span> (now) against <span lang="nl">die dag, dat jaar, op dat moment, in die tijd</span> (back then).</li>
+              <li><strong>On their own</strong>, without the noun, they still follow it: <span lang="nl">Welke jas? Deze hier of die daar?</span> · <span lang="nl">Welk boek? Dit of dat?</span></li>
+              <li><strong>die</strong> on its own also means <em>him, her, it, them</em> for a de-word, person or plural: <span lang="nl">Ken je Peter? Ja, die ken ik.</span></li>
+            </ul>
+          </article>
+
+          <article class="du-rule">
+            <h2>dit is, dat zijn: pointing at something as a whole</h2>
+            <p>
+              With <em lang="nl">is</em> or <em lang="nl">zijn</em>, when you introduce or point at something, Dutch uses
+              <strong lang="nl">dit</strong> (near) or <strong lang="nl">dat</strong> (far) for <strong>every</strong> noun, even de-words and plurals:
+            </p>
+            <ul lang="nl">
+              <li>Dit is mijn broer. <span class="du-en" lang="en">(not: deze is mijn broer)</span></li>
+              <li>Dat zijn mijn ouders. <span class="du-en" lang="en">(not: die zijn mijn ouders)</span></li>
+              <li>Wat is dat? · Dit is de straat waar ik woon.</li>
+            </ul>
+            <p>
+              <strong lang="nl">dat</strong> is also the word for a whole situation or something that was just said:
+              <span lang="nl">Dat klopt. · Dat maakt niet uit. · Dat geeft niet. · Hij is ziek. Dat is jammer.</span>
+            </p>
+            <p>And <strong lang="nl">het</strong> is also the pronoun <em>it</em>: <span lang="nl">het regent, het is koud, het is laat</span>.</p>
+          </article>
+
+          <article class="du-rule">
+            <h2>die and dat: who, which, that</h2>
+            <p>
+              After a noun, to say more about it (English <em>who</em>, <em>which</em>, <em>that</em>), use
+              <strong lang="nl">die</strong> for de-words and plurals and <strong lang="nl">dat</strong> for het-words:
+            </p>
+            <ul lang="nl">
+              <li>de man <strong>die</strong> daar woont · de stoel <strong>die</strong> kapot is</li>
+              <li>het boek <strong>dat</strong> ik lees · het meisje <strong>dat</strong> naast me zit · het kind <strong>dat</strong> speelt</li>
+              <li>de kinderen <strong>die</strong> spelen · de boeken <strong>die</strong> ik lees <span class="du-en" lang="en">(plural: always die)</span></li>
+              <li>een fiets <strong>die</strong> snel is · een huis <strong>dat</strong> oud is <span class="du-en" lang="en">(een hides the article: look it up)</span></li>
+            </ul>
+            <p class="du-note">
+              Not practised here, but good to know: after <em lang="nl">alles, iets, niets, veel, het enige</em> and after a superlative Dutch uses
+              <strong lang="nl">wat</strong> (<span lang="nl">alles wat ik weet</span>), and after a preposition <strong lang="nl">wie</strong> for people or
+              <strong lang="nl">waar-</strong> for things (<span lang="nl">de vrouw met wie ik werk, de stoel waarop ik zit</span>).
+            </p>
+          </article>
+
+          <article class="du-rule">
+            <h2>dat as a conjunction: I think that…</h2>
+            <p>
+              <strong lang="nl">dat</strong> also joins two sentences, like English <em>that</em> after <em>think, say, hope, know</em>.
+              Then it does not belong to a noun at all, and it is always <strong lang="nl">dat</strong>, never die:
+            </p>
+            <ul lang="nl">
+              <li>Ik denk <strong>dat</strong> het gaat regenen.</li>
+              <li>Hij zegt <strong>dat</strong> de trein te laat is. <span class="du-en" lang="en">(de trein comes after it and does not matter)</span></li>
+              <li>Ik ben blij <strong>dat</strong> je er bent.</li>
+            </ul>
+            <p>
+              Test: if you can replace it with <em>which</em> or <em>who</em>, it is a relative pronoun (die or dat, by the noun).
+              If you can't, it is the conjunction <strong lang="nl">dat</strong>. After the conjunction the verb moves to the end of the sentence.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ Word list ============ -->
+      <section class="section du-panel" id="panel-words" role="tabpanel" aria-labelledby="tab-words" hidden>
+        <div class="container">
+          <div class="du-settings">
+            <label>Search <input type="search" id="words-search" placeholder="Dutch or English" autocomplete="off" /></label>
+            <label>Article
+              <select id="words-art">
+                <option value="">de and het</option>
+                <option value="de">de</option>
+                <option value="het">het</option>
+                <option value="hard">my mistakes</option>
+              </select>
+            </label>
+            <span class="du-count" id="words-count"></span>
+          </div>
+          <div class="du-table-wrap">
+            <table class="du-table du-words">
+              <thead><tr><th>Word</th><th>English</th><th>Plural</th><th>Rule</th></tr></thead>
+              <tbody id="words-body"></tbody>
+            </table>
+          </div>
+          <p class="du-note">
+            Your right and wrong answers are kept in this browser only (local storage), so “more of my mistakes” can show difficult words more often.
+            <button type="button" class="btn btn-small btn-outline" id="stats-reset">Forget my answers</button>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Everything runs in your browser. Nothing you type is sent anywhere.</p>
+      </div>
+    </footer>
+
+    <script src="../js/dutch/core.js" defer></script>
+    <script src="../js/dutch/words.js" defer></script>
+    <script src="../js/dutch/rules.js" defer></script>
+    <script src="../js/dutch/phrases.js" defer></script>
+    <script src="../js/dutch/sentences.js" defer></script>
+    <script src="../js/dutch/app.js" defer></script>
+  </body>
+</html>

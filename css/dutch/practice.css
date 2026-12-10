@@ -1,0 +1,218 @@
+/*
+ * css/dutch/practice.css: the Dutch practice page (dutch/practice.html).
+ * Builds on css/site.css (colours, fonts, .btn, .label, .section).
+ */
+
+/* ---------- top ---------- */
+.du-hero { padding-bottom: 0; }
+.du-hero h1 {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  letter-spacing: 0.02em;
+}
+.du-hero p { max-width: 62ch; color: var(--text-dim); }
+.du-pool { font-size: 0.9rem; }
+
+.du-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-top: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+.du-tabs button {
+  padding: 0.7rem 1.1rem;
+  font: 600 0.85rem var(--font-display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  cursor: pointer;
+}
+.du-tabs button:hover { color: var(--text); }
+.du-tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+.du-tabs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.du-panel { padding-top: 1.5rem; }
+
+/* ---------- settings row ---------- */
+.du-settings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--text-dim);
+}
+.du-settings > label:not(.du-check) { display: flex; flex-direction: column; gap: 0.3rem; }
+.du-settings select,
+.du-settings input[type="search"] {
+  min-height: 2.3rem;
+  padding: 0.35rem 0.6rem;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+}
+.du-settings input[type="search"] { width: min(20rem, 70vw); }
+.du-settings select:focus-visible,
+.du-settings input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.du-check { display: inline-flex; align-items: center; gap: 0.45rem; cursor: pointer; }
+.du-check input { accent-color: var(--accent); width: 1rem; height: 1rem; }
+.du-types { margin: 0; padding: 0; border: 0; min-width: 0; flex: 1 1 100%; }
+.du-types legend { padding: 0; margin-bottom: 0.4rem; }
+.du-types > div { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
+.du-count { align-self: center; }
+
+/* ---------- exercise card ---------- */
+.du-stage { max-width: 44rem; }
+.du-progress {
+  display: flex;
+  gap: 1rem;
+  margin: 0 0 0.6rem;
+  font: 0.85rem "JetBrains Mono", monospace;
+  color: var(--text-dim);
+}
+.du-right { color: #7fcf8a; }
+.du-wrong { color: #e8837a; }
+
+.du-card {
+  padding: clamp(1.25rem, 4vw, 2rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--line-strong);
+  clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%);
+}
+.du-card.is-right { border-left-color: #7fcf8a; }
+.du-card.is-wrong { border-left-color: #e8837a; }
+
+.du-word {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 8vw, 3.2rem);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.du-gloss { margin: 0.2rem 0 1.25rem; color: var(--text-dim); }
+.du-verdict { margin: 0 0 0.4rem; font-weight: 600; }
+.is-right .du-verdict { color: #7fcf8a; }
+.is-wrong .du-verdict { color: #e8837a; }
+.du-art { color: var(--accent); }
+
+.du-choices { display: grid; gap: 0.6rem; }
+.du-choices-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.du-choices-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 1.25rem; }
+.du-choice {
+  justify-content: center;
+  min-height: 3rem;
+  font-size: 1.1rem;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+}
+.du-choice:focus-visible,
+.du-actions .btn:focus-visible,
+.du-skip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.du-key {
+  font: 0.7rem "JetBrains Mono", monospace;
+  opacity: 0.55;
+}
+.du-skip {
+  margin-top: 0.75rem;
+  padding: 0.3rem 0;
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  background: none;
+  border: none;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.du-skip:hover { color: var(--text); }
+
+.du-sentence {
+  margin: 0;
+  font-size: clamp(1.2rem, 4vw, 1.5rem);
+  line-height: 1.6;
+}
+.du-blank {
+  display: inline-block;
+  min-width: 3.5em;
+  padding: 0 0.3em;
+  text-align: center;
+  font-weight: 600;
+  border-bottom: 2px solid var(--line-strong);
+}
+.du-blank.is-open { color: var(--text-dim); }
+.du-blank.is-right { color: #7fcf8a; border-bottom-color: #7fcf8a; }
+.du-blank.is-fixed { color: var(--accent); border-bottom-color: var(--accent); }
+.du-hint { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); font-style: italic; }
+.du-why { margin: 1rem 0 0; }
+
+.du-rulebox {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  background: var(--bg);
+  border-left: 2px solid var(--line-strong);
+}
+.du-fill .du-rulebox { margin-top: 1rem; }
+.du-rulebox.is-exception { border-left-color: var(--accent); }
+
+.du-forms { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.du-forms th, .du-forms td { padding: 0.35rem 0.5rem; text-align: left; border-top: 1px solid var(--line); }
+.du-forms th { width: 9rem; font-weight: 500; color: var(--text-dim); }
+
+.du-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.25rem; }
+.du-actions .btn { cursor: pointer; }
+
+.du-summary h2 { margin-top: 0; font-family: var(--font-display); }
+.du-mistakes { padding-left: 1.2rem; }
+.du-mistakes li { margin: 0.4rem 0; }
+.du-mistakes .du-sentence { font-size: 1rem; }
+
+.du-keys { margin-top: 1rem; font-size: 0.8rem; color: var(--text-dim); }
+kbd {
+  padding: 0.05rem 0.35rem;
+  font: 0.75rem "JetBrains Mono", monospace;
+  border: 1px solid var(--line-strong);
+  border-bottom-width: 2px;
+}
+@media (hover: none) { .du-keys { display: none; } }
+
+/* ---------- rules ---------- */
+.du-rules .container { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+.du-rule {
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.du-rule h2 { margin-top: 0; font-family: var(--font-display); font-size: 1.3rem; }
+.du-rule h3 { font-family: var(--font-display); font-size: 1.05rem; }
+.du-rule p, .du-rule li { max-width: 75ch; }
+.du-rule li { margin: 0.35rem 0; }
+.du-flow > li { margin-bottom: 0.75rem; }
+.du-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr)); gap: 0 2rem; }
+.du-tip { padding: 0.75rem 1rem; background: var(--bg); border-left: 2px solid var(--accent); }
+.du-note { font-size: 0.9rem; color: var(--text-dim); }
+.du-en { color: var(--text-dim); font-size: 0.9em; }
+
+.du-table { border-collapse: collapse; margin: 0.75rem 0; font-size: 0.95rem; }
+.du-table th, .du-table td { padding: 0.45rem 0.75rem; text-align: left; border: 1px solid var(--line); }
+.du-table thead th { font-weight: 500; color: var(--text-dim); }
+.du-table tbody th { font-weight: 600; }
+.du-table-wrap { overflow-x: auto; }
+.du-rule .du-table { display: block; overflow-x: auto; max-width: 100%; }
+
+/* ---------- word list ---------- */
+.du-words { width: 100%; }
+.du-words td:first-child { white-space: nowrap; font-weight: 600; }
+.du-rule-cell { font-size: 0.85rem; color: var(--text-dim); min-width: 16rem; }
+.du-rule-cell strong { color: var(--text); }
+
+code { font-family: "JetBrains Mono", monospace; font-size: 0.9em; }
