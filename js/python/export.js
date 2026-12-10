@@ -1,10 +1,12 @@
 /*
- * export.js: download a lesson (or the playground) as a Jupyter notebook (.ipynb), to keep
- * practising in VS Code / Jupyter. Explanations become Markdown cells, examples become code
- * cells, exercises get the student's own code plus simple tests where possible.
+ * export.js: download a lesson, an exercise or a project's starter code as a Jupyter notebook
+ * (.ipynb), to practise in VS Code, Colab or Jupyter. Explanations become Markdown cells,
+ * examples become code cells, exercises get their starting code plus test cells with assert.
  *
  *   PY.exportLesson(lesson)
+ *   PY.exportExercise(block, fileName)
  *   PY.exportCode(code, fileName)
+ *   PY.testCode(tests) → Python code with an assert for every "call" and "expr" test (or "")
  */
 window.PY = window.PY || {};
 
@@ -41,7 +43,6 @@ window.PY = window.PY || {};
     const cells = [markdown(`# ${PY.L(lesson.title)}\n\n${PY.L(lesson.intro || "")}`)];
     const madeFiles = new Set();
     for (const b of lesson.blocks) {
-      const key = `${lesson.id}/${b.id}`;
       if (b.files) {
         const fresh = Object.keys(PY.loc(b.files)).some((name) => !madeFiles.has(name));
         if (fresh) {
@@ -89,16 +90,9 @@ window.PY = window.PY || {};
           cells.push(markdown(`**${PY.t("puzzle")}:** ${PY.L(b.task || "")}\n\n${PY.t("nbParsons")}`));
           cells.push(codeCell(PY.shuffle(String(PY.L(b.code)).split("\n").map((l) => l.trim()).filter(Boolean)).join("\n")));
           break;
-        case "exercise": {
-          const task = [].concat(PY.L(b.task || "")).join("\n\n");
-          cells.push(markdown(`### ${PY.L(b.title || PY.t("exercise"))}\n\n${task}`));
-          cells.push(codeCell(PY.store.draft(key) ?? PY.L(b.starter || "")));
-          const asserts = PY.loc(b.tests || [])
-            .filter((t) => t.type === "call")
-            .map((t) => `assert ${t.call} == ${t.expect}, ${JSON.stringify(PY.t("nbAssert", { call: t.call, expect: t.expect }))}`);
-          if (asserts.length) cells.push(codeCell(`# ${PY.t("nbTests")}\n` + asserts.join("\n") + `\nprint(${JSON.stringify(PY.t("allPassed"))})`));
+        case "exercise":
+          cells.push(...exerciseCells(b));
           break;
-        }
         case "quiz":
           cells.push(
             markdown(
@@ -112,6 +106,35 @@ window.PY = window.PY || {};
       }
     }
     PY.download(`${lesson.id}.ipynb`, notebook(cells), "application/x-ipynb+json");
+  };
+
+  /* Asserts students can run in their notebook after their own code. */
+  PY.testCode = function (tests) {
+    const asserts = PY.loc(tests || [])
+      .map((t) => {
+        if (t.type === "call") return `assert ${t.call} == ${t.expect}, ${JSON.stringify(PY.t("nbAssert", { call: t.call, expect: t.expect }))}`;
+        if (t.type === "expr") return `assert ${t.expr}, ${JSON.stringify(PY.t("nbAssertExpr", { label: PY.L(t.label || "") }))}`;
+        return null;
+      })
+      .filter(Boolean);
+    return asserts.length ? `# ${PY.t("nbTests")}\n` + asserts.join("\n") + `\nprint(${JSON.stringify(PY.t("allPassed"))})` : "";
+  };
+
+  function exerciseCells(b) {
+    const task = [].concat(PY.L(b.task || "")).join("\n\n");
+    const checks = PY.loc(b.tests || []).map((t) => "- " + (t.label || "")).join("\n");
+    const cells = [markdown(`### ${PY.L(b.title || PY.t("exercise"))}\n\n${task}` + (checks ? `\n\n**${PY.t("whenRight")}**\n${checks}` : ""))];
+    cells.push(codeCell(PY.L(b.starter || "")));
+    const tests = PY.testCode(b.tests);
+    if (tests) cells.push(codeCell(tests));
+    return cells;
+  }
+
+  PY.exportExercise = function (block, fileName) {
+    const cells = [];
+    if (block.files) cells.push(...fileCells(block.files));
+    cells.push(...exerciseCells(block));
+    PY.download(fileName || "exercise.ipynb", notebook(cells), "application/x-ipynb+json");
   };
 
   PY.exportCode = function (code, fileName) {

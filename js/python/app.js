@@ -1,23 +1,24 @@
 /*
- * app.js: starts "Learn Python": builds the lesson menu, shows the Python status and picks
- * the view from the address (hash routing, so it works on GitHub Pages without a server):
+ * app.js: starts "Learn Python": builds the lesson menu, puts the "Save progress" box in it and
+ * picks the view from the address (hash routing, so it works on GitHub Pages without a server):
  *
  *   #/                  home
  *   #/lesson/<id>       a lesson
  *   #/notebooks         guide: cells in VS Code, Colab and Jupyter
- *   #/playground        free editor
+ *   #/error-helper      explain an error message pasted from a notebook
  *   #/projects          project ideas, #/project/<id> one project
  *   #/review            spaced review of quiz questions
  *   #/progress          mastery, misconceptions, save/load progress
  *
- * Code is never taken from the address: a link can't make anyone run a program.
+ * The site runs no Python: students run code in their own Jupyter notebooks. Outputs and
+ * tracer steps shown here were recorded beforehand (tools/python-record.js).
  */
 window.PY = window.PY || {};
 
 (function () {
   const view = document.getElementById("py-view");
   const nav = document.getElementById("py-nav");
-  const engine = document.getElementById("py-engine");
+  const saveSlot = document.getElementById("py-save");
   const toggle = document.querySelector(".py-menu-toggle");
 
   PY.views.notFound = function (target) {
@@ -62,7 +63,7 @@ window.PY = window.PY || {};
         { class: "py-nav-main" },
         PY.el("li", null, link("#/", PY.t("navHome"))),
         PY.el("li", null, link("#/notebooks", PY.t("navNotebooks"))),
-        PY.el("li", null, link("#/playground", PY.t("navPlayground"))),
+        PY.el("li", null, link("#/error-helper", PY.t("navErrorHelp"))),
         PY.el("li", null, link("#/projects", PY.t("navProjects"))),
         PY.el("li", null, link("#/review", [PY.t("navReview"), due ? PY.el("span", { class: "py-count", text: String(due) }) : null])),
         PY.el("li", null, link("#/progress", PY.t("navProgress")))
@@ -71,16 +72,8 @@ window.PY = window.PY || {};
     );
   }
 
-  /* ------------------------------------------------------------ Python status */
-  const stopButton = PY.el("button", { class: "btn btn-outline py-stop", type: "button", text: PY.t("stop"), hidden: true, on: { click: () => PY.runner.stop() } });
-  const engineText = PY.el("span");
-  engine.append(PY.el("span", { class: "py-engine-dot", attrs: { "aria-hidden": "true" } }), engineText, stopButton);
-  PY.runner.onStatus((state, detail) => {
-    engine.dataset.state = state;
-    const key = state === "loading" ? "engine_loading_" + (detail || "download") : "engine_" + state;
-    engineText.textContent = PY.t(key);
-    stopButton.hidden = state !== "busy";
-  });
+  /* ------------------------------------------------------------ save progress */
+  saveSlot.append(PY.widgets.saveBox());
 
   /* ------------------------------------------------------------ routing */
   let lastRoute = null;
@@ -99,8 +92,8 @@ window.PY = window.PY || {};
       case "notebooks":
         PY.views.guide(view, PY.guides.notebooks, PY.t("guideLabel"));
         break;
-      case "playground":
-        PY.views.playground(view);
+      case "error-helper":
+        PY.views.errorHelp(view);
         break;
       case "projects":
         PY.views.projects(view);
@@ -142,6 +135,4 @@ window.PY = window.PY || {};
 
   window.addEventListener("hashchange", () => PY.route());
   PY.route();
-  // Start downloading Python in the background, so the first Run is quick.
-  setTimeout(() => PY.runner.preload(), 600);
 })();

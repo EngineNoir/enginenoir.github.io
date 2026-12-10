@@ -387,6 +387,7 @@ for naam in namen:
         t: "code",
         id: "ex1",
         title: L("Example 1", "Voorbeeld 1"),
+        runs: [["8", "2"], ["8", "0"], L(["eight", "2"], ["acht", "2"])],
         code: L(
           `try:
     num1 = int(input("First number: "))
@@ -412,7 +413,7 @@ except Exception:
     print("Onbekende error.")`
         ),
         tryThis: [
-          L("Run it three times: with `8` and `2`, with `8` and `0`, and with `eight`.", "Voer het drie keer uit: met `8` en `2`, met `8` en `0`, en met `acht`."),
+          L("Look at all three recorded runs: with `8` and `2`, with `8` and `0`, and with `eight`.", "Bekijk alle drie opgenomen uitvoeringen: met `8` en `2`, met `8` en `0`, en met `acht`."),
           L("Step through it with `8` and `0`: which lines are skipped once the error happens?", "Stap erdoorheen met `8` en `0`: welke regels worden overgeslagen zodra de fout gebeurt?"),
         ],
       },

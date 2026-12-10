@@ -35,8 +35,8 @@ PY.lessons = PY.lessons || [];
       {
         t: "p",
         text: L(
-          "Between the brackets of `print` you put what you want to show. Text always goes between quotes. Press **Run** (or Ctrl+Enter in the editor) to run the code.",
-          "Tussen de haakjes van `print` zet je wat je wilt laten zien. Tekst staat altijd tussen aanhalingstekens. Druk op **Uitvoeren** (of Ctrl+Enter in de editor) om de code uit te voeren."
+          "Between the brackets of `print` you put what you want to show. Text always goes between quotes. Press **Show output** to see what it prints, or run it in a notebook cell with Shift+Enter.",
+          "Tussen de haakjes van `print` zet je wat je wilt laten zien. Tekst staat altijd tussen aanhalingstekens. Druk op **Toon uitvoer** om te zien wat het print, of voer het uit in een notebookcel met Shift+Enter."
         ),
       },
       {
@@ -881,6 +881,7 @@ x *= 2`,
         t: "code",
         id: "ex1",
         title: L("Example 1", "Voorbeeld 1"),
+        runs: [L(["Ada", "secret123"], ["Ada", "geheim123"])],
         code: L(
           `customer_name = input("Enter your username: ")
 customer_password = input("Enter your password: ")
@@ -932,6 +933,7 @@ print(getal + getal)`),
         t: "code",
         id: "ex2",
         title: L("Example 2", "Voorbeeld 2"),
+        runs: [["17"], ["30"], L(["seventeen"], ["zeventien"])],
         code: L(
           `age = int(input("Enter your age: "))
 print(age >= 18)
@@ -1064,6 +1066,7 @@ print("In 2027 word je", 2027 - jaar)`),
         t: "code",
         id: "ex1",
         title: L("Example 1: a text adventure", "Voorbeeld 1: een tekstavontuur"),
+        runs: [L(["left"], ["links"]), L(["Left"], ["Links"]), L(["right"], ["rechts"])],
         code: L(
           `direction = input("Choose right or left: ")
 
@@ -1079,7 +1082,7 @@ else:
     print("Rechts zie je een lange gang verlicht door kaarsen.")`
         ),
         tryThis: [
-          L("Run it twice: once with `left`, once with `Left`. Why is the answer different?", "Voer het twee keer uit: één keer met `links`, één keer met `Links`. Waarom is het antwoord anders?"),
+          L("Compare the recorded runs with `left` and `Left`. Why is the answer different?", "Vergelijk de opgenomen uitvoer met `links` en met `Links`. Waarom is het antwoord anders?"),
           L("Use **Step through** to see which lines are skipped.", "Gebruik **Stap voor stap** om te zien welke regels worden overgeslagen."),
         ],
       },
@@ -1095,6 +1098,7 @@ else:
         t: "code",
         id: "ex2",
         title: L("Example 2", "Voorbeeld 2"),
+        runs: [L(["north"], ["noord"]), L(["east"], ["oost"]), L(["up"], ["boven"])],
         code: L(
           `direction = input("Choose north, west, south or east: ")
 
@@ -1559,8 +1563,8 @@ while i < 10:
         t: "note",
         kind: "warn",
         text: L(
-          "Forget `i += 1` and the condition stays `True` forever: an **endless loop**. Here the program is stopped after a few seconds (or press **Stop** in the menu). In Jupyter, press the ■ (interrupt) button.",
-          "Vergeet je `i += 1`, dan blijft de voorwaarde voor altijd `True`: een **eindeloze loop**. Hier wordt het programma na een paar seconden gestopt (of druk op **Stop** in het menu). In Jupyter druk je op de ■-knop (interrupt)."
+          "Forget `i += 1` and the condition stays `True` forever: an **endless loop**. In Jupyter the cell keeps running (you see `[*]`): press the ■ (interrupt) button to stop it.",
+          "Vergeet je `i += 1`, dan blijft de voorwaarde voor altijd `True`: een **eindeloze loop**. In Jupyter blijft de cel dan draaien (je ziet `[*]`): druk op de ■-knop (interrupt) om hem te stoppen."
         ),
       },
       {
@@ -1711,6 +1715,7 @@ print("hoogste:", hoogste)`
         t: "code",
         id: "ex6",
         title: L("Example 6: keep asking until stop", "Voorbeeld 6: blijf vragen tot stop"),
+        runs: [L(["5", "10", "stop"], ["5", "10", "stop"])],
         code: L(
           `total = 0
 while True:    # repeats endlessly, unless there's a break

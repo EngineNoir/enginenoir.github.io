@@ -34,7 +34,6 @@ PY.widgets.parsons = function (block, context = {}) {
   const poolList = PY.el("ul", { class: "py-parsons-list py-parsons-pool", attrs: { "aria-label": PY.t("parsonsPool") } });
   const programList = PY.el("ul", { class: "py-parsons-list py-parsons-program", attrs: { "aria-label": PY.t("parsonsProgram") } });
   const feedback = PY.el("div", { class: "py-parsons-feedback", attrs: { "aria-live": "polite" } });
-  const con = PY.widgets.console();
 
   for (const [list, target] of [
     [poolList, "pool"],
@@ -134,7 +133,6 @@ PY.widgets.parsons = function (block, context = {}) {
 
   function check() {
     PY.clear(feedback);
-    con.clear();
     [...programList.children].forEach((li) => li.classList.remove("is-wrong", "is-indent"));
     const attempts = (PY.store.activity(key).attempts || 0) + 1;
 
@@ -173,11 +171,6 @@ PY.widgets.parsons = function (block, context = {}) {
     }
   }
 
-  async function runIt() {
-    con.clear();
-    await PY.runInteractive({ code: asCode(), con, files: block.files ? PY.loc(block.files) : null });
-  }
-
   render();
   return PY.el(
     "div",
@@ -195,9 +188,8 @@ PY.widgets.parsons = function (block, context = {}) {
       "div",
       { class: "py-actions" },
       PY.el("button", { class: "btn", type: "button", text: PY.t("check"), on: { click: check } }),
-      PY.el("button", { class: "btn btn-outline", type: "button", text: PY.t("runMyOrder"), on: { click: runIt } })
+      PY.el("button", { class: "btn btn-outline", type: "button", text: PY.t("copyMyOrder"), on: { click: (event) => PY.copyText(asCode(), event.currentTarget) } })
     ),
-    feedback,
-    con.node
+    feedback
   );
 };

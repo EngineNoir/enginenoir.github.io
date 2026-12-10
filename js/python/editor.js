@@ -10,7 +10,7 @@
  *   ed.focus()
  *
  * Keys: Tab / Shift+Tab indent / unindent, Enter keeps the indentation (and adds one level
- * after a ":"), Ctrl+Enter runs, Ctrl+/ comments lines out, Esc then Tab leaves the editor.
+ * after a ":"), Ctrl+Enter calls onRun (if given), Ctrl+/ comments lines out, Esc then Tab leaves the editor.
  */
 window.PY = window.PY || {};
 

@@ -5,12 +5,13 @@
  *
  * Sections:
  *   1. Tokens (code colours, feedback colours)
- *   2. Layout: side menu, view, Python status
+ *   2. Layout: side menu, save box, view
  *   3. Text in lessons: headings, notes, tables, goals
  *   4. Code: highlighted code, editor, console, errors
  *   5. Blocks: runnable, tracer, predict, quiz, Parsons, exercise
- *   6. Pages: home, playground, projects, review, progress
- *   7. Small screens, reduced motion, print
+ *   6. Pages: home, error helper, projects, review, progress
+ *   7. Small screens, print
+ *   8. Saving progress, recorded runs, exercise checks
  */
 
 /* ===================== 1. Tokens ===================== */
@@ -117,36 +118,8 @@
 .py-dot.level-2 { background: linear-gradient(90deg, var(--accent) 50%, transparent 50%); border-color: var(--accent); }
 .py-dot.level-3 { background: var(--accent); border-color: var(--accent); }
 
-.py-engine {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
-  margin: 1.5rem 0 0;
-  padding-top: 1rem;
-  border-top: 1px solid var(--line);
-  font-size: 0.8rem;
-  color: var(--text-dim);
-}
-
-.py-engine-dot {
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 50%;
-  background: var(--line-strong);
-}
-
-.py-engine[data-state="loading"] .py-engine-dot,
-.py-engine[data-state="busy"] .py-engine-dot { background: var(--accent); animation: py-pulse 1s infinite alternate; }
-.py-engine[data-state="ready"] .py-engine-dot { background: var(--py-good); }
-.py-engine[data-state="error"] .py-engine-dot { background: var(--py-bad); }
-
-@keyframes py-pulse { from { opacity: 1; } to { opacity: 0.25; } }
-
 /* Buttons and other elements set their own display; the hidden attribute must still win. */
 .py-app [hidden] { display: none !important; }
-
-.py-stop { padding: 0.2rem 0.6rem; font-size: 0.7rem; }
 
 .py-view {
   min-width: 0;
@@ -176,15 +149,6 @@
 .btn[disabled] { opacity: 0.45; cursor: not-allowed; }
 
 .btn { cursor: pointer; }
-
-.py-select {
-  padding: 0.5rem 0.6rem;
-  font: inherit;
-  font-size: 0.9rem;
-  color: var(--text);
-  background: var(--surface);
-  border: 1px solid var(--line-strong);
-}
 
 /* ===================== 3. Text in lessons ===================== */
 .py-lesson-head { margin-bottom: 2rem; }
@@ -409,9 +373,6 @@
   padding: 0.5rem var(--py-pad);
 }
 
-.py-console-ask-label { font-size: 0.85rem; color: var(--accent); }
-
-.py-console-input,
 .py-predict-field,
 .py-file-text,
 .py-guess-field {
@@ -423,14 +384,11 @@
   border: 1px solid var(--line-strong);
 }
 
-.py-console-input:focus,
 .py-predict-field:focus,
 .py-file-text:focus,
 .py-guess-field:focus { border-color: var(--accent); outline: none; }
 
 .py-guess-field { flex: 0 0 5rem; }
-
-.py-figure { display: block; max-width: 100%; margin-top: 0.5rem; background: #fff; }
 
 /* Friendly errors */
 .py-error {
@@ -691,23 +649,6 @@ pre.py-file-text { padding: 0.5rem 0.6rem; }
 /* Exercise */
 .py-task p:last-child { margin-bottom: 0.75rem; }
 .py-hints .py-hint { margin: 0.5rem 0; }
-.py-results p { margin: 0.6rem 0 0.4rem; }
-
-.py-test-list { margin: 0; padding: 0; list-style: none; }
-
-.py-test-list li {
-  display: grid;
-  grid-template-columns: 1.5rem minmax(0, 1fr);
-  gap: 0 0.4rem;
-  padding: 0.4rem 0;
-  border-top: 1px solid var(--line);
-}
-
-.py-test-icon { font-weight: 700; }
-.is-pass .py-test-icon { color: var(--py-good); }
-.is-fail .py-test-icon { color: var(--py-bad); }
-.py-test-detail { grid-column: 2; font-size: 0.95rem; }
-.py-test-detail p { margin: 0.3rem 0; }
 .py-solution:not(:empty) { margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
 
 /* ===================== 6. Pages ===================== */
@@ -763,18 +704,6 @@ pre.py-file-text { padding: 0.5rem 0.6rem; }
 .py-pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; }
 .py-pager .btn { text-transform: none; letter-spacing: 0.02em; font-size: 0.95rem; }
 
-.py-playground {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 16rem;
-  gap: 1.25rem;
-}
-
-.py-view:has(.py-playground) { max-width: none; }
-.py-playground-files { font-size: 0.95rem; }
-.py-file { margin-bottom: 0.75rem; }
-.py-file-head { display: flex; justify-content: space-between; align-items: center; }
-.py-file-list textarea { resize: vertical; }
-
 .py-milestones { padding-left: 1.3rem; }
 .py-milestone { margin-bottom: 1.2rem; }
 .py-milestone-head { display: flex; gap: 0.6rem; align-items: baseline; cursor: pointer; }
@@ -799,7 +728,6 @@ pre.py-file-text { padding: 0.5rem 0.6rem; }
 
 /* ===================== 7. Small screens, reduced motion, print ===================== */
 @media (max-width: 980px) {
-  .py-playground { grid-template-columns: minmax(0, 1fr); }
   .py-tracer-panels { grid-template-columns: minmax(0, 1fr); }
 }
 
@@ -809,7 +737,6 @@ pre.py-file-text { padding: 0.5rem 0.6rem; }
   .py-menu-toggle { display: inline-flex; }
   .py-nav { display: none; margin-top: 0.75rem; }
   .py-nav.is-open { display: block; }
-  .py-engine { margin-top: 0.75rem; padding-top: 0.5rem; }
 }
 
 @media (max-width: 640px) {
@@ -821,10 +748,6 @@ pre.py-file-text { padding: 0.5rem 0.6rem; }
   .py-quiz,
   .py-parsons,
   .py-exercise { padding: 0.9rem; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .py-engine-dot { animation: none !important; }
 }
 
 @media print {
@@ -908,42 +831,51 @@ pre.py-file-text { padding: 0.5rem 0.6rem; }
 
 .py-video-icon.is-video { background: #3a1416; color: #ff6b6b; border-color: #5c2226; }
 
-.py-nb { border: 1px solid var(--line-strong); padding: 1rem; background: var(--surface); }
+/* ===================== 8. Saving progress, recorded runs, exercise checks ===================== */
 
-.py-nb-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.75rem;
-  margin: 0.75rem 0;
+/* The save box in the menu. It stands out while there is unsaved progress. */
+.py-save { margin: 0 0 1.25rem; }
+.py-save-box { padding: 0.75rem; border: 1px solid var(--line); background: var(--surface); }
+.py-save-box[data-state="dirty"] { border-color: var(--accent); }
+.py-save-box .py-panel-title { margin-top: 0; }
+.py-save-status { margin: 0 0 0.6rem; font-size: 0.82rem; line-height: 1.4; color: var(--text-dim); }
+.py-save-box[data-state="dirty"] .py-save-status { color: var(--text); }
+.py-save-actions { display: flex; flex-direction: column; gap: 0.4rem; }
+.py-save-actions .btn { justify-content: center; padding: 0.45rem 0.6rem; font-size: 0.78rem; }
+
+@media (max-width: 860px) {
+  .py-save { margin-bottom: 0.75rem; }
+  .py-save-actions { flex-direction: row; flex-wrap: wrap; }
+  .py-save-actions .btn { flex: 1 1 10rem; }
 }
 
-.py-nb-kernel { margin: 0; color: var(--text-dim); font-size: 0.85rem; }
+/* Message after loading progress, at the top of the page */
+.py-flash { margin: 0 0 1.25rem; padding: 0.6rem 0.9rem; border: 1px solid currentColor; background: var(--surface); }
 
-.py-nb-cell {
-  display: grid;
-  grid-template-columns: 3.5rem minmax(0, 1fr);
-  gap: 0.5rem;
-  margin: 0.75rem 0;
-}
+.py-welcome-back .btn { margin-top: 0.5rem; }
+.py-progress-code { white-space: pre-wrap; word-break: break-all; font-size: 0.8rem; }
 
-.py-nb-side {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.35rem;
-  padding-top: 0.4rem;
-}
+/* Chips to pick a recorded run, an output check or a verdict */
+.py-runs { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.6rem 0; }
+.py-runs-label { font-size: 0.85rem; color: var(--text-dim); }
+.py-chip[aria-checked="true"] { color: var(--bg); background: var(--accent); border-color: var(--accent); }
+.py-file-after { margin-top: 0.2rem; }
 
-.py-nb-run {
-  width: 2rem;
-  height: 2rem;
-  border: 1px solid var(--line-strong);
-  background: var(--bg);
-  color: var(--py-good);
-  cursor: pointer;
-}
+/* Exercises done in the notebook */
+.py-in-notebook { margin: 0 0 0.75rem; }
+.py-starter { margin: 0.75rem 0; }
+.py-small { padding: 0.2rem 0.55rem; font-size: 0.72rem; letter-spacing: 0.04em; }
 
-.py-nb-run:hover { border-color: var(--accent); }
-.py-nb-count { font-family: var(--py-mono); font-size: 0.8rem; color: var(--py-info); }
-.py-nb-main .py-console { margin-top: 0.4rem; }
+.py-checks,
+.py-output-check,
+.py-verdict { margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+
+.py-check-list { margin: 0; padding-left: 1.2rem; }
+.py-check-list li { margin: 0.35rem 0; }
+.py-check-list .py-code { margin: 0.3rem 0; }
+.py-check-label { font-weight: 600; }
+.py-output-check .py-predict-field { display: block; width: 100%; min-height: 7rem; resize: vertical; }
+
+/* Error helper */
+.py-error-field { display: block; width: 100%; min-height: 6rem; margin-bottom: 0.75rem; resize: vertical; }
+.py-eh-result:not(:empty) { margin-top: 1.25rem; }

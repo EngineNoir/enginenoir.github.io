@@ -54,9 +54,19 @@ PY.views.home = function (view) {
           : PY.el("a", { class: "btn", href: `#/lesson/${PY.lessons[0].id}`, text: PY.t("startFirst") }),
         due ? PY.el("a", { class: "btn btn-outline", href: "#/review", text: PY.t("reviewDue", { n: due }) }) : null,
         PY.el("a", { class: "btn btn-outline", href: "#/notebooks", text: PY.t("navNotebooks") }),
-        PY.el("a", { class: "btn btn-outline", href: "#/playground", text: PY.t("navPlayground") })
+        PY.el("a", { class: "btn btn-outline", href: "#/error-helper", text: PY.t("navErrorHelp") })
       )
     ),
+    // A wiped school browser starts empty: remind students to load their progress file first.
+    PY.store.isEmpty()
+      ? PY.el(
+          "aside",
+          { class: "py-note is-tip py-welcome-back" },
+          PY.el("p", { class: "py-note-title", text: PY.t("pfWelcomeTitle") }),
+          PY.el("p", null, PY.rich(PY.t("pfWelcomeText"))),
+          PY.el("div", { class: "py-actions" }, PY.el("button", { class: "btn", type: "button", text: PY.t("pfLoad"), on: { click: () => PY.progressFile.pick() } }))
+        )
+      : null,
     PY.el(
       "section",
       { class: "py-how" },
