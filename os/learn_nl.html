@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: scripts only come from this site; nothing is loaded from other
+      sites except the fonts; no connections, no plugins. Everything runs in the browser.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Besturingssystemen · EngineNoir</title>
+    <meta name="description" content="Linux, Windows en macOS naast elkaar in een simulator, en hoe een besturingssysteem van binnen werkt: user space en kernel space, processen, drivers, geheugen, bestanden, virtuele machines en containers." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="alternate" hreflang="en" href="learn.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/os/os.css" />
+    <link rel="stylesheet" href="../css/os/desktop.css" />
+    <link rel="stylesheet" href="../css/os/widgets.css" />
+  </head>
+
+  <!--
+    Operating systems (nl). The other language: learn.html
+    This page only holds the frame. Everything inside #os-view is drawn by js/os/app.js from
+    the topics in js/os/content/ and the simulator in js/os/sim/. See README.md, "Operating systems".
+  -->
+  <body>
+    <a class="skip-link" href="#os-view">Naar de inhoud</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">EngineNoir</a>
+        <nav class="site-nav" aria-label="Hoofdmenu">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="learn.html" hreflang="en" lang="en" data-keep-hash>English</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="os-app">
+      <aside class="os-side" aria-label="Onderwerpen">
+        <button class="os-menu-toggle btn btn-outline" type="button" aria-expanded="false" aria-controls="os-nav">Menu</button>
+        <nav id="os-nav" class="os-nav"></nav>
+      </aside>
+
+      <div id="os-view" class="os-view" tabindex="-1">
+        <noscript><p>Deze pagina heeft JavaScript nodig.</p></noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Alles draait in je browser. Niets wat je typt wordt ergens naartoe gestuurd.</p>
+        <p>De nagebootste systemen zijn gemaakt voor de les: ze lijken op de echte, maar zijn veel eenvoudiger.</p>
+      </div>
+    </footer>
+
+    <script src="../js/os/core.js" defer></script>
+    <script src="../js/os/text.js" defer></script>
+    <script src="../js/os/sim/profiles.js" defer></script>
+    <script src="../js/os/sim/fs.js" defer></script>
+    <script src="../js/os/sim/machine.js" defer></script>
+    <script src="../js/os/sim/shell.js" defer></script>
+    <script src="../js/os/sim/ui.js" defer></script>
+    <script src="../js/os/sim/apps.js" defer></script>
+    <script src="../js/os/sim/desktop.js" defer></script>
+    <script src="../js/os/sim/missions.js" defer></script>
+    <script src="../js/os/sim/workspace.js" defer></script>
+    <script src="../js/os/widgets/quiz.js" defer></script>
+    <script src="../js/os/widgets/syscall.js" defer></script>
+    <script src="../js/os/widgets/scheduler.js" defer></script>
+    <script src="../js/os/widgets/devices.js" defer></script>
+    <script src="../js/os/widgets/memory.js" defer></script>
+    <script src="../js/os/widgets/files.js" defer></script>
+    <script src="../js/os/widgets/virtual.js" defer></script>
+    <script src="../js/os/content/home.js" defer></script>
+    <script src="../js/os/content/01-what-is-an-os.js" defer></script>
+    <script src="../js/os/content/02-three-systems.js" defer></script>
+    <script src="../js/os/content/03-kernel.js" defer></script>
+    <script src="../js/os/content/04-tasks.js" defer></script>
+    <script src="../js/os/content/05-devices.js" defer></script>
+    <script src="../js/os/content/06-memory.js" defer></script>
+    <script src="../js/os/content/07-files.js" defer></script>
+    <script src="../js/os/content/08-virtualisation.js" defer></script>
+    <script src="../js/os/content/09-compare.js" defer></script>
+    <script src="../js/os/app.js" defer></script>
+  </body>
+</html>

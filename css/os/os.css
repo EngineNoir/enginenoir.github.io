@@ -1,0 +1,301 @@
+/*
+ * os.css: "Operating systems", on top of the main site style (css/site.css).
+ * Colours, fonts and buttons come from site.css; this file only adds the course frame.
+ * Every class starts with "os-". The layout is the same as the other courses.
+ * The simulated desktops are in desktop.css, the deep-dive widgets in widgets.css.
+ *
+ * Sections:
+ *   1. Tokens
+ *   2. Layout: side menu, topic view, pager, the wide pages (simulator, side by side)
+ *   3. Topic text: lead, headings, notes, tables, topic cards
+ *   4. Widget frame and controls
+ *   5. Quiz and command exercises
+ *   6. Small screens, reduced motion, print
+ */
+
+/* ===================== 1. Tokens ===================== */
+:root {
+  --os-blue: #338ced;
+  --os-orange: #e76624;
+  --os-aqua: #00a888;
+  --os-purple: #9a6cf0;
+  --os-good: #8fd19e;
+  --os-bad: #f08c84;
+  --os-user: #338ced;      /* user space in every diagram */
+  --os-kernel: #e76624;    /* kernel space */
+  --os-hw: #8a8f98;        /* hardware */
+  --os-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+}
+
+/* ===================== 2. Layout ===================== */
+.os-app {
+  flex: 1;
+  width: min(100% - 2rem, 1320px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  gap: clamp(1.5rem, 3vw, 3rem);
+  padding: clamp(1.5rem, 3vw, 2.5rem) 0 4rem;
+}
+
+.os-app [hidden] { display: none !important; }
+
+/* The simulator pages use the full width: the menu folds away like on a small screen. */
+.os-app.is-wide { width: min(100% - 2rem, 1680px); grid-template-columns: minmax(0, 1fr); }
+.os-app.is-wide .os-side { position: static; max-height: none; overflow: visible; }
+.os-app.is-wide .os-menu-toggle { display: inline-flex; }
+.os-app.is-wide .os-nav { display: none; margin-top: 0.75rem; }
+.os-app.is-wide .os-nav.is-open { display: block; }
+.os-app.is-wide .os-view { max-width: none; }
+
+.os-side {
+  position: sticky;
+  top: 4.5rem;
+  align-self: start;
+  max-height: calc(100vh - 5.5rem);
+  overflow-y: auto;
+  font-size: 0.95rem;
+  scrollbar-width: thin;
+}
+
+.os-menu-toggle { display: none; }
+
+.os-nav ul,
+.os-nav ol { list-style: none; margin: 0; padding: 0; }
+
+.os-nav-main { margin-bottom: 1rem !important; }
+.os-nav-end { margin-top: 1rem !important; padding-top: 1rem !important; border-top: 1px solid var(--line); }
+
+.os-nav-title {
+  margin: 0 0 0.35rem;
+  font: 600 0.75rem var(--font-display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.os-nav-link {
+  display: flex;
+  gap: 0.55rem;
+  padding: 0.3rem 0.5rem;
+  border-left: 2px solid transparent;
+  color: var(--text-dim);
+  text-decoration: none;
+  line-height: 1.35;
+}
+
+.os-nav-link:hover { color: var(--text); }
+
+.os-nav-link[aria-current="page"] {
+  color: var(--text);
+  border-left-color: var(--accent);
+  background: var(--surface);
+}
+
+.os-nav-num { flex: none; width: 1.2rem; font-family: var(--font-display); color: var(--text-dim); }
+
+.os-view { min-width: 0; max-width: 58rem; }
+.os-view:focus { outline: none; }
+.os-view h1 { font-size: clamp(2rem, 5vw, 3rem); }
+
+.os-kicker {
+  margin: 0 0 0.4rem;
+  font: 600 0.8rem var(--font-display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.os-lead { font-size: 1.2rem; color: var(--text); max-width: 50rem; }
+.os-muted { color: var(--text-dim); }
+.os-small { font-size: 0.9rem; }
+.os-mono { font-family: var(--os-mono); }
+
+.os-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+/* ===================== 3. Topic text ===================== */
+.os-body > * + * { margin-top: 1rem; }
+.os-body p { max-width: 44rem; }
+
+.os-h2 { margin-top: 2.75rem !important; scroll-margin-top: 5rem; }
+.os-h3 { margin-top: 1.75rem !important; }
+.os-h2:focus { outline: none; }
+
+.os-toc { margin: 1.5rem 0 2rem; padding: 1rem 1.25rem; border: 1px solid var(--line); background: var(--surface); }
+.os-toc-title { margin: 0 0 0.4rem; font: 600 0.75rem var(--font-display); letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-dim); }
+.os-toc ol { margin: 0; padding-left: 1.25rem; columns: 2 16rem; column-gap: 2rem; }
+.os-toc li { break-inside: avoid; }
+
+.os-list { max-width: 44rem; padding-left: 1.25rem; }
+.os-list li + li { margin-top: 0.35rem; }
+
+.os-app code {
+  font-family: var(--os-mono);
+  font-size: 0.88em;
+  padding: 0.05em 0.3em;
+  background: #1c1d20;
+}
+
+.os-app sup { font-size: 0.7em; line-height: 0; }
+
+.os-note { max-width: 46rem; padding: 0.9rem 1.1rem; border-left: 3px solid var(--accent); background: var(--surface); }
+.os-note p { margin: 0; }
+.os-note p + p { margin-top: 0.5rem; }
+.os-note-title { margin-bottom: 0.3rem !important; font: 600 0.75rem var(--font-display); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.os-note.is-careful { border-left-color: var(--os-bad); }
+.os-note.is-careful .os-note-title { color: var(--os-bad); }
+.os-note.is-example { border-left-color: var(--os-blue); }
+.os-note.is-example .os-note-title { color: #84b9f3; }
+.os-note.is-think,
+.os-note.is-tip { border-left-color: var(--os-good); }
+.os-note.is-think .os-note-title,
+.os-note.is-tip .os-note-title { color: var(--os-good); }
+
+.os-scroll { overflow-x: auto; max-width: 100%; }
+
+.os-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.os-table caption { text-align: left; padding-bottom: 0.5rem; color: var(--text-dim); }
+.os-table th,
+.os-table td { padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.os-table thead th { font-family: var(--font-display); color: var(--text-dim); border-bottom-color: var(--line-strong); }
+.os-table tbody th { font-weight: 600; }
+.os-table code { overflow-wrap: normal; white-space: nowrap; }
+
+/* Home: topic cards */
+.os-topic-cards { list-style: none; margin: 2rem 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0.75rem; }
+
+.os-topic-card {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  gap: 0.1rem 0.6rem;
+  height: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.os-topic-card:hover { border-color: var(--accent); }
+.os-topic-num { grid-row: span 2; font: 700 1.4rem var(--font-display); color: var(--accent); }
+.os-topic-name { font-family: var(--font-display); font-weight: 600; }
+.os-topic-sum { color: var(--text-dim); font-size: 0.9rem; }
+
+/* ===================== 4. Widget frame and controls ===================== */
+.os-widget { margin: 1.75rem 0 !important; padding: clamp(0.9rem, 2vw, 1.4rem); border: 1px solid var(--line-strong); background: var(--surface); }
+.os-widget-title { margin: 0 0 1rem; font-size: 1.15rem; }
+
+.os-badge {
+  display: inline-block;
+  margin-right: 0.4rem;
+  padding: 0.05rem 0.45rem;
+  font: 600 0.7rem var(--font-display);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  vertical-align: 0.15em;
+  color: var(--bg);
+  background: var(--accent);
+}
+
+.os-widget.is-quiz .os-badge { background: var(--os-aqua); color: #0c0d0e; }
+.os-widget.is-commands .os-badge { background: var(--os-blue); color: #fff; }
+
+.os-try { margin-top: 1.25rem; padding-top: 0.9rem; border-top: 1px dashed var(--line-strong); }
+.os-try-title { margin: 0 0 0.3rem; font: 600 0.75rem var(--font-display); letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); }
+.os-try ul { margin: 0; padding-left: 1.2rem; }
+.os-try li + li { margin-top: 0.25rem; }
+
+.os-control { display: grid; gap: 0.3rem; min-width: 0; }
+.os-control label { font-size: 0.92rem; color: var(--text-dim); }
+.os-control select,
+.os-input {
+  width: 100%;
+  max-width: 100%;
+  padding: 0.45rem 0.55rem;
+  font: inherit;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+}
+.os-control select:focus-visible,
+.os-input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.os-toggle { display: flex; gap: 0.5rem; align-items: flex-start; font-size: 0.92rem; color: var(--text-dim); cursor: pointer; }
+.os-toggle input { margin-top: 0.25rem; accent-color: var(--accent); }
+
+.os-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.btn-small { padding: 0.4rem 0.8rem; font-size: 0.78rem; }
+
+/* A row of buttons where one is chosen */
+.os-seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line-strong); }
+.os-seg-btn { padding: 0.4rem 0.85rem; font: 600 0.85rem var(--font-display); letter-spacing: 0.04em; color: var(--text-dim); background: transparent; border: 0; border-right: 1px solid var(--line-strong); cursor: pointer; }
+.os-seg-btn:last-child { border-right: 0; }
+.os-seg-btn:hover { color: var(--text); }
+.os-seg-btn[aria-pressed="true"] { color: var(--bg); background: var(--accent); }
+.os-seg-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.os-good { color: var(--os-good); }
+.os-bad { color: var(--os-bad); }
+
+/* ===================== 5. Quiz and command exercises ===================== */
+.os-quiz { display: grid; gap: 1.1rem; margin: 0; padding-left: 1.4rem; }
+.os-q { padding-left: 0.2rem; }
+.os-q-text { margin: 0 0 0.5rem; font-weight: 600; }
+.os-q-options { display: grid; gap: 0.35rem; margin: 0; padding: 0; border: 0; }
+.os-q-option { display: flex; gap: 0.55rem; align-items: flex-start; padding: 0.4rem 0.6rem; border: 1px solid var(--line); cursor: pointer; }
+.os-q-option:hover { border-color: var(--line-strong); }
+.os-q-option input { margin-top: 0.3rem; accent-color: var(--accent); }
+.os-q-option.is-right { border-color: var(--os-good); }
+.os-q-option.is-wrong { border-color: var(--os-bad); }
+.os-q-feedback { margin: 0.5rem 0 0; }
+.os-q-feedback:empty { display: none; }
+.os-quiz-foot { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; }
+
+.os-cmd-table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+.os-cmd-table th,
+.os-cmd-table td { padding: 0.5rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.os-cmd-table thead th { font-family: var(--font-display); color: var(--text-dim); }
+.os-cmd-table input { width: 100%; min-width: 8rem; padding: 0.35rem 0.45rem; font: 0.9rem var(--os-mono); color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); }
+.os-cmd-table input.is-right { border-color: var(--os-good); }
+.os-cmd-table input.is-wrong { border-color: var(--os-bad); }
+.os-cmd-table input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.os-cmd-answer { display: block; margin-top: 0.3rem; font-size: 0.85rem; color: var(--text-dim); }
+.os-cmd-answer:empty { display: none; }
+
+/* ===================== 6. Small screens, reduced motion, print ===================== */
+@media (max-width: 860px) {
+  .os-app { grid-template-columns: minmax(0, 1fr); padding-top: 1rem; }
+  .os-side { position: static; max-height: none; overflow: visible; }
+  .os-menu-toggle { display: inline-flex; }
+  .os-nav { display: none; margin-top: 0.75rem; }
+  .os-nav.is-open { display: block; }
+}
+
+@media (max-width: 560px) {
+  .os-widget { padding: 0.8rem; margin-left: -0.5rem !important; margin-right: -0.5rem !important; }
+  .os-cmd-table thead { display: none; }
+  .os-cmd-table tr { display: grid; gap: 0.3rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+  .os-cmd-table td,
+  .os-cmd-table th { border: 0; padding: 0; }
+  .os-cmd-table td::before { content: attr(data-label); display: block; font-size: 0.8rem; color: var(--text-dim); }
+}
+
+@media print {
+  .os-side,
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .os-pager { display: none !important; }
+  .os-app { display: block; width: 100%; }
+}
+
+/* Text only for screen readers */
+.os-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
