@@ -14,6 +14,7 @@ escaperoom/escape_room(_nl).html escape room "Operation Deep Freeze" (English / 
 python/learn(_nl).html     "Learn Python" course next to the Jupyter notebooks (English / Dutch), see "Learn Python" below
 ai/learn(_nl).html         "How AI learns": interactive course on neural networks and AI (English / Dutch), see below
 numbers/learn(_nl).html    "Number systems": binary, hex, any base, bits, colours, text (English / Dutch), see below
+dutch/practice.html        personal project: practise de/het/die/dat/deze/dit (English interface), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
 css/site.css               look of the main site (home, videos, template)
@@ -415,3 +416,36 @@ the model answer, all are accepted; on Windows capitals do not matter.
 **Adding a command to a simulated shell.** Unix commands are in `unixShell` and PowerShell cmdlets
 in `PS_CMDLETS` (with aliases and parameters) in `js/os/sim/shell.js`. Change the files, processes
 or devices of a system in `js/os/sim/profiles.js`.
+
+## Dutch practice
+
+`dutch/practice.html` is a personal project (listed under "Personal projects" on the home page):
+practice for the Dutch words **de, het, die, dat, deze** and **dit**. The page has four tabs,
+which can be linked to directly (`#cards`, `#fill`, `#rules`, `#words`):
+
+- **Flash cards**: de or het? The back of the card shows the rule of thumb (or that the word is an
+  exception to it) and all forms: *deze/die stoel, het huis dat…, de huizen*.
+- **Fill in**: sentences with one blank and six buttons. Generated from sentence patterns and the
+  word pool (de/het, near and far, relative pronouns, plurals), plus hand-written sentences for
+  *dat* as a conjunction, *dit is / dat zijn*, time expressions and fixed phrases.
+- **Rules**: the explanation, written in the HTML.
+- **Word list**: every noun with its plural and rule, searchable.
+
+Every load draws a new random deck and new sentences. Right and wrong answers are kept in
+`localStorage` only, so "more of my mistakes" can pick difficult words more often.
+
+```
+dutch/practice.html     the page and the rules text
+css/dutch/practice.css  its look
+js/dutch/core.js        helpers: building elements, **bold** text, random sampling, answer stats
+js/dutch/words.js       the word pool: "article word | English | plural", in blocks per kind of noun
+js/dutch/rules.js       which rule of thumb explains a noun's article (-je, -heid, compounds, …)
+js/dutch/phrases.js     hand-written sentences: "sentence with ___ | answer | hint | why"
+js/dutch/sentences.js   sentence patterns per kind of noun, and the exercise types
+js/dutch/app.js         tabs, flash cards, fill in, word list
+```
+
+**Adding words.** Add a line to the right block in `js/dutch/words.js` (check the article on
+woordenlijst.org; leave out nouns that take both). The block decides which sentence patterns the
+word is used in. **Adding sentences**: a line in `js/dutch/phrases.js`, or a pattern in
+`js/dutch/sentences.js` (placeholders are explained at the top of the file).

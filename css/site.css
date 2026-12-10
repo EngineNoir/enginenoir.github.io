@@ -142,6 +142,9 @@ img { max-width: 100%; height: auto; }
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
 }
 
+/* a grid that may hold only one or two cards: keep the cards at their normal width */
+.grid-fill { grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
+
 /* ===================== 4. Header + footer ===================== */
 .site-header {
   position: sticky;
