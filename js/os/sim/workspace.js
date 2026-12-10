@@ -3,6 +3,7 @@
  *
  *   OS.sim.workspace({ key, system, choose, missions, wide, onSystem })
  *       one computer, with buttons to choose the system and to start again, and the missions
+ *       (missions: true for all of them, or a list of mission ids)
  *   OS.sim.compare({ left, right, onChange })
  *       two computers side by side, with one list of missions for both
  *   OS.sim.cleanup()
@@ -39,7 +40,7 @@ OS.sim = OS.sim || {};
       desktop = track(OS.sim.desktop(machine));
       OS.fill(holder, desktop.el);
       if (missions) {
-        panel = track(OS.sim.missionPanel([machine]));
+        panel = track(OS.sim.missionPanel([machine], Array.isArray(missions) ? missions : null));
         OS.fill(side, panel.el);
       }
     }

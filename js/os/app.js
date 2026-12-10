@@ -14,6 +14,7 @@
  *   { p: text }                         a paragraph (see OS.rich for the markup)
  *   { list: [text, ...], ordered }      a list
  *   { note: text, kind, title }         a box; kind: key | careful | example | think | tip
+ *                                       (kind and title may also be inside the text object)
  *   { table: { caption, head: [...], rows: [[...], ...] } }
  *   { widget: name, title, options, tryThis: [text, ...] }   an interactive widget (js/os/widgets/)
  *   { desktop: system, title, missions, tryThis }            a simulated computer (js/os/sim/)
@@ -54,11 +55,13 @@ window.OS = window.OS || {};
     if (b.p) return OS.el("p", null, OS.rich(b.p));
     if (b.list) return OS.el(b.ordered ? "ol" : "ul", { class: "os-list" }, b.list.map((x) => OS.el("li", null, OS.rich(x))));
     if (b.note) {
-      const kind = b.kind || "key";
+      // kind and title may sit next to the text or inside it: { note: { kind, title, en, nl } }
+      const kind = b.kind || b.note.kind || "key";
+      const title = b.title || b.note.title;
       return OS.el(
         "aside",
         { class: "os-note is-" + kind },
-        OS.el("p", { class: "os-note-title", text: b.title ? OS.L(b.title) : OS.t(NOTE_TITLES[kind]) }),
+        OS.el("p", { class: "os-note-title", text: title ? OS.L(title) : OS.t(NOTE_TITLES[kind]) }),
         (Array.isArray(b.note) ? b.note : [b.note]).map((x) => OS.el("p", null, OS.rich(x)))
       );
     }
@@ -76,7 +79,7 @@ window.OS = window.OS || {};
         cls: "is-desktop",
       });
     }
-    if (b.quiz) return OS.panel({ title: b.title, body: OS.widgets.quiz({ questions: b.quiz }), cls: "is-quiz", badge: OS.t("quizBadge") });
+    if (b.quiz) return OS.panel({ title: b.title || OS.t("quizTitle"), body: OS.widgets.quiz({ questions: b.quiz }), cls: "is-quiz", badge: OS.t("quizBadge") });
     if (b.commands) return OS.panel({ title: b.title, body: OS.widgets.commands({ tasks: b.commands }), cls: "is-commands", badge: OS.t("cmdBadge") });
     return null;
   }

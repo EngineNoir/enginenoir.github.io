@@ -19,6 +19,7 @@ OS.addText({
   think: { en: "Think about it", nl: "Denk na" },
   tip: { en: "Tip", nl: "Tip" },
   quizBadge: { en: "Quiz", nl: "Quiz" },
+  quizTitle: { en: "Check yourself", nl: "Test jezelf" },
   quizCheck: { en: "Check", nl: "Controleer" },
   quizRight: { en: "Right!", nl: "Goed!" },
   quizWrong: { en: "Not quite.", nl: "Niet helemaal." },

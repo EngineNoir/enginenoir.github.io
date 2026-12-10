@@ -4,7 +4,7 @@
  * kill, …) and checks whether that completes it.
  *
  *   OS.sim.MISSIONS                       the list: { id, text, hint: { linux, windows, macos }, done(action, machine) }
- *   OS.sim.missionPanel(machines, names)  the checklist; with two machines it has a column for each
+ *   OS.sim.missionPanel(machines, only)   the checklist (only: a list of ids, or all); with two machines a column for each
  */
 window.OS = window.OS || {};
 OS.sim = OS.sim || {};
@@ -117,8 +117,8 @@ OS.sim = OS.sim || {};
   });
 
   /* machines: one or two; the panel keeps itself up to date. */
-  OS.sim.missionPanel = function (machines) {
-    const items = OS.sim.MISSIONS;
+  OS.sim.missionPanel = function (machines, only) {
+    const items = only ? OS.sim.MISSIONS.filter((m) => only.includes(m.id)) : OS.sim.MISSIONS;
     const count = OS.el("p", { class: "os-m-count" });
     const marks = machines.map(() => ({}));
     const list = OS.el(
