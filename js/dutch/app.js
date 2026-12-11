@@ -1,10 +1,12 @@
 /*
  * js/dutch/app.js: the Dutch practice page (dutch/practice.html).
  *
- *   tabs      Flash cards · Fill in · Rules · Word list (the tab is kept in the address: #cards …)
+ *   tabs      Flash cards · Fill in · Rules · Word list · Feedback (the tab is kept in the address: #cards …)
+ *             #rules/<article id> opens a rule; #cards/<kind> and #fill/<type> start practice of one part
  *   cards     de or het? for a random deck of nouns; the back shows the rule and all forms
  *   fill      sentences with one blank: de / het / deze / dit / die / dat
  *   words     the whole word pool, searchable
+ *   feedback  what went well and what to practise (feedback.js); progress is saved to a file only
  *
  * Every load (and every "New deck" / "New sentences") draws a new random selection.
  */
@@ -12,13 +14,15 @@
   const { el, fill, rich, button } = DU;
   const $ = (id) => document.getElementById(id);
   const CHOICES = ["de", "het", "deze", "dit", "die", "dat"];
+  let answered = 0;
 
   /* ---------- tabs ---------- */
-  const TABS = ["cards", "fill", "rules", "words"];
+  const TABS = ["cards", "fill", "rules", "words", "feedback"];
   let current = "cards";
   const shown = {};
 
-  function showTab(name, focus) {
+  function showTab(address, focus) {
+    let [name, sub] = String(address).split("/");
     if (!TABS.includes(name)) name = "cards";
     current = name;
     for (const t of TABS) {
@@ -33,6 +37,25 @@
     if (!shown[name]) {
       shown[name] = true;
       if (name === "words") words.render();
+    }
+    if (name === "feedback") DU.drawFeedback($("feedback-view"));
+    if (sub) openPart(name, sub);
+  }
+
+  /* a link from the feedback tab: one rule, or practice of one kind of word or sentence */
+  function openPart(name, sub) {
+    if (name === "rules") {
+      const target = document.getElementById(sub);
+      if (target) {
+        target.scrollIntoView({ block: "start" });
+        target.focus({ preventScroll: true });
+      }
+    } else if (name === "cards" && [...$("cards-kind").options].some((o) => o.value === sub)) {
+      $("cards-kind").value = sub;
+      cards.fresh();
+    } else if (name === "fill" && DU.TYPES.some((t) => t.id === sub)) {
+      $("fill-types").querySelectorAll("input").forEach((x) => (x.checked = x.value === sub));
+      fillin.fresh();
     }
   }
 
@@ -113,6 +136,9 @@
       const ok = art === n.art;
       ok ? this.right++ : (this.wrong++, this.mistakes.push(n));
       DU.stats.add("card:" + n.word, ok);
+      const key = "card-" + ++answered; // every answer is one item in the progress record
+      if (art === "?") DU.record.helped(DU.cardSkill(n), { item: key });
+      DU.record.attempt(DU.cardSkill(n), ok, { item: key });
       this.render();
     },
     next() {
@@ -190,7 +216,8 @@
       const items = [];
       const seen = new Set();
       for (let tries = 0; items.length < size && tries < size * 20; tries++) {
-        const item = DU.pick(types).make(weight);
+        const type = DU.pick(types);
+        const item = Object.assign(type.make(weight), { type: type.id });
         const key = item.before + "|" + item.after;
         if (seen.has(key)) continue;
         seen.add(key);
@@ -209,6 +236,7 @@
       const ok = word === item.answer;
       ok ? this.right++ : (this.wrong++, this.mistakes.push(item));
       DU.stats.add(item.id, ok);
+      DU.record.attempt(DU.fillSkill(item.type), ok, { item: "fill-" + ++answered });
       this.render();
     },
     next() {
@@ -314,11 +342,10 @@
     $("fill-types").addEventListener("change", () => fillin.fresh());
     $("words-search").addEventListener("input", () => words.render());
     $("words-art").addEventListener("change", () => words.render());
-    $("stats-reset").addEventListener("click", (e) => {
-      DU.stats.reset();
-      words.render();
-      e.target.textContent = "Forgotten";
-    });
+    $("du-progress").append(Progress.bar(DU.record, { feedbackHref: "#feedback", row: true, onLoad: () => {
+      if (current === "feedback") DU.drawFeedback($("feedback-view"));
+      if (shown.words) words.render();
+    } }));
 
     document.addEventListener("keydown", (e) => {
       if (typing(e)) return;

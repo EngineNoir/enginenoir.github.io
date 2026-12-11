@@ -3,9 +3,10 @@
  * (hash routing, so it works on GitHub Pages without a server):
  *
  *   #/                       start page: all topics
- *   #/topic/<id>             a topic (js/os/content/*.js)
+ *   #/topic/<id>             a topic (js/os/content/*.js); #/topic/<id>/<element id> opens it at a part
  *   #/desktop/<system>       the desktop simulator, full width (linux, windows or macos)
  *   #/compare/<left>/<right> two simulated computers side by side
+ *   #/feedback               what went well and what to practise (feedback.js)
  *
  * A topic is { id, title, minutes, summary, intro, blocks: [...] }; all texts are { en, nl }.
  * Block types (one key says which):
@@ -40,13 +41,15 @@ window.OS = window.OS || {};
         "ul",
         { class: "os-nav-main os-nav-end" },
         OS.el("li", null, link("#/desktop", OS.t("navDesktop"))),
-        OS.el("li", null, link("#/compare", OS.t("navCompare")))
-      )
+        OS.el("li", null, link("#/compare", OS.t("navCompare"))),
+        OS.el("li", null, link("#/feedback", OS.t("navFeedback")))
+      ),
+      Progress.bar(OS.progress, { feedbackHref: "#/feedback", onLoad: redraw })
     );
   }
 
   /* ------------------------------------------------------------ blocks */
-  const slug = (text) => "sec-" + String(OS.L(text)).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const slug = (OS.slug = (text) => "sec-" + String(OS.L(text)).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
   const NOTE_TITLES = { key: "keyIdea", careful: "careful", example: "example", think: "think", tip: "tip" };
 
   function block(b, topicId, index) {
@@ -79,8 +82,9 @@ window.OS = window.OS || {};
         cls: "is-desktop",
       });
     }
-    if (b.quiz) return OS.panel({ title: b.title || OS.t("quizTitle"), body: OS.widgets.quiz({ questions: b.quiz }), cls: "is-quiz", badge: OS.t("quizBadge") });
-    if (b.commands) return OS.panel({ title: b.title, body: OS.widgets.commands({ tasks: b.commands }), cls: "is-commands", badge: OS.t("cmdBadge") });
+    // quizzes and command tables report to OS.progress (feedback.js); their id is a link target
+    if (b.quiz) return OS.panel({ id: `quiz-${index}`, title: b.title || OS.t("quizTitle"), body: OS.widgets.quiz({ questions: b.quiz, skill: topicId, key: `${topicId}:${index}` }), cls: "is-quiz", badge: OS.t("quizBadge") });
+    if (b.commands) return OS.panel({ id: `commands-${index}`, title: b.title, body: OS.widgets.commands({ tasks: b.commands, skill: topicId, key: `${topicId}:${index}` }), cls: "is-commands", badge: OS.t("cmdBadge") });
     return null;
   }
 
@@ -199,14 +203,30 @@ window.OS = window.OS || {};
     else if (page === "topic") topicView(parts[1]);
     else if (page === "desktop") desktopView(parts[1]);
     else if (page === "compare") compareView(parts[1], parts[2]);
+    else if (page === "feedback") OS.feedbackPage(view, redraw);
     else notFound();
     buildNav("#/" + (page === "topic" ? `topic/${parts[1]}` : page));
     nav.classList.remove("is-open");
     toggle.setAttribute("aria-expanded", "false");
-    window.scrollTo(0, 0);
-    view.focus({ preventScroll: true });
+    // #/topic/<id>/<element id>: a link from the feedback page to a section, quiz or command table
+    const target = page === "topic" && parts[2] && document.getElementById(parts[2]);
+    if (target) {
+      target.scrollIntoView({ block: "start" });
+      target.focus({ preventScroll: true });
+    } else {
+      window.scrollTo(0, 0);
+      view.focus({ preventScroll: true });
+    }
     // The language switch keeps you on the same page.
     document.querySelectorAll("a[data-keep-hash]").forEach((a) => (a.href = a.getAttribute("href").split("#")[0] + location.hash));
+  }
+
+  /* after a progress file was loaded: redraw the feedback page (and a topic, to show missions) */
+  function redraw() {
+    if ((location.hash || "").startsWith("#/feedback")) {
+      lastRoute = null;
+      route();
+    }
   }
 
   /* The desktop and compare views change the address themselves (replaceState) when you

@@ -144,10 +144,10 @@ OS.segmented = function ({ label, options, value, onChange }) {
 };
 
 /* A box around an interactive widget: title, the widget, an optional "things to try" list. */
-OS.panel = function ({ title, body, tryThis, cls, badge }) {
+OS.panel = function ({ title, body, tryThis, cls, badge, id }) {
   return OS.el(
     "section",
-    { class: "os-widget " + (cls || "") },
+    { class: "os-widget " + (cls || ""), attrs: id ? { id, tabindex: "-1" } : null },
     title ? OS.el("h3", { class: "os-widget-title" }, OS.el("span", { class: "os-badge", text: badge || OS.t("interactive") }), " ", OS.rich(title)) : null,
     body,
     tryThis && tryThis.length

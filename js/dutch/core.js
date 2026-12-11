@@ -6,7 +6,8 @@
  *   DU.rich(text)                    **bold**, *italic*, `code` → a fragment (no HTML is ever parsed)
  *   DU.shuffle(list), DU.pick(list)  random helpers (Math.random: a new mix on every load)
  *   DU.sample(list, n, weight)       n different items, optionally weighted
- *   DU.stats                         right/wrong counts per item, kept in this browser (localStorage)
+ *   DU.record                        progress, kept in the browser and the progress file (js/shared/progress.js)
+ *   DU.stats                         right/wrong counts per item (in DU.record)
  *   DU.cap(text)                     first letter as a capital
  */
 window.DU = window.DU || {};
@@ -81,39 +82,49 @@ DU.sample = function (list, n, weight) {
     .map((x) => x.item);
 };
 
-/* Right and wrong answers per item, so "focus on my mistakes" can pick difficult words more often. */
-DU.stats = (function () {
-  const KEY = "du-stats-v1";
-  let data = {};
-  try {
-    data = JSON.parse(localStorage.getItem(KEY) || "{}") || {};
-  } catch (e) {
-    data = {};
-  }
-  const save = () => {
+/*
+ * What was done (js/shared/progress.js): kept in this browser's localStorage and in the student's
+ * progress file.
+ *   DU.record.extra.stats   right/wrong counts per item ({ id: [right, wrong] }), for "more of my mistakes"
+ *   skills (feedback.js)    card:<kind of word> and fill:<type of sentence>
+ */
+DU.record = Progress.create({
+  course: "dutch",
+  title: "Dutch practice: de, het, die, dat, deze, dit",
+  // answer counts from before the shared progress store (read once, then removed)
+  migrate() {
     try {
-      localStorage.setItem(KEY, JSON.stringify(data));
+      const old = JSON.parse(Progress.storage.takeOld("du-stats-v1") || "null");
+      return old && typeof old === "object" ? { stats: old } : null;
     } catch (e) {
-      /* private mode: keep it for this visit only */
+      return null;
     }
-  };
+  },
+  mergeExtra(into, inc) {
+    const stats = (into.stats = into.stats || {});
+    for (const [id, row] of Object.entries((inc && inc.stats) || {})) {
+      if (!Array.isArray(row) || row.length !== 2 || !row.every((x) => Number.isInteger(x) && x >= 0)) continue;
+      const mine = stats[id] || [0, 0];
+      stats[id] = [Math.max(mine[0], row[0]), Math.max(mine[1], row[1])];
+    }
+  },
+});
+
+/* Right and wrong answers per item, so "more of my mistakes" can pick difficult words more often. */
+DU.stats = (function () {
+  const data = () => (DU.record.extra.stats = DU.record.extra.stats || {});
   return {
     add(id, ok) {
-      const row = data[id] || [0, 0];
+      const row = data()[id] || [0, 0];
       row[ok ? 0 : 1]++;
-      data[id] = row;
-      save();
+      data()[id] = row;
     },
-    get: (id) => data[id] || [0, 0],
+    get: (id) => data()[id] || [0, 0],
     /* 1 for an unseen item; higher after mistakes, lower after right answers. */
     weight(id) {
-      const [right, wrong] = data[id] || [0, 0];
+      const [right, wrong] = data()[id] || [0, 0];
       return Math.max(0.2, 1 + 3 * wrong - 0.5 * right);
     },
-    difficult: () => Object.entries(data).filter(([, [r, w]]) => w > r).map(([id]) => id),
-    reset() {
-      data = {};
-      save();
-    },
+    difficult: () => Object.entries(data()).filter(([, [r, w]]) => w > r).map(([id]) => id),
   };
 })();

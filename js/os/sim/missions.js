@@ -153,7 +153,7 @@ OS.sim = OS.sim || {};
       items.forEach((mission) => {
         let all = true;
         machines.forEach((m, i) => {
-          const ok = m.missions.has(mission.id);
+          const ok = m.missions.has(mission.id) || Boolean(OS.progress && OS.progress.marked(`mission:${mission.id}:${m.system}`));
           all = all && ok;
           const mark = marks[i][mission.id];
           mark.classList.toggle("is-done", ok);
@@ -170,7 +170,13 @@ OS.sim = OS.sim || {};
     const handlers = machines.map((m) => {
       const fn = (a) => {
         if (m.state !== "running") return;
-        for (const mission of items) if (!m.missions.has(mission.id) && mission.done(a, m)) m.missions.add(mission.id);
+        for (const mission of items) {
+          if (m.missions.has(mission.id) || !mission.done(a, m)) continue;
+          m.missions.add(mission.id);
+          // kept in the progress record (js/os/feedback.js), so a progress file remembers it
+          const mark = `mission:${mission.id}:${m.system}`;
+          if (OS.progress && !OS.progress.marked(mark)) OS.progress.mark(mark);
+        }
         render();
       };
       m.events.on("action", fn);

@@ -59,7 +59,8 @@ window.PY = window.PY || {};
           teacher.problems.push({ file: path, message: PY.t(result.error) });
           continue;
         }
-        const code = /PYP1[ZJ]-[A-Za-z0-9_-]+-[0-9a-f]{8}/.exec(text.replace(/\s+/g, ""))[0];
+        // the same file twice (or a copy) counts once; the code is a Learn Python one or the one of all courses
+        const code = /PYP1[ZJ]-[A-Za-z0-9_-]+-[0-9a-f]{8}|ENP2[ZJ]-[a-z0-9]+-[A-Za-z0-9_-]+-[0-9a-f]{64}/.exec(text.replace(/\s+/g, ""))[0];
         if (teacher.seen.has(code)) continue;
         teacher.seen.add(code);
         teacher.fileCount += 1;

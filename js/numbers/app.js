@@ -3,9 +3,10 @@
  * (hash routing, so it works on GitHub Pages without a server):
  *
  *   #/                 start page: all topics
- *   #/topic/<id>       a topic (js/numbers/content/*.js)
+ *   #/topic/<id>       a topic (js/numbers/content/*.js); #/topic/<id>/<section id> opens it at a section
  *   #/practice?…       the practice generator (widgets/practice.js)
  *   #/tools            converter and calculators
+ *   #/feedback         what went well and what to practise (feedback.js)
  *
  * A topic is { id, title, minutes, summary, intro, blocks: [...] }; all texts are { en, nl }.
  * Block types (one key says which):
@@ -35,12 +36,14 @@ window.NB = window.NB || {};
       NB.el("ul", { class: "nb-nav-main" }, NB.el("li", null, link("#/", NB.t("courseTitle")))),
       NB.el("p", { class: "nb-nav-title", text: NB.t("topics") }),
       NB.el("ol", { class: "nb-nav-topics" }, NB.topics.map((c, i) => NB.el("li", null, link(`#/topic/${c.id}`, [NB.el("span", { class: "nb-nav-num", text: String(i + 1) }), NB.L(c.title)])))),
-      NB.el("ul", { class: "nb-nav-main nb-nav-end" }, NB.el("li", null, link("#/practice", NB.t("navPractice"))), NB.el("li", null, link("#/tools", NB.t("navTools"))))
+      NB.el("ul", { class: "nb-nav-main nb-nav-end" }, NB.el("li", null, link("#/practice", NB.t("navPractice"))), NB.el("li", null, link("#/tools", NB.t("navTools"))), NB.el("li", null, link("#/feedback", NB.t("navFeedback")))),
+      Progress.bar(NB.progress, { feedbackHref: "#/feedback", onLoad: redraw })
     );
   }
 
   /* ------------------------------------------------------------ blocks */
   const slug = (text) => "sec-" + String(NB.L(text)).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  NB.slug = slug;
   const NOTE_TITLES = { key: "keyIdea", careful: "careful", example: "example", think: "think" };
 
   function block(b) {
@@ -185,21 +188,37 @@ window.NB = window.NB || {};
     if (hash === lastRoute) return;
     lastRoute = hash;
     const [path, query] = hash.slice(2).split("?");
-    const [page, id] = path.split("/");
+    const [page, id, section] = path.split("/");
     if (!page) homeView();
     else if (page === "topic") topicView(id);
     else if (page === "practice") {
       document.title = `${NB.t("navPractice")} · ${NB.t("courseTitle")} · EngineNoir`;
       NB.practicePage(view, query);
     } else if (page === "tools") toolsView();
+    else if (page === "feedback") NB.feedbackPage(view);
     else notFound();
-    buildNav("#/" + (page === "practice" ? "practice" : path));
+    buildNav("#/" + (page === "practice" ? "practice" : page === "topic" ? `topic/${id}` : path));
     nav.classList.remove("is-open");
     toggle.setAttribute("aria-expanded", "false");
-    window.scrollTo(0, 0);
-    view.focus({ preventScroll: true });
+    // #/topic/<id>/<section>: a link from the feedback page to one section of a topic
+    const target = page === "topic" && section && document.getElementById(section);
+    if (target) {
+      target.scrollIntoView({ block: "start" });
+      target.focus({ preventScroll: true });
+    } else {
+      window.scrollTo(0, 0);
+      view.focus({ preventScroll: true });
+    }
     // The language switch keeps you on the same page.
     document.querySelectorAll("a[data-keep-hash]").forEach((a) => (a.href = a.getAttribute("href").split("#")[0] + hash));
+  }
+
+  /* after a progress file was loaded: draw the feedback page again (other pages show no progress) */
+  function redraw() {
+    if ((location.hash || "").startsWith("#/feedback")) {
+      lastRoute = null;
+      route();
+    }
   }
 
   /* Links to a heading on the page scroll there without changing the route. */

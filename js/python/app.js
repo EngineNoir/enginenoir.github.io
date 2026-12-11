@@ -3,7 +3,7 @@
  * picks the view from the address (hash routing, so it works on GitHub Pages without a server):
  *
  *   #/                  home
- *   #/lesson/<id>       a lesson
+ *   #/lesson/<id>       a lesson; #/lesson/<id>/<section id> opens it at a section
  *   #/notebooks         guide: cells in VS Code, Colab and Jupyter
  *   #/error-helper      explain an error message pasted from a notebook
  *   #/projects          project ideas, #/project/<id> one project
@@ -81,7 +81,7 @@ window.PY = window.PY || {};
     const hash = location.hash || "#/";
     if (hash === lastRoute && !force) return;
     lastRoute = hash;
-    const [, page, id] = hash.match(/^#\/([\w-]*)\/?([\w-]*)/) || [];
+    const [, page, id, part] = hash.match(/^#\/([\w-]*)\/?([\w-]*)\/?([\w-]*)/) || [];
     switch (page || "") {
       case "":
         PY.views.home(view);
@@ -113,8 +113,16 @@ window.PY = window.PY || {};
     buildNav();
     nav.classList.remove("is-open");
     toggle.setAttribute("aria-expanded", "false");
-    window.scrollTo(0, 0);
-    view.focus({ preventScroll: true });
+    // #/lesson/<id>/<section id>: a link from the feedback to one section of a lesson
+    const target = page === "lesson" && part && document.getElementById(part);
+    if (target) {
+      target.scrollIntoView({ block: "start" });
+      if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
+    } else {
+      window.scrollTo(0, 0);
+      view.focus({ preventScroll: true });
+    }
 
     // The language switch keeps you on the same page.
     document.querySelectorAll("a[data-keep-hash]").forEach((a) => {

@@ -1,5 +1,6 @@
 /*
- * store.js: the student's progress, saved in localStorage on this device only.
+ * store.js: the student's progress, kept in this browser's localStorage (the "python" part of the
+ * store that all courses share: js/shared/progress.js) and in the student's progress file.
  *
  *   PY.store.activity(key)               → { done, attempts, help, ... } for an exercise, Parsons puzzle or prediction
  *   PY.store.setActivity(key, patch)
@@ -21,46 +22,39 @@
 window.PY = window.PY || {};
 
 (function () {
-  const KEY = "py-learn-v1";
+  const COURSE = "python"; // this course's part of the shared store (js/shared/progress.js)
+  const OLD_KEY = "py-learn-v1"; // the store before all courses shared one (read once, then removed)
   const WAIT_DAYS = [0, 0, 1, 3, 7, 16]; // index = box (1..5)
   const today = () => Math.floor(Date.now() / 86400000);
+  const S = Progress.storage;
 
   const empty = PY.progressData.empty;
   const read = () => PY.progressData.view(data);
 
   let data = empty();
-  try {
-    const saved = JSON.parse(localStorage.getItem(KEY) || "null");
-    if (saved && typeof saved === "object") data = Object.assign(empty(), saved);
-  } catch (e) {
-    data = empty();
-  }
-
-  /* "meta": the student's name, and whether there are changes that aren't in a progress file yet. */
-  const META = KEY + "-meta";
-  let meta = { dirty: false, savedAt: 0, name: "" };
-  try {
-    meta = Object.assign(meta, JSON.parse(localStorage.getItem(META) || "null"));
-  } catch (e) {
-    /* no meta yet */
-  }
-  function writeMeta() {
+  const slot = S.slot(COURSE);
+  if (slot && slot.data && typeof slot.data === "object") data = Object.assign(empty(), slot.data);
+  else {
     try {
-      localStorage.setItem(META, JSON.stringify(meta));
+      const old = JSON.parse(S.takeOld(OLD_KEY) || "null");
+      if (old && typeof old === "object") data = Object.assign(empty(), old);
+      const oldMeta = JSON.parse(S.takeOld(OLD_KEY + "-meta") || "null");
+      if (oldMeta && oldMeta.name && !S.name()) S.setName(oldMeta.name);
     } catch (e) {
-      /* storage blocked */
+      data = empty();
     }
   }
+  // parts of progress files that were loaded in another course while this one was closed
+  S.takePending(COURSE).forEach((inc) => PY.progressData.merge(data, inc));
 
   let timer = null;
   function writeNow() {
     clearTimeout(timer);
     timer = null;
-    try {
-      localStorage.setItem(KEY, JSON.stringify(data));
-    } catch (e) {
-      /* storage full or blocked: progress just isn't kept */
-    }
+    const summary = PY.progressData.view(data).summary();
+    S.update((st) => {
+      st.courses[COURSE] = { title: { en: "Learn Python", nl: "Python leren" }, line: PY.t("pfFileSummary", summary), data, at: Date.now() };
+    });
   }
   function save() {
     clearTimeout(timer);
@@ -76,14 +70,22 @@ window.PY = window.PY || {};
   });
 
   const listeners = new Set();
+  const notify = () => listeners.forEach((fn) => fn());
   function changed() {
-    if (!meta.dirty) {
-      meta.dirty = true;
-      writeMeta();
-    }
+    S.update((st) => (st.dirty = true));
     save();
-    listeners.forEach((fn) => fn());
+    notify();
   }
+  // the file of all courses: it takes this course's data from here, and gives a loaded file's part
+  Progress.register(COURSE, {
+    flush: writeNow,
+    absorb(incoming) {
+      PY.progressData.merge(data, incoming);
+      writeNow();
+      notify();
+    },
+  });
+  Progress.onChange(notify); // a file was saved or loaded
 
   PY.store = {
     onChange(fn) {
@@ -209,36 +211,36 @@ window.PY = window.PY || {};
       changed();
     },
 
+    /* progress in this browser that is not in a saved file yet (any course: it is one file) */
     dirty() {
-      return meta.dirty && !this.isEmpty();
+      return S.dirty() && (!this.isEmpty() || Object.keys(S.read().courses).length > 0);
     },
 
     savedAt() {
-      return meta.savedAt;
+      return S.savedAt();
     },
 
     name() {
-      return meta.name || "";
+      return S.name();
     },
 
     setName(name) {
-      meta.name = String(name || "").trim().slice(0, 60);
-      writeMeta();
+      S.setName(name);
     },
 
     markSaved() {
-      meta = { dirty: false, savedAt: Date.now(), name: meta.name };
-      writeMeta();
-      listeners.forEach((fn) => fn());
+      S.markSaved();
+      notify();
     },
 
+    flush: writeNow,
+
     reset() {
+      clearTimeout(timer);
+      timer = null;
       data = empty();
-      meta = { dirty: false, savedAt: 0, name: "" };
-      writeMeta();
-      changed();
-      meta.dirty = false;
-      writeMeta();
+      S.removeSlot(COURSE);
+      notify();
     },
   };
 })();

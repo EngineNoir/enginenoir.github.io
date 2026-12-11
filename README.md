@@ -37,6 +37,10 @@ js/ctf/hud.js              "x/13 flags" counter in the top bar of challenge page
 js/ctf/devtools-demo.js    animated "where do I find it?" clips with browser toggle
 js/ctf/challenges/*.js     the (deliberately obfuscated) challenge scripts
 
+js/shared/progress.js      progress of all courses: in the browser's localStorage, and one hashed .txt file
+js/shared/review.js        the feedback page and progress bar of the courses
+css/shared/progress.css    their look (classes start with pg-)
+
 images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
                            (after changing favicon.svg, raise ?v=2 in the icon links so browsers reload it)
 tools/hash-flags.js        generates verifiers for new flags
@@ -179,6 +183,52 @@ Common changes:
 - **Online sources:** layers 7 (a GitHub profile), 9 (lazarus.day) and 10 (this site's `server`
   header) depend on other websites. If one of them changes, update that layer's answer.
 
+## Progress and feedback in the courses
+
+Every course with exercises (Number systems, Operating systems, How AI learns, SQL murder mysteries,
+Automata, Dutch practice and Learn Python) has a **feedback page**: what the student has done, what
+is going well, what needs more practice (and why: "only 1 of 4 right the first time", "you needed a
+hint for 3 of 5"), and what to do next, with links to the sections to read again and to practice of
+exactly that part. The hardware simulator, the web CTF and the escape room have none.
+
+**Where progress is kept.** Nothing is ever sent to the website (there is no server). While a student
+uses the site, the progress of every course is kept in the browser's localStorage, under one key
+for all courses: `enginenoir-progress-v1` = `{ name, savedAt, dirty, courses: { <course>: { title,
+line, data } }, pending }`. School computers often wipe the browser, so students also save **one
+progress file for all courses** ("Save progress", in any course) and load it next time ("Load
+progress", in any course). Loading adds the file to what the browser has: a course that has no
+progress in this browser gets its part at once; otherwise the part waits under `pending` and is
+merged when that course is opened. Every course shows whether there is progress that is not in a
+saved file yet. Older keys of a course (`py-learn-v1`, `sq-progress-v1`, `du-stats-v1`,
+`au-score-v1`) are read once and removed.
+
+The courses share `js/shared/progress.js` and `js/shared/review.js` (Learn Python keeps its own data
+in its part of the same store and file; see below):
+
+- `Progress.create({ course, title })` gives the record of one course. The course reports answers
+  with `P.attempt(skill, ok, { item })` and hints or solutions with `P.helped(skill, { item })`.
+  A *skill* is a part of the course (an exercise type, a topic, a chapter, a part of SQL);
+  an *item* is one question: only its first answer decides "right the first time".
+- The file `enginenoir-progress-NAME-DATE.txt` holds the name, one readable line per course, and one
+  line `ENP2Z-all-<compressed JSON, base64url>-<SHA-256>`. The SHA-256 (of a fixed text and the data)
+  makes the page refuse a file that was changed or cut off. It is a check, not a lock: progress is
+  for learning, not for a grade.
+- `Progress.reviewPage(P, { skills })` draws the feedback page. Each skill is
+  `{ id, title, read: [{ label, href }], practise: { label, href } }`. Its status: *not tried*;
+  *going well* (at least 3 items, ≥ 80 % right the first time, also lately, help in ≤ 25 %);
+  *needs practice* (< 50 % right the first time, mostly wrong lately, or help in more than half);
+  *almost* in between.
+
+| Course | Feedback page | Skills |
+| --- | --- | --- |
+| Number systems | `#/feedback` | one per exercise type; links to the section above its exercises |
+| Operating systems | `#/feedback` | one per topic (quizzes and command tables); also wrong questions and simulator missions |
+| How AI learns | `#/feedback` | one per chapter (its quiz); also the questions to look at again |
+| SQL murder mysteries | `#/feedback` | one per section of the SQL guide that the steps need; also the steps of each case |
+| Automata | `#/feedback` | one per kind of question of the practice page |
+| Dutch practice | tab `#feedback` | flash cards per kind of word, fill-in sentences per type |
+| Learn Python | `#/progress` | per lesson: exercises, puzzles, predictions and quiz answers that went wrong |
+
 ## Learn Python
 
 `python/learn.html` (English) and `python/learn_nl.html` (Dutch) are a companion to chapter 11
@@ -186,7 +236,7 @@ Common changes:
 shows examples, quizzes, checks their work and helps them review. **The site runs no code at all**:
 it needs no CDN or server, and works on school networks that block them.
 It is one page with a hash router (`#/lesson/loops`, `#/notebooks`, `#/error-helper`, `#/projects`,
-`#/review`, `#/progress`); everything is drawn by JavaScript from the content files.
+`#/review`, `#/progress`, and `#/lesson/<id>/<section id>` to open a lesson at a section); everything is drawn by JavaScript from the content files.
 
 ```
 python/learn(_nl).html          the pages (only the language texts and lang="…" differ)
@@ -196,7 +246,10 @@ css/python/python.css           all styles (classes start with py-)
 js/python/core.js               helpers: language ({ en, nl }), DOM building, mini-markup, downloads, copy
 js/python/text.js               every interface text, in both languages
 js/python/progressdata.js       progress data without a page: mastery, summary, merging, the progress code
-js/python/store.js              progress in localStorage: activities, review boxes, misconceptions, the name
+js/python/store.js              progress (the "python" part of the shared store): activities, review boxes,
+                                misconceptions
+js/python/feedback.js           the feedback on "My progress": going well, needs practice (with links
+                                to the lesson sections), what to do next
 js/python/progressfile.js       save / load progress as a .txt file with a progress code
 js/python/highlight.js          Python syntax highlighting
 js/python/editor.js             read-only code view with highlighting and line marks
@@ -229,18 +282,19 @@ writes `js/python/content/recorded.js` and lists any problem (for example an exa
 `input()` without `runs`). Commit the new `recorded.js`. An example without a recording shows
 "run it in your notebook" instead.
 
-**Saving progress.** Progress is kept in the browser's localStorage, which school computers often
-wipe. Students fill in their name in the save box; *Save progress* then downloads
-`python-progress-NAME-DATE.txt` with their name, a short summary and a progress code:
-`PYP1Z-<compressed JSON with the name, the time and the progress, base64url>-<checksum>`
-(`PYP1J` when the browser cannot compress). *Load progress* accepts the file or the pasted code, rejects damaged
-codes (checksum), and merges: for every activity and question the newest entry wins, so loading
+**Saving progress.** Progress is kept in the browser's localStorage (shared with the other courses,
+see "Progress and feedback in the courses"), which school computers often wipe. Students fill in
+their name in the save box; *Save progress* then downloads the progress file of all courses,
+`enginenoir-progress-NAME-DATE.txt`. Older Learn Python files (`python-progress-NAME-DATE.txt`, code
+`PYP1Z-<compressed JSON, base64url>-<checksum>`) can still be loaded. *Load progress* accepts the
+file or the pasted code, rejects damaged codes, and merges: for every activity and question the newest entry wins, so loading
 never loses work. The menu shows whether there are unsaved changes, and the browser warns before
 closing the page with unsaved progress. The code is not encrypted: it is for convenience, not a
 grade record (a student could make a code by hand).
 
 **Teacher dashboard.** `python/teacher.html` (and `teacher_nl.html`) reads the progress files that
-students hand in: choose a folder, choose files, or drop them on the page. Files are read in the
+students hand in (the file of all courses, of which it shows the Learn Python part, or an older
+Learn Python file): choose a folder, choose files, or drop them on the page. Files are read in the
 browser only; nothing is uploaded or kept, and reloading the page forgets them. The name comes from
 the progress code (or else the file name); files with the same name (ignoring capitals, accents and
 spaces) are combined, newest work first. Files that are not progress files are listed and skipped.
@@ -293,7 +347,8 @@ Common changes:
 networks, training data, kinds of learning, language models, transformers, and the risks and
 controversies of AI. Every demo runs in the browser (the networks are small and really train, with
 backpropagation in `js/ai/nn.js`); nothing is sent anywhere, and the pages load nothing from other
-sites except the fonts. One page with a hash router: `#/` (start), `#/chapter/<id>`, `#/sources`.
+sites except the fonts. One page with a hash router: `#/` (start), `#/chapter/<id>` (and
+`#/chapter/<id>/quiz`), `#/sources`, `#/feedback` (see "Progress and feedback" above).
 
 ```
 ai/learn(_nl).html          the pages (only the language texts and lang="…" differ)
@@ -312,6 +367,7 @@ js/ai/widgets/*.js          the demos: neuron, gradient descent, network trainer
                             positional encoding, transformer diagram, quiz
 js/ai/content/home.js       the start page
 js/ai/content/NN-*.js       the chapters, in order (the order of the <script> tags in the pages)
+js/ai/feedback.js           progress record (AI.progress) and the feedback page
 js/ai/app.js                menu, routing, chapter rendering, source lists, the sources page
 ```
 
@@ -335,7 +391,8 @@ complement, colour codes, ASCII and Unicode (UTF-8, UTF-16). Every topic has the
 that show each step, widgets, and exercises that are checked on the page. Everything runs in the
 browser; nothing is sent anywhere and the pages load nothing from other sites except the fonts.
 One page with a hash router: `#/` (start), `#/topic/<id>`, `#/practice?…` (exercise generator),
-`#/tools` (converter and calculators).
+`#/tools` (converter and calculators), `#/feedback` (see "Progress and feedback" above);
+`#/topic/<id>/<section id>` opens a topic at a section.
 
 ```
 numbers/learn(_nl).html       the pages (only the language texts and lang="…" differ)
@@ -355,6 +412,7 @@ js/numbers/widgets/*.js       counter, place values, clickable bits, converter, 
                               exercise blocks and the practice page
 js/numbers/content/home.js    the start page
 js/numbers/content/NN-*.js    the topics, in order (the order of the <script> tags in the pages)
+js/numbers/feedback.js        progress record (NB.progress), skills and the feedback page
 js/numbers/app.js             menu, routing, topic rendering, the tools page
 ```
 
@@ -381,7 +439,8 @@ device management, memory management, file management, and virtual machines comp
 containers. Everything is simulated in the browser: no real commands run and nothing is sent
 anywhere. The pages load nothing from other sites except the fonts. Routes: `#/` (start),
 `#/topic/<id>`, `#/desktop/<linux|windows|macos>` (one computer with missions, full width) and
-`#/compare/<left>/<right>` (two computers side by side).
+`#/compare/<left>/<right>` (two computers side by side), `#/feedback` (see "Progress and feedback"
+above); `#/topic/<id>/<id of a section, quiz-N or commands-N>` opens a topic at that part.
 
 ```
 os/learn(_nl).html          the pages (only the language texts and lang="…" differ)
@@ -405,6 +464,7 @@ js/os/widgets/*.js          quiz and command exercises, system calls, scheduler,
                             (interrupt and driver tables), memory (page tables), files, virtual
 js/os/content/home.js       the start page
 js/os/content/NN-*.js       the topics, in order (the order of the <script> tags in the pages)
+js/os/feedback.js           progress record (OS.progress) and the feedback page
 js/os/app.js                menu, routing, block rendering
 ```
 
@@ -434,7 +494,9 @@ SQL: it explains, gives the downloads, and checks the answers.
   database (not the case data). Each step links to the sections it needs.
 
 Every step has an answer box, two or three hints (a nudge, the outline of the query, almost the
-whole query) and, after all hints, the option to skip. Progress is kept in `localStorage`.
+whole query) and, after all hints, the option to skip. Progress is kept in the browser and in the
+progress file (see "Progress and feedback" above); `#/feedback` shows which parts of SQL went well,
+and `#/case1/step-3` opens a step.
 
 **Answers are never stored on the site.** `js/sql/answers.js` holds per step
 `PBKDF2-SHA256(normalised answer, "<salt>|<case>|<step>", 150000 iterations)`; `js/sql/check.js`
@@ -452,12 +514,13 @@ sql/data/en|nl/case1|case2/*.csv        the downloads
 css/sql/mystery.css                     the look
 js/sql/core.js                          helpers: elements, **bold**/`code` text, SQL colouring, result tables
 js/sql/text.js                          interface texts (en / nl)
-js/sql/check.js                         answer check (PBKDF2 via crypto.subtle) and progress
+js/sql/check.js                         answer check (PBKDF2 via crypto.subtle) and progress (SQ.record)
 js/sql/answers.js                       the answer hashes (generated)
 js/sql/data-info.js                     the list of files per case: rows, size, columns (generated)
 js/sql/content/home.js                  start page: how it works, importing, relational databases
 js/sql/content/guide.js                 the SQL guide
 js/sql/content/case1.js, case2.js       story, table descriptions, steps, hints, epilogue
+js/sql/feedback.js                      skills (parts of the SQL guide) and the feedback page
 js/sql/app.js                           menu, routing, blocks, steps
 ```
 
@@ -483,7 +546,8 @@ with interactive widgets and a question generator. Everything runs in the browse
   grammar accepts, with an explanation of where each wrong one fails), *write a grammar* (like
   `postcode := number number number number letter letter` with `letter` and `number` given),
   *read an automaton* (with the path through the graph as feedback) and *grammar ⇄ automaton*.
-  Three levels for the grammar questions; the score is kept in `localStorage`.
+  Three levels for the grammar questions; the score counts every answer kept in the browser.
+- **Feedback** (`#/feedback`): see "Progress and feedback" above.
 - **Grammar lab** (`#/lab`): test any grammar on any string, see the position where it fails,
   and let the grammar generate examples.
 
@@ -518,14 +582,16 @@ js/automata/widgets/machines.js      automaton runner, conversion, stack, Turing
 js/automata/widgets/parse.js         expression parser, ambiguity, grammar tester/lab, growth table
 js/automata/widgets/practice.js      the practice page
 js/automata/content/*.js             start page and the seven chapters
+js/automata/feedback.js              progress record (AU.progress) and the feedback page
 js/automata/app.js                   menu, routing, blocks
 ```
 
 ## Dutch practice
 
 `dutch/practice.html` is a personal project (listed under "Personal projects" on the home page):
-practice for the Dutch words **de, het, die, dat, deze** and **dit**. The page has four tabs,
-which can be linked to directly (`#cards`, `#fill`, `#rules`, `#words`):
+practice for the Dutch words **de, het, die, dat, deze** and **dit**. The page has five tabs,
+which can be linked to directly (`#cards`, `#fill`, `#rules`, `#words`, `#feedback`; also
+`#cards/<kind of word>`, `#fill/<type>` and `#rules/rule-<id>`):
 
 - **Flash cards**: de or het? The back of the card shows the rule of thumb (or that the word is an
   exception to it) and all forms: *deze/die stoel, het huis dat…, de huizen*.
@@ -534,18 +600,20 @@ which can be linked to directly (`#cards`, `#fill`, `#rules`, `#words`):
   *dat* as a conjunction, *dit is / dat zijn*, time expressions and fixed phrases.
 - **Rules**: the explanation, written in the HTML.
 - **Word list**: every noun with its plural and rule, searchable.
+- **Feedback**: see "Progress and feedback" above.
 
-Every load draws a new random deck and new sentences. Right and wrong answers are kept in
-`localStorage` only, so "more of my mistakes" can pick difficult words more often.
+Every load draws a new random deck and new sentences. Right and wrong answers are kept in the
+browser (and in the progress file), so "more of my mistakes" can pick difficult words more often.
 
 ```
 dutch/practice.html     the page and the rules text
 css/dutch/practice.css  its look
-js/dutch/core.js        helpers: building elements, **bold** text, random sampling, answer stats
+js/dutch/core.js        helpers: building elements, **bold** text, random sampling, progress record and answer stats
 js/dutch/words.js       the word pool: "article word | English | plural", in blocks per kind of noun
 js/dutch/rules.js       which rule of thumb explains a noun's article (-je, -heid, compounds, …)
 js/dutch/phrases.js     hand-written sentences: "sentence with ___ | answer | hint | why"
 js/dutch/sentences.js   sentence patterns per kind of noun, and the exercise types
+js/dutch/feedback.js    skills and the feedback tab
 js/dutch/app.js         tabs, flash cards, fill in, word list
 ```
 

@@ -38,21 +38,13 @@ PY.TEXT = {
   pfUnsaved: { en: "Not saved yet: save before you close the browser.", nl: "Nog niet opgeslagen: sla op voordat je de browser sluit." },
   pfUnsavedSince: { en: "Changed since you saved at {time}: save again before you close the browser.", nl: "Veranderd sinds je om {time} opsloeg: sla opnieuw op voordat je de browser sluit." },
   pfSavedAt: { en: "Saved at {time}.", nl: "Opgeslagen om {time}." },
-  pfFileTitle: { en: "Learn Python · progress file", nl: "Python leren · voortgangsbestand" },
-  pfFileName: { en: "Name: {name}", nl: "Naam: {name}" },
   pfNameLabel: { en: "Your name", nl: "Je naam" },
   pfNamePlaceholder: { en: "First and last name", nl: "Voor- en achternaam" },
   pfNameNeeded: { en: "Fill in your name first: it goes in the file name, so your teacher knows whose file it is.", nl: "Vul eerst je naam in: die komt in de bestandsnaam, zodat je docent weet van wie het bestand is." },
-  pfFileSaved: { en: "Saved: {date}", nl: "Opgeslagen: {date}" },
   pfFileSummary: {
     en: "Lessons opened: {started} of {lessons} · exercises solved: {solved} of {exercises} · quiz questions right: {right} of {questions}",
     nl: "Lessen geopend: {started} van {lessons} · opdrachten opgelost: {solved} van {exercises} · quizvragen goed: {right} van {questions}",
   },
-  pfFileHowTo: {
-    en: "Next time, open Learn Python and choose \"Load progress\" in the menu, then pick this file.",
-    nl: "Open de volgende keer Python leren, kies \"Voortgang laden\" in het menu en kies dit bestand.",
-  },
-  pfFileDontEdit: { en: "Don't change the code below, or it can't be loaded any more.", nl: "Verander de code hieronder niet, anders kan hij niet meer geladen worden." },
   pfLoaded: {
     en: "Progress loaded: {solved} of {exercises} exercises solved, {right} quiz questions right.",
     nl: "Voortgang geladen: {solved} van {exercises} opdrachten opgelost, {right} quizvragen goed.",
@@ -402,12 +394,13 @@ PY.TEXT = {
   },
   saveTitle: { en: "Save and load your progress", nl: "Voortgang opslaan en laden" },
   saveIntro: {
-    en: "Your progress is kept in this browser only, and school computers often wipe it when you log out. **Save progress** downloads a small `.txt` file: keep it (on your drive, a USB stick or in your mail) and load it at the start of your next session. Loading adds the file to what's on the page, so nothing gets lost. Your teacher may ask you to hand in this file: it holds the name you filled in.",
-    nl: "Je voortgang wordt alleen in deze browser bewaard, en schoolcomputers wissen die vaak als je uitlogt. **Voortgang opslaan** downloadt een klein `.txt`-bestand: bewaar het (op je schijf, een USB-stick of in je mail) en laad het aan het begin van je volgende sessie. Laden voegt het bestand toe aan wat er al op de pagina staat, dus er gaat niets verloren. Je docent kan vragen dit bestand in te leveren: het bevat de naam die je invulde.",
+    en: "Your progress is kept in this browser only, and school computers often wipe it when you log out. **Save progress** downloads a small `.txt` file with your progress in all courses of this site: keep it (on your drive, a USB stick or in your mail) and load it at the start of your next session. Loading adds the file to what's on the page, so nothing gets lost. Your teacher may ask you to hand in this file: it holds the name you filled in.",
+    nl: "Je voortgang wordt alleen in deze browser bewaard, en schoolcomputers wissen die vaak als je uitlogt. **Voortgang opslaan** downloadt een klein `.txt`-bestand met je voortgang in alle cursussen van deze site: bewaar het (op je schijf, een USB-stick of in je mail) en laad het aan het begin van je volgende sessie. Laden voegt het bestand toe aan wat er al op de pagina staat, dus er gaat niets verloren. Je docent kan vragen dit bestand in te leveren: het bevat de naam die je invulde.",
   },
   resetTitle: { en: "Start again", nl: "Opnieuw beginnen" },
-  resetProgress: { en: "Reset everything", nl: "Alles wissen" },
-  confirmResetAll: { en: "Delete all progress on this device? (Your saved progress files are not affected.)", nl: "Alle voortgang op dit apparaat wissen? (Je opgeslagen voortgangsbestanden blijven bestaan.)" },
+  resetProgress: { en: "Reset Learn Python", nl: "Python leren wissen" },
+  confirmResetAll: { en: "Delete your Learn Python progress on this device? (Other courses and your saved progress files are not affected.)", nl: "Je voortgang in Python leren op dit apparaat wissen? (Andere cursussen en je opgeslagen voortgangsbestanden blijven bestaan.)" },
+  pfNoPython: { en: "This progress file holds no Learn Python progress.", nl: "Dit voortgangsbestand bevat geen voortgang van Python leren." },
 
   // Notebook export
   nbMakeFile: { en: "make the practice file {name}", nl: "maak het oefenbestand {name}" },

@@ -1,21 +1,27 @@
 /*
  * widgets/quiz.js: questions with feedback.
  *
- *   OS.widgets.quiz({ questions })
+ *   OS.widgets.quiz({ questions, skill, key })
  *     questions: [{ q: text, options: [text, ...], answer: index, explain: text }]
  *     Multiple choice. "Check" marks every question and shows why the answer is right.
  *
- *   OS.widgets.commands({ tasks })
+ *   OS.widgets.commands({ tasks, skill, key })
  *     tasks: [{ task: text, linux: [answers], windows: [answers], macos: [answers] }]
  *     A table: for every task, type the command on each system. The first answer in each list
  *     is shown as the model answer; the others are also accepted. Spaces and capitals do not
  *     matter on Windows (PowerShell ignores capitals); on Linux and macOS capitals do matter.
+ *
+ * skill, key: answers are reported to OS.progress (js/os/feedback.js) as skill <skill> (the topic),
+ * item <key>:<question> (fixed questions: the item is kept in the progress file).
  */
 window.OS = window.OS || {};
 OS.widgets = OS.widgets || {};
 
 (function () {
-  OS.widgets.quiz = function ({ questions }) {
+  const report = (skill, item, ok) => skill && OS.progress && OS.progress.attempt(skill, ok, { item, keep: true });
+  const reportHelp = (skill, item) => skill && OS.progress && OS.progress.helped(skill, { item, keep: true });
+
+  OS.widgets.quiz = function ({ questions, skill, key }) {
     const name = OS.id("quiz");
     const items = questions.map((q, qi) => {
       const feedback = OS.el("p", { class: "os-q-feedback", attrs: { "aria-live": "polite" } });
@@ -43,6 +49,7 @@ OS.widgets = OS.widgets || {};
         }
         const ok = chosen === it.q.answer;
         if (ok) right++;
+        report(skill, `${key}:q${items.indexOf(it)}`, ok);
         OS.fill(it.feedback, OS.el("strong", { text: OS.t(ok ? "quizRight" : "quizWrong") + " " }), it.q.explain ? OS.rich(it.q.explain) : null);
         it.feedback.className = "os-q-feedback " + (ok ? "os-good" : "os-bad");
       }
@@ -59,13 +66,13 @@ OS.widgets = OS.widgets || {};
     return s;
   };
 
-  OS.widgets.commands = function ({ tasks }) {
+  OS.widgets.commands = function ({ tasks, skill, key }) {
     const fields = [];
-    const rows = tasks.map((t) => {
+    const rows = tasks.map((t, ti) => {
       const cells = OS.SYSTEMS.map((system) => {
         const input = OS.el("input", { type: "text", attrs: { "aria-label": `${OS.L(t.task).replace(/[*`]/g, "")}: ${OS.systemName(system)}`, spellcheck: "false", autocomplete: "off", autocapitalize: "off" } });
         const answer = OS.el("span", { class: "os-cmd-answer" });
-        fields.push({ input, answer, accepted: t[system], system });
+        fields.push({ input, answer, accepted: t[system], system, item: `${key}:c${ti}:${system}` });
         return OS.el("td", { dataset: { label: OS.systemName(system) } }, input, answer);
       });
       return OS.el("tr", null, OS.el("th", { attrs: { scope: "row" } }, OS.rich(t.task)), cells);
@@ -78,11 +85,13 @@ OS.widgets = OS.widgets || {};
         f.input.classList.toggle("is-right", Boolean(ok));
         f.input.classList.toggle("is-wrong", Boolean(given) && !ok);
         f.answer.textContent = given && !ok ? OS.t("cmdWrong") : "";
+        if (given) report(skill, f.item, Boolean(ok));
       }
     }
 
     function show() {
       for (const f of fields) {
+        reportHelp(skill, f.item);
         const others = f.accepted.slice(1);
         f.answer.textContent = f.accepted[0] + (others.length ? "   · " + OS.t("cmdAlso", { list: others.join(", ") }) : "");
       }

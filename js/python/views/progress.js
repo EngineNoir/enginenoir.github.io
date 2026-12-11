@@ -1,6 +1,7 @@
 /*
- * progress.js: what you have mastered, which misconceptions keep coming back, how well
- * your confidence matches your answers, and saving/loading progress as a file.
+ * progress.js: feedback (what goes well, what to practise, what next: feedback.js), what you have
+ * mastered, which misconceptions keep coming back, how well your confidence matches your
+ * answers, and saving/loading progress as a file.
  */
 window.PY = window.PY || {};
 PY.views = PY.views || {};
@@ -73,6 +74,7 @@ PY.views.progress = function (view) {
       PY.el("div", null, PY.el("dt", { text: PY.t("statQuestions") }), PY.el("dd", { text: answered ? `${correct} / ${answered}` : "–" })),
       PY.el("div", null, PY.el("dt", { text: PY.t("statDue") }), PY.el("dd", null, PY.el("a", { href: "#/review", text: String(PY.reviewQueue().length) })))
     ),
+    PY.feedbackView(),
     PY.el("h2", { text: PY.t("perLesson") }),
     PY.el(
       "div",
