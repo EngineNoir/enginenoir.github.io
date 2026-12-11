@@ -6,7 +6,7 @@
  * School computers often wipe the browser, so students also save ONE progress file with all
  * courses in it ("Save progress", in any course) and load it next time ("Load progress").
  *
- * Used by numbers, os, ai, sql, automata and dutch through Progress.create; Learn Python keeps its
+ * Used by numbers, os, ai, sql, automata, dutch and pydeep through Progress.create; Learn Python keeps its
  * own data (js/python/store.js) in the same storage and the same file, through Progress.storage.
  *
  *   const P = Progress.create({ course: "numbers", title: { en, nl }, summary?, mergeExtra?, migrate? })
@@ -376,7 +376,14 @@
       clearTimeout(timer);
       timer = null;
       if (P.isEmpty() && !storage.slot(course)) return;
-      storage.setSlot(course, { title: opts.title, line: P.summary(), data });
+      let line;
+      try {
+        line = P.summary();
+      } catch (e) {
+        // a course's own summary may need parts of the course that aren't loaded yet: never lose progress for it
+        line = t("fileSummary", P.totals());
+      }
+      storage.setSlot(course, { title: opts.title, line, data });
     }
     const changed = () => {
       clearTimeout(timer);
@@ -509,7 +516,11 @@
       flush,
     };
     // progress taken from older storage or from pending files: write it to this course's part now
-    if (pending.length || (!slot && !P.isEmpty())) timer = setTimeout(flush, 0); // after the course has finished starting
+    // (after the course has finished starting: wait for all deferred scripts of the page)
+    if (pending.length || (!slot && !P.isEmpty())) {
+      if (doc && doc.readyState === "loading") doc.addEventListener("DOMContentLoaded", () => (timer = setTimeout(flush, 0)), { once: true });
+      else timer = setTimeout(flush, 0);
+    }
     // write what is still waiting when the page is closed or hidden
     if (root.addEventListener) root.addEventListener("pagehide", () => timer && flush());
     if (doc) doc.addEventListener("visibilitychange", () => doc.visibilityState === "hidden" && timer && flush());
