@@ -15,6 +15,7 @@ python/learn(_nl).html     "Learn Python" course next to the Jupyter notebooks (
 ai/learn(_nl).html         "How AI learns": interactive course on neural networks and AI (English / Dutch), see below
 numbers/learn(_nl).html    "Number systems": binary, hex, any base, bits, colours, text (English / Dutch), see below
 sql/mystery(_nl).html      "SQL murder mysteries": two cases with downloadable CSV data (English / Dutch), see below
+automata/learn(_nl).html   "Automata, grammars and Turing machines" course with question generator (English / Dutch), see below
 dutch/practice.html        personal project: practise de/het/die/dat/deze/dit (English interface), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
@@ -463,6 +464,62 @@ js/sql/app.js                           menu, routing, blocks, steps
 **Changing a text or hint**: edit `js/sql/content/`. Hints and step texts must never contain an
 answer. **Changing the data or answers** needs the generator; replacing the CSV files by hand
 makes the answer hashes wrong.
+
+## Automata, grammars and Turing machines
+
+`automata/learn.html` (English) and `automata/learn_nl.html` (Dutch): a course on formal languages,
+with interactive widgets and a question generator. Everything runs in the browser.
+
+- **Seven chapters** (`#/c/<id>`): languages and grammars (notation, derivations, recursion, the
+  Chomsky hierarchy) · finite automata (reading automaton graphs, DFA, NFA, limits) · grammars ⇄
+  automata (right-linear grammars, both conversions) · parsing (stack, parse trees, recursive
+  descent, precedence, ambiguity) · Turing machines (universal machine) · Turing completeness and
+  computability (recursion, Church–Turing, decidable languages, halting problem, busy beavers) ·
+  complexity (big O, parsing speed, P and NP).
+- **Widgets**: an automaton runner (DFA and NFA, highlighted graph), grammar ⇄ automaton
+  conversion, a bracket-checking stack, an expression parser with tokens, parse tree and syntax
+  tree, two trees of an ambiguous grammar, a Turing machine with five programs, a growth table.
+- **Practice** (`#/practice`): new questions every time. *Valid strings* (tick all strings a
+  grammar accepts, with an explanation of where each wrong one fails), *write a grammar* (like
+  `postcode := number number number number letter letter` with `letter` and `number` given),
+  *read an automaton* (with the path through the graph as feedback) and *grammar ⇄ automaton*.
+  Three levels for the grammar questions; the score is kept in `localStorage`.
+- **Grammar lab** (`#/lab`): test any grammar on any string, see the position where it fails,
+  and let the grammar generate examples.
+
+**How grammars are checked.** `js/automata/grammar.js` reads the notation itself (a tokenizer and
+a small parser; nothing is ever passed to `eval` or run as code), turns it into plain rules and
+tests strings with Earley's algorithm, which handles any context-free grammar (also left
+recursion and ambiguity). Limits keep it fast: 4000 characters of grammar, 60 rules, repeats up to
+30, strings up to 120 characters and a budget of steps per check. Whether two context-free
+grammars describe the same language is undecidable, so a student's grammar is compared with the
+reference by testing: strings made by the reference must be accepted, near misses (small changes
+of valid strings that the reference rejects) must be rejected, and strings made by the student's
+grammar must be accepted by the reference. The feedback shows the shortest string that differs.
+
+**Adding a grammar question**: add an entry to `AU.BANK.grammars` in `js/automata/bank.js`
+(`ref` with English names, `given` rules, a description in both languages, extra strings that
+must and must not match). Dutch names come from `AU.BANK.names.nl`. Then run the checks in Node:
+every `pos` string must be accepted and every `neg` string rejected by `ref`.
+
+```
+automata/learn.html, learn_nl.html   the frame (English / Dutch)
+css/automata/automata.css            the look, also of the SVG graphs and trees
+js/automata/core.js                  helpers: elements, SVG, **bold**/`code` text, grammar colouring, random
+js/automata/text.js                  interface texts and error messages (en / nl)
+js/automata/grammar.js               grammar notation, Earley recognizer, generator, near misses, comparing
+js/automata/automaton.js             DFA/NFA, running, grammar ⇄ automaton conversion
+js/automata/turing.js                Turing machine and its example programs
+js/automata/bank.js                  formats, automata and conversion examples for the questions
+js/automata/questions.js             the question generator (pure, testable in Node)
+js/automata/widgets/graph.js         draws an automaton (SVG)
+js/automata/widgets/tree.js          draws a parse tree or syntax tree (SVG)
+js/automata/widgets/machines.js      automaton runner, conversion, stack, Turing machine
+js/automata/widgets/parse.js         expression parser, ambiguity, grammar tester/lab, growth table
+js/automata/widgets/practice.js      the practice page
+js/automata/content/*.js             start page and the seven chapters
+js/automata/app.js                   menu, routing, blocks
+```
 
 ## Dutch practice
 

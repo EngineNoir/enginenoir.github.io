@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: scripts only come from this site; nothing is loaded from other
+      sites except the fonts; no connections, no plugins. Everything runs in the browser.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Automaten, grammatica's en Turingmachines · EngineNoir</title>
+    <meta name="description" content="Leer hoe grammatica's, eindige automaten, parsers en Turingmachines werken, met interactieve automaatgrafen, ontleedbomen en een Turingmachine, en oefen met een vragengenerator." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="alternate" hreflang="en" href="learn.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/automata/automata.css" />
+  </head>
+
+  <!--
+    Automaten, grammatica's en Turingmachines (nl). The other language: learn.html
+    This page only holds the frame. Everything inside #au-view is drawn by js/automata/app.js from
+    js/automata/content/. See README.md, "Automata, grammars and Turing machines".
+  -->
+  <body data-site="EngineNoir">
+    <a class="skip-link" href="#au-view">Naar de inhoud</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">EngineNoir</a>
+        <nav class="site-nav" aria-label="Hoofdmenu">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="learn.html" hreflang="en" lang="en" data-keep-hash>English</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="au-app container">
+      <nav id="au-nav" class="au-nav" aria-label="Cursusmenu"></nav>
+      <div id="au-view" class="au-view" tabindex="-1">
+        <noscript><p>Deze pagina heeft JavaScript nodig.</p></noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Alles draait in je browser: grammatica's worden door deze pagina zelf gelezen en nooit als code uitgevoerd.</p>
+      </div>
+    </footer>
+
+    <script src="../js/automata/core.js" defer></script>
+    <script src="../js/automata/text.js" defer></script>
+    <script src="../js/automata/grammar.js" defer></script>
+    <script src="../js/automata/automaton.js" defer></script>
+    <script src="../js/automata/turing.js" defer></script>
+    <script src="../js/automata/bank.js" defer></script>
+    <script src="../js/automata/questions.js" defer></script>
+    <script src="../js/automata/widgets/graph.js" defer></script>
+    <script src="../js/automata/widgets/tree.js" defer></script>
+    <script src="../js/automata/widgets/machines.js" defer></script>
+    <script src="../js/automata/widgets/parse.js" defer></script>
+    <script src="../js/automata/widgets/practice.js" defer></script>
+    <script src="../js/automata/content/home.js" defer></script>
+    <script src="../js/automata/content/01-languages.js" defer></script>
+    <script src="../js/automata/content/02-automata.js" defer></script>
+    <script src="../js/automata/content/03-conversion.js" defer></script>
+    <script src="../js/automata/content/04-parsing.js" defer></script>
+    <script src="../js/automata/content/05-turing.js" defer></script>
+    <script src="../js/automata/content/06-computability.js" defer></script>
+    <script src="../js/automata/content/07-complexity.js" defer></script>
+    <script src="../js/automata/app.js" defer></script>
+  </body>
+</html>
