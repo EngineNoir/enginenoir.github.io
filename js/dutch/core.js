@@ -6,7 +6,7 @@
  *   DU.rich(text)                    **bold**, *italic*, `code` → a fragment (no HTML is ever parsed)
  *   DU.shuffle(list), DU.pick(list)  random helpers (Math.random: a new mix on every load)
  *   DU.sample(list, n, weight)       n different items, optionally weighted
- *   DU.record                        progress of this visit, saved to a file (js/shared/progress.js)
+ *   DU.record                        progress, kept in the browser and the progress file (js/shared/progress.js)
  *   DU.stats                         right/wrong counts per item (in DU.record)
  *   DU.cap(text)                     first letter as a capital
  */
@@ -83,14 +83,23 @@ DU.sample = function (list, n, weight) {
 };
 
 /*
- * What was done on this visit (js/shared/progress.js): kept in memory only, saved to and loaded
- * from a progress file by the student. Nothing is written to the browser.
+ * What was done (js/shared/progress.js): kept in this browser's localStorage and in the student's
+ * progress file.
  *   DU.record.extra.stats   right/wrong counts per item ({ id: [right, wrong] }), for "more of my mistakes"
  *   skills (feedback.js)    card:<kind of word> and fill:<type of sentence>
  */
 DU.record = Progress.create({
   course: "dutch",
   title: "Dutch practice: de, het, die, dat, deze, dit",
+  // answer counts from before the shared progress store (read once, then removed)
+  migrate() {
+    try {
+      const old = JSON.parse(Progress.storage.takeOld("du-stats-v1") || "null");
+      return old && typeof old === "object" ? { stats: old } : null;
+    } catch (e) {
+      return null;
+    }
+  },
   mergeExtra(into, inc) {
     const stats = (into.stats = into.stats || {});
     for (const [id, row] of Object.entries((inc && inc.stats) || {})) {

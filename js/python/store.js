@@ -1,6 +1,6 @@
 /*
- * store.js: the student's progress, kept in the page's memory only (never in the browser's storage).
- * It is kept between visits by saving it to a progress file (progressfile.js) and loading it again.
+ * store.js: the student's progress, kept in this browser's localStorage (the "python" part of the
+ * store that all courses share: js/shared/progress.js) and in the student's progress file.
  *
  *   PY.store.activity(key)               → { done, attempts, help, ... } for an exercise, Parsons puzzle or prediction
  *   PY.store.setActivity(key, patch)
@@ -22,23 +22,70 @@
 window.PY = window.PY || {};
 
 (function () {
+  const COURSE = "python"; // this course's part of the shared store (js/shared/progress.js)
+  const OLD_KEY = "py-learn-v1"; // the store before all courses shared one (read once, then removed)
   const WAIT_DAYS = [0, 0, 1, 3, 7, 16]; // index = box (1..5)
   const today = () => Math.floor(Date.now() / 86400000);
+  const S = Progress.storage;
 
   const empty = PY.progressData.empty;
   const read = () => PY.progressData.view(data);
 
-  // Everything lives in this page's memory only: nothing is written to the browser. Closing the
-  // page forgets what was not saved to a progress file (progressfile.js warns before closing).
   let data = empty();
-  // "meta": the student's name, and whether there are changes that aren't in a progress file yet.
-  let meta = { dirty: false, savedAt: 0, name: "" };
+  const slot = S.slot(COURSE);
+  if (slot && slot.data && typeof slot.data === "object") data = Object.assign(empty(), slot.data);
+  else {
+    try {
+      const old = JSON.parse(S.takeOld(OLD_KEY) || "null");
+      if (old && typeof old === "object") data = Object.assign(empty(), old);
+      const oldMeta = JSON.parse(S.takeOld(OLD_KEY + "-meta") || "null");
+      if (oldMeta && oldMeta.name && !S.name()) S.setName(oldMeta.name);
+    } catch (e) {
+      data = empty();
+    }
+  }
+  // parts of progress files that were loaded in another course while this one was closed
+  S.takePending(COURSE).forEach((inc) => PY.progressData.merge(data, inc));
+
+  let timer = null;
+  function writeNow() {
+    clearTimeout(timer);
+    timer = null;
+    const summary = PY.progressData.view(data).summary();
+    S.update((st) => {
+      st.courses[COURSE] = { title: { en: "Learn Python", nl: "Python leren" }, line: PY.t("pfFileSummary", summary), data, at: Date.now() };
+    });
+  }
+  function save() {
+    clearTimeout(timer);
+    timer = setTimeout(writeNow, 150);
+  }
+  // Write what is still waiting when the page is closed, reloaded or hidden.
+  const flush = () => {
+    if (timer) writeNow();
+  };
+  window.addEventListener("pagehide", flush);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") flush();
+  });
 
   const listeners = new Set();
+  const notify = () => listeners.forEach((fn) => fn());
   function changed() {
-    meta.dirty = true;
-    listeners.forEach((fn) => fn());
+    S.update((st) => (st.dirty = true));
+    save();
+    notify();
   }
+  // the file of all courses: it takes this course's data from here, and gives a loaded file's part
+  Progress.register(COURSE, {
+    flush: writeNow,
+    absorb(incoming) {
+      PY.progressData.merge(data, incoming);
+      writeNow();
+      notify();
+    },
+  });
+  Progress.onChange(notify); // a file was saved or loaded
 
   PY.store = {
     onChange(fn) {
@@ -111,6 +158,7 @@ window.PY = window.PY || {};
     setDraft(key, code) {
       if (code == null) delete data.drafts[key];
       else data.drafts[key] = code;
+      save();
     },
 
     project(id) {
@@ -124,6 +172,7 @@ window.PY = window.PY || {};
 
     visit(lessonId) {
       data.visited[lessonId] = Date.now();
+      save();
     },
 
     visited(lessonId) {
@@ -162,32 +211,36 @@ window.PY = window.PY || {};
       changed();
     },
 
+    /* progress in this browser that is not in a saved file yet (any course: it is one file) */
     dirty() {
-      return meta.dirty && !this.isEmpty();
+      return S.dirty() && (!this.isEmpty() || Object.keys(S.read().courses).length > 0);
     },
 
     savedAt() {
-      return meta.savedAt;
+      return S.savedAt();
     },
 
     name() {
-      return meta.name || "";
+      return S.name();
     },
 
     setName(name) {
-      meta.name = String(name || "").trim().slice(0, 60);
+      S.setName(name);
     },
 
     markSaved() {
-      meta = { dirty: false, savedAt: Date.now(), name: meta.name };
-      listeners.forEach((fn) => fn());
+      S.markSaved();
+      notify();
     },
 
+    flush: writeNow,
+
     reset() {
+      clearTimeout(timer);
+      timer = null;
       data = empty();
-      meta = { dirty: false, savedAt: 0, name: "" };
-      changed();
-      meta.dirty = false;
+      S.removeSlot(COURSE);
+      notify();
     },
   };
 })();

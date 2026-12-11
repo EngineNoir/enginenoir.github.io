@@ -37,7 +37,7 @@ js/ctf/hud.js              "x/13 flags" counter in the top bar of challenge page
 js/ctf/devtools-demo.js    animated "where do I find it?" clips with browser toggle
 js/ctf/challenges/*.js     the (deliberately obfuscated) challenge scripts
 
-js/shared/progress.js      progress of the courses: in memory only, saved to / loaded from a hashed .txt file
+js/shared/progress.js      progress of all courses: in the browser's localStorage, and one hashed .txt file
 js/shared/review.js        the feedback page and progress bar of the courses
 css/shared/progress.css    their look (classes start with pg-)
 
@@ -191,22 +191,28 @@ is going well, what needs more practice (and why: "only 1 of 4 right the first t
 hint for 3 of 5"), and what to do next, with links to the sections to read again and to practice of
 exactly that part. The hardware simulator, the web CTF and the escape room have none.
 
-**Nothing is stored in the browser.** Progress is kept in the page's memory only (no localStorage,
-no cookies). Students save it as a `.txt` file ("Save progress") and load it the next time ("Load
-progress"); loading adds the file to what is on the page. The browser warns before closing a page
-with unsaved progress. A progress file can also be handed in to the teacher.
+**Where progress is kept.** Nothing is ever sent to the website (there is no server). While a student
+uses the site, the progress of every course is kept in the browser's localStorage, under one key
+for all courses: `enginenoir-progress-v1` = `{ name, savedAt, dirty, courses: { <course>: { title,
+line, data } }, pending }`. School computers often wipe the browser, so students also save **one
+progress file for all courses** ("Save progress", in any course) and load it next time ("Load
+progress", in any course). Loading adds the file to what the browser has: a course that has no
+progress in this browser gets its part at once; otherwise the part waits under `pending` and is
+merged when that course is opened. Every course shows whether there is progress that is not in a
+saved file yet. Older keys of a course (`py-learn-v1`, `sq-progress-v1`, `du-stats-v1`,
+`au-score-v1`) are read once and removed.
 
-The courses share `js/shared/progress.js` and `js/shared/review.js` (Learn Python keeps its own file
-format, because its teacher dashboard reads those files; see below):
+The courses share `js/shared/progress.js` and `js/shared/review.js` (Learn Python keeps its own data
+in its part of the same store and file; see below):
 
 - `Progress.create({ course, title })` gives the record of one course. The course reports answers
   with `P.attempt(skill, ok, { item })` and hints or solutions with `P.helped(skill, { item })`.
   A *skill* is a part of the course (an exercise type, a topic, a chapter, a part of SQL);
   an *item* is one question: only its first answer decides "right the first time".
-- The file holds a few readable lines and one line
-  `ENP1Z-<course>-<compressed JSON, base64url>-<SHA-256>`. The SHA-256 (of a fixed text, the course
-  and the data) makes the page refuse a file that was changed, cut off or belongs to another course.
-  It is a check, not a lock: progress is for learning, not for a grade.
+- The file `enginenoir-progress-NAME-DATE.txt` holds the name, one readable line per course, and one
+  line `ENP2Z-all-<compressed JSON, base64url>-<SHA-256>`. The SHA-256 (of a fixed text and the data)
+  makes the page refuse a file that was changed or cut off. It is a check, not a lock: progress is
+  for learning, not for a grade.
 - `Progress.reviewPage(P, { skills })` draws the feedback page. Each skill is
   `{ id, title, read: [{ label, href }], practise: { label, href } }`. Its status: *not tried*;
   *going well* (at least 3 items, ≥ 80 % right the first time, also lately, help in ≤ 25 %);
@@ -240,7 +246,8 @@ css/python/python.css           all styles (classes start with py-)
 js/python/core.js               helpers: language ({ en, nl }), DOM building, mini-markup, downloads, copy
 js/python/text.js               every interface text, in both languages
 js/python/progressdata.js       progress data without a page: mastery, summary, merging, the progress code
-js/python/store.js              progress in memory only: activities, review boxes, misconceptions, the name
+js/python/store.js              progress (the "python" part of the shared store): activities, review boxes,
+                                misconceptions
 js/python/feedback.js           the feedback on "My progress": going well, needs practice (with links
                                 to the lesson sections), what to do next
 js/python/progressfile.js       save / load progress as a .txt file with a progress code
@@ -275,18 +282,19 @@ writes `js/python/content/recorded.js` and lists any problem (for example an exa
 `input()` without `runs`). Commit the new `recorded.js`. An example without a recording shows
 "run it in your notebook" instead.
 
-**Saving progress.** Progress is kept in the page's memory only: nothing is stored in the browser.
-Students fill in their name in the save box; *Save progress* then downloads
-`python-progress-NAME-DATE.txt` with their name, a short summary and a progress code:
-`PYP1Z-<compressed JSON with the name, the time and the progress, base64url>-<checksum>`
-(`PYP1J` when the browser cannot compress). *Load progress* accepts the file or the pasted code, rejects damaged
-codes (checksum), and merges: for every activity and question the newest entry wins, so loading
+**Saving progress.** Progress is kept in the browser's localStorage (shared with the other courses,
+see "Progress and feedback in the courses"), which school computers often wipe. Students fill in
+their name in the save box; *Save progress* then downloads the progress file of all courses,
+`enginenoir-progress-NAME-DATE.txt`. Older Learn Python files (`python-progress-NAME-DATE.txt`, code
+`PYP1Z-<compressed JSON, base64url>-<checksum>`) can still be loaded. *Load progress* accepts the
+file or the pasted code, rejects damaged codes, and merges: for every activity and question the newest entry wins, so loading
 never loses work. The menu shows whether there are unsaved changes, and the browser warns before
 closing the page with unsaved progress. The code is not encrypted: it is for convenience, not a
 grade record (a student could make a code by hand).
 
 **Teacher dashboard.** `python/teacher.html` (and `teacher_nl.html`) reads the progress files that
-students hand in: choose a folder, choose files, or drop them on the page. Files are read in the
+students hand in (the file of all courses, of which it shows the Learn Python part, or an older
+Learn Python file): choose a folder, choose files, or drop them on the page. Files are read in the
 browser only; nothing is uploaded or kept, and reloading the page forgets them. The name comes from
 the progress code (or else the file name); files with the same name (ignoring capitals, accents and
 spaces) are combined, newest work first. Files that are not progress files are listed and skipped.
@@ -486,7 +494,7 @@ SQL: it explains, gives the downloads, and checks the answers.
   database (not the case data). Each step links to the sections it needs.
 
 Every step has an answer box, two or three hints (a nudge, the outline of the query, almost the
-whole query) and, after all hints, the option to skip. Progress is kept in memory and saved to a
+whole query) and, after all hints, the option to skip. Progress is kept in the browser and in the
 progress file (see "Progress and feedback" above); `#/feedback` shows which parts of SQL went well,
 and `#/case1/step-3` opens a step.
 
@@ -538,7 +546,7 @@ with interactive widgets and a question generator. Everything runs in the browse
   grammar accepts, with an explanation of where each wrong one fails), *write a grammar* (like
   `postcode := number number number number letter letter` with `letter` and `number` given),
   *read an automaton* (with the path through the graph as feedback) and *grammar ⇄ automaton*.
-  Three levels for the grammar questions; the score counts this visit (and loaded progress files).
+  Three levels for the grammar questions; the score counts every answer kept in the browser.
 - **Feedback** (`#/feedback`): see "Progress and feedback" above.
 - **Grammar lab** (`#/lab`): test any grammar on any string, see the position where it fails,
   and let the grammar generate examples.
@@ -594,8 +602,8 @@ which can be linked to directly (`#cards`, `#fill`, `#rules`, `#words`, `#feedba
 - **Word list**: every noun with its plural and rule, searchable.
 - **Feedback**: see "Progress and feedback" above.
 
-Every load draws a new random deck and new sentences. Right and wrong answers are kept in memory
-(and in the progress file), so "more of my mistakes" can pick difficult words more often.
+Every load draws a new random deck and new sentences. Right and wrong answers are kept in the
+browser (and in the progress file), so "more of my mistakes" can pick difficult words more often.
 
 ```
 dutch/practice.html     the page and the rules text

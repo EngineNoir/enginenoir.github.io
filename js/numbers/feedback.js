@@ -1,8 +1,8 @@
 /*
  * feedback.js: progress and the feedback page of "Number systems" (#/feedback).
  *
- * NB.progress is the record of this visit (js/shared/progress.js): kept in memory only, saved to
- * and loaded from a progress file. widgets/practice.js reports every check, hint and solution:
+ * NB.progress is the record of this course (js/shared/progress.js): kept in this browser's
+ * localStorage and in the student's progress file. widgets/practice.js reports every check, hint and solution:
  *
  *   NB.progress.attempt(type, ok, { item })    type: an exercise type of exercises.js
  *   NB.progress.helped(type, { item })

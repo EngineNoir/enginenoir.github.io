@@ -32,12 +32,12 @@
   Object.assign(Progress.TEXT, {
     pageTitle: { en: "Feedback and review", nl: "Feedback en herhaling" },
     pageLead: {
-      en: "What you have done, what is going well, and what to practise next. This page only knows what you did since you opened the course, plus the progress files you loaded.",
-      nl: "Wat je hebt gedaan, wat goed gaat, en wat je nu het best kunt oefenen. Deze pagina weet alleen wat je hebt gedaan sinds je de cursus opende, plus de voortgangsbestanden die je hebt geladen.",
+      en: "What you have done, what is going well, and what to practise next: from what you did in this browser and the progress files you loaded.",
+      nl: "Wat je hebt gedaan, wat goed gaat, en wat je nu het best kunt oefenen: uit wat je in deze browser hebt gedaan en de voortgangsbestanden die je laadde.",
     },
     storageNote: {
-      en: "**Nothing is stored in your browser.** Save your progress file before you close the page, and load it the next time to continue. You can also hand the file in to your teacher.",
-      nl: "**Er wordt niets in je browser bewaard.** Sla je voortgangsbestand op voordat je de pagina sluit, en laad het de volgende keer om verder te gaan. Je kunt het bestand ook inleveren bij je docent.",
+      en: "**Your progress is kept in this browser** while you use the site; nothing is sent to the website. School computers often wipe the browser, so **save your progress file** at the end: one file for all courses. Load it next time to go on, or hand it in to your teacher.",
+      nl: "**Je voortgang wordt in deze browser bewaard** terwijl je de site gebruikt; er wordt niets naar de website gestuurd. Schoolcomputers wissen de browser vaak, dus **sla aan het eind je voortgangsbestand op**: één bestand voor alle cursussen. Laad het de volgende keer om verder te gaan, of lever het in bij je docent.",
     },
     sumItems: { en: "exercises answered", nl: "opgaven beantwoord" },
     sumFirst: { en: "right the first time", nl: "in één keer goed" },

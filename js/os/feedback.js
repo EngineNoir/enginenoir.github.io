@@ -1,8 +1,8 @@
 /*
  * js/os/feedback.js: progress and the feedback page of "Operating systems" (#/feedback).
  *
- * OS.progress is the record of this visit (js/shared/progress.js): in memory only, saved to and
- * loaded from a progress file. Reported by:
+ * OS.progress is the record of this course (js/shared/progress.js): kept in this browser's
+ * localStorage and in the student's progress file. Reported by:
  *   widgets/quiz.js     quiz answers and command tables, skill = the topic id
  *   sim/missions.js     missions done in the simulator, marks "mission:<id>:<system>"
  */

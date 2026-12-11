@@ -11,7 +11,7 @@
  *   SQ.normalise(text)               → the form that is hashed
  *   SQ.checkAnswer(caseId, step, text) → Promise<boolean>   (step counts from 1)
  *   SQ.progress.get(caseId)          → { solved: [steps], skipped: [steps], hints: {step: n} }
- *   SQ.progress.update(caseId, fn)   change it (in memory: see SQ.record below)
+ *   SQ.progress.update(caseId, fn)   change it (kept by SQ.record below)
  *   SQ.progress.reset(caseId)
  */
 window.SQ = window.SQ || {};
@@ -36,8 +36,8 @@ SQ.checkAnswer = async function (caseId, step, text) {
   return hex === expected;
 };
 
-/* Progress of the cases. It is kept in SQ.record (js/shared/progress.js): in memory only, saved to
-   and loaded from a progress file; nothing is written to the browser. */
+/* Progress of the cases. It is kept in SQ.record (js/shared/progress.js): in this browser's
+   localStorage, and in the student's progress file. */
 SQ.record = Progress.create({
   course: "sql",
   title: { en: "SQL murder mysteries", nl: "SQL-moordmysteries" },
@@ -45,6 +45,15 @@ SQ.record = Progress.create({
     const ids = Object.keys(SQ.CASES);
     const parts = ids.map((id, i) => SQ.t("navCase", { n: i + 1 }) + ": " + SQ.t("progress", { done: SQ.progress.get(id).solved.length, total: SQ.CASES[id].steps.length }));
     return parts.join(", ") + ".";
+  },
+  // progress of the cases from before the shared progress store (read once, then removed)
+  migrate() {
+    try {
+      const old = JSON.parse(Progress.storage.takeOld("sq-progress-v1") || "null");
+      return old && typeof old === "object" ? { cases: old } : null;
+    } catch (e) {
+      return null;
+    }
   },
   // a loaded file adds to what was done on the page: steps solved in either count as solved
   mergeExtra(into, inc) {

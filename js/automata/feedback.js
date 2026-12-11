@@ -1,14 +1,18 @@
 /*
  * js/automata/feedback.js: progress and the feedback page of the automata course (#/feedback).
  *
- * AU.progress is the record of this visit (js/shared/progress.js): in memory only, saved to and
- * loaded from a progress file. widgets/practice.js reports every answer:
+ * AU.progress is the record of this course (js/shared/progress.js): kept in this browser's
+ * localStorage and in the student's progress file. widgets/practice.js reports every answer:
  *   AU.progress.attempt(kind, ok, { item })   kind: valid | write | dfa | convert
  *   AU.progress.helped(kind, { item })        "show an answer" in a write question
  */
 (function () {
   const { t, L } = AU;
-  AU.progress = Progress.create({ course: "automata", title: { en: "Automata, grammars and Turing machines", nl: "Automaten, grammatica's en Turingmachines" } });
+  AU.progress = Progress.create({
+    course: "automata",
+    title: { en: "Automata, grammars and Turing machines", nl: "Automaten, grammatica's en Turingmachines" },
+    migrate: () => (Progress.storage.takeOld("au-score-v1"), null), // the old total score has no detail to keep
+  });
 
   Object.assign(AU.TEXT, {
     navFeedback: { en: "Feedback", nl: "Feedback" },

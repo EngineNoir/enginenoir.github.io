@@ -1,30 +1,37 @@
 /*
- * js/shared/progress.js: what a student has done in a course, kept ONLY in the page's memory,
- * and saved to / loaded from a text file that the student keeps. Nothing is written to the
- * browser (no localStorage, no cookies): closing the page forgets everything that was not saved.
+ * js/shared/progress.js: what a student has done in the courses.
  *
- * Used by every course with exercises (numbers, os, ai, sql, automata, dutch). Python has its own
- * progress file (js/python/progressdata.js) because its teacher dashboard reads those files.
+ * Kept in this browser's localStorage while the student uses the site, under ONE key for all
+ * courses ("enginenoir-progress-v1"). Nothing is ever sent to the website: there is no server.
+ * School computers often wipe the browser, so students also save ONE progress file with all
+ * courses in it ("Save progress", in any course) and load it next time ("Load progress").
  *
- *   const P = Progress.create({ course: "numbers", title: { en, nl }, summary?, mergeExtra? })
- *     summary(P) → text: one line about what was done (default: exercises answered, right first time)
- *     mergeExtra(into, incoming): merge P.extra of a loaded file (default: keep what is on the page)
+ * Used by numbers, os, ai, sql, automata and dutch through Progress.create; Learn Python keeps its
+ * own data (js/python/store.js) in the same storage and the same file, through Progress.storage.
+ *
+ *   const P = Progress.create({ course: "numbers", title: { en, nl }, summary?, mergeExtra?, migrate? })
+ *     summary(P) → text      one line about what was done (default: exercises answered, right first time)
+ *     mergeExtra(into, inc)  merge P.extra of a loaded file (default: keep what is on the page)
+ *     migrate() → extra|null progress in an older storage key of this course (read once, then removed)
  *
  *   P.attempt(skill, ok, { item, keep })  an answer. skill: what it practises (e.g. "convert");
  *                                  item: which exercise (several attempts on one item count as one
  *                                  item; only the first attempt decides "right the first time");
- *                                  keep: remember the item itself in the file (fixed questions)
+ *                                  keep: remember the item itself (fixed questions)
  *   P.helped(skill, { item })      a hint or the solution was opened (counted once per item, and
  *                                  only for items that are answered: help ≤ items)
  *   P.item(key)                    → { skill, tries, solved, first, help, at } of a kept item, or null
  *   P.mark(key, value) / P.marked(key)   a free mark (a mission done, a step skipped …)
  *   P.visit(page)                  a page was opened
- *   P.extra                        an object a course may fill with its own data (saved in the file)
+ *   P.extra                        an object a course may fill with its own data (call P.touch() after)
  *   P.onChange(fn)                 called after every change (and after loading a file)
  *   P.save() / P.pick() / P.load(text) / P.reset() / P.dirty() / P.name() / P.setName(name)
  *
- * The file: a few readable lines, then one line with the progress code
- *   ENP1<Z|J>-<course>-<data, base64url>-<SHA-256 of the rest, 64 hex digits>
+ *   Progress.storage               the shared store: slot(course), setSlot(course, slot), meta …
+ *   Progress.saveFile() / Progress.loadFile(text, here) / Progress.fileCode()   the file of all courses
+ *
+ * The file: a few readable lines (one per course), then one line with the progress code
+ *   ENP2<Z|J>-all-<data, base64url>-<SHA-256 of the rest, 64 hex digits>
  * Z: the data are compressed (deflate), J: plain JSON. The hash makes the page refuse a file that
  * was changed or cut off. It is not a lock (the page itself contains everything needed to make a
  * code): progress is for learning, not for a grade.
@@ -38,28 +45,28 @@
 
   /* ---------- texts ---------- */
   const TEXT = {
-    fileTitle: { en: "EngineNoir progress file: {course}", nl: "EngineNoir-voortgangsbestand: {course}" },
+    fileTitle: { en: "EngineNoir progress file", nl: "EngineNoir-voortgangsbestand" },
     fileName: { en: "Name: {name}", nl: "Naam: {name}" },
     fileSaved: { en: "Saved: {date}", nl: "Opgeslagen: {date}" },
-    fileSummary: { en: "Answered: {items} exercises, {first} right the first time.", nl: "Beantwoord: {items} opgaven, {first} in één keer goed." },
-    fileHowTo: { en: "Load this file next time with \"Load progress\" on the course page.", nl: "Laad dit bestand de volgende keer met \"Voortgang laden\" op de cursuspagina." },
+    fileSummary: { en: "{items} exercises answered, {first} right the first time.", nl: "{items} opgaven beantwoord, {first} in één keer goed." },
+    fileHowTo: { en: "One file for all courses. Load it next time with \"Load progress\" in any course.", nl: "Eén bestand voor alle cursussen. Laad het de volgende keer met \"Voortgang laden\" in een van de cursussen." },
     fileDontEdit: { en: "Do not change the code below: the page checks it and refuses a changed file.", nl: "Verander de code hieronder niet: de pagina controleert hem en weigert een veranderd bestand." },
     noCode: { en: "This is not a progress file: no progress code found.", nl: "Dit is geen voortgangsbestand: er staat geen voortgangscode in." },
     damaged: { en: "This progress file was changed or is incomplete (the check does not match). Use the file exactly as it was saved.", nl: "Dit voortgangsbestand is veranderd of niet compleet (de controle klopt niet). Gebruik het bestand precies zoals het is opgeslagen." },
-    otherCourse: { en: "This progress file belongs to another course ({course}).", nl: "Dit voortgangsbestand hoort bij een andere cursus ({course})." },
     oldBrowser: { en: "This browser cannot read compressed progress files. Try a recent Chrome, Edge, Firefox or Safari.", nl: "Deze browser kan gecomprimeerde voortgangsbestanden niet lezen. Probeer een recente Chrome, Edge, Firefox of Safari." },
-    loaded: { en: "Progress loaded. {summary}", nl: "Voortgang geladen. {summary}" },
+    loaded: { en: "Progress loaded: {list}.", nl: "Voortgang geladen: {list}." },
+    loadedNone: { en: "Progress file loaded, but it holds no progress yet.", nl: "Voortgangsbestand geladen, maar er staat nog geen voortgang in." },
     tooBig: { en: "This file is too large to be a progress file.", nl: "Dit bestand is te groot voor een voortgangsbestand." },
     barTitle: { en: "Progress", nl: "Voortgang" },
     save: { en: "Save progress", nl: "Voortgang opslaan" },
     load: { en: "Load progress", nl: "Voortgang laden" },
     feedback: { en: "Feedback", nl: "Feedback" },
     nothing: { en: "Nothing to save yet.", nl: "Nog niets om op te slaan." },
-    unsaved: { en: "Not saved: save before you close the page.", nl: "Niet opgeslagen: sla op voordat je de pagina sluit." },
-    savedAt: { en: "Saved at {time}.", nl: "Opgeslagen om {time}." },
+    unsaved: { en: "Kept in this browser, not yet in your progress file.", nl: "Bewaard in deze browser, nog niet in je voortgangsbestand." },
+    savedAt: { en: "Saved to your progress file at {time}.", nl: "Om {time} in je voortgangsbestand opgeslagen." },
     nameLabel: { en: "Your name (put in the file)", nl: "Je naam (komt in het bestand)" },
-    reset: { en: "Start fresh", nl: "Opnieuw beginnen" },
-    resetConfirm: { en: "Forget all progress on this page? (Your saved files are not changed.)", nl: "Alle voortgang op deze pagina vergeten? (Je opgeslagen bestanden veranderen niet.)" },
+    reset: { en: "Start this course again", nl: "Begin opnieuw aan deze cursus" },
+    resetConfirm: { en: "Forget your progress in this course in this browser? (Other courses and your saved files are not changed.)", nl: "Je voortgang in deze cursus in deze browser vergeten? (Andere cursussen en je opgeslagen bestanden veranderen niet.)" },
   };
   const t = (key, vars) => L(TEXT[key]).replace(/\{(\w+)\}/g, (m, k) => (vars && k in vars ? String(vars[k]) : m));
 
@@ -105,7 +112,7 @@
 
   /* ---------- the progress code ---------- */
   const canZip = typeof CompressionStream === "function" && typeof DecompressionStream === "function";
-  const CODE = /ENP1([ZJ])-([a-z0-9]+)-([A-Za-z0-9_-]+)-([0-9a-f]{64})/;
+  const CODE = /ENP2([ZJ])-([a-z0-9]+)-([A-Za-z0-9_-]+)-([0-9a-f]{64})/;
   const SALT = "EngineNoir progress v1";
   const signature = (kind, course, body) => sha256(`${SALT}|${kind}|${course}|${body}`);
 
@@ -128,16 +135,15 @@
     const json = new TextEncoder().encode(JSON.stringify(payload));
     const kind = canZip ? "Z" : "J";
     const body = toBase64url(canZip ? await pipe(json, new CompressionStream("deflate-raw")) : json);
-    return `ENP1${kind}-${course}-${body}-${signature(kind, course, body)}`;
+    return `ENP2${kind}-${course}-${body}-${signature(kind, course, body)}`;
   }
 
-  /* → { payload } or { error, course } */
-  async function decode(course, text) {
+  /* → { payload } or { error } */
+  async function decode(text) {
     const m = CODE.exec(String(text).replace(/\s+/g, ""));
     if (!m) return { error: "noCode" };
-    const [, kind, fileCourse, body, sum] = m;
-    if (signature(kind, fileCourse, body) !== sum) return { error: "damaged" };
-    if (fileCourse !== course) return { error: "otherCourse", course: fileCourse };
+    const [, kind, course, body, sum] = m;
+    if (signature(kind, course, body) !== sum) return { error: "damaged" };
     try {
       let bytes = fromBase64url(body);
       if (kind === "Z") {
@@ -145,20 +151,185 @@
         bytes = await pipe(bytes, new DecompressionStream("deflate-raw"));
       }
       const payload = JSON.parse(new TextDecoder().decode(bytes));
-      if (!isObject(payload) || !isObject(payload.data)) return { error: "damaged" };
+      if (!isObject(payload) || !isObject(payload.courses)) return { error: "damaged" };
       return { payload };
     } catch (e) {
       return { error: "damaged" };
     }
   }
 
-  /* ---------- the record ---------- */
+  /* ---------- the shared store in localStorage ----------
+   * { name, savedAt, dirty, courses: { <course>: { title, line, data, at } }, pending: { <course>: [data] } }
+   * line: one line about the course (for the file); pending: data of a loaded file for a course
+   * whose page was not open, merged when that course is opened next. Every write reads the store
+   * again first and changes only its own part, so two open courses don't undo each other's work.
+   * If the browser blocks localStorage, the store lives in the page's memory for this visit.
+   */
+  const KEY = "enginenoir-progress-v1";
+  let memory = null;
+  function readStore() {
+    let st = memory;
+    if (!st) {
+      try {
+        st = JSON.parse(root.localStorage.getItem(KEY) || "null");
+      } catch (e) {
+        st = null;
+      }
+    }
+    st = isObject(st) ? st : {};
+    if (!isObject(st.courses)) st.courses = {};
+    if (!isObject(st.pending)) st.pending = {};
+    return st;
+  }
+  function writeStore(st) {
+    try {
+      root.localStorage.setItem(KEY, JSON.stringify(st));
+      memory = null;
+    } catch (e) {
+      memory = st; // storage blocked or full: keep it for this visit
+    }
+  }
+  const storage = {
+    read: readStore,
+    update(fn) {
+      const st = readStore();
+      fn(st);
+      writeStore(st);
+      return st;
+    },
+    slot: (course) => readStore().courses[course] || null,
+    setSlot(course, slot) {
+      storage.update((st) => {
+        st.courses[course] = Object.assign({}, slot, { at: Date.now() });
+        st.dirty = true;
+      });
+    },
+    removeSlot: (course) => storage.update((st) => delete st.courses[course]),
+    takePending(course) {
+      let list = [];
+      storage.update((st) => {
+        list = Array.isArray(st.pending[course]) ? st.pending[course] : [];
+        delete st.pending[course];
+      });
+      return list;
+    },
+    name: () => (typeof readStore().name === "string" ? readStore().name : ""),
+    setName: (n) => storage.update((st) => (st.name = String(n || "").trim().slice(0, 60))),
+    dirty: () => Boolean(readStore().dirty),
+    savedAt: () => Number(readStore().savedAt) || 0,
+    markSaved: () => storage.update((st) => ((st.dirty = false), (st.savedAt = Date.now()))),
+    /* read an older key once (a course's storage before this file existed) and remove it */
+    takeOld(key) {
+      try {
+        const v = root.localStorage.getItem(key);
+        if (v != null) root.localStorage.removeItem(key);
+        return v;
+      } catch (e) {
+        return null;
+      }
+    },
+  };
+
+  /* ---------- the file with all courses ---------- */
+  const here = {}; // course → record open on this page: { absorb(data), flush() }
+  const listeners = new Set(); // anything that shows the saved state (bars, boxes)
+  const notify = () => listeners.forEach((fn) => fn());
+
+  async function fileCode() {
+    Object.values(here).forEach((h) => h.flush());
+    const st = readStore();
+    const courses = {};
+    for (const [c, slot] of Object.entries(st.courses)) if (slot && isObject(slot.data)) courses[c] = { title: slot.title, data: slot.data };
+    return encode("all", { v: 2, name: st.name || "", saved: Date.now(), courses });
+  }
+
+  async function saveFile() {
+    const code = await fileCode();
+    const st = readStore();
+    const now = new Date();
+    const pad = (n) => String(n).padStart(2, "0");
+    const stamp = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+    const name = st.name || "";
+    const lines = Object.values(st.courses).filter((x) => x && x.title).map((x) => `- ${L(x.title)}: ${L(x.line || "")}`);
+    const text = [
+      t("fileTitle"),
+      name ? t("fileName", { name }) : null,
+      t("fileSaved", { date: `${stamp} ${pad(now.getHours())}:${pad(now.getMinutes())}` }),
+      "",
+      ...lines,
+      "",
+      t("fileHowTo"),
+      t("fileDontEdit"),
+      "",
+      code,
+      "",
+    ].filter((x) => x !== null).join("\r\n");
+    download(`enginenoir-progress-${safeName(name) ? safeName(name) + "-" : ""}${stamp}.txt`, text);
+    storage.markSaved();
+    notify();
+  }
+
+  const safeName = (name) => String(name || "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40);
+
+  /*
+   * Load a file of all courses. A course open on this page takes its part at once; for the other
+   * courses the part is stored, or kept as "pending" when the browser already has progress for that
+   * course (merged when it is opened). extraHandlers: { course: fn(data) } for data kept by a page
+   * itself (Learn Python). → { ok, message, courses }
+   */
+  async function loadFile(text, extraHandlers) {
+    const r = await decode(text);
+    if (r.error) return { ok: false, message: t(r.error) };
+    const before = readStore();
+    const wasEmpty = !Object.keys(before.courses).length;
+    const titles = [];
+    const handlers = Object.assign({}, extraHandlers);
+    for (const [c, h] of Object.entries(here)) handlers[c] = (data) => h.absorb(data);
+    for (const [c, part] of Object.entries(r.payload.courses)) {
+      if (!/^[a-z0-9]{1,20}$/.test(c) || !isObject(part) || !isObject(part.data)) continue;
+      if (part.title) titles.push(L(part.title));
+      if (handlers[c]) handlers[c](part.data);
+      else {
+        storage.update((st) => {
+          if (!st.courses[c]) st.courses[c] = { title: part.title, line: "", data: part.data, at: Date.now() };
+          else (st.pending[c] = Array.isArray(st.pending[c]) ? st.pending[c] : []).push(part.data);
+        });
+      }
+    }
+    storage.update((st) => {
+      if (!st.name && typeof r.payload.name === "string") st.name = r.payload.name.trim().slice(0, 60);
+      // only "saved" when the browser had nothing of its own: otherwise the merged progress is newer
+      if (wasEmpty) {
+        st.dirty = false;
+        st.savedAt = Date.now();
+      } else st.dirty = true;
+    });
+    notify();
+    return { ok: true, message: titles.length ? t("loaded", { list: titles.join(", ") }) : t("loadedNone"), courses: Object.keys(r.payload.courses) };
+  }
+
+  /* let the student choose a file; resolves to the result of loadFile (or null) */
+  function pickFile(extraHandlers) {
+    return new Promise((resolve) => {
+      const input = doc.createElement("input");
+      input.type = "file";
+      input.accept = ".txt,text/plain";
+      input.addEventListener("change", async () => {
+        const file = input.files[0];
+        if (!file) return resolve(null);
+        resolve(file.size > 2e6 ? { ok: false, message: t("tooBig") } : await loadFile(await file.text(), extraHandlers));
+      });
+      input.click();
+    });
+  }
+
+  /* ---------- the record of one course ---------- */
   const empty = () => ({ skills: {}, items: {}, marks: {}, visits: {}, extra: {} });
 
   /*
-   * Merging a file into the page: for every item and mark the newest version wins. A skill's counts
-   * cover all its history, so the larger history wins (loading last lesson's file and going on
-   * gives a file that contains both).
+   * Merging: for every item and mark the newest version wins. A skill's counts cover all its
+   * history, so the larger history wins (loading last lesson's file and going on gives a file
+   * that contains both).
    */
   function merge(into, inc) {
     if (!isObject(inc)) return into;
@@ -179,15 +350,39 @@
 
   function create(opts) {
     const course = opts.course;
-    let data = empty();
-    let dirty = false;
-    let savedAt = 0;
-    let name = "";
     const seen = new Map(); // item → { first answered, helped } for items that are not kept
-    const listeners = new Set();
+    let auto = 0;
+    let data = empty();
+
+    function absorb(incoming) {
+      const inc = Object.assign(empty(), isObject(incoming) ? incoming : {});
+      merge(data, inc);
+      if (opts.mergeExtra) opts.mergeExtra(data.extra, isObject(inc.extra) ? inc.extra : {});
+      else if (isObject(inc.extra)) for (const [k, v] of Object.entries(inc.extra)) if (!(k in data.extra)) data.extra[k] = v;
+    }
+
+    // what this browser kept, then files loaded while the course was closed, then older storage
+    const slot = storage.slot(course);
+    if (slot && isObject(slot.data)) absorb(slot.data);
+    const pending = storage.takePending(course);
+    pending.forEach(absorb);
+    if (!slot && opts.migrate) {
+      const extra = opts.migrate();
+      if (isObject(extra)) Object.assign(data.extra, extra);
+    }
+
+    let timer = null;
+    function flush() {
+      clearTimeout(timer);
+      timer = null;
+      if (P.isEmpty() && !storage.slot(course)) return;
+      storage.setSlot(course, { title: opts.title, line: P.summary(), data });
+    }
     const changed = () => {
-      dirty = true;
-      listeners.forEach((fn) => fn());
+      clearTimeout(timer);
+      timer = setTimeout(flush, 150);
+      storage.update((st) => (st.dirty = true));
+      notify();
     };
     const skill = (id) => (data.skills[id] = data.skills[id] || sanitizeSkill({}));
     const stateOf = (key, keep, skillId) => {
@@ -198,7 +393,6 @@
       if (!seen.has(key)) seen.set(key, { tries: 0, solved: false, first: null, help: 0 });
       return seen.get(key);
     };
-    let auto = 0;
 
     const P = {
       course,
@@ -257,7 +451,8 @@
       visit(page) {
         if (!data.visits[page]) {
           data.visits[page] = Date.now();
-          listeners.forEach((fn) => fn());
+          clearTimeout(timer);
+          timer = setTimeout(flush, 150);
         }
       },
       visited: (page) => data.visits[page] || 0,
@@ -275,96 +470,49 @@
         }
         return { items, first, help };
       },
-      /* one line about what was done (in the file and after loading); a course may give its own */
+      /* one line about what was done (in the file); a course may give its own */
       summary: () => (opts.summary ? L(opts.summary(P)) : t("fileSummary", P.totals())),
       isEmpty() {
         return !Object.keys(data.skills).length && !Object.keys(data.marks).length && !Object.keys(data.extra).length;
       },
-      dirty: () => dirty && !P.isEmpty(),
-      savedAt: () => savedAt,
-      name: () => name,
-      setName(n) {
-        name = String(n || "").trim().slice(0, 60);
-      },
+      /* progress in this browser that is not in a saved file yet (any course) */
+      dirty: () => storage.dirty() && Object.keys(storage.read().courses).length > 0,
+      savedAt: storage.savedAt,
+      name: storage.name,
+      setName: storage.setName,
+      /* fn is called after every change, and after a file was saved or loaded */
       onChange(fn) {
         listeners.add(fn);
         return () => listeners.delete(fn);
       },
 
-      async code() {
-        return encode(course, { v: 1, course, name, saved: Date.now(), data });
-      },
-
-      async save() {
-        const now = new Date();
-        const pad = (n) => String(n).padStart(2, "0");
-        const stamp = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
-        const text = [
-          t("fileTitle", { course: L(opts.title) }),
-          name ? t("fileName", { name }) : null,
-          t("fileSaved", { date: `${stamp} ${pad(now.getHours())}:${pad(now.getMinutes())}` }),
-          P.summary(),
-          "",
-          t("fileHowTo"),
-          t("fileDontEdit"),
-          "",
-          await P.code(),
-          "",
-        ].filter((x) => x !== null).join("\r\n");
-        const safe = name.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40);
-        download(`${course}-progress-${safe ? safe + "-" : ""}${stamp}.txt`, text);
-        dirty = false;
-        savedAt = Date.now();
-        listeners.forEach((fn) => fn());
-      },
-
-      async load(text) {
-        const r = await decode(course, text);
-        if (r.error) return { ok: false, message: t(r.error, { course: r.course }) };
-        const wasEmpty = P.isEmpty();
-        const incoming = Object.assign(empty(), r.payload.data);
-        merge(data, incoming);
-        if (opts.mergeExtra) opts.mergeExtra(data.extra, isObject(incoming.extra) ? incoming.extra : {});
-        else if (isObject(incoming.extra)) for (const [k, v] of Object.entries(incoming.extra)) if (!(k in data.extra)) data.extra[k] = v;
-        if (!name && typeof r.payload.name === "string") name = r.payload.name.trim().slice(0, 60);
-        dirty = !wasEmpty;
-        if (wasEmpty) savedAt = Date.now();
-        listeners.forEach((fn) => fn());
-        return { ok: true, message: t("loaded", { summary: P.summary() }) };
-      },
-
-      /* let the student choose a file; resolves to the result of load (or null) */
-      pick() {
-        return new Promise((resolve) => {
-          const input = doc.createElement("input");
-          input.type = "file";
-          input.accept = ".txt,text/plain";
-          input.addEventListener("change", async () => {
-            const file = input.files[0];
-            if (!file) return resolve(null);
-            resolve(file.size > 2e6 ? { ok: false, message: t("tooBig") } : await P.load(await file.text()));
-          });
-          input.click();
-        });
-      },
+      code: fileCode,
+      save: saveFile,
+      load: (text) => loadFile(text),
+      pick: () => pickFile(),
 
       reset() {
+        clearTimeout(timer);
+        timer = null;
         data = empty();
         seen.clear();
-        dirty = false;
-        listeners.forEach((fn) => fn());
+        storage.removeSlot(course);
+        notify();
       },
     };
 
-    // closing or reloading with unsaved progress: the browser asks "Leave the page?"
-    if (root.addEventListener) {
-      root.addEventListener("beforeunload", (e) => {
-        if (P.dirty()) {
-          e.preventDefault();
-          e.returnValue = "";
-        }
-      });
-    }
+    here[course] = {
+      absorb(incoming) {
+        absorb(incoming);
+        flush();
+      },
+      flush,
+    };
+    // progress taken from older storage or from pending files: write it to this course's part now
+    if (pending.length || (!slot && !P.isEmpty())) timer = setTimeout(flush, 0); // after the course has finished starting
+    // write what is still waiting when the page is closed or hidden
+    if (root.addEventListener) root.addEventListener("pagehide", () => timer && flush());
+    if (doc) doc.addEventListener("visibilitychange", () => doc.visibilityState === "hidden" && timer && flush());
     return P;
   }
 
@@ -379,6 +527,9 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
-  root.Progress = { create, encode, decode, sha256, merge, empty, t, L, lang, TEXT, RECENT };
+  /* a page that keeps a course's data itself (Learn Python): { absorb(data), flush() } */
+  const register = (course, handler) => (here[course] = handler);
+
+  root.Progress = { create, register, storage, saveFile, loadFile, pickFile, fileCode, onChange: (fn) => (listeners.add(fn), () => listeners.delete(fn)), encode, decode, sha256, merge, empty, t, L, lang, TEXT, RECENT };
   if (typeof module !== "undefined") module.exports = root.Progress;
 })(typeof window !== "undefined" ? window : globalThis);

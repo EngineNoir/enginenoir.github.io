@@ -7,15 +7,15 @@
  *   dfa      which strings does this automaton accept? (tick all)
  *   convert  which grammar belongs to this automaton, or which automaton to this grammar?
  *
- * Every answer is reported to AU.progress (js/automata/feedback.js): kept in memory only, saved to
- * a progress file by the student. The score above the questions is "right the first time" of all
- * questions answered in this visit.
+ * Every answer is reported to AU.progress (js/automata/feedback.js): kept in this browser and in
+ * the student's progress file. The score above the questions is "right the first time" of all
+ * questions answered.
  */
 (function () {
   const { el, fill, t, L, rich } = AU;
   const W = (AU.WIDGETS = AU.WIDGETS || {});
   const KINDS = ["mixed", "valid", "write", "dfa", "convert"];
-  // the score shown above the questions: all answers of this visit (js/automata/feedback.js)
+  // the score shown above the questions: all answers so far (js/automata/feedback.js)
   const P = () => AU.progress;
   const score = {
     get() {

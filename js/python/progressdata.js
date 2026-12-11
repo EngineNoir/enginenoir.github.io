@@ -18,7 +18,9 @@
  *   PY.progressData.fileName(name, date)   "python-progress-<name>-<YYYY-MM-DD>.txt"
  *   PY.progressData.nameFromFileName(file) the name back from such a file name (or "")
  *
- * The progress code: PYP1Z-<JSON, compressed, base64url>-<checksum>  (PYP1J-…: not compressed)
+ * The progress code: PYP1Z-<JSON, compressed, base64url>-<checksum>  (PYP1J-…: not compressed).
+ * Since all courses share one file, students save ENP2… codes (js/shared/progress.js); decode
+ * reads the Learn Python part of those too (when the page has loaded js/shared/progress.js).
  * The checksum (FNV-1a, 8 hex digits) catches a code that was cut off or changed by accident.
  * It is not a lock: students can always make their own code. Progress is for learning, not a grade.
  */
@@ -174,7 +176,7 @@ window.PY = window.PY || {};
 
   async function decode(text) {
     const m = CODE.exec(String(text).replace(/\s+/g, ""));
-    if (!m) return { error: "pfNoCode" };
+    if (!m) return decodeShared(text);
     const [, kind, body, sum] = m;
     if (checksum(kind + body) !== sum) return { error: "pfDamaged" };
     try {
@@ -195,6 +197,23 @@ window.PY = window.PY || {};
     } catch (e) {
       return { error: "pfDamaged" };
     }
+  }
+
+  /* The file of all courses (js/shared/progress.js, code ENP2…): its Learn Python part. */
+  async function decodeShared(text) {
+    const P = typeof window !== "undefined" ? window.Progress : null;
+    if (!P || !/ENP2[ZJ]-/.test(String(text).replace(/\s+/g, ""))) return { error: "pfNoCode" };
+    const r = await P.decode(text);
+    if (r.error) return { error: r.error === "oldBrowser" ? "pfOldBrowser" : r.error === "noCode" ? "pfNoCode" : "pfDamaged" };
+    const part = r.payload.courses.python;
+    if (!isObject(part) || !isObject(part.data) || !isObject(part.data.activities)) return { error: "pfNoPython" };
+    return {
+      payload: {
+        name: typeof r.payload.name === "string" ? r.payload.name.trim().slice(0, 60) : "",
+        saved: typeof r.payload.saved === "number" ? r.payload.saved : 0,
+        data: Object.assign(empty(), part.data),
+      },
+    };
   }
 
   /* ------------------------------------------------------------------ file names */
@@ -218,7 +237,7 @@ window.PY = window.PY || {};
   }
 
   function nameFromFileName(file) {
-    const m = /python-progress-(.+?)-\d{4}-\d{2}-\d{2}/i.exec(String(file));
+    const m = /(?:python|enginenoir)-progress-(.+?)-\d{4}-\d{2}-\d{2}/i.exec(String(file));
     return m ? m[1].replace(/-/g, " ").trim() : "";
   }
 

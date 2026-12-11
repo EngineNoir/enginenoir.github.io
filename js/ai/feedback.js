@@ -1,8 +1,8 @@
 /*
  * js/ai/feedback.js: progress and the feedback page of "How AI learns" (#/feedback).
  *
- * AI.progress is the record of this visit (js/shared/progress.js): in memory only, saved to and
- * loaded from a progress file. widgets/quiz.js reports the answers: skill = the chapter id,
+ * AI.progress is the record of this course (js/shared/progress.js): kept in this browser's
+ * localStorage and in the student's progress file. widgets/quiz.js reports the answers: skill = the chapter id,
  * item = <chapter id>:q<number> (kept in the file, so the page can list the questions to look at again).
  */
 window.AI = window.AI || {};

@@ -1,14 +1,16 @@
 /*
  * progressfile.js: save progress to a .txt file and load it again.
  *
- * Nothing is stored in the browser (store.js keeps progress in the page's memory only).
- * Students download a small text file at the end ("Save progress") and load it at the start of
- * the next session ("Load progress"). They can also hand the files in:
+ * School computers often wipe the browser after every session, so progress saved in the
+ * browser is lost. Students download a small text file at the end ("Save progress") and load
+ * it at the start of the next session ("Load progress"). They can also hand the files in:
  * the teacher dashboard (python/teacher.html) reads a whole folder of them.
  *
- * The file is readable text with the student's name and a short summary, plus one line with
- * the progress code (format in progressdata.js). The file name holds the name and the date:
- *   python-progress-Anna-de-Vries-2026-12-10.txt
+ * It is ONE file for all courses of the site (js/shared/progress.js: Progress.saveFile), with the
+ * student's name, a line per course, and one line with the progress code. The file name holds
+ * the name and the date: enginenoir-progress-Anna-de-Vries-2026-12-10.txt
+ * Older Learn Python files (python-progress-….txt, code PYP1…, format in progressdata.js) can
+ * still be loaded.
  *
  *   PY.progressFile.save()              download the file (asks for the name first)
  *   PY.progressFile.code() → Promise<string>
@@ -28,7 +30,7 @@ PY.widgets = PY.widgets || {};
 
   PY.progressFile = {
     code() {
-      return PY.progressData.encode({ name: PY.store.name(), saved: Date.now(), data: PY.store.snapshot() });
+      return Progress.fileCode();
     },
 
     async save() {
@@ -37,25 +39,13 @@ PY.widgets = PY.widgets || {};
         needName.forEach((fn) => fn());
         return false;
       }
-      const now = new Date();
-      const text = [
-        PY.t("pfFileTitle"),
-        PY.t("pfFileName", { name }),
-        PY.t("pfFileSaved", { date: `${PY.progressData.dateStamp(now)} ${pad(now.getHours())}:${pad(now.getMinutes())}` }),
-        PY.t("pfFileSummary", PY.store.summary()),
-        "",
-        PY.t("pfFileHowTo"),
-        PY.t("pfFileDontEdit"),
-        "",
-        await this.code(),
-        "",
-      ].join("\r\n");
-      PY.download(PY.progressData.fileName(name, now), text, "text/plain");
-      PY.store.markSaved();
+      await Progress.saveFile();
       return true;
     },
 
     async load(text) {
+      if (!/PYP1[ZJ]-/.test(String(text).replace(/\s+/g, ""))) return Progress.loadFile(text);
+      // an older Learn Python file
       const result = await PY.progressData.decode(text);
       if (result.error) return { ok: false, message: PY.t(result.error) };
       // Only "saved" if the page had nothing of its own: otherwise the merged progress is newer than the file.
