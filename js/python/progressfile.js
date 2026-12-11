@@ -1,9 +1,9 @@
 /*
  * progressfile.js: save progress to a .txt file and load it again.
  *
- * School computers often wipe the browser after every session, so progress saved in the
- * browser is lost. Students download a small text file at the end ("Save progress") and load
- * it at the start of the next session ("Load progress"). They can also hand the files in:
+ * Nothing is stored in the browser (store.js keeps progress in the page's memory only).
+ * Students download a small text file at the end ("Save progress") and load it at the start of
+ * the next session ("Load progress"). They can also hand the files in:
  * the teacher dashboard (python/teacher.html) reads a whole folder of them.
  *
  * The file is readable text with the student's name and a short summary, plus one line with

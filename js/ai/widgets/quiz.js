@@ -1,7 +1,10 @@
 /*
- * widgets/quiz.js: a few multiple-choice questions to check understanding. Nothing is stored.
+ * widgets/quiz.js: a few multiple-choice questions to check understanding.
  *
- *   AI.widgets.quiz({ questions: [{ q, options: [..], answer: index, explain }] })   (texts are { en, nl })
+ *   AI.widgets.quiz({ questions: [{ q, options: [..], answer: index, explain }], skill, key })   (texts are { en, nl })
+ *
+ * Answers are reported to AI.progress (js/ai/feedback.js: in memory, saved to a file by the student)
+ * as skill <skill> (the chapter id), item <key>:<question number>. Only the first answer counts.
  */
 window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
@@ -13,7 +16,7 @@ AI.addText({
   qzQuestion: { en: "Question {n}", nl: "Vraag {n}" },
 });
 
-AI.widgets.quiz = function ({ questions }) {
+AI.widgets.quiz = function ({ questions, skill, key }) {
   const first = new Map();
   const score = AI.el("p", { class: "ai-stat", attrs: { "aria-live": "polite" } });
   const update = () => {
@@ -29,6 +32,7 @@ AI.widgets.quiz = function ({ questions }) {
           click: () => {
             const right = i === question.answer;
             if (!first.has(n)) first.set(n, right);
+            if (skill && AI.progress) AI.progress.attempt(skill, right, { item: `${key}:q${n}`, keep: true });
             buttons.forEach((b, j) => {
               b.classList.toggle("is-right", right && j === i);
               b.classList.toggle("is-wrong", !right && j === i);

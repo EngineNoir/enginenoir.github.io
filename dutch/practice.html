@@ -21,6 +21,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
     <link rel="stylesheet" href="../css/site.css" />
     <link rel="stylesheet" href="../css/dutch/practice.css" />
+    <link rel="stylesheet" href="../css/shared/progress.css" />
   </head>
 
   <!--
@@ -56,11 +57,13 @@
           </p>
           <p class="du-pool" id="du-pool">Every visit draws a new random set from the word pool.</p>
 
+          <div id="du-progress"></div>
           <div class="du-tabs" role="tablist" aria-label="Exercises">
             <button type="button" role="tab" id="tab-cards" aria-controls="panel-cards" aria-selected="true">Flash cards</button>
             <button type="button" role="tab" id="tab-fill" aria-controls="panel-fill" aria-selected="false" tabindex="-1">Fill in</button>
             <button type="button" role="tab" id="tab-rules" aria-controls="panel-rules" aria-selected="false" tabindex="-1">Rules</button>
             <button type="button" role="tab" id="tab-words" aria-controls="panel-words" aria-selected="false" tabindex="-1">Word list</button>
+            <button type="button" role="tab" id="tab-feedback" aria-controls="panel-feedback" aria-selected="false" tabindex="-1">Feedback</button>
           </div>
         </div>
       </section>
@@ -124,7 +127,7 @@
       <!-- ============ Rules ============ -->
       <section class="section du-panel du-rules" id="panel-rules" role="tabpanel" aria-labelledby="tab-rules" hidden>
         <div class="container">
-          <article class="du-rule">
+          <article class="du-rule" id="rule-check" tabindex="-1">
             <h2>Which one? A quick check</h2>
             <ol class="du-flow">
               <li>Does the word join two sentences, like English <em>that</em> in <em>I think that…</em>? Then it is <strong lang="nl">dat</strong>.</li>
@@ -146,7 +149,7 @@
             <p class="du-tip">Memory aid: <strong lang="nl">het, dit, dat</strong> all end in a <strong>t</strong> and go together. <strong lang="nl">de, deze, die</strong> have no t and go with de-words and plurals.</p>
           </article>
 
-          <article class="du-rule">
+          <article class="du-rule" id="rule-dehet" tabindex="-1">
             <h2>de or het?</h2>
             <p>
               Dutch has two words for <em>the</em>. <strong lang="nl">de</strong> is used for the old masculine and feminine nouns,
@@ -197,7 +200,7 @@
             </div>
           </article>
 
-          <article class="du-rule">
+          <article class="du-rule" id="rule-demonstrative" tabindex="-1">
             <h2>deze, dit, die, dat: this and that</h2>
             <p>
               Choose by two things: the <strong>noun</strong> (de-word, het-word or plural) and the <strong>distance</strong>.
@@ -218,7 +221,7 @@
             </ul>
           </article>
 
-          <article class="du-rule">
+          <article class="du-rule" id="rule-ditis" tabindex="-1">
             <h2>dit is, dat zijn: pointing at something as a whole</h2>
             <p>
               With <em lang="nl">is</em> or <em lang="nl">zijn</em>, when you introduce or point at something, Dutch uses
@@ -236,7 +239,7 @@
             <p>And <strong lang="nl">het</strong> is also the pronoun <em>it</em>: <span lang="nl">het regent, het is koud, het is laat</span>.</p>
           </article>
 
-          <article class="du-rule">
+          <article class="du-rule" id="rule-relative" tabindex="-1">
             <h2>die and dat: who, which, that</h2>
             <p>
               After a noun, to say more about it (English <em>who</em>, <em>which</em>, <em>that</em>), use
@@ -255,7 +258,7 @@
             </p>
           </article>
 
-          <article class="du-rule">
+          <article class="du-rule" id="rule-conjunction" tabindex="-1">
             <h2>dat as a conjunction: I think that…</h2>
             <p>
               <strong lang="nl">dat</strong> also joins two sentences, like English <em>that</em> after <em>think, say, hope, know</em>.
@@ -296,10 +299,15 @@
             </table>
           </div>
           <p class="du-note">
-            Your right and wrong answers are kept in this browser only (local storage), so “more of my mistakes” can show difficult words more often.
-            <button type="button" class="btn btn-small btn-outline" id="stats-reset">Forget my answers</button>
+            “My mistakes” and “more of my mistakes” use your answers of this visit, plus the progress file you loaded.
+            Nothing is kept in the browser: save your progress (above) to keep it for next time.
           </p>
         </div>
+      </section>
+
+      <!-- ============ Feedback ============ -->
+      <section class="section du-panel" id="panel-feedback" role="tabpanel" aria-labelledby="tab-feedback" hidden>
+        <div class="container" id="feedback-view"></div>
       </section>
     </main>
 
@@ -309,11 +317,14 @@
       </div>
     </footer>
 
+    <script src="../js/shared/progress.js" defer></script>
+    <script src="../js/shared/review.js" defer></script>
     <script src="../js/dutch/core.js" defer></script>
     <script src="../js/dutch/words.js" defer></script>
     <script src="../js/dutch/rules.js" defer></script>
     <script src="../js/dutch/phrases.js" defer></script>
     <script src="../js/dutch/sentences.js" defer></script>
+    <script src="../js/dutch/feedback.js" defer></script>
     <script src="../js/dutch/app.js" defer></script>
   </body>
 </html>

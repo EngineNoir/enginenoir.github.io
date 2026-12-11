@@ -893,3 +893,24 @@ pre.py-file-text { padding: 0.5rem 0.6rem; }
 /* Error helper */
 .py-error-field { display: block; width: 100%; min-height: 6rem; margin-bottom: 0.75rem; resize: vertical; }
 .py-eh-result:not(:empty) { margin-top: 1.25rem; }
+
+/* ---------- feedback (js/python/feedback.js) ---------- */
+.py-feedback { margin: 2rem 0; }
+.py-feedback h3 { margin: 1.5rem 0 0.6rem; font-family: var(--font-display); font-size: 1.1rem; }
+.py-fb-next, .py-fb-list { display: grid; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+.py-fb-next { counter-reset: fb; }
+.py-fb-next > li, .py-fb-list > li {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  overflow-wrap: anywhere;
+}
+.py-fb-next > li { display: block; counter-increment: fb; }
+.py-fb-next > li::before { content: counter(fb) ". "; color: var(--accent); font-family: var(--font-display); }
+.py-fb-list.is-practise > li { border-left-color: #e8837a; }
+.py-fb-list.is-strong > li { border-left-color: #7fcf8a; }
+.py-fb-links { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; font-size: 0.92rem; }
+.py-fb-next .py-fb-links { margin-top: 0.3rem; }

@@ -8,7 +8,7 @@
 :root { --au-yes: #7fcf8a; --au-no: #e8837a; --au-mono: "JetBrains Mono", monospace; }
 
 /* ---------- menu ---------- */
-.au-nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0 0 2rem; padding: 0; list-style: none; border-bottom: 1px solid var(--line); }
+.au-nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0 0 1rem; padding: 0; list-style: none; border-bottom: 1px solid var(--line); }
 .au-nav a {
   display: block;
   padding: 0.7rem 1rem;

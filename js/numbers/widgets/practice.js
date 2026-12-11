@@ -26,6 +26,9 @@ NB.widgets = NB.widgets || {};
     const feedback = NB.el("p", { class: "nb-feedback", attrs: { "aria-live": "polite" } });
     const item = NB.el("li", { class: "nb-exercise" });
     let solved = false; // the score counts each exercise once, when it is first answered correctly
+    // progress (feedback.js): the same exercise counts once, however often it is drawn or checked
+    const key = ex.type + "|" + NB.L(ex.prompt);
+    const helped = () => NB.progress && NB.progress.helped(ex.type, { item: key });
 
     function check() {
       const text = input.value.trim();
@@ -37,6 +40,7 @@ NB.widgets = NB.widgets || {};
       if (ok) feedback.textContent = NB.t("correct");
       else if (ex.answerBase && N.parse(text, ex.answerBase) == null) feedback.textContent = NB.t("wrongInvalid", { base: ex.answerBase });
       else feedback.textContent = NB.t("wrong");
+      if (NB.progress) NB.progress.attempt(ex.type, ok, { item: key });
       if (ok && !solved && onResult) onResult(true);
       if (ok) solved = true;
     }
@@ -44,6 +48,7 @@ NB.widgets = NB.widgets || {};
 
     const solution = NB.el("details", { class: "nb-details nb-solution" }, NB.el("summary", { text: NB.t("showSolution") }));
     solution.addEventListener("toggle", () => {
+      if (solution.open && !solved) helped();
       if (!solution.open || solution.dataset.ready) return;
       solution.dataset.ready = "1";
       const s = ex.solution();
@@ -52,12 +57,15 @@ NB.widgets = NB.widgets || {};
       else solution.append(NB.steps(s));
     });
 
+    const hint = NB.el("details", { class: "nb-details nb-hint" }, NB.el("summary", { text: NB.t("hint") }), NB.el("p", null, NB.rich(ex.hint || "")));
+    hint.addEventListener("toggle", () => hint.open && !solved && helped());
+
     return NB.append(item, [
       NB.el("p", { class: "nb-prompt" }, NB.rich(ex.prompt)),
       ex.colour ? swatch(ex.colour) : null,
       NB.el("div", { class: "nb-answer-row" }, input, NB.button(NB.t("check"), check, "btn-small")),
       feedback,
-      NB.el("details", { class: "nb-details nb-hint" }, NB.el("summary", { text: NB.t("hint") }), NB.el("p", null, NB.rich(ex.hint || ""))),
+      hint,
       solution,
       NB.el("p", { class: "nb-print-line", attrs: { "aria-hidden": "true" } }),
     ]);

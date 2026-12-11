@@ -3,7 +3,9 @@
  *
  *   #/                 start: how it works, importing the data, what a relational database is
  *   #/guide            the SQL guide; #/guide/<section> jumps to a section
- *   #/case1, #/case2   a case: story, downloads, steps with answer checks and hints
+ *   #/case1, #/case2   a case: story, downloads, steps with answer checks and hints;
+ *                      #/case1/step-3 jumps to a step
+ *   #/feedback         what went well and what to read again (feedback.js)
  *
  * Pages are in js/sql/content/ (SQ.PAGES.home, SQ.PAGES.guide, SQ.CASES.case1 …).
  * All texts are { en, nl }. Block types (one key says which):
@@ -37,6 +39,7 @@
         const done = p.solved.length;
         return item("#/" + id, t("navCase", { n: i + 1 }), el("span", { class: "sq-nav-count", text: ` ${done}/${c.steps.length}` }));
       }),
+      item("#/feedback", t("navFeedback")),
     ));
   }
 
@@ -151,6 +154,7 @@
         return;
       }
       button.disabled = false;
+      SQ.note(caseId, n, ok);
       if (!ok) {
         feedback.className = "sq-feedback is-wrong";
         feedback.textContent = t("wrong");
@@ -180,12 +184,14 @@
       const actions = el("div", { class: "sq-hint-actions" });
       if (shown < s.hints.length) {
         actions.append(el("button", { type: "button", class: "btn btn-small btn-outline", text: t("showHint", { n: shown + 1 }), on: { click: () => {
+          SQ.noteHelp(caseId, n);
           SQ.progress.update(caseId, (q) => (q.hints[n] = shown + 1));
           redraw();
           document.querySelector(`#step-${n} .sq-hint:last-of-type`)?.scrollIntoView({ block: "nearest" });
         } } }));
       } else if (!skipped && n < SQ.CASES[caseId].steps.length) {
         actions.append(el("button", { type: "button", class: "btn btn-small btn-outline", text: t("skip"), on: { click: () => {
+          SQ.noteHelp(caseId, n);
           SQ.progress.update(caseId, (q) => q.skipped.includes(n) || q.skipped.push(n));
           redraw(n + 1);
         } } }));
@@ -232,7 +238,7 @@
     fill(view, head, toc, body, foot);
     document.title = `${String(L(content.title)).replace(/[*`]/g, "")} · ${document.body.dataset.site}`;
     if (section) {
-      const target = document.getElementById("sec-" + section);
+      const target = document.getElementById("sec-" + section) || (/^step-\d+$/.test(section) && document.getElementById(section));
       if (target) {
         target.scrollIntoView();
         target.focus({ preventScroll: true });
@@ -263,11 +269,14 @@
     const parts = location.hash.replace(/^#\/?/, "").split("/");
     const route = parts[0] || "";
     buildNav(route);
-    page(route, parts[1]);
+    if (route === "feedback") SQ.feedbackPage(view, render);
+    else page(route, parts[1]);
     // the language switch keeps you on the same page
     document.querySelectorAll("a[data-keep-hash]").forEach((x) => (x.href = x.getAttribute("href").split("#")[0] + location.hash));
   }
 
+  // saving and loading progress, under the menu
+  nav.after(Progress.bar(SQ.record, { feedbackHref: "#/feedback", onLoad: render, row: true }));
   window.addEventListener("hashchange", render);
   render();
 })();

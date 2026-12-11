@@ -5,6 +5,7 @@
  *   #/c/<chapter>            a chapter; #/c/<chapter>/<section> jumps to a section
  *   #/practice[/<kind>]      the question generator (kind: mixed, valid, write, dfa, convert)
  *   #/lab                    the grammar lab: try any grammar on any string
+ *   #/feedback               what went well and what to practise (feedback.js)
  *
  * Chapters are in js/automata/content/ (AU.CHAPTERS, in order; AU.PAGES.home, .practice, .lab).
  * All texts are { en, nl }. Block types (one key says which):
@@ -30,7 +31,8 @@
     fill(nav, el("ul", null,
       item("#/", t("navHome"), route === "" || route === "c"),
       item("#/practice", t("navPractice"), route === "practice"),
-      item("#/lab", t("navLab"), route === "lab")));
+      item("#/lab", t("navLab"), route === "lab"),
+      item("#/feedback", t("navFeedback"), route === "feedback")));
   }
 
   function block(b) {
@@ -108,6 +110,10 @@
       const p = AU.PAGES.practice;
       title = p.title;
       nodes = [head(p), el("div", { class: "au-body" }, p.blocks.map(block)), AU.WIDGETS.practice({ kind: parts[1] })];
+    } else if (route === "feedback") {
+      const f = AU.feedbackPage(render);
+      title = f.title;
+      nodes = f.nodes;
     } else if (route === "lab") {
       const p = AU.PAGES.lab;
       title = p.title;
@@ -152,6 +158,8 @@
     page(parts);
   }
 
+  // saving and loading progress, under the menu
+  nav.after(Progress.bar(AU.progress, { feedbackHref: "#/feedback", row: true, onLoad: () => location.hash.startsWith("#/feedback") && render() }));
   window.addEventListener("hashchange", render);
   render();
 })();

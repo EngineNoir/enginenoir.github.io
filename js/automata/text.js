@@ -184,7 +184,6 @@ Object.assign((AU.TEXT = AU.TEXT || {}), {
   level2: { en: "2 · optional and repeated parts", nl: "2 · optionele en herhaalde delen" },
   level3: { en: "3 · lists and recursion", nl: "3 · lijsten en recursie" },
   prScore: { en: "Right the first time: {right} of {total}.", nl: "In één keer goed: {right} van {total}." },
-  prResetScore: { en: "Reset score", nl: "Score wissen" },
   prNext: { en: "New question", nl: "Nieuwe vraag" },
   prError: { en: "Making this question went wrong. Try a new question.", nl: "Deze vraag maken ging mis. Probeer een nieuwe vraag." },
   prTickAll: { en: "Tick every string that is accepted (it can be several).", nl: "Vink elke string aan die geaccepteerd wordt (dat kunnen er meer zijn)." },

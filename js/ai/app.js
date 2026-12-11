@@ -3,8 +3,9 @@
  * (hash routing, so it works on GitHub Pages without a server):
  *
  *   #/                 start page: what this course is, all chapters
- *   #/chapter/<id>     a chapter (js/ai/content/*.js)
+ *   #/chapter/<id>     a chapter (js/ai/content/*.js); #/chapter/<id>/<element id> opens it at a part
  *   #/sources          every source, grouped by kind
+ *   #/feedback         which chapters went well in the quizzes (feedback.js)
  *
  * A chapter is { id, title, minutes, intro, blocks: [...] }; all texts are { en, nl }.
  * Block types (one key says which):
@@ -38,7 +39,8 @@ window.AI = window.AI || {};
         { class: "ai-nav-chapters" },
         AI.chapters.map((c, i) => AI.el("li", null, link(`#/chapter/${c.id}`, [AI.el("span", { class: "ai-nav-num", text: String(i + 1) }), AI.L(c.title)])))
       ),
-      AI.el("ul", { class: "ai-nav-main ai-nav-end" }, AI.el("li", null, link("#/sources", AI.t("navSources"))))
+      AI.el("ul", { class: "ai-nav-main ai-nav-end" }, AI.el("li", null, link("#/sources", AI.t("navSources"))), AI.el("li", null, link("#/feedback", AI.t("navFeedback")))),
+      Progress.bar(AI.progress, { feedbackHref: "#/feedback", onLoad: redraw })
     );
   }
 
@@ -85,7 +87,12 @@ window.AI = window.AI || {};
       const make = AI.figures && AI.figures[b.figure];
       return AI.el("figure", { class: "ai-figure" }, make ? make() : null, b.caption ? AI.el("figcaption", null, AI.rich(b.caption)) : null);
     }
-    if (b.quiz) return AI.el("section", { class: "ai-widget is-quiz" }, AI.el("h3", { class: "ai-widget-title", text: AI.t("quizTitle") }), AI.widgets.quiz({ questions: b.quiz }));
+    if (b.quiz) {
+      // answers go to AI.progress (feedback.js); "quiz" is a link target for #/chapter/<id>/quiz
+      return AI.el("section", { class: "ai-widget is-quiz", attrs: { id: "quiz", tabindex: "-1" } },
+        AI.el("h3", { class: "ai-widget-title", text: AI.t("quizTitle") }),
+        AI.widgets.quiz({ questions: b.quiz, skill: currentChapter, key: currentChapter }));
+    }
     return null;
   }
 
@@ -94,6 +101,8 @@ window.AI = window.AI || {};
     return AI.el("section", { class: "ai-sources", attrs: { "aria-labelledby": "ai-sources-title" } }, AI.el("h2", { class: "ai-h2", attrs: { id: "ai-sources-title" }, text: title }), AI.el("ol", { class: "ai-source-list" }, ids.map((id, i) => AI.sourceItem(id, i + 1))));
   }
 
+  let currentChapter = null; // the chapter being drawn (for the quiz's progress)
+
   /* ------------------------------------------------------------ views */
   function chapterView(id) {
     const index = AI.chapters.findIndex((c) => c.id === id);
@@ -101,6 +110,7 @@ window.AI = window.AI || {};
     const c = AI.chapters[index];
     document.title = `${AI.L(c.title)} · ${AI.t("courseTitle")} · EngineNoir`;
     AI.cite.begin();
+    currentChapter = c.id;
     const intro = c.intro ? AI.el("p", { class: "ai-lead" }, AI.rich(c.intro)) : null;
     const body = c.blocks.map(block);
     const headings = c.blocks.filter((b) => b.h);
@@ -132,6 +142,7 @@ window.AI = window.AI || {};
   function homeView() {
     document.title = `${AI.t("courseTitle")} · EngineNoir`;
     AI.cite.begin();
+    currentChapter = null;
     const h = AI.home;
     AI.fill(
       view,
@@ -216,18 +227,34 @@ window.AI = window.AI || {};
     if (!hash.startsWith("#/")) return; // a jump inside the page (#src-…, #sec-…) is handled below
     if (hash === lastRoute) return;
     lastRoute = hash;
-    const [, page, id] = hash.match(/^#\/([\w-]*)\/?([\w-]*)/) || [];
+    const [, page, id, part] = hash.match(/^#\/([\w-]*)\/?([\w-]*)\/?([\w-]*)/) || [];
     if (!page) homeView();
     else if (page === "chapter") chapterView(id);
     else if (page === "sources") sourcesView();
+    else if (page === "feedback") AI.feedbackPage(view, redraw);
     else notFound();
-    buildNav(hash);
+    buildNav(page === "chapter" ? `#/chapter/${id}` : hash);
     nav.classList.remove("is-open");
     toggle.setAttribute("aria-expanded", "false");
-    window.scrollTo(0, 0);
-    view.focus({ preventScroll: true });
+    // #/chapter/<id>/<element id>: a link from the feedback page to a section or the quiz
+    const target = page === "chapter" && part && document.getElementById(part);
+    if (target) {
+      target.scrollIntoView({ block: "start" });
+      target.focus({ preventScroll: true });
+    } else {
+      window.scrollTo(0, 0);
+      view.focus({ preventScroll: true });
+    }
     // The language switch keeps you on the same page.
     document.querySelectorAll("a[data-keep-hash]").forEach((a) => (a.href = a.getAttribute("href").split("#")[0] + hash));
+  }
+
+  /* after a progress file was loaded: draw the feedback page again */
+  function redraw() {
+    if ((location.hash || "").startsWith("#/feedback")) {
+      lastRoute = null;
+      route();
+    }
   }
 
   /* Links to a place on the page (sources, headings) scroll there without changing the route. */

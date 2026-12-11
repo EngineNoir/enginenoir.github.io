@@ -35,8 +35,8 @@ PY.TEXT = {
   pfSave: { en: "Save progress (.txt)", nl: "Voortgang opslaan (.txt)" },
   pfLoad: { en: "Load progress", nl: "Voortgang laden" },
   pfNothingYet: { en: "Nothing to save yet.", nl: "Nog niets om op te slaan." },
-  pfUnsaved: { en: "Not saved yet: save before you close the browser.", nl: "Nog niet opgeslagen: sla op voordat je de browser sluit." },
-  pfUnsavedSince: { en: "Changed since you saved at {time}: save again before you close the browser.", nl: "Veranderd sinds je om {time} opsloeg: sla opnieuw op voordat je de browser sluit." },
+  pfUnsaved: { en: "Not saved yet: save before you close the page.", nl: "Nog niet opgeslagen: sla op voordat je de pagina sluit." },
+  pfUnsavedSince: { en: "Changed since you saved at {time}: save again before you close the page.", nl: "Veranderd sinds je om {time} opsloeg: sla opnieuw op voordat je de pagina sluit." },
   pfSavedAt: { en: "Saved at {time}.", nl: "Opgeslagen om {time}." },
   pfFileTitle: { en: "Learn Python · progress file", nl: "Python leren · voortgangsbestand" },
   pfFileName: { en: "Name: {name}", nl: "Naam: {name}" },
@@ -402,12 +402,12 @@ PY.TEXT = {
   },
   saveTitle: { en: "Save and load your progress", nl: "Voortgang opslaan en laden" },
   saveIntro: {
-    en: "Your progress is kept in this browser only, and school computers often wipe it when you log out. **Save progress** downloads a small `.txt` file: keep it (on your drive, a USB stick or in your mail) and load it at the start of your next session. Loading adds the file to what's on the page, so nothing gets lost. Your teacher may ask you to hand in this file: it holds the name you filled in.",
-    nl: "Je voortgang wordt alleen in deze browser bewaard, en schoolcomputers wissen die vaak als je uitlogt. **Voortgang opslaan** downloadt een klein `.txt`-bestand: bewaar het (op je schijf, een USB-stick of in je mail) en laad het aan het begin van je volgende sessie. Laden voegt het bestand toe aan wat er al op de pagina staat, dus er gaat niets verloren. Je docent kan vragen dit bestand in te leveren: het bevat de naam die je invulde.",
+    en: "Nothing is stored in your browser: your progress is only kept while this page is open. **Save progress** downloads a small `.txt` file: keep it (on your drive, a USB stick or in your mail) and load it at the start of your next session. Loading adds the file to what's on the page, so nothing gets lost. Your teacher may ask you to hand in this file: it holds the name you filled in.",
+    nl: "Er wordt niets in je browser bewaard: je voortgang blijft alleen bewaard zolang deze pagina open is. **Voortgang opslaan** downloadt een klein `.txt`-bestand: bewaar het (op je schijf, een USB-stick of in je mail) en laad het aan het begin van je volgende sessie. Laden voegt het bestand toe aan wat er al op de pagina staat, dus er gaat niets verloren. Je docent kan vragen dit bestand in te leveren: het bevat de naam die je invulde.",
   },
   resetTitle: { en: "Start again", nl: "Opnieuw beginnen" },
   resetProgress: { en: "Reset everything", nl: "Alles wissen" },
-  confirmResetAll: { en: "Delete all progress on this device? (Your saved progress files are not affected.)", nl: "Alle voortgang op dit apparaat wissen? (Je opgeslagen voortgangsbestanden blijven bestaan.)" },
+  confirmResetAll: { en: "Forget all progress on this page? (Your saved progress files are not affected.)", nl: "Alle voortgang op deze pagina vergeten? (Je opgeslagen voortgangsbestanden blijven bestaan.)" },
 
   // Notebook export
   nbMakeFile: { en: "make the practice file {name}", nl: "maak het oefenbestand {name}" },

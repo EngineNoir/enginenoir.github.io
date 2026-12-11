@@ -7,34 +7,20 @@
  *   dfa      which strings does this automaton accept? (tick all)
  *   convert  which grammar belongs to this automaton, or which automaton to this grammar?
  *
- * The score (right the first time / questions) is kept in localStorage under "au-score-v1".
+ * Every answer is reported to AU.progress (js/automata/feedback.js): kept in memory only, saved to
+ * a progress file by the student. The score above the questions is "right the first time" of all
+ * questions answered in this visit.
  */
 (function () {
   const { el, fill, t, L, rich } = AU;
   const W = (AU.WIDGETS = AU.WIDGETS || {});
   const KINDS = ["mixed", "valid", "write", "dfa", "convert"];
-  const KEY = "au-score-v1";
-
+  // the score shown above the questions: all answers of this visit (js/automata/feedback.js)
+  const P = () => AU.progress;
   const score = {
     get() {
-      try {
-        const s = JSON.parse(localStorage.getItem(KEY));
-        if (s && Number.isInteger(s.right) && Number.isInteger(s.total)) return s;
-      } catch (e) { /* no storage */ }
-      return { right: 0, total: 0 };
-    },
-    add(ok) {
-      const s = score.get();
-      s.total++;
-      if (ok) s.right++;
-      try {
-        localStorage.setItem(KEY, JSON.stringify(s));
-      } catch (e) { /* no storage */ }
-    },
-    reset() {
-      try {
-        localStorage.removeItem(KEY);
-      } catch (e) { /* no storage */ }
+      const { items, first } = P().totals();
+      return { right: first, total: items };
     },
   };
 
@@ -62,10 +48,7 @@
     function showScore() {
       const s = score.get();
       fill(scoreEl, t("prScore", { right: s.right, total: s.total }), " ",
-        s.total ? el("button", { type: "button", class: "au-link-btn", text: t("prResetScore"), on: { click: () => {
-          score.reset();
-          showScore();
-        } } }) : null);
+        el("a", { href: "#/feedback", text: t("navFeedback") }));
     }
 
     function next() {
@@ -80,6 +63,7 @@
       }
       fill(card);
       if (!q) return AU.append(card, el("p", { text: t("prError") }));
+      q.key = AU.uid("q"); // one item for the progress record
       const view = { valid: drawValid, write: drawWrite, dfa: drawDfa, convert: drawConvert }[k](q);
       AU.append(card, [view, el("div", { class: "au-controls au-q-next" }, el("button", { type: "button", class: "btn btn-small btn-outline", text: t("prNext"), on: { click: () => {
         next();
@@ -109,7 +93,7 @@
           fill(it.fb, el("span", { class: "au-mark", text: good ? "✓" : "✗" }), " ", rich(explainOption(it.o)));
         }
         const all = right === items.length;
-        score.add(all);
+        P().attempt(q.kind, all, { item: q.key });
         showScore();
         result.className = "au-status " + (all ? "is-yes" : "is-no");
         fill(result, rich(all ? t("prAllRight") : t("prSomeWrong", { right, total: items.length })));
@@ -151,7 +135,6 @@
       const area = el("textarea", { id, rows: 3, spellcheck: false, value: it.target + " := ", attrs: { "aria-describedby": id + "-fb" } });
       const fb = el("p", { class: "au-status", id: id + "-fb", attrs: { role: "status" } });
       const answer = el("div");
-      let first = true;
       const check = el("button", { type: "button", class: "btn btn-small", text: t("check"), on: { click: () => {
         let r;
         try {
@@ -160,21 +143,15 @@
           fb.className = "au-status is-no";
           return fill(fb, rich(AU.errorText(e)));
         }
-        if (first) {
-          score.add(r.ok);
-          showScore();
-          first = false;
-        }
+        P().attempt("write", r.ok, { item: q.key });
+        showScore();
         fb.className = "au-status " + (r.ok ? "is-yes" : "is-no");
         if (r.ok) fill(fb, rich(t("qWriteOk", { n: r.tested })));
         else fill(fb, rich(t(r.kind === "rejectsValid" ? "qWriteMissing" : "qWriteExtra", { s: AU.showString(r.example), name: it.target })));
       } } });
       const show = el("button", { type: "button", class: "btn btn-small btn-outline", text: t("qShowAnswer"), on: { click: () => {
-        if (first) {
-          score.add(false);
-          showScore();
-          first = false;
-        }
+        P().helped("write", { item: q.key });
+        showScore();
         fill(answer, el("p", { class: "au-small", text: t("qOneAnswer") }), AU.grammarCode(q.answer));
         show.disabled = true;
       } } });
@@ -206,7 +183,7 @@
           return fill(result, t("qPickOne"));
         }
         const ok = chosen.o.ok;
-        score.add(ok);
+        P().attempt("convert", ok, { item: q.key });
         showScore();
         rows.forEach((r) => {
           r.radio.disabled = true;

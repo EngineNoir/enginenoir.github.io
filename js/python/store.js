@@ -1,5 +1,6 @@
 /*
- * store.js: the student's progress, saved in localStorage on this device only.
+ * store.js: the student's progress, kept in the page's memory only (never in the browser's storage).
+ * It is kept between visits by saving it to a progress file (progressfile.js) and loading it again.
  *
  *   PY.store.activity(key)               → { done, attempts, help, ... } for an exercise, Parsons puzzle or prediction
  *   PY.store.setActivity(key, patch)
@@ -21,67 +22,21 @@
 window.PY = window.PY || {};
 
 (function () {
-  const KEY = "py-learn-v1";
   const WAIT_DAYS = [0, 0, 1, 3, 7, 16]; // index = box (1..5)
   const today = () => Math.floor(Date.now() / 86400000);
 
   const empty = PY.progressData.empty;
   const read = () => PY.progressData.view(data);
 
+  // Everything lives in this page's memory only: nothing is written to the browser. Closing the
+  // page forgets what was not saved to a progress file (progressfile.js warns before closing).
   let data = empty();
-  try {
-    const saved = JSON.parse(localStorage.getItem(KEY) || "null");
-    if (saved && typeof saved === "object") data = Object.assign(empty(), saved);
-  } catch (e) {
-    data = empty();
-  }
-
-  /* "meta": the student's name, and whether there are changes that aren't in a progress file yet. */
-  const META = KEY + "-meta";
+  // "meta": the student's name, and whether there are changes that aren't in a progress file yet.
   let meta = { dirty: false, savedAt: 0, name: "" };
-  try {
-    meta = Object.assign(meta, JSON.parse(localStorage.getItem(META) || "null"));
-  } catch (e) {
-    /* no meta yet */
-  }
-  function writeMeta() {
-    try {
-      localStorage.setItem(META, JSON.stringify(meta));
-    } catch (e) {
-      /* storage blocked */
-    }
-  }
-
-  let timer = null;
-  function writeNow() {
-    clearTimeout(timer);
-    timer = null;
-    try {
-      localStorage.setItem(KEY, JSON.stringify(data));
-    } catch (e) {
-      /* storage full or blocked: progress just isn't kept */
-    }
-  }
-  function save() {
-    clearTimeout(timer);
-    timer = setTimeout(writeNow, 150);
-  }
-  // Write what is still waiting when the page is closed, reloaded or hidden.
-  const flush = () => {
-    if (timer) writeNow();
-  };
-  window.addEventListener("pagehide", flush);
-  document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "hidden") flush();
-  });
 
   const listeners = new Set();
   function changed() {
-    if (!meta.dirty) {
-      meta.dirty = true;
-      writeMeta();
-    }
-    save();
+    meta.dirty = true;
     listeners.forEach((fn) => fn());
   }
 
@@ -156,7 +111,6 @@ window.PY = window.PY || {};
     setDraft(key, code) {
       if (code == null) delete data.drafts[key];
       else data.drafts[key] = code;
-      save();
     },
 
     project(id) {
@@ -170,7 +124,6 @@ window.PY = window.PY || {};
 
     visit(lessonId) {
       data.visited[lessonId] = Date.now();
-      save();
     },
 
     visited(lessonId) {
@@ -223,22 +176,18 @@ window.PY = window.PY || {};
 
     setName(name) {
       meta.name = String(name || "").trim().slice(0, 60);
-      writeMeta();
     },
 
     markSaved() {
       meta = { dirty: false, savedAt: Date.now(), name: meta.name };
-      writeMeta();
       listeners.forEach((fn) => fn());
     },
 
     reset() {
       data = empty();
       meta = { dirty: false, savedAt: 0, name: "" };
-      writeMeta();
       changed();
       meta.dirty = false;
-      writeMeta();
     },
   };
 })();
