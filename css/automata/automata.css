@@ -1,0 +1,256 @@
+/*
+ * css/automata/automata.css: "Automata, grammars and Turing machines" (automata/learn.html, learn_nl.html).
+ * Builds on css/site.css (colours, fonts, .btn, .label, .container). The SVG pictures (automaton
+ * graphs, trees) are coloured here too: the scripts only set classes.
+ */
+
+.au-app { padding-top: 1.5rem; padding-bottom: 3rem; }
+:root { --au-yes: #7fcf8a; --au-no: #e8837a; --au-mono: "JetBrains Mono", monospace; }
+
+/* ---------- menu ---------- */
+.au-nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0 0 2rem; padding: 0; list-style: none; border-bottom: 1px solid var(--line); }
+.au-nav a {
+  display: block;
+  padding: 0.7rem 1rem;
+  margin-bottom: -1px;
+  font: 600 0.85rem var(--font-display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--text-dim);
+  border-bottom: 2px solid transparent;
+}
+.au-nav a:hover { color: var(--text); }
+.au-nav a[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
+
+/* ---------- page ---------- */
+.au-view { max-width: 54rem; }
+.au-view:focus, .au-view h1:focus, .au-h2:focus, .au-q-title:focus { outline: none; }
+.au-page-head h1 { margin: 0 0 0.75rem; font-family: var(--font-display); font-size: clamp(1.8rem, 5vw, 2.6rem); }
+.au-lead { font-size: 1.1rem; color: var(--text-dim); }
+.au-h2 { margin-top: 2.5rem; font-family: var(--font-display); font-size: 1.4rem; scroll-margin-top: 5rem; }
+.au-h3 { font-family: var(--font-display); font-size: 1.1rem; }
+.au-body p, .au-body li { line-height: 1.65; }
+.au-list li { margin: 0.35rem 0; }
+.au-view a { color: var(--text); text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.au-view a:hover { color: var(--accent); }
+.au-view a.btn, .au-view a.btn:hover { color: var(--bg); text-decoration: none; }
+.au-view a.btn-outline, .au-view a.btn-outline:hover { color: var(--text); }
+.au-view code { font-family: var(--au-mono); font-size: 0.88em; padding: 0.05em 0.3em; background: var(--surface); border: 1px solid var(--line); overflow-wrap: anywhere; }
+.au-small { font-size: 0.88rem; color: var(--text-dim); margin: 0.4rem 0; }
+
+.au-toc { margin: 1.5rem 0; padding: 1rem 1.25rem; background: var(--surface); border: 1px solid var(--line); }
+.au-toc-title { margin: 0 0 0.5rem; font: 600 0.8rem var(--font-display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); }
+.au-toc ol { margin: 0; padding-left: 1.4rem; columns: 2 16rem; }
+.au-toc li { margin: 0.2rem 0; break-inside: avoid; }
+
+.au-chapters { display: grid; gap: 0.5rem; margin: 1rem 0 2rem; padding: 0; list-style: none; }
+.au-chapters a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.1rem 1rem;
+  padding: 0.9rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  text-decoration: none;
+}
+.au-chapters a:hover { border-color: var(--accent); }
+.au-chapter-num { grid-row: span 2; font: 700 1.4rem var(--font-display); color: var(--accent); }
+.au-chapter-title { font: 600 1.1rem var(--font-display); color: var(--text); }
+.au-chapter-sum { font-size: 0.92rem; color: var(--text-dim); }
+
+.au-pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.au-pager .btn { text-transform: none; letter-spacing: 0.02em; max-width: 100%; white-space: normal; text-align: left; }
+
+/* ---------- notes, code, tables ---------- */
+.au-note { margin: 1.25rem 0; padding: 0.9rem 1.1rem; background: var(--surface); border-left: 3px solid var(--line-strong); }
+.au-note p { margin: 0.4rem 0; }
+.au-note-title { font: 600 0.8rem var(--font-display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); }
+.au-note.is-careful { border-left-color: var(--au-no); }
+.au-note.is-tip { border-left-color: var(--accent); }
+.au-note.is-deeper { border-left-color: #7cb7ff; }
+
+.au-figure { margin: 1.25rem 0; }
+.au-figure figcaption { margin-top: 0.4rem; color: var(--text-dim); font-size: 0.92rem; }
+.au-code {
+  margin: 0.5rem 0;
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  font: 0.9rem/1.55 var(--au-mono);
+  background: #08090a;
+  border: 1px solid var(--line);
+  white-space: pre;
+}
+.au-code:focus-visible { outline: 2px solid var(--accent); }
+.au-view .au-code code { padding: 0; background: none; border: 0; font-size: inherit; overflow-wrap: normal; }
+.au-g-name { color: #7cb7ff; }
+.au-g-lit { color: #e3c149; }
+.au-g-cls { color: #c79bff; }
+.au-g-def, .au-g-op { color: #e8837a; font-weight: 600; }
+.au-g-com { color: #8a8c8f; font-style: italic; }
+
+.au-table-wrap { max-width: 100%; overflow-x: auto; margin: 0.75rem 0 1rem; }
+.au-table { border-collapse: collapse; font-size: 0.92rem; }
+.au-table th, .au-table td { padding: 0.4rem 0.7rem; text-align: left; vertical-align: top; border: 1px solid var(--line); }
+.au-table th { font-weight: 600; background: var(--surface); }
+
+/* ---------- widgets ---------- */
+.au-try { margin: 1.5rem 0; padding: clamp(0.9rem, 3vw, 1.25rem); background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent); min-width: 0; }
+.au-try-title { margin: 0 0 0.75rem; font: 600 0.8rem var(--font-display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+.au-widget { min-width: 0; }
+.au-widget-title { margin: 1.25rem 0 0.5rem; font: 600 1rem var(--font-display); }
+.au-widget-title:first-child { margin-top: 0; }
+.au-controls { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.5rem 0.75rem; margin: 0.75rem 0; }
+.au-field { display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; flex: 1 1 12rem; margin: 0.5rem 0; }
+.au-controls .au-field { margin: 0; }
+.au-field label { font-size: 0.85rem; color: var(--text-dim); }
+.au-field-inline { flex: 0 1 auto; }
+.au-widget input[type="text"], .au-widget select, .au-widget textarea, .au-practice select, .au-practice textarea {
+  min-width: 0;
+  min-height: 2.3rem;
+  padding: 0.35rem 0.6rem;
+  font: 0.95rem var(--au-mono);
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+}
+.au-widget select, .au-practice select { font-family: var(--font-body); }
+.au-widget textarea, .au-practice textarea { width: 100%; resize: vertical; line-height: 1.5; }
+.au-widget input.is-bad { border-color: var(--au-no); }
+.au-widget :focus-visible, .au-practice :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.au-widget .btn, .au-practice .btn { cursor: pointer; }
+.au-widget .btn:disabled, .au-practice .btn:disabled { opacity: 0.5; cursor: default; }
+
+.au-status { min-height: 1.4em; margin: 0.5rem 0; }
+.au-status.is-yes { color: var(--au-yes); }
+.au-status.is-no { color: var(--au-no); }
+.au-status code { color: var(--text); }
+
+.au-seg { display: inline-flex; flex-wrap: wrap; gap: 0; border: 1px solid var(--line-strong); }
+.au-seg-btn {
+  padding: 0.45rem 0.8rem;
+  font: 600 0.8rem var(--font-display);
+  letter-spacing: 0.05em;
+  color: var(--text-dim);
+  background: transparent;
+  border: 0;
+  border-right: 1px solid var(--line-strong);
+  cursor: pointer;
+}
+.au-seg-btn:last-child { border-right: 0; }
+.au-seg-btn:hover { color: var(--text); }
+.au-seg-btn[aria-pressed="true"] { color: var(--bg); background: var(--accent); }
+
+.au-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin: 0.5rem 0; }
+.au-chip {
+  padding: 0.15rem 0.55rem;
+  font: 0.85rem var(--au-mono);
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  cursor: pointer;
+}
+.au-chip:hover { border-color: var(--accent); }
+
+/* tape of characters (automaton, stack) */
+.au-tape-line { display: flex; flex-wrap: wrap; gap: 2px; margin: 0.5rem 0; }
+.au-cell { display: inline-block; min-width: 1.7rem; padding: 0.25rem 0.35rem; font: 1rem var(--au-mono); text-align: center; background: var(--bg); border: 1px solid var(--line); }
+.au-cell.is-done { color: var(--text-dim); }
+.au-cell.is-next { border-color: var(--accent); color: var(--accent); }
+.au-cell.is-empty { color: var(--text-dim); }
+
+/* automaton graphs */
+.au-graph-wrap { margin: 0.5rem 0; overflow-x: auto; }
+.au-graph { display: block; max-width: 100%; height: auto; }
+.au-edge { fill: none; stroke: var(--text-dim); stroke-width: 1.6; }
+.au-edge.is-on { stroke: var(--accent); stroke-width: 2.6; }
+.au-arrowhead { fill: var(--text-dim); }
+.au-arrowhead.is-on { fill: var(--accent); }
+.au-edge-label { font: 600 15px var(--au-mono); fill: var(--text); paint-order: stroke; stroke: var(--surface); stroke-width: 5px; stroke-linejoin: round; }
+.au-edge-label.is-on { fill: var(--accent); }
+.au-node-c { fill: var(--bg); stroke: var(--text); stroke-width: 1.8; }
+.au-node-c2 { fill: none; stroke: var(--text); stroke-width: 1.4; }
+.au-node-label { font: 600 14px var(--au-mono); fill: var(--text); }
+.au-node.is-on .au-node-c { fill: var(--accent); stroke: var(--accent); }
+.au-node.is-on .au-node-c2 { stroke: var(--bg); }
+.au-node.is-on .au-node-label { fill: var(--bg); }
+
+/* trees */
+.au-tree-wrap { margin: 0.75rem 0; overflow-x: auto; }
+.au-tree { display: block; height: auto; }
+.au-tree-line { stroke: var(--line-strong); stroke-width: 1.5; }
+.au-tree-node rect { fill: var(--bg); stroke: var(--line-strong); }
+.au-tree-node text { font: 13px var(--au-mono); fill: var(--text); }
+.au-tree-node.is-rule text { fill: #7cb7ff; }
+.au-tree-node.is-leaf rect { stroke: var(--accent); }
+.au-tree-node.is-leaf text { fill: var(--accent); font-weight: 600; }
+.au-tree-node.is-op rect { fill: var(--surface); stroke: #e8837a; }
+.au-tree-node.is-op text { fill: #e8837a; font-weight: 600; }
+.au-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+.au-two figure { margin: 0; min-width: 0; }
+.au-two figcaption { font-size: 0.92rem; color: var(--text-dim); }
+
+/* expression parser */
+.au-tokens { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.4rem 0; }
+.au-token { display: inline-flex; flex-direction: column; align-items: center; padding: 0.2rem 0.45rem; background: var(--bg); border: 1px solid var(--line); }
+.au-token-type { font-size: 0.65rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-dim); }
+.au-view .au-token code { border: 0; background: none; color: var(--accent); }
+.au-caret-line { margin: 0.5rem 0 0; font-size: 1.05rem; }
+.au-view .au-caret-line code { border: 0; padding: 0; background: none; white-space: pre; }
+.au-view .au-caret-line code.is-good { color: var(--au-yes); }
+.au-view .au-caret-line code.is-bad { color: var(--bg); background: var(--au-no); padding: 0 0.15em; }
+.au-view .au-caret-line code.is-dim { color: var(--text-dim); }
+
+/* stack */
+.au-stack-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1rem; }
+.au-stack-list { display: flex; flex-direction: column; gap: 2px; margin: 0.5rem 0; padding: 0; list-style: none; min-height: 2rem; }
+.au-stack-list li { padding: 0.25rem 0.5rem; font: 1rem var(--au-mono); text-align: center; background: var(--bg); border: 1px solid var(--line); }
+.au-stack-list li.is-top { border-color: var(--accent); color: var(--accent); }
+.au-stack-list li.is-empty { color: var(--text-dim); font: italic 0.9rem var(--font-body); }
+
+/* Turing machine */
+.au-tm-tape { display: flex; gap: 2px; padding: 1.2rem 0 0.5rem; overflow-x: auto; }
+.au-tm-cell { position: relative; flex: 0 0 2.1rem; height: 2.3rem; font: 600 1.05rem/2.3rem var(--au-mono); text-align: center; background: var(--bg); border: 1px solid var(--line); }
+.au-tm-cell.is-blank { color: var(--text-dim); }
+.au-tm-cell.is-head { border: 2px solid var(--accent); color: var(--accent); }
+.au-tm-cell.is-head::before { content: "▼"; position: absolute; top: -1.15rem; left: 0; right: 0; font-size: 0.75rem; line-height: 1; color: var(--accent); }
+.au-tm-table tr.is-now td { background: rgba(227, 193, 73, 0.16); }
+.au-tm-table tr.is-now td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+
+/* growth */
+.au-range { align-items: center; }
+.au-range input { flex: 1 1 12rem; accent-color: var(--accent); }
+.au-range output { font: 600 1rem var(--au-mono); min-width: 6rem; }
+.au-num { font-family: var(--au-mono); white-space: nowrap; }
+.au-growth-table tr.is-slow td { color: var(--au-no); }
+.au-growth-table tr.is-slow td code { color: var(--au-no); }
+
+/* ---------- practice ---------- */
+.au-practice-bar { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 0.75rem; margin: 1rem 0; }
+.au-score { margin: 0.5rem 0 1rem; color: var(--text-dim); }
+.au-link-btn { padding: 0; font: inherit; color: var(--text-dim); background: none; border: 0; text-decoration: underline; cursor: pointer; }
+.au-link-btn:hover { color: var(--accent); }
+.au-q { min-width: 0; padding: clamp(1rem, 3vw, 1.5rem); background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); }
+.au-q-title { margin: 0 0 0.75rem; font-family: var(--font-display); font-size: 1.3rem; }
+.au-opts { display: grid; gap: 0.4rem; margin: 0.75rem 0; padding: 0; list-style: none; }
+.au-opt { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.6rem; padding: 0.45rem 0.7rem; background: var(--bg); border: 1px solid var(--line); }
+.au-opt input { width: 1.1rem; height: 1.1rem; accent-color: var(--accent); }
+.au-opt label { cursor: pointer; }
+.au-opt code { font-size: 1rem; }
+.au-opt.is-right { border-color: var(--au-yes); }
+.au-opt.is-wrong { border-color: var(--au-no); }
+.au-opt-fb { flex: 1 1 16rem; font-size: 0.88rem; color: var(--text-dim); }
+.au-mark { font-weight: 700; }
+.is-right .au-mark { color: var(--au-yes); }
+.is-wrong .au-mark { color: var(--au-no); }
+.au-opt-block { align-items: flex-start; }
+.au-opt-block label { display: flex; gap: 0.75rem; flex: 1 1 0; min-width: 0; }
+.au-opt-block .au-code, .au-opt-block .au-graph-wrap { margin: 0; flex: 1 1 0; min-width: 0; }
+.au-opt-letter { font: 700 1.1rem var(--font-display); color: var(--accent); }
+.au-q-next { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+
+@media (max-width: 30rem) {
+  .au-stack-row { grid-template-columns: minmax(0, 1fr); }
+  .au-seg-btn { padding: 0.45rem 0.55rem; }
+}
