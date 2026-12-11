@@ -17,6 +17,7 @@ numbers/learn(_nl).html    "Number systems": binary, hex, any base, bits, colour
 sql/mystery(_nl).html      "SQL murder mysteries": two cases with downloadable CSV data (English / Dutch), see below
 automata/learn(_nl).html   "Automata, grammars and Turing machines" course with question generator (English / Dutch), see below
 dutch/practice.html        personal project: practise de/het/die/dat/deze/dit (English interface), see below
+pydeep/learn.html          personal project: "Python in depth", Python beyond the basics (English), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
 css/site.css               look of the main site (home, videos, template)
@@ -44,6 +45,7 @@ css/shared/progress.css    their look (classes start with pg-)
 images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
                            (after changing favicon.svg, raise ?v=2 in the icon links so browsers reload it)
 tools/hash-flags.js        generates verifiers for new flags
+tools/pydeep-record.js     records the outputs of "Python in depth" with real Python, and checks its content
 ```
 
 ## How flags are checked and saved
@@ -186,7 +188,7 @@ Common changes:
 ## Progress and feedback in the courses
 
 Every course with exercises (Number systems, Operating systems, How AI learns, SQL murder mysteries,
-Automata, Dutch practice and Learn Python) has a **feedback page**: what the student has done, what
+Automata, Dutch practice, Learn Python and Python in depth) has a **feedback page**: what the student has done, what
 is going well, what needs more practice (and why: "only 1 of 4 right the first time", "you needed a
 hint for 3 of 5"), and what to do next, with links to the sections to read again and to practice of
 exactly that part. The hardware simulator, the web CTF and the escape room have none.
@@ -228,6 +230,7 @@ in its part of the same store and file; see below):
 | Automata | `#/feedback` | one per kind of question of the practice page |
 | Dutch practice | tab `#feedback` | flash cards per kind of word, fill-in sentences per type |
 | Learn Python | `#/progress` | per lesson: exercises, puzzles, predictions and quiz answers that went wrong |
+| Python in depth | `#/feedback` | one per lesson; also misconceptions, reading versus writing code, extra exercises and projects that fit |
 
 ## Learn Python
 
@@ -621,3 +624,63 @@ js/dutch/app.js         tabs, flash cards, fill in, word list
 woordenlijst.org; leave out nouns that take both). The block decides which sentence patterns the
 word is used in. **Adding sentences**: a line in `js/dutch/phrases.js`, or a pattern in
 `js/dutch/sentences.js` (placeholders are explained at the top of the file).
+
+## Python in depth
+
+`pydeep/learn.html` is a personal project (listed under "Personal projects" on the home page, English
+only): Python beyond the basics, for students who finished "Learn Python". 16 lessons in 8 parts:
+names and objects, collections and unpacking, iterators, generators, itertools, functions and closures,
+decorators, exceptions, context managers, classes and special methods, inheritance (MRO, mixins,
+abstract classes, protocols), binary and bitwise operations, bytes and encodings (`struct`, binary
+files), threads and processes, `async`/`await`, and type hints with modules and packages.
+
+Like "Learn Python", **the site runs no Python**: students run the code in their own notebook or
+editor. Every output on the pages was recorded beforehand with real Python (3.13) by
+`tools/pydeep-record.js`. Each lesson has explanations with examples and their output, and:
+
+- **Predict**: say what a program prints (typed, or one of several options), then compare.
+- **Quiz**, **Find the bug** (click the wrong line) and **Put in order** (move lines up and down).
+- **Notebook exercises**: the task, starting code, a *test cell* with `assert`s that prints
+  `All tests passed.`, hints one at a time, the model solution (after a warning), *Take it further*
+  ideas, and the student's own verdict (*on my own*, *with help*, *not yet*).
+- Links to the Python documentation and other good sources.
+
+Other pages: `#/review` (mixed practice: questions from the lessons, weak topics and questions
+answered wrongly before come up more often), `#/projects` (eight bigger projects, each with the lessons
+it needs, steps and harder variants) and `#/feedback`. The feedback page has the shared parts (what is
+going well, needs practice, next steps, the progress file) and its own: *ideas to look at again*
+(misconceptions noted by wrong answers, from `content/parts.js`), *reading and writing code* (how
+predictions, bugs, quizzes, puzzles and exercises go, with advice), *extra exercises for you* (ideas of
+the lessons that need practice most), *projects that fit* (projects whose lessons are going well) and
+a checklist of all notebook exercises. Progress is kept under `pydeep` in the shared store and file.
+
+```
+pydeep/learn.html                 the page (frame only)
+css/pydeep/pydeep.css             what this course adds to css/python/python.css (same look as Learn Python)
+js/pydeep/core.js                 helpers, recordings, the progress record (DP.answer, DP.help)
+js/pydeep/widgets.js              example, predict, quiz, bug, order and exercise blocks
+js/pydeep/views.js                home, lesson, mixed practice and projects pages
+js/pydeep/feedback.js             skills and the feedback page
+js/pydeep/app.js                  menu and routing (#/, #/lesson/<id>[/<section>], #/review, #/projects, #/feedback)
+js/pydeep/content/parts.js        the parts, and the misconceptions (tags) wrong answers point to
+js/pydeep/content/part1–5.js      the lessons (the format is explained at the top of part1.js)
+js/pydeep/content/projects.js     the project ideas
+js/pydeep/content/recorded.js     made by tools/pydeep-record.js: what each example and prediction prints
+tools/pydeep-record.js            runs every example, prediction and model solution, and checks the content
+```
+
+The code highlighter is shared with Learn Python (`js/python/highlight.js`).
+
+**Changing a lesson.** Edit the lesson in `js/pydeep/content/`, then run
+
+```
+node tools/pydeep-record.js
+```
+
+(needs Node.js and Python 3.13). It runs every example and prediction in an empty folder and writes
+`recorded.js`, and checks that every model solution passes its test cell, that exactly one option of
+a prediction is the real output, that quiz answers and bug lines exist, that every lesson has a
+`practice` section, and that tags and projects point to existing lessons. It lists the problems and
+exits with code 1 if there are any. Programs whose output differs per run (addresses, timings) give
+their output in the block itself (`output`, `varies`).
+
