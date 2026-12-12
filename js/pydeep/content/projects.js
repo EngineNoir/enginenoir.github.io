@@ -3,11 +3,11 @@
  * them; "needs" lists the lessons a project uses, so the feedback page can suggest projects whose
  * lessons are going well.
  *
- *   DP.projects = [{ id, title, summary, needs: [lesson ids], steps: [...], stretch: [...] }]
+ *   Course.projects = [{ id, title, summary, needs: [lesson ids], steps: [...], stretch: [...] }]
  */
-window.DP = window.DP || {};
+window.Course = window.Course || {};
 
-DP.projects = [
+Course.projects = [
   {
     id: "logs",
     title: "Log file detective",

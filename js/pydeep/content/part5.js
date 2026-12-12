@@ -2,14 +2,14 @@
  * part5.js: lessons 13–16 of "Python in depth": bytes and encodings, threads and processes,
  * async and await, type hints and bigger programs. The format is explained at the top of part1.js.
  */
-window.DP = window.DP || {};
-DP.lessons = DP.lessons || [];
+window.Course = window.Course || {};
+Course.lessons = Course.lessons || [];
 
 (function () {
   const C = String.raw;
 
   /* ================================================================ 13. bytes */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "bytes",
     part: "bytes",
     title: "Bytes, encodings and binary files",
@@ -274,7 +274,7 @@ print("All tests passed.")`,
   });
 
   /* ================================================================ 14. threads and processes */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "concurrency",
     part: "conc",
     title: "Threads and processes",
@@ -602,7 +602,7 @@ class Tally:
   });
 
   /* ================================================================ 15. asyncio */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "asyncio",
     part: "conc",
     title: "async and await",
@@ -924,7 +924,7 @@ async def process(items, workers):
   });
 
   /* ================================================================ 16. type hints and bigger programs */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "typing",
     part: "big",
     title: "Type hints, modules and packages",

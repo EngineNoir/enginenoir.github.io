@@ -28,14 +28,14 @@
  * Text uses `code`, **bold**, *italic* and [label](url). Code is written with String.raw (C`…`),
  * so a backslash in Python code is written once.
  */
-window.DP = window.DP || {};
-DP.lessons = DP.lessons || [];
+window.Course = window.Course || {};
+Course.lessons = Course.lessons || [];
 
 (function () {
   const C = String.raw;
 
   /* ================================================================ 1. names and objects */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "objects",
     part: "data",
     title: "Names, objects and mutability",
@@ -297,7 +297,7 @@ print("All tests passed.")`,
   });
 
   /* ================================================================ 2. collections and unpacking */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "collections",
     part: "data",
     title: "Collections and unpacking",
@@ -534,7 +534,7 @@ def group_by(items, key):
   });
 
   /* ================================================================ 3. iterators */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "iterators",
     part: "iter",
     title: "Iterables and iterators",

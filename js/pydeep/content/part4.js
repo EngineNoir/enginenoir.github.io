@@ -2,14 +2,14 @@
  * part4.js: lessons 10–12 of "Python in depth": classes in depth, advanced inheritance,
  * binary and bitwise operations. The format is explained at the top of part1.js.
  */
-window.DP = window.DP || {};
-DP.lessons = DP.lessons || [];
+window.Course = window.Course || {};
+Course.lessons = Course.lessons || [];
 
 (function () {
   const C = String.raw;
 
   /* ================================================================ 10. classes in depth */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "classes",
     part: "class",
     title: "Classes in depth",
@@ -392,7 +392,7 @@ print("All tests passed.")`,
   });
 
   /* ================================================================ 11. inheritance */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "inheritance",
     part: "class",
     title: "Advanced inheritance",
@@ -729,7 +729,7 @@ class Student(OrderedByKey):
   });
 
   /* ================================================================ 12. binary and bitwise */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "binary",
     part: "bytes",
     title: "Binary and bitwise operations",

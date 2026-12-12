@@ -2,14 +2,14 @@
  * parts.js: the parts of "Python in depth" (groups of lessons in the menu and on the home page)
  * and the misconceptions that wrong answers can point to.
  *
- *   DP.parts = [{ id, title, text }]                  lessons say which part they are in (lesson.part)
- *   DP.tags  = { id: { title, text, href } }          a block or question with tag: "id" notes it
+ *   Course.parts = [{ id, title, text }]                  lessons say which part they are in (lesson.part)
+ *   Course.tags  = { id: { title, text, href } }          a block or question with tag: "id" notes it
  *                                                     when it is answered wrongly; the feedback page
  *                                                     lists the ones that came up most
  */
-window.DP = window.DP || {};
+window.Course = window.Course || {};
 
-DP.parts = [
+Course.parts = [
   { id: "data", title: "Names and data", text: "What a variable really is, and the tools for working with collections." },
   { id: "iter", title: "Iteration", text: "What a `for` loop does under the hood, and how to make values one at a time." },
   { id: "func", title: "Functions", text: "Arguments, scope and closures, and functions that change other functions." },
@@ -20,7 +20,7 @@ DP.parts = [
   { id: "big", title: "Bigger programs", text: "Type hints, modules and packages: code that others (and you, later) can read." },
 ];
 
-DP.tags = {
+Course.tags = {
   alias: {
     title: "`b = a` does not copy",
     text: "Assignment only puts a second name on the same object. Changing the object through one name shows through the other.",

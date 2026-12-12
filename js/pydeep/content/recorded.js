@@ -1,10 +1,10 @@
 /*
  * recorded.js: what the examples and predictions of "Python in depth" print, recorded with
  * Python 3.13.18 by tools/pydeep-record.js. Do not edit: run the tool again after changing code.
- *   DP.recorded = { <DP.recordKey(code)>: { out: "printed text", err: "last line of an error, or empty" } }
+ *   Course.recorded = { <Course.recordKey(code)>: { out: "printed text", err: "last line of an error, or empty" } }
  */
-window.DP = window.DP || {};
-DP.recorded = {
+window.Course = window.Course || {};
+Course.recorded = {
  "105klhc-1n": {
   "out": "[7, 8, 9]",
   "err": ""

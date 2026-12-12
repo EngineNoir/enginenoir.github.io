@@ -1,0 +1,88 @@
+/*
+ * course.css: the in-depth courses ("Python in depth", "Rust in depth"). The layout, code colours and blocks come from
+ * css/python/python.css (the same look as "Learn Python"), the feedback page from
+ * css/shared/progress.css. This file only adds what this course needs. Classes start with "cr-".
+ */
+
+/* the menu: the progress bar sits above the menu button */
+.py-save .pg-bar { margin-top: 0; }
+.py-nav-link .py-dot.level-0 { border-color: var(--line-strong); }
+.py-nav-link .py-dot.level-1 { border-color: var(--py-bad); }
+
+/* labels above outputs and code */
+.cr-out-label {
+  margin: 0.75rem 0 0.3rem;
+  font: 600 0.72rem var(--font-display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+.py-block-head .cr-out-label { margin: 0; }
+.cr-out { margin: 0; }
+.cr-after { margin-top: 0.6rem; font-size: 0.97rem; }
+.py-done-mark.is-tried { color: var(--text-dim); }
+
+/* find the bug: every line is a button */
+.cr-lines {
+  margin: 0.5rem 0 0;
+  padding: 0.4rem 0;
+  list-style: none;
+  background: var(--py-code-bg);
+  border: 1px solid var(--line);
+}
+.cr-line {
+  display: flex;
+  width: 100%;
+  gap: 0.75rem;
+  padding: 0 0.6rem;
+  text-align: left;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-left: 3px solid transparent;
+  cursor: pointer;
+  font: 0.9rem/1.6 var(--py-mono);
+}
+.cr-line:hover:not(:disabled),
+.cr-line:focus-visible { background: rgba(227, 193, 73, 0.1); border-left-color: var(--accent); outline: none; }
+.cr-line:disabled { cursor: default; }
+.cr-line.is-wrong { background: rgba(240, 140, 132, 0.12); border-left-color: var(--py-bad); }
+.cr-line.is-right { background: rgba(143, 209, 158, 0.15); border-left-color: var(--py-good); }
+.cr-line-n { flex: none; width: 1.6rem; text-align: right; color: #55585e; user-select: none; }
+.cr-line-code { margin: 0; font: inherit; white-space: pre; overflow-x: auto; }
+
+/* quiz options with long inline code wrap instead of widening the page */
+.py-option > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+
+/* put in order */
+.cr-order .py-parsons-line { cursor: default; }
+
+/* home: status under each lesson card */
+.cr-card-status { margin: auto 0 0; }
+.py-lesson-card { display: flex; flex-direction: column; }
+
+/* mixed practice */
+.cr-review-item { margin-bottom: 2rem; }
+.cr-review-item .py-block { margin-bottom: 0.4rem; }
+.cr-from { margin: 0; font-size: 0.88rem; }
+
+/* projects */
+.cr-projects { display: grid; gap: 1rem; margin: 1rem 0; }
+.cr-project h3 { margin: 0.2rem 0 0.4rem; }
+.cr-project p { margin-bottom: 0.5rem; }
+.cr-ready {
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--line-strong);
+  color: var(--text-dim);
+}
+.cr-ready.is-ready { color: var(--py-good); border-color: var(--py-good); }
+.cr-ready.is-nearly { color: var(--accent); border-color: var(--accent); }
+
+/* feedback page: extra exercises */
+.cr-ideas h3 { margin: 1.25rem 0 0.4rem; font-size: 1.05rem; }
+.cr-ideas h3 .pg-chip { margin-left: 0.4rem; vertical-align: 0.1em; }
+.pg-list .pg-topic + .pg-why + span { display: block; }
+.pg-section .pg-table-wrap + p { margin-top: 1rem; }
+
+/* links to documentation */
+.cr-links .py-video-icon { font-size: 0.9rem; }

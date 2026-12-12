@@ -30,7 +30,7 @@ const CONTENT = path.join(ROOT, "js", "pydeep", "content");
 const OUTPUT = path.join(CONTENT, "recorded.js");
 const PYTHON = process.env.PYTHON || "python3";
 
-/* the same function as DP.recordKey in js/pydeep/core.js */
+/* the same function as Course.recordKey in js/pydeep/core.js */
 function recordKey(code) {
   const text = String(code);
   let hash = 0x811c9dc5;
@@ -47,10 +47,10 @@ const normalize = (text) =>
 const html = fs.readFileSync(path.join(ROOT, "pydeep", "learn.html"), "utf8");
 const files = [...html.matchAll(/src="\.\.\/js\/pydeep\/content\/([\w-]+\.js)"/g)].map((m) => m[1]).filter((f) => f !== "recorded.js");
 const sandbox = { window: {} };
-sandbox.DP = sandbox.window.DP = {};
+sandbox.Course = sandbox.window.Course = {};
 vm.createContext(sandbox);
 for (const file of files) vm.runInContext(fs.readFileSync(path.join(CONTENT, file), "utf8"), sandbox, { filename: file });
-const { lessons, parts, tags, projects } = sandbox.DP;
+const { lessons, parts, tags, projects } = sandbox.Course;
 
 const problems = [];
 const problem = (where, text) => problems.push(`${where}: ${text}`);
@@ -158,10 +158,10 @@ const sorted = Object.fromEntries(Object.entries(recorded).sort(([a], [b]) => (a
 fs.writeFileSync(OUTPUT, `/*
  * recorded.js: what the examples and predictions of "Python in depth" print, recorded with
  * ${pyVersion} by tools/pydeep-record.js. Do not edit: run the tool again after changing code.
- *   DP.recorded = { <DP.recordKey(code)>: { out: "printed text", err: "last line of an error, or empty" } }
+ *   Course.recorded = { <Course.recordKey(code)>: { out: "printed text", err: "last line of an error, or empty" } }
  */
-window.DP = window.DP || {};
-DP.recorded = ${JSON.stringify(sorted, null, 1)};
+window.Course = window.Course || {};
+Course.recorded = ${JSON.stringify(sorted, null, 1)};
 `);
 
 console.log(`${lessons.length} lessons, ${runs} programs run with ${pyVersion}, ${Object.keys(sorted).length} recordings written.`);

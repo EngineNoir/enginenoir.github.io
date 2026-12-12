@@ -22,16 +22,16 @@
     <link rel="stylesheet" href="../css/site.css" />
     <link rel="stylesheet" href="../css/python/python.css" />
     <link rel="stylesheet" href="../css/shared/progress.css" />
-    <link rel="stylesheet" href="../css/pydeep/pydeep.css" />
+    <link rel="stylesheet" href="../css/course/course.css" />
   </head>
 
   <!--
     Python in depth: a personal project (English only), after "Learn Python".
-    This page only holds the frame. Everything inside #dp-view is drawn by js/pydeep/app.js
+    This page only holds the frame. Everything inside #course-view is drawn by js/course/app.js
     from the lessons in js/pydeep/content/. See README.md, "Python in depth".
   -->
   <body>
-    <a class="skip-link" href="#dp-view">Skip to content</a>
+    <a class="skip-link" href="#course-view">Skip to content</a>
 
     <header class="site-header">
       <div class="container">
@@ -48,12 +48,12 @@
 
     <main id="main" class="py-app">
       <aside class="py-side" aria-label="Lessons">
-        <div class="py-save" id="dp-bar"></div>
-        <button class="py-menu-toggle btn btn-outline" type="button" aria-expanded="false" aria-controls="dp-nav">Menu</button>
-        <nav id="dp-nav" class="py-nav" aria-label="Lessons"></nav>
+        <div class="py-save" id="course-bar"></div>
+        <button class="py-menu-toggle btn btn-outline" type="button" aria-expanded="false" aria-controls="course-nav">Menu</button>
+        <nav id="course-nav" class="py-nav" aria-label="Lessons"></nav>
       </aside>
 
-      <div id="dp-view" class="py-view" tabindex="-1">
+      <div id="course-view" class="py-view" tabindex="-1">
         <noscript><p>This page needs JavaScript.</p></noscript>
       </div>
     </main>
@@ -67,8 +67,9 @@
     <script src="../js/shared/progress.js" defer></script>
     <script src="../js/shared/review.js" defer></script>
     <script src="../js/python/highlight.js" defer></script>
-    <script src="../js/pydeep/core.js" defer></script>
-    <script src="../js/pydeep/widgets.js" defer></script>
+    <script src="../js/pydeep/course.js" defer></script>
+    <script src="../js/course/core.js" defer></script>
+    <script src="../js/course/widgets.js" defer></script>
     <script src="../js/pydeep/content/parts.js" defer></script>
     <script src="../js/pydeep/content/part1.js" defer></script>
     <script src="../js/pydeep/content/part2.js" defer></script>
@@ -77,8 +78,8 @@
     <script src="../js/pydeep/content/part5.js" defer></script>
     <script src="../js/pydeep/content/projects.js" defer></script>
     <script src="../js/pydeep/content/recorded.js" defer></script>
-    <script src="../js/pydeep/views.js" defer></script>
-    <script src="../js/pydeep/feedback.js" defer></script>
-    <script src="../js/pydeep/app.js" defer></script>
+    <script src="../js/course/views.js" defer></script>
+    <script src="../js/course/feedback.js" defer></script>
+    <script src="../js/course/app.js" defer></script>
   </body>
 </html>
