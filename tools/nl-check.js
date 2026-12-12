@@ -31,7 +31,7 @@ const PROSE = new Set([
 ]);
 
 const marks = (text) =>
-  [...text.matchAll(/`[^`]*`|\[@[^\]]+\]|\]\([^)]+\)/g)].map((m) => m[0]).sort().join(" | ");
+  [...text.matchAll(/(`+)(?!`)[\s\S]*?[^`]\1(?!`)|\[@[^\]]+\]|\]\([^)]+\)/g)].map((m) => m[0]).sort().join(" | ");
 
 /* Runs one content file in an empty page-like context and returns what it defined. */
 function load(file) {

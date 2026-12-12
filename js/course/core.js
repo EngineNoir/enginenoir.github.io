@@ -86,17 +86,18 @@ window.Course = window.Course || {};
   Course.rich = function (text) {
     const fragment = document.createDocumentFragment();
     const source = String(text ?? "");
-    const pattern = /`([^`]+)`|\*\*([^*]+)\*\*|\*([^*\s][^*]*)\*|\[([^\]]+)\]\((https:\/\/[^)\s]+|#[^)\s]*|\.\.\/[\w./-]+)\)/g;
+    // a code span may use more backticks to contain backticks: ```` ```text ```` shows ```text
+    const pattern = /(`+)(?!`)([\s\S]*?[^`])\1(?!`)|\*\*([^*]+)\*\*|\*([^*\s][^*]*)\*|\[([^\]]+)\]\((https:\/\/[^)\s]+|#[^)\s]*|\.\.\/[\w./-]+)\)/g;
     let last = 0;
     let m;
     while ((m = pattern.exec(source))) {
       if (m.index > last) fragment.append(source.slice(last, m.index));
-      if (m[1] != null) fragment.append(Course.el("code", { class: "py-inline", text: m[1] }));
-      else if (m[2] != null) fragment.append(Course.el("strong", null, Course.rich(m[2])));
-      else if (m[3] != null) fragment.append(Course.el("em", { text: m[3] }));
+      if (m[2] != null) fragment.append(Course.el("code", { class: "py-inline", text: m[1].length > 1 ? m[2].replace(/^ (.*) $/s, "$1") : m[2] }));
+      else if (m[3] != null) fragment.append(Course.el("strong", null, Course.rich(m[3])));
+      else if (m[4] != null) fragment.append(Course.el("em", { text: m[4] }));
       else {
-        const external = m[5].startsWith("https://");
-        fragment.append(Course.el("a", { href: m[5], text: m[4], target: external ? "_blank" : null, rel: external ? "noopener" : null }));
+        const external = m[6].startsWith("https://");
+        fragment.append(Course.el("a", { href: m[6], text: m[5], target: external ? "_blank" : null, rel: external ? "noopener" : null }));
       }
       last = pattern.lastIndex;
     }

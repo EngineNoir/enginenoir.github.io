@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: this page runs no code and loads nothing from other sites except
+      the fonts. Scripts only come from this site; no workers, no connections, no plugins.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rust verdiept · EngineNoir</title>
+    <meta name="description" content="Een complete cursus Rust die de hoofdstukken volgt van The Rust Programming Language (3e editie), plus Rust voor WebAssembly. Met compilermeldingen, voorspellingen, quizzen, editoropgaven, feedback en projectideeën." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/python/python.css" />
+    <link rel="stylesheet" href="../css/shared/progress.css" />
+    <link rel="stylesheet" href="../css/course/course.css" />
+    <link rel="stylesheet" href="../css/shared/cite.css" />
+  </head>
+
+  <!--
+    Rust in depth: a personal project (Dutch version of learn.html; the texts come from content/nl/), a complete course in Rust.
+    This page only holds the frame. Everything inside #course-view is drawn by js/course/app.js
+    from the lessons in js/rust/content/. See README.md, "Rust in depth".
+  -->
+  <body>
+    <a class="skip-link" href="#course-view">Naar de inhoud</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">EngineNoir</a>
+        <nav class="site-nav" aria-label="Hoofdmenu">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="learn.html" hreflang="en" lang="en" data-keep-hash>English</a></li>
+            <li><a href="../pydeep/learn_nl.html">Python verdiept</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="py-app">
+      <aside class="py-side" aria-label="Lessen">
+        <div class="py-save" id="course-bar"></div>
+        <button class="py-menu-toggle btn btn-outline" type="button" aria-expanded="false" aria-controls="course-nav">Menu</button>
+        <nav id="course-nav" class="py-nav" aria-label="Lessen"></nav>
+      </aside>
+
+      <div id="course-view" class="py-view" tabindex="-1">
+        <noscript><p>Deze pagina heeft JavaScript nodig.</p></noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Je draait de code in je eigen editor of in de Rust Playground; deze site voert niets uit. Je voortgang wordt in deze browser bewaard: sla hem op als bestand met <strong>Voortgang opslaan</strong> (één bestand voor alle cursussen).</p>
+      </div>
+    </footer>
+
+    <script src="../js/shared/progress.js" defer></script>
+    <script src="../js/shared/review.js" defer></script>
+    <script src="../js/rust/highlight.js" defer></script>
+    <script src="../js/rust/course.js" defer></script>
+    <script src="../js/course/core.js" defer></script>
+    <script src="../js/shared/cite.js" defer></script>
+    <script src="../js/rust/sources.js" defer></script>
+    <script src="../js/course/widgets.js" defer></script>
+    <script src="../js/rust/content/nl/parts.js" defer></script>
+    <script src="../js/rust/content/nl/part1.js" defer></script>
+    <script src="../js/rust/content/nl/part2.js" defer></script>
+    <script src="../js/rust/content/nl/part3.js" defer></script>
+    <script src="../js/rust/content/nl/part4.js" defer></script>
+    <script src="../js/rust/content/nl/part5.js" defer></script>
+    <script src="../js/rust/content/nl/part6.js" defer></script>
+    <script src="../js/rust/content/nl/part7.js" defer></script>
+    <script src="../js/rust/content/nl/part8.js" defer></script>
+    <script src="../js/rust/content/nl/projects.js" defer></script>
+    <script src="../js/rust/content/recorded.js" defer></script>
+    <script src="../js/course/views.js" defer></script>
+    <script src="../js/course/feedback.js" defer></script>
+    <script src="../js/course/app.js" defer></script>
+  </body>
+</html>

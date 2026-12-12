@@ -31,6 +31,14 @@ window.Course = window.Course || {};
   /* what the label above a recording says: a refused program has no output, only the compiler's message */
   const printed = (rec) => (rec && rec.kind === "compile" ? Course.t("compiled") : Course.t("printed"));
 
+  /* how an option of a prediction is shown: whole lines found in the course text "optionLines" (such as
+     "It does not compile") are shown in the page's language; the option itself, which is compared with
+     the recording, stays as written */
+  const shownOption = (opt) => {
+    const lines = Course.t("optionLines");
+    return lines && typeof lines === "object" ? opt.split("\n").map((line) => lines[line] || line).join("\n") : opt;
+  };
+
   /* output of a recording: normal lines, then the error in red */
   function outputBox(rec) {
     const pre = el("pre", { class: "py-console-out cr-out" });
@@ -96,7 +104,7 @@ window.Course = window.Course || {};
       answer = el("div", { class: "py-options", role: "radiogroup", "aria-label": T("Your prediction", "Je voorspelling") },
         b.options.map((opt, i) => el("label", { class: "py-option" },
           el("input", { type: "radio", name, value: String(i), on: { change: () => { choice = i; check.disabled = false; } } }),
-          el("pre", { class: "py-option-code", text: opt }))));
+          el("pre", { class: "py-option-code", text: shownOption(opt) }))));
     } else {
       field = el("textarea", { class: "py-predict-field", rows: String(Math.max(2, real.split("\n").length)), spellcheck: "false", "aria-label": T("What will it print?", "Wat print het?"), placeholder: T("Write what it prints, line by line", "Schrijf op wat het print, regel voor regel") });
       field.addEventListener("input", () => (check.disabled = !field.value.trim()));

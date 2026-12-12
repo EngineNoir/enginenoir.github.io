@@ -48,6 +48,8 @@ window.Course = window.Course || {};
       printed: "Het programma printte",
       compiled: "De compiler zegt",
       warned: "De compiler waarschuwt",
+      // lines of prediction options that are not output (see shownOption in js/course/widgets.js)
+      optionLines: { "It does not compile": "Het compileert niet", "then it panics": "daarna volgt een panic" },
       playground: "Open in de Playground",
       where: "In je editor",
       exercises: "Editoropgaven",
