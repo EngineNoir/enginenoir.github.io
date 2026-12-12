@@ -40,7 +40,7 @@ Course.lessons = Course.lessons || [];
     part: "data",
     title: "Names, objects and mutability",
     summary: "What `=` really does, `is` versus `==`, copies, and the mutable default trap.",
-    intro: "In Python a variable is not a box that holds a value: it is a **name** attached to an **object**. Once you see it that way, many surprising bugs suddenly make sense.",
+    intro: "In Python a variable is not a box that holds a value: it is a **name** attached to an **object** [@pyexecmodel]. Once you see it that way, many surprising bugs suddenly make sense.",
     goals: [
       "explain what assignment does with names and objects",
       "tell `is` and `==` apart, and know when to use each",
@@ -55,7 +55,7 @@ Course.lessons = Course.lessons || [];
     ],
     blocks: [
       { t: "h", id: "names", text: "Names point to objects" },
-      { t: "p", text: "`a = [1, 2, 3]` does two things: Python makes a list object, and attaches the name `a` to it. `b = a` makes **no** new list: it attaches a second name to the same object." },
+      { t: "p", text: "`a = [1, 2, 3]` does two things: Python makes a list object, and attaches the name `a` to it. `b = a` makes **no** new list: it attaches a second name to the same object [@pyexecmodel]." },
       {
         t: "code",
         id: "ex-alias",
@@ -68,7 +68,7 @@ print(b)
 print(a is b)`,
         after: "`b.append(4)` changes the one list both names point to, so `a` shows the change too. `a is b` is `True`: it is the same object.",
       },
-      { t: "p", text: "Every object has an **identity** (`id(x)`, a number that stays the same while the object exists), a **type** and a **value**. Names are just labels in a namespace; one object can have many names, or be an item in several lists at once." },
+      { t: "p", text: "Every object has an **identity** (`id(x)`, a number that stays the same while the object exists), a **type** and a **value** [@pydatamodel]. Names are just labels in a namespace; one object can have many names, or be an item in several lists at once." },
       {
         t: "predict",
         id: "pr-alias",
@@ -96,7 +96,7 @@ if result is None:
       {
         t: "note",
         kind: "warn",
-        text: "Don't use `is` to compare numbers or strings. CPython keeps one copy of small integers and some strings, so `x is 5` sometimes happens to work, and then fails for other values. Python 3.8+ even warns: *SyntaxWarning: \"is\" with a literal*.",
+        text: "Don't use `is` to compare numbers or strings. CPython keeps one copy of small integers and some strings, so `x is 5` sometimes happens to work, and then fails for other values [@pyexpr]. Python 3.8+ even warns: *SyntaxWarning: \"is\" with a literal*.",
       },
       { t: "h", id: "mutable", text: "Mutable and immutable" },
       {
@@ -539,7 +539,7 @@ def group_by(items, key):
     part: "iter",
     title: "Iterables and iterators",
     summary: "What a `for` loop really does: `iter()`, `next()` and `StopIteration`.",
-    intro: "A `for` loop works on lists, strings, dicts, files, `range`, `zip` and your own objects. They all follow one small protocol: **iterables** hand out **iterators**, and iterators give one value at a time.",
+    intro: "A `for` loop works on lists, strings, dicts, files, `range`, `zip` and your own objects. They all follow one small protocol: **iterables** hand out **iterators**, and iterators give one value at a time [@pystdtypes; @pyglossary].",
     goals: [
       "explain the difference between an iterable and an iterator",
       "write out what a `for` loop does with `iter()` and `next()`",
@@ -557,7 +557,7 @@ def group_by(items, key):
         t: "list",
         items: [
           "An **iterable** is an object you can ask for an iterator: `iter(x)` works (it calls `x.__iter__()`). Lists, tuples, strings, dicts, sets, files and `range` are iterable.",
-          "An **iterator** is an object that gives the next value with `next(it)` (which calls `it.__next__()`), and raises `StopIteration` when there are no more. An iterator is also iterable: `iter(it)` returns `it` itself.",
+          "An **iterator** is an object that gives the next value with `next(it)` (which calls `it.__next__()`), and raises `StopIteration` when there are no more [@pystdtypes]. An iterator is also iterable: `iter(it)` returns `it` itself.",
         ],
       },
       {
@@ -666,7 +666,7 @@ print(sum(c), 2 in c)`,
         t: "note",
         kind: "deeper",
         title: "iter() with a sentinel",
-        text: "`iter(func, sentinel)` calls `func()` again and again and stops when it returns `sentinel`. For example `for block in iter(lambda: f.read(1024), b''):` reads a binary file in blocks of 1024 bytes until the end.",
+        text: "`iter(func, sentinel)` calls `func()` again and again and stops when it returns `sentinel` [@pyfunctions]. For example `for block in iter(lambda: f.read(1024), b''):` reads a binary file in blocks of 1024 bytes until the end.",
       },
       {
         t: "quiz",

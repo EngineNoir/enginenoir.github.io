@@ -16,8 +16,8 @@ PY.lessons = PY.lessons || [];
     title: L("Data types", "Datatypes"),
     summary: L("int, float, str, bool: what kind of value is it, and why does that matter?", "int, float, str, bool: wat voor soort waarde is het, en waarom maakt dat uit?"),
     intro: L(
-      "A computer stores a whole number differently from text. That's why every value in Python has a **data type**. The type decides what you can do with the value: `+` adds numbers but glues strings.",
-      "Een computer slaat een geheel getal anders op dan tekst. Daarom heeft elke waarde in Python een **datatype**. Het type bepaalt wat je met de waarde kunt doen: `+` telt getallen op maar plakt strings aan elkaar."
+      "A computer stores a whole number differently from text. That's why every value in Python has a **data type** [@pydatamodel]. The type decides what you can do with the value: `+` adds numbers but glues strings.",
+      "Een computer slaat een geheel getal anders op dan tekst. Daarom heeft elke waarde in Python een **datatype** [@pydatamodel]. Het type bepaalt wat je met de waarde kunt doen: `+` telt getallen op maar plakt strings aan elkaar."
     ),
     goals: [
       L("name the type of a value and check it with `type(...)`", "het type van een waarde noemen en controleren met `type(...)`"),
@@ -73,8 +73,8 @@ print(3.0 * 4)`,
       {
         t: "p",
         text: L(
-          "Python uses **dynamic typing**: you never say what type a variable has, and the same variable can hold an `int` now and a `str` later. Languages like C, C++ and Rust use **static typing**: every variable gets a fixed type beforehand that can't change. That's more typing work, but the computer can catch type mistakes before the program even runs.",
-          "Python gebruikt **dynamic typing**: je zegt nooit welk type een variabele heeft, en dezelfde variabele kan nu een `int` en later een `str` bevatten. Talen zoals C, C++ en Rust gebruiken **static typing**: elke variabele krijgt van tevoren een vast type dat niet kan veranderen. Dat is meer typewerk, maar de computer kan typefouten al vinden voordat het programma draait."
+          "Python uses **dynamic typing**: you never say what type a variable has, and the same variable can hold an `int` now and a `str` later [@pydatamodel]. Languages like C, C++ and Rust use **static typing**: every variable gets a fixed type beforehand that can't change [@rustbook_types]. That's more typing work, but the computer can catch type mistakes before the program even runs.",
+          "Python gebruikt **dynamic typing**: je zegt nooit welk type een variabele heeft, en dezelfde variabele kan nu een `int` en later een `str` bevatten [@pydatamodel]. Talen zoals C, C++ en Rust gebruiken **static typing**: elke variabele krijgt van tevoren een vast type dat niet kan veranderen [@rustbook_types]. Dat is meer typewerk, maar de computer kan typefouten al vinden voordat het programma draait."
         ),
       },
       {
@@ -94,8 +94,8 @@ let z: bool = true; // z is een boolean`
         t: "note",
         kind: "deeper",
         text: L(
-          "Floats are stored in binary, and most decimals can't be stored exactly. Try `print(0.1 + 0.2)`. That's why you should never compare floats with `==`; use `round(...)` or check that the difference is very small.",
-          "Floats worden binair opgeslagen, en de meeste kommagetallen kunnen niet exact opgeslagen worden. Probeer `print(0.1 + 0.2)`. Daarom vergelijk je floats nooit met `==`; gebruik `round(...)` of kijk of het verschil heel klein is."
+          "Floats are stored in binary, and most decimals can't be stored exactly. Try `print(0.1 + 0.2)` [@pyfloat; @goldberg1991]. That's why you should never compare floats with `==`; use `round(...)` or check that the difference is very small.",
+          "Floats worden binair opgeslagen, en de meeste kommagetallen kunnen niet exact opgeslagen worden. Probeer `print(0.1 + 0.2)` [@pyfloat; @goldberg1991]. Daarom vergelijk je floats nooit met `==`; gebruik `round(...)` of kijk of het verschil heel klein is."
         ),
       },
       {
@@ -501,8 +501,8 @@ print(len(woordenboek), "paren")`
         t: "note",
         kind: "warn",
         text: L(
-          "Don't call a variable `dict` (or `list`, `str`, ...): that hides Python's own `dict()` function, and later code using it breaks in confusing ways.",
-          "Noem een variabele niet `dict` (of `list`, `str`, ...): dat verstopt de eigen `dict()`-functie van Python, en code die die later gebruikt gaat op verwarrende manieren stuk."
+          "Don't call a variable `dict` (or `list`, `str`, ...): that hides Python's own `dict()` function, and later code using it breaks in confusing ways [@pyfunctions].",
+          "Noem een variabele niet `dict` (of `list`, `str`, ...): dat verstopt de eigen `dict()`-functie van Python, en code die die later gebruikt gaat op verwarrende manieren stuk [@pyfunctions]."
         ),
       },
       {
@@ -544,8 +544,8 @@ for fruit in ["appel", "peer", "appel", "kiwi", "appel"]:
         telling[fruit] = 1
 print(telling)`),
         explain: L(
-          "The first time a fruit is seen it gets the value 1; after that its value goes up by one. Keys keep the order in which they were first added.",
-          "De eerste keer dat een fruit voorkomt krijgt hij de waarde 1; daarna gaat zijn waarde steeds één omhoog. Sleutels houden de volgorde waarin ze voor het eerst zijn toegevoegd."
+          "The first time a fruit is seen it gets the value 1; after that its value goes up by one. Keys keep the order in which they were first added [@pystdtypes].",
+          "De eerste keer dat een fruit voorkomt krijgt hij de waarde 1; daarna gaat zijn waarde steeds één omhoog. Sleutels houden de volgorde waarin ze voor het eerst zijn toegevoegd [@pystdtypes]."
         ),
       },
       {
@@ -972,8 +972,8 @@ print(message)`,
     title: L("Modules: random and math", "Modules: random en math"),
     summary: L("Use code others wrote: random numbers, maths and more.", "Code gebruiken die anderen schreven: willekeurige getallen, wiskunde en meer."),
     intro: L(
-      "Python comes with many **modules**: collections of ready-made functions for common jobs, like random numbers (`random`), maths (`math`) or time (`time`). You load a module with `import`.",
-      "Python komt met veel **modules**: verzamelingen kant-en-klare functies voor veelvoorkomende taken, zoals willekeurige getallen (`random`), wiskunde (`math`) of tijd (`time`). Je laadt een module met `import`."
+      "Python comes with many **modules**: collections of ready-made functions for common jobs, like random numbers (`random`), maths (`math`) or time (`time`) [@pymodules; @pystdlib]. You load a module with `import`.",
+      "Python komt met veel **modules**: verzamelingen kant-en-klare functies voor veelvoorkomende taken, zoals willekeurige getallen (`random`), wiskunde (`math`) of tijd (`time`) [@pymodules; @pystdlib]. Je laadt een module met `import`."
     ),
     goals: [
       L("import a module and use its functions", "een module importeren en de functies ervan gebruiken"),
@@ -1048,8 +1048,8 @@ print(sqrt(2))            # ...dan hoef je geen "math." te schrijven`
         t: "note",
         kind: "jupyter",
         text: L(
-          "Modules like `numpy` and `matplotlib` don't come with Python: you install them with `pip install numpy matplotlib` (preferably in a *venv*, see the chapter). Google Colab has them already installed.",
-          "Modules zoals `numpy` en `matplotlib` zitten niet standaard in Python: je installeert ze met `pip install numpy matplotlib` (het liefst in een *venv*, zie het hoofdstuk). In Google Colab zijn ze al geïnstalleerd."
+          "Modules like `numpy` and `matplotlib` don't come with Python: you install them with `pip install numpy matplotlib` (preferably in a *venv*, see the chapter) [@pyvenv]. Google Colab has them already installed.",
+          "Modules zoals `numpy` en `matplotlib` zitten niet standaard in Python: je installeert ze met `pip install numpy matplotlib` (het liefst in een *venv*, zie het hoofdstuk) [@pyvenv]. In Google Colab zijn ze al geïnstalleerd."
         ),
       },
       {

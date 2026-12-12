@@ -25,6 +25,7 @@ PY.views.review = function (view) {
   const weak = PY.store.misconceptions().slice(0, 5);
 
   function session(items, title) {
+    Cite.begin();
     let right = 0;
     let answered = 0;
     const list = PY.el("div", { class: "py-review-list" });
@@ -50,6 +51,7 @@ PY.views.review = function (view) {
       PY.el("p", null, PY.rich(PY.t("reviewSessionIntro"))),
       score,
       list,
+      Cite.list(),
       PY.el("div", { class: "py-actions" }, PY.el("a", { class: "btn btn-outline", href: "#/review", text: PY.t("backToReview"), on: { click: () => PY.route(true) } }))
     );
     view.focus();

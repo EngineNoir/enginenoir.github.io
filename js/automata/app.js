@@ -85,6 +85,7 @@
 
   function page(parts) {
     const route = parts[0] || "";
+    Cite.begin(); // number the sources of this page from 1
     let nodes;
     let title;
     let section = null;
@@ -105,7 +106,7 @@
       const pager = el("nav", { class: "au-pager", attrs: { "aria-label": t("chapters") } },
         i > 0 ? el("a", { class: "btn btn-outline btn-small", href: "#/c/" + chapters[i - 1].id }, "← " + t("prev") + ": ", rich(chapters[i - 1].title)) : el("span"),
         i < chapters.length - 1 ? el("a", { class: "btn btn-small", href: "#/c/" + chapters[i + 1].id }, t("next") + ": ", rich(chapters[i + 1].title), " →") : el("a", { class: "btn btn-small", href: "#/practice" }, t("navPractice") + " →"));
-      nodes = [head(c, t("chapter", { n: i + 1 })), toc, el("div", { class: "au-body" }, c.blocks.map(block)), pager];
+      nodes = [head(c, t("chapter", { n: i + 1 })), toc, el("div", { class: "au-body" }, c.blocks.map(block)), Cite.list(), pager];
     } else if (route === "practice") {
       const p = AU.PAGES.practice;
       title = p.title;

@@ -51,7 +51,7 @@ print(packet[0], packet[0:1], packet[-1] == 10)`,
         explain: "Indexing gives the number of the byte: `O` is 79. A slice gives `bytes`: `b'O'`. The newline is byte 10, so the comparison is `True`.",
       },
       { t: "h", id: "encoding", text: "Encoding and decoding text" },
-      { t: "p", text: "An **encoding** turns characters into bytes. UTF-8 is the standard: ASCII characters take 1 byte, others 2 to 4. `str.encode()` makes bytes, `bytes.decode()` makes text; both use UTF-8 unless you say otherwise." },
+      { t: "p", text: "An **encoding** turns characters into bytes. UTF-8 is the standard: ASCII characters take 1 byte, others 2 to 4 [@rfc3629; @pycodecs]. `str.encode()` makes bytes, `bytes.decode()` makes text; both use UTF-8 unless you say otherwise." },
       {
         t: "code",
         id: "ex-encode",
@@ -66,7 +66,7 @@ print([hex(ord(c)) for c in "é€"])        # the code point of each character
 print(b"caf\xc3\xa9".decode(), b"caf\xe9".decode("latin-1"))
 print(b"caf\xe9".decode("utf-8", errors="replace"))
 b"caf\xe9".decode("utf-8")`,
-        after: "Decoding with the wrong encoding gives either an error or *mojibake* (garbled text). `errors='replace'` puts `�` where bytes don't fit. Always open text files with an explicit encoding: `open(path, encoding='utf-8')`.",
+        after: "Decoding with the wrong encoding gives either an error or *mojibake* (garbled text). `errors='replace'` puts `�` where bytes don't fit [@pycodecs]. Always open text files with an explicit encoding: `open(path, encoding='utf-8')`.",
       },
       {
         t: "predict",
@@ -93,7 +93,7 @@ print(secret)
 print(bytes(b ^ key for b in secret))`,
       },
       { t: "h", id: "numbers", text: "Numbers as bytes: byte order" },
-      { t: "p", text: "A number bigger than 255 needs several bytes, and then the **byte order** (*endianness*) matters. **Big-endian** puts the most significant byte first (as we write numbers; used by network protocols and PNG). **Little-endian** puts the least significant byte first (used by Intel and ARM processors, BMP, WAV and ZIP files)." },
+      { t: "p", text: "A number bigger than 255 needs several bytes, and then the **byte order** (*endianness*) matters. **Big-endian** puts the most significant byte first (as we write numbers; used by network protocols and PNG) [@rfc1700]. **Little-endian** puts the least significant byte first (used by Intel and ARM processors, BMP, WAV and ZIP files)." },
       {
         t: "code",
         id: "ex-tobytes",
@@ -124,7 +124,7 @@ print(struct.unpack("<4sHhf", record))
 
 for values in struct.iter_unpack(">HH", bytes([0, 1, 0, 2, 1, 0, 0, 3])):
     print(values)`,
-        after: "The first character of the format sets the byte order (`<` little, `>` or `!` big). Without it, `struct` uses the order **and the padding** of your own machine, which makes files that only your machine reads correctly.",
+        after: "The first character of the format sets the byte order (`<` little, `>` or `!` big). Without it, `struct` uses the order **and the padding** of your own machine, which makes files that only your machine reads correctly [@pystruct].",
       },
       { t: "h", id: "files", text: "Binary files" },
       {
@@ -165,7 +165,7 @@ print(struct.unpack(">II", head[16:24]))`,
         t: "note",
         kind: "tip",
         title: "base64",
-        text: "`base64.b64encode(data)` turns any bytes into ASCII letters (4 characters for every 3 bytes), so binary data can go where only text is allowed: e-mail, JSON, URLs (`urlsafe_b64encode`). It is an encoding, not encryption: anyone can decode it.",
+        text: "`base64.b64encode(data)` turns any bytes into ASCII letters (4 characters for every 3 bytes), so binary data can go where only text is allowed: e-mail, JSON, URLs (`urlsafe_b64encode`) [@rfc4648]. It is an encoding, not encryption: anyone can decode it.",
       },
       {
         t: "quiz",
@@ -324,7 +324,7 @@ print(f"took about {time.perf_counter() - start:.1f} s, not 1.8 s")`,
         after: "The three waits overlap, so the whole thing takes as long as the slowest one (0.7 s). `join()` waits for a thread; without it the main program would go on (and print the time) right away.",
       },
       { t: "h", id: "gil", text: "The GIL" },
-      { t: "p", text: "The standard Python (CPython) has a **Global Interpreter Lock**: only one thread runs Python bytecode at a time. While a thread waits for I/O (or `sleep`), it lets go of the GIL and another thread runs, which is why threads speed up waiting. For pure Python calculations, threads take turns on one core and are no faster, often a bit slower." },
+      { t: "p", text: "The standard Python (CPython) has a **Global Interpreter Lock**: only one thread runs Python bytecode at a time [@pyglossary; @pythreading]. While a thread waits for I/O (or `sleep`), it lets go of the GIL and another thread runs, which is why threads speed up waiting. For pure Python calculations, threads take turns on one core and are no faster, often a bit slower." },
       {
         t: "code",
         id: "ex-gil",
@@ -355,7 +355,7 @@ print(results == results2, f"threads/loop = {threaded / one_by_one:.1f}")`,
         t: "note",
         kind: "deeper",
         title: "Free-threaded Python",
-        text: "Python 3.13 comes with an optional *free-threaded* build (`python3.13t`) without a GIL, where threads can run Python code on several cores at once. It is still experimental and many libraries are not ready for it; the standard build, which you most likely have, has the GIL.",
+        text: "Python 3.13 comes with an optional *free-threaded* build (`python3.13t`) without a GIL, where threads can run Python code on several cores at once [@pep703; @pyfreethreading]. It is still experimental and many libraries are not ready for it; the standard build, which you most likely have, has the GIL.",
       },
       { t: "h", id: "race", text: "Race conditions and locks" },
       { t: "p", text: "When threads share data, the order in which they run is not fixed. Code that reads a value, works with it and writes it back can lose updates when another thread does the same in between. This **race condition** is made visible here by a short sleep between reading and writing:" },
@@ -408,7 +408,7 @@ print("joined:", results)`,
         explain: "Right after starting, no thread has finished sleeping yet, so the list is empty. After `join`, every thread has appended its number, in the order in which they **finished**: the shortest sleep first.",
       },
       { t: "h", id: "queue", text: "Queues" },
-      { t: "p", text: "Instead of sharing variables, let threads **send** each other work through a `queue.Queue`: it does the locking for you. One or more producers `put` items; workers `get` them." },
+      { t: "p", text: "Instead of sharing variables, let threads **send** each other work through a `queue.Queue`: it does the locking for you [@pyqueue]. One or more producers `put` items; workers `get` them." },
       {
         t: "code",
         id: "ex-queue",
@@ -436,7 +436,7 @@ for w in workers:
 print(sorted(results.queue))`,
       },
       { t: "h", id: "futures", text: "concurrent.futures" },
-      { t: "p", text: "`concurrent.futures` gives threads and processes the same simple interface: a pool of workers, `map` to run a function on many inputs (results in input order), or `submit` to start one call and get a **future** whose `result()` you collect later." },
+      { t: "p", text: "`concurrent.futures` gives threads and processes the same simple interface: a pool of workers, `map` to run a function on many inputs (results in input order), or `submit` to start one call and get a **future** whose `result()` you collect later [@pyfutures]." },
       {
         t: "code",
         id: "ex-pool",
@@ -473,12 +473,12 @@ def count_primes(limit):
 if __name__ == "__main__":            # required: worker processes import this file
     with ProcessPoolExecutor() as pool:
         print(list(pool.map(count_primes, [10, 100, 1_000, 1_000_000])))`,
-        after: "Each worker is a separate Python process with its own memory (and its own GIL), so CPU-bound work really runs in parallel. Arguments and results are copied between processes (pickled), so send little data and do a lot of work per call.",
+        after: "Each worker is a separate Python process with its own memory (and its own GIL), so CPU-bound work really runs in parallel [@pyfutures; @pymp]. Arguments and results are copied between processes (pickled), so send little data and do a lot of work per call.",
       },
       {
         t: "note",
         kind: "notebook",
-        text: "On Windows and macOS, a `ProcessPoolExecutor` started from a Jupyter notebook usually fails (*BrokenProcessPool* or an `AttributeError`), because the worker processes can't import functions defined in the notebook. Put the function in a `.py` file next to the notebook and import it, or run the program as a script. Threads have no such problem.",
+        text: "On Windows and macOS, a `ProcessPoolExecutor` started from a Jupyter notebook usually fails (*BrokenProcessPool* or an `AttributeError`), because the worker processes can't import functions defined in the notebook [@pymp]. Put the function in a `.py` file next to the notebook and import it, or run the program as a script. Threads have no such problem.",
       },
       {
         t: "quiz",
@@ -607,7 +607,7 @@ class Tally:
     part: "conc",
     title: "async and await",
     summary: "Coroutines, the event loop, `gather`, tasks, timeouts, and blocking calls.",
-    intro: "`asyncio` runs many tasks in **one** thread: whenever a task has to wait, it says so with `await`, and the event loop runs another task in the meantime. It shines when you wait for thousands of things at once, such as network connections.",
+    intro: "`asyncio` runs many tasks in **one** thread: whenever a task has to wait, it says so with `await`, and the event loop runs another task in the meantime [@pyasyncio; @pep492]. It shines when you wait for thousands of things at once, such as network connections.",
     goals: [
       "write coroutines with `async def` and `await`",
       "run them with `asyncio.run`, also knowing the notebook way",
@@ -639,7 +639,7 @@ async def main():
     print(result)
 
 asyncio.run(main())`,
-        after: "An `async def` function returns a **coroutine** when called. Only `await` (or a task) runs it. `asyncio.run(main())` starts an event loop, runs `main` to the end, and closes the loop.",
+        after: "An `async def` function returns a **coroutine** when called [@pyasyncio]. Only `await` (or a task) runs it. `asyncio.run(main())` starts an event loop, runs `main` to the end, and closes the loop.",
       },
       {
         t: "note",
@@ -663,7 +663,7 @@ asyncio.run(main())`,
         explain: "`save()` without `await` only makes a coroutine object; its body never runs. Python prints only `done` (and warns on stderr: *coroutine 'save' was never awaited*).",
       },
       { t: "h", id: "concurrent", text: "Running coroutines at the same time" },
-      { t: "p", text: "`await` on one coroutine after another runs them one by one. To let them wait **together**, hand them to the event loop at once: `asyncio.gather`, `asyncio.create_task`, or a `TaskGroup` (Python 3.11+)." },
+      { t: "p", text: "`await` on one coroutine after another runs them one by one. To let them wait **together**, hand them to the event loop at once: `asyncio.gather`, `asyncio.create_task`, or a `TaskGroup` (Python 3.11+) [@pyasyncio]." },
       {
         t: "code",
         id: "ex-gather",
@@ -958,7 +958,7 @@ scores: dict[str, list[int]] = {"ada": [9, 8]}
 print(average([1, 2, 4]))
 print(average.__annotations__)
 print(average([True, True, False]))     # not floats, but no error`,
-        after: "Annotations are stored (`__annotations__`) but Python does **not** check them when the program runs. `average([True, True, False])` works, because `True` and `False` are numbers. A type checker reads the hints *before* you run.",
+        after: "Annotations are stored (`__annotations__`) but Python does **not** check them when the program runs [@pep484]. `average([True, True, False])` works, because `True` and `False` are numbers. A type checker reads the hints *before* you run.",
       },
       {
         t: "predict",
@@ -1034,7 +1034,7 @@ n = first([3, 1, 2], 0)          # a checker knows: n is an int
 s = first("", "?")               # s is a str
 print(n, s, Box(4.5).get())
 print(first.__type_params__)`,
-        after: "`T` stands for *some type, the same everywhere in this signature*. Before Python 3.12 you write `T = TypeVar('T')` and `class Box(Generic[T])`.",
+        after: "`T` stands for *some type, the same everywhere in this signature*. Before Python 3.12 you write `T = TypeVar('T')` and `class Box(Generic[T])` [@pep695].",
       },
       {
         t: "note",
@@ -1043,7 +1043,7 @@ print(first.__type_params__)`,
         text: "For records, prefer a `@dataclass` (lesson 10) with annotated fields over a dict with string keys: a checker then knows every field and its type. For dicts that must stay dicts (such as JSON), `typing.TypedDict` describes their keys.",
       },
       { t: "h", id: "modules", text: "Modules and __name__" },
-      { t: "p", text: "Every `.py` file is a **module**. `import tools` runs `tools.py` once (later imports reuse it) and gives you its names as `tools.something`. While a file runs, its global `__name__` is `'__main__'` when it is the program you started, and the module's name when it is imported." },
+      { t: "p", text: "Every `.py` file is a **module**. `import tools` runs `tools.py` once (later imports reuse it) and gives you its names as `tools.something` [@pymodules]. While a file runs, its global `__name__` is `'__main__'` when it is the program you started, and the module's name when it is imported." },
       {
         t: "code",
         id: "ex-main",
@@ -1068,7 +1068,7 @@ print(__name__, json.__name__)`,
         explain: "The program that is run is always called `__main__`; an imported module has its own name.",
       },
       { t: "h", id: "packages", text: "Packages and environments" },
-      { t: "p", text: "A **package** is a folder of modules (with an `__init__.py`, which runs when the package is imported). A common layout for a project:" },
+      { t: "p", text: "A **package** is a folder of modules (with an `__init__.py`, which runs when the package is imported) [@pymodules]. A common layout for a project:" },
       {
         t: "code",
         id: "ex-layout",
@@ -1096,7 +1096,7 @@ source .venv/bin/activate            # macOS/Linux   (Windows: .venv\Scripts\act
 python -m pip install requests mypy  # installs only into this project
 python -m pip freeze > requirements.txt
 deactivate`,
-        after: "Each project gets its own packages and versions, so updating a library for one project can't break another. In VS Code and Jupyter, pick the `.venv` interpreter (kernel) for the project.",
+        after: "Each project gets its own packages and versions, so updating a library for one project can't break another [@pyvenv]. In VS Code and Jupyter, pick the `.venv` interpreter (kernel) for the project.",
       },
       {
         t: "note",

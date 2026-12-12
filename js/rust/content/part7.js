@@ -361,7 +361,7 @@ fn parse(input: &str) -> Command {
     ],
     blocks: [
       { t: "h", id: "unsafe", text: "Unsafe Rust" },
-      { t: "p", text: "The compiler is conservative: it rejects some programs that are actually fine. And some things, such as talking to hardware or C code, can't be checked at all. Inside an **`unsafe`** block you may do five extra things; everything else (the borrow checker, types, bounds checks) still applies:" },
+      { t: "p", text: "The compiler is conservative: it rejects some programs that are actually fine. And some things, such as talking to hardware or C code, can't be checked at all. Inside an **`unsafe`** block you may do five extra things; everything else (the borrow checker, types, bounds checks) still applies [@rb_advanced]:" },
       { t: "olist", items: [
         "dereference a raw pointer (`*const T`, `*mut T`)",
         "call an `unsafe` function or method (including functions from C)",
@@ -416,7 +416,7 @@ fn main() {
         println!("COUNTER: {}", *(&raw const COUNTER));
     }
 }`, after: "An `extern \"C\"` block declares functions from another language (here `abs` from the C library); in edition 2024 the block must be `unsafe extern`, and you may mark functions you know are safe to call as `safe`. A `static mut` can be changed from any thread, so every access is `unsafe`; in real code, prefer atomics or a `Mutex`." },
-      { t: "note", kind: "tip", title: "Miri", text: "`cargo +nightly miri test` runs your tests in an interpreter that detects undefined behaviour in unsafe code, such as reading freed memory or breaking the aliasing rules. Use it whenever you write `unsafe`." },
+      { t: "note", kind: "tip", title: "Miri", text: "`cargo +nightly miri test` runs your tests in an interpreter that detects undefined behaviour in unsafe code, such as reading freed memory or breaking the aliasing rules [@miri]. Use it whenever you write `unsafe`." },
 
       { t: "h", id: "traits", text: "Advanced traits" },
       { t: "code", id: "ex-ops", title: "Operator overloading and default type parameters", code: C`use std::fmt;
@@ -895,7 +895,7 @@ impl Worker {
     book: "21",
     title: "Final project: a multithreaded web server",
     summary: "Listen for TCP connections, parse an HTTP request, answer with HTML, then add a thread pool with graceful shutdown.",
-    intro: "The book ends with a project that uses most of what came before: a web server that says hello. It is built in three steps: a single-threaded server, a version that shows why that is slow, and a **thread pool** that runs a fixed number of workers and shuts down cleanly. You'll write it without any crates, to see how the parts work.",
+    intro: "The book ends with a project that uses most of what came before: a web server that says hello [@rb_server]. It is built in three steps: a single-threaded server, a version that shows why that is slow, and a **thread pool** that runs a fixed number of workers and shuts down cleanly. You'll write it without any crates, to see how the parts work.",
     goals: [
       "listen on a port with `TcpListener` and read requests from a `TcpStream`",
       "read the request line and write an HTTP response with headers and a body",
@@ -910,7 +910,7 @@ impl Worker {
     ],
     blocks: [
       { t: "h", id: "single", text: "A single-threaded server" },
-      { t: "p", text: "The web runs on **HTTP** over **TCP**. TCP delivers a stream of bytes between two computers; HTTP says what those bytes mean: the browser sends a *request* (`GET / HTTP/1.1` and some header lines, then an empty line), the server answers with a *response* (`HTTP/1.1 200 OK`, header lines, an empty line, and the body)." },
+      { t: "p", text: "The web runs on **HTTP** over **TCP** [@rfc9293; @rfc9110]. TCP delivers a stream of bytes between two computers; HTTP says what those bytes mean: the browser sends a *request* (`GET / HTTP/1.1` and some header lines, then an empty line), the server answers with a *response* (`HTTP/1.1 200 OK`, header lines, an empty line, and the body)." },
       { t: "code", id: "ex-server", title: "src/main.rs: listen and answer", run: false, code: C`use std::{
     fs,
     io::{BufReader, prelude::*},

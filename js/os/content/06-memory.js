@@ -15,14 +15,14 @@ OS.topics.push({
     { h: { en: "Virtual and physical addresses", nl: "Virtuele en fysieke adressen" } },
     {
       p: {
-        en: "The addresses a program uses are **virtual**. The real place in the RAM chips is the **physical** address. Memory is cut into **pages** of the same size (4 KiB on most PCs, 16 KiB on Apple silicon). For each process the kernel keeps a **page table**: page number → frame in RAM, plus what is allowed (read, write, run as code).",
-        nl: "De adressen die een programma gebruikt zijn **virtueel**. De echte plek in de RAM-chips is het **fysieke** adres. Het geheugen is in **pagina's** van dezelfde grootte geknipt (4 KiB op de meeste pc's, 16 KiB op Apple silicon). Per proces houdt de kernel een **paginatabel** bij: paginanummer → frame in het RAM, plus wat er mag (lezen, schrijven, als code uitvoeren).",
+        en: "The addresses a program uses are **virtual**. The real place in the RAM chips is the **physical** address. Memory is cut into **pages** of the same size (4 KiB on most PCs, 16 KiB on Apple silicon) [@applearch]. For each process the kernel keeps a **page table**: page number → frame in RAM, plus what is allowed (read, write, run as code).",
+        nl: "De adressen die een programma gebruikt zijn **virtueel**. De echte plek in de RAM-chips is het **fysieke** adres. Het geheugen is in **pagina's** van dezelfde grootte geknipt (4 KiB op de meeste pc's, 16 KiB op Apple silicon) [@applearch]. Per proces houdt de kernel een **paginatabel** bij: paginanummer → frame in het RAM, plus wat er mag (lezen, schrijven, als code uitvoeren).",
       },
     },
     {
       p: {
-        en: "The translation happens on every memory access, so it is done by hardware: the **MMU** (memory management unit) in the processor. The kernel only fills in the tables. When something is wrong, the MMU calls the kernel with a **page fault**.",
-        nl: "De vertaling gebeurt bij elke geheugentoegang, dus doet de hardware het: de **MMU** (geheugenbeheereenheid) in de processor. De kernel vult alleen de tabellen in. Als er iets niet klopt, roept de MMU de kernel aan met een **paginafout**.",
+        en: "The translation happens on every memory access, so it is done by hardware: the **MMU** (memory management unit) in the processor [@ostep]. The kernel only fills in the tables. When something is wrong, the MMU calls the kernel with a **page fault**.",
+        nl: "De vertaling gebeurt bij elke geheugentoegang, dus doet de hardware het: de **MMU** (geheugenbeheereenheid) in de processor [@ostep]. De kernel vult alleen de tabellen in. Als er iets niet klopt, roept de MMU de kernel aan met een **paginafout**.",
       },
     },
     {
@@ -45,8 +45,8 @@ OS.topics.push({
     { h: { en: "When the memory is full", nl: "Als het geheugen vol is" } },
     {
       p: {
-        en: "If programs need more than the RAM holds, the kernel moves pages that were not used for a while to the disk, and marks them *not present*. When a program needs such a page again, a page fault happens and the kernel brings it back. This is called **swapping** (or *paging*). The program does not notice, but the computer becomes slow when it happens a lot.",
-        nl: "Als programma's meer nodig hebben dan het RAM bevat, zet de kernel pagina's die een tijdje niet gebruikt zijn op de schijf, en markeert ze als *niet aanwezig*. Heeft een programma zo'n pagina weer nodig, dan volgt er een paginafout en haalt de kernel hem terug. Dit heet **swappen** (of *pagen*). Het programma merkt niets, maar de computer wordt traag als het vaak gebeurt.",
+        en: "If programs need more than the RAM holds, the kernel moves pages that were not used for a while to the disk, and marks them *not present*. When a program needs such a page again, a page fault happens and the kernel brings it back. This is called **swapping** (or *paging*) [@ostep]. The program does not notice, but the computer becomes slow when it happens a lot.",
+        nl: "Als programma's meer nodig hebben dan het RAM bevat, zet de kernel pagina's die een tijdje niet gebruikt zijn op de schijf, en markeert ze als *niet aanwezig*. Heeft een programma zo'n pagina weer nodig, dan volgt er een paginafout en haalt de kernel hem terug. Dit heet **swappen** (of *pagen*) [@ostep]. Het programma merkt niets, maar de computer wordt traag als het vaak gebeurt.",
       },
     },
     {
@@ -63,8 +63,8 @@ OS.topics.push({
     {
       note: {
         kind: "tip",
-        en: "\"Free memory\" is wasted memory. All three systems use spare RAM as a **cache** for files you used recently. So a computer that shows almost no free memory can be perfectly fine. Look at swapping (and memory *pressure* on a Mac) instead.",
-        nl: "\"Vrij geheugen\" is verspild geheugen. Alle drie de systemen gebruiken ongebruikt RAM als **cache** voor bestanden die je kort geleden gebruikte. Een computer met bijna geen vrij geheugen kan dus prima in orde zijn. Kijk liever naar het swappen (en op een Mac naar de *geheugendruk*).",
+        en: "\"Free memory\" is wasted memory. All three systems use spare RAM as a **cache** for files you used recently [@ateram]. So a computer that shows almost no free memory can be perfectly fine. Look at swapping (and memory *pressure* on a Mac) instead.",
+        nl: "\"Vrij geheugen\" is verspild geheugen. Alle drie de systemen gebruiken ongebruikt RAM als **cache** voor bestanden die je kort geleden gebruikte [@ateram]. Een computer met bijna geen vrij geheugen kan dus prima in orde zijn. Kijk liever naar het swappen (en op een Mac naar de *geheugendruk*).",
       },
     },
     {

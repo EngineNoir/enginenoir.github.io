@@ -66,7 +66,7 @@ a()`,
         explain: "The decorator runs **once**, when the `def` is executed: before anything else is printed. It returns the function itself, so the calls only print `running a`.",
       },
       { t: "h", id: "wraps", text: "Keep the name: functools.wraps" },
-      { t: "p", text: "The function you get back is the **wrapper**, so its name and docstring are those of the wrapper. That confuses error messages, `help()` and testing tools. `@functools.wraps(func)` copies them over." },
+      { t: "p", text: "The function you get back is the **wrapper**, so its name and docstring are those of the wrapper. That confuses error messages, `help()` and testing tools. `@functools.wraps(func)` copies them over [@pyfunctools]." },
       {
         t: "code",
         id: "ex-wraps",
@@ -136,7 +136,7 @@ def fib(n):
 
 print(fib(80), calls)
 print(fib.cache_info())`,
-        after: "Without `@cache` this would take billions of calls. `cache` remembers the result for every argument it has seen (the arguments must be hashable). `lru_cache(maxsize=128)` keeps only the most recently used results.",
+        after: "Without `@cache` this would take billions of calls. `cache` remembers the result for every argument it has seen (the arguments must be hashable) [@pyfunctools]. `lru_cache(maxsize=128)` keeps only the most recently used results.",
       },
       { t: "h", id: "arguments", text: "Decorators with arguments" },
       { t: "p", text: "`@repeat(3)` first **calls** `repeat(3)`, which must return the real decorator. So a decorator with arguments has three levels: the arguments, the function, the wrapper." },
@@ -196,7 +196,7 @@ def text():           # text = bold(italic(text))
     return "hi"
 
 print(text())`,
-        after: "The decorator closest to the `def` wraps first; the top one wraps the result. When called, the outermost wrapper runs first.",
+        after: "The decorator closest to the `def` wraps first; the top one wraps the result [@pep318; @pycompound]. When called, the outermost wrapper runs first.",
       },
       {
         t: "predict",
@@ -478,7 +478,7 @@ try:
 except ConfigError as error:
     print(error)
     print("caused by:", repr(error.__cause__))`,
-        after: "The traceback shows both errors (*The above exception was the direct cause of the following exception*). `raise … from None` hides the original when it would only confuse.",
+        after: "The traceback shows both errors (*The above exception was the direct cause of the following exception*) [@pyexceptions]. `raise … from None` hides the original when it would only confuse.",
       },
       {
         t: "code",
@@ -521,7 +521,7 @@ print(prices.get("pear", "no price"))`,
         t: "note",
         kind: "deeper",
         title: "Exception groups (Python 3.11+)",
-        text: "When several things fail at once (for example in concurrent tasks, lesson 15), Python can raise an `ExceptionGroup` that holds them all. `except* ValueError:` handles the `ValueError`s inside a group and lets the rest go on. `error.add_note('…')` adds a line to the traceback.",
+        text: "When several things fail at once (for example in concurrent tasks, lesson 15), Python can raise an `ExceptionGroup` that holds them all [@pep654]. `except* ValueError:` handles the `ValueError`s inside a group and lets the rest go on. `error.add_note('…')` adds a line to the traceback.",
       },
       {
         t: "quiz",
@@ -670,7 +670,7 @@ except RuntimeError as error:
         after: "The file is closed when the block ends, normally or by an exception. Without `with` you would need a `try`/`finally` around every use.",
       },
       { t: "h", id: "protocol", text: "The protocol: __enter__ and __exit__" },
-      { t: "p", text: "`with expr as name:` calls `expr.__enter__()` and binds its result to `name`. When the block ends, Python calls `__exit__(exc_type, exc_value, traceback)`: three `None`s after a normal end, the exception's details otherwise. If `__exit__` returns something true, the exception is **suppressed**." },
+      { t: "p", text: "`with expr as name:` calls `expr.__enter__()` and binds its result to `name` [@pycompound; @pydatamodel]. When the block ends, Python calls `__exit__(exc_type, exc_value, traceback)`: three `None`s after a normal end, the exception's details otherwise. If `__exit__` returns something true, the exception is **suppressed**." },
       {
         t: "code",
         id: "ex-class",
@@ -732,7 +732,7 @@ print("after")`,
         self.lock.release()`,
       },
       { t: "h", id: "generator", text: "@contextmanager" },
-      { t: "p", text: "For most context managers a class is more than needed. With `contextlib.contextmanager`, write a generator: the code before `yield` is the setup, the yielded value goes to `as`, and the code after `yield` is the cleanup. Put the `yield` in `try`/`finally` so the cleanup also runs after an error." },
+      { t: "p", text: "For most context managers a class is more than needed. With `contextlib.contextmanager`, write a generator: the code before `yield` is the setup, the yielded value goes to `as`, and the code after `yield` is the cleanup [@pycontextlib]. Put the `yield` in `try`/`finally` so the cleanup also runs after an error." },
       {
         t: "code",
         id: "ex-cm",

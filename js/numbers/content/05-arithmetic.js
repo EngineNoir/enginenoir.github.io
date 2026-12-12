@@ -75,8 +75,8 @@ NB.topics.push({
     { h: { en: "When the answer does not fit", nl: "Als de uitkomst niet past" } },
     {
       p: {
-        en: "A computer stores numbers in a fixed number of bits. With 8 bits, 200 + 100 = 300 does not fit, because the maximum is 255. The ninth bit (worth 256) disappears, and what is left is 300 − 256 = 44. This is **overflow**. Processors set a flag (the *carry flag*) when it happens, so that a program can notice it.",
-        nl: "Een computer slaat getallen op in een vast aantal bits. Met 8 bits past 200 + 100 = 300 niet, want het maximum is 255. Het negende bit (256 waard) verdwijnt, en wat overblijft is 300 − 256 = 44. Dit is **overflow**. Processors zetten dan een vlag (de *carry flag*), zodat een programma het kan merken.",
+        en: "A computer stores numbers in a fixed number of bits. With 8 bits, 200 + 100 = 300 does not fit, because the maximum is 255. The ninth bit (worth 256) disappears, and what is left is 300 − 256 = 44. This is **overflow**. Processors set a flag (the *carry flag*) when it happens, so that a program can notice it [@intelsdm].",
+        nl: "Een computer slaat getallen op in een vast aantal bits. Met 8 bits past 200 + 100 = 300 niet, want het maximum is 255. Het negende bit (256 waard) verdwijnt, en wat overblijft is 300 − 256 = 44. Dit is **overflow**. Processors zetten dan een vlag (de *carry flag*), zodat een programma het kan merken [@intelsdm].",
       },
     },
     {

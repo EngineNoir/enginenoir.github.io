@@ -128,16 +128,16 @@
         `Nu wordt elk bestand geopend en gelezen: ongeveer ${HW.num((SETTINGS.files * SETTINGS.averageFileKB) / 1024 / 1024, 1)} GB, op ${HW.num(SETTINGS.files)} verschillende plekken. De harde schijf is vooral bezig met wachten op de kop en de plaat, niet met lezen.`
       ),
       index: L(
-        "The operating system built a search index in advance: a small database of names and words, like the index at the back of a book. A search now needs only a handful of reads, so even a hard drive answers almost at once. That is why the Start menu finds things quickly, and why indexing a new drive takes a while the first time.",
-        "Het besturingssysteem heeft vooraf een zoekindex gemaakt: een kleine database van namen en woorden, zoals het register achter in een boek. Een zoekopdracht heeft nu maar een paar leesacties nodig, dus zelfs een harde schijf antwoordt bijna meteen. Daarom vindt het Startmenu dingen snel, en daarom duurt het indexeren van een nieuwe schijf de eerste keer even."
+        "The operating system built a search index in advance: a small database of names and words, like the index at the back of a book [@winsearch]. A search now needs only a handful of reads, so even a hard drive answers almost at once. That is why the Start menu finds things quickly, and why indexing a new drive takes a while the first time.",
+        "Het besturingssysteem heeft vooraf een zoekindex gemaakt: een kleine database van namen en woorden, zoals het register achter in een boek [@winsearch]. Een zoekopdracht heeft nu maar een paar leesacties nodig, dus zelfs een harde schijf antwoordt bijna meteen. Daarom vindt het Startmenu dingen snel, en daarom duurt het indexeren van een nieuwe schijf de eerste keer even."
       ),
     }[mode];
 
     const ratio = hddLane.ms / ssdLane.ms;
     container.innerHTML = `
       <p>${L(
-        "Searching for a file means the drive has to visit many different places. A hard drive must move its read/write head and wait for the platter to turn for every place; an SSD reaches any block electronically in a fraction of a millisecond.",
-        "Een bestand zoeken betekent dat de schijf veel verschillende plekken moet bezoeken. Een harde schijf moet voor elke plek zijn lees-/schrijfkop verplaatsen en wachten tot de plaat ronddraait; een SSD bereikt elk blok elektronisch in een fractie van een milliseconde."
+        "Searching for a file means the drive has to visit many different places. A hard drive must move its read/write head and wait for the platter to turn for every place; an SSD reaches any block electronically in a fraction of a millisecond [@ostepdisks; @ostepssd].",
+        "Een bestand zoeken betekent dat de schijf veel verschillende plekken moet bezoeken. Een harde schijf moet voor elke plek zijn lees-/schrijfkop verplaatsen en wachten tot de plaat ronddraait; een SSD bereikt elk blok elektronisch in een fractie van een milliseconde [@ostepdisks; @ostepssd]."
       )}</p>
       <div class="vram-toggles" role="group" aria-label="${L("Kind of search", "Soort zoekopdracht")}">
         ${MODES.map((m) => `<button type="button" class="vram-toggle" data-mode="${m.id}" aria-pressed="${m.id === mode}">${HW.escapeHtml(HW.L(m.name))}</button>`).join("")}

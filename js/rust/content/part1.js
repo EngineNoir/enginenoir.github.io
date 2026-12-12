@@ -50,7 +50,7 @@ Course.lessons = Course.lessons || [];
     book: "1",
     title: "Getting started: rustup, Cargo and hello world",
     summary: "Install Rust, write and compile a first program, and let Cargo manage projects.",
-    intro: "Rust is a compiled language: you write source code, the compiler `rustc` turns it into a program, and you run that program. Almost always you let **Cargo**, Rust's build tool and package manager, call the compiler for you.",
+    intro: "Rust is a compiled language: you write source code, the compiler `rustc` turns it into a program, and you run that program. Almost always you let **Cargo**, Rust's build tool and package manager, call the compiler for you [@rb_start].",
     goals: [
       "install Rust with rustup and check the version",
       "explain what `fn main`, `println!` and the `!` of a macro are",
@@ -65,19 +65,19 @@ Course.lessons = Course.lessons || [];
     ],
     blocks: [
       { t: "h", id: "install", text: "Installing Rust" },
-      { t: "p", text: "The usual way is **rustup**, a small tool that installs and updates the compiler, Cargo and the standard library documentation. On Linux and macOS you run the command from [rustup.rs](https://rustup.rs); on Windows you download `rustup-init.exe` from the same site." },
+      { t: "p", text: "The usual way is **rustup**, a small tool that installs and updates the compiler, Cargo and the standard library documentation [@rustup]. On Linux and macOS you run the command from [rustup.rs](https://rustup.rs); on Windows you download `rustup-init.exe` from the same site." },
       { t: "code", id: "ex-install", title: "Install, then check", lang: "shell", run: false, code: C`$ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 $ rustc --version
 rustc 1.97.0 (2d8144b78 2026-07-07)
 $ cargo --version
 $ rustup update        # later: get the newest stable Rust
 $ rustup doc --book    # the book, offline` },
-      { t: "note", kind: "tip", text: "Rust releases a new stable version every six weeks, and old code keeps compiling. Big changes come in **editions** (2015, 2018, 2021, 2024): a project chooses its edition in `Cargo.toml`, so it never breaks when a new one comes out. This course uses edition 2024." },
+      { t: "note", kind: "tip", text: "Rust releases a new stable version every six weeks, and old code keeps compiling [@rb_nightly]. Big changes come in **editions** (2015, 2018, 2021, 2024): a project chooses its edition in `Cargo.toml`, so it never breaks when a new one comes out [@editions]. This course uses edition 2024." },
 
       { t: "h", id: "hello", text: "Hello, world" },
       { t: "code", id: "ex-hello", title: "src/main.rs", code: C`fn main() {
     println!("Hello, world!");
-}`, after: "`fn main()` is where every program starts. `println!` ends in `!`: it is a **macro**, not a function. Macros write code for you at compile time; `println!` checks the format string against its arguments before the program ever runs. Statements end with `;`." },
+}`, after: "`fn main()` is where every program starts. `println!` ends in `!`: it is a **macro**, not a function [@rb_start]. Macros write code for you at compile time; `println!` checks the format string against its arguments before the program ever runs. Statements end with `;`." },
       { t: "p", text: "Without Cargo you could compile this file yourself with `rustc main.rs` and run the program `./main` (`main.exe` on Windows). That is fine for one file; for anything bigger, use Cargo." },
       { t: "code", id: "ex-format", title: "Placeholders", code: C`fn main() {
     let name = "Ferris";
@@ -233,10 +233,10 @@ fn main() {
       },
 
       { t: "h", id: "crates", text: "A secret number from a crate" },
-      { t: "p", text: "The standard library has no random numbers. A **crate** is a package of Rust code; [crates.io](https://crates.io) holds thousands of them. Add `rand` under `[dependencies]` and Cargo downloads and builds it with your project." },
+      { t: "p", text: "The standard library has no random numbers. A **crate** is a package of Rust code; [crates.io](https://crates.io) holds thousands of them [@rb_guess]. Add `rand` under `[dependencies]` and Cargo downloads and builds it with your project." },
       { t: "code", id: "ex-dep", title: "Cargo.toml", lang: "toml", run: false, code: C`[dependencies]
 rand = "0.9"` },
-      { t: "p", text: "`\"0.9\"` means *any version compatible with 0.9* (0.9.0, 0.9.1, … but not 0.10). The exact versions Cargo chose are written to `Cargo.lock`, so the project builds the same way next month. `cargo update` moves to newer compatible versions on purpose." },
+      { t: "p", text: "`\"0.9\"` means *any version compatible with 0.9* (0.9.0, 0.9.1, … but not 0.10) [@cargodeps]. The exact versions Cargo chose are written to `Cargo.lock`, so the project builds the same way next month. `cargo update` moves to newer compatible versions on purpose." },
       { t: "code", id: "ex-rand", title: "Pick a number", deps: ["rand"], code: C`use rand::Rng;
 
 fn main() {
@@ -496,7 +496,7 @@ fn main() {
     println!("{} {}", 7 / 2, -7 / 2);
     println!("{} {}", 7 % 3, 7.0 / 2.0);
 }`, after: "Integer division rounds towards zero. `as` converts between number types explicitly: Rust never converts on its own, even from `f32` to `f64`." },
-      { t: "p", text: "Each integer type has a range: a `u8` holds 0 to 255. What happens at 255 + 1? In a debug build (`cargo run`) the program **panics** with *attempt to add with overflow*. In a release build it wraps around to 0 silently. When you want wrapping or a check, say so with methods such as `wrapping_add`, `checked_add` or `saturating_add`." },
+      { t: "p", text: "Each integer type has a range: a `u8` holds 0 to 255. What happens at 255 + 1? In a debug build (`cargo run`) the program **panics** with *attempt to add with overflow* [@rb_types; @refoverflow]. In a release build it wraps around to 0 silently. When you want wrapping or a check, say so with methods such as `wrapping_add`, `checked_add` or `saturating_add`." },
       { t: "code", id: "ex-overflow", title: "Choosing what overflow does", code: C`fn main() {
     let x: u8 = 250;
     println!("{:?}", x.checked_add(10));
@@ -538,7 +538,7 @@ fn main() {
     println!("{}", a[i]);
 }`,
         options: ["start\n30", "start\n0", "start\nthen it panics", "It does not compile"],
-        explain: "Indexes start at 0, so the last one is `len() - 1`. Rust checks every index while running: `a[3]` panics with *index out of bounds: the len is 3 but the index is 3* instead of reading memory that isn't part of the array. (With a literal `a[3]` the compiler would even refuse the program.)",
+        explain: "Indexes start at 0, so the last one is `len() - 1`. Rust checks every index while running: `a[3]` panics with *index out of bounds: the len is 3 but the index is 3* instead of reading memory that isn't part of the array [@rb_types]. (With a literal `a[3]` the compiler would even refuse the program.)",
         tag: "bounds",
       },
 

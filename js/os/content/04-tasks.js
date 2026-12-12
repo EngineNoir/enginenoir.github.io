@@ -21,8 +21,8 @@ OS.topics.push({
     },
     {
       p: {
-        en: "For every process the kernel keeps a row in the **process table** (the rows are often called *process control blocks*). It holds, among other things:",
-        nl: "Voor elk proces houdt de kernel een regel bij in de **procestabel** (de regels heten vaak *process control blocks*). Daarin staat onder meer:",
+        en: "For every process the kernel keeps a row in the **process table** (the rows are often called *process control blocks*) [@ostep]. It holds, among other things:",
+        nl: "Voor elk proces houdt de kernel een regel bij in de **procestabel** (de regels heten vaak *process control blocks*) [@ostep]. Daarin staat onder meer:",
       },
     },
     {
@@ -37,16 +37,16 @@ OS.topics.push({
     },
     {
       note: {
-        en: "Every process has a parent, all the way back to the first one. On Linux that is `systemd` (PID 1), on macOS `launchd` (PID 1). On Windows `System` (PID 4) starts `smss.exe`, which starts the rest. The kernel itself appears in the list too: `kthreadd`, `kernel_task` and `System`.",
-        nl: "Elk proces heeft een ouder, helemaal terug tot het eerste. Op Linux is dat `systemd` (PID 1), op macOS `launchd` (PID 1). Op Windows start `System` (PID 4) het proces `smss.exe`, dat de rest start. De kernel zelf staat ook in de lijst: `kthreadd`, `kernel_task` en `System`.",
+        en: "Every process has a parent, all the way back to the first one. On Linux that is `systemd` (PID 1), on macOS `launchd` (PID 1) [@systemd; @launchd; @wininternals]. On Windows `System` (PID 4) starts `smss.exe`, which starts the rest. The kernel itself appears in the list too: `kthreadd`, `kernel_task` and `System`.",
+        nl: "Elk proces heeft een ouder, helemaal terug tot het eerste. Op Linux is dat `systemd` (PID 1), op macOS `launchd` (PID 1) [@systemd; @launchd; @wininternals]. Op Windows start `System` (PID 4) het proces `smss.exe`, dat de rest start. De kernel zelf staat ook in de lijst: `kthreadd`, `kernel_task` en `System`.",
       },
     },
 
     { h: { en: "The scheduler", nl: "De planner" } },
     {
       p: {
-        en: "The **scheduler** is the part of the kernel that decides who runs next. A **timer** in the hardware interrupts the processor many times per second; each time, the scheduler checks whether the current process has had its turn. Switching from one process to another is called a **context switch**.",
-        nl: "De **planner** (*scheduler*) is het deel van de kernel dat beslist wie er nu draait. Een **timer** in de hardware onderbreekt de processor vele keren per seconde; elke keer kijkt de planner of het huidige proces zijn beurt heeft gehad. Overstappen van het ene proces naar het andere heet een **contextwissel**.",
+        en: "The **scheduler** is the part of the kernel that decides who runs next. A **timer** in the hardware interrupts the processor many times per second; each time, the scheduler checks whether the current process has had its turn. Switching from one process to another is called a **context switch** [@ostep].",
+        nl: "De **planner** (*scheduler*) is het deel van de kernel dat beslist wie er nu draait. Een **timer** in de hardware onderbreekt de processor vele keren per seconde; elke keer kijkt de planner of het huidige proces zijn beurt heeft gehad. Overstappen van het ene proces naar het andere heet een **contextwissel** [@ostep].",
       },
     },
     {
@@ -64,9 +64,9 @@ OS.topics.push({
         caption: { en: "The real schedulers", nl: "De echte planners" },
         head: ["", { en: "How it decides", nl: "Hoe hij beslist" }],
         rows: [
-          ["Linux", { en: "**EEVDF** (since 2023, before that CFS): every process should get its fair share of time; whoever had least so far, and has an early deadline, goes first. `nice` values from −20 to 19 change the share.", nl: "**EEVDF** (sinds 2023, daarvoor CFS): elk proces hoort zijn eerlijke deel van de tijd te krijgen; wie tot nu toe het minst had, en een vroege deadline heeft, gaat eerst. `nice`-waarden van −20 tot 19 veranderen het deel." }],
-          ["Windows", { en: "**Priorities** from 0 to 31; the highest ready one always runs, in turns (quanta) with others at the same level. The window in front gets a small boost, so it feels fast.", nl: "**Prioriteiten** van 0 tot 31; de hoogste die klaar is draait altijd, in beurten (quanta) met anderen op hetzelfde niveau. Het venster op de voorgrond krijgt een klein duwtje, zodat het snel aanvoelt." }],
-          ["macOS", { en: "**Priority bands**, filled by *quality of service* classes: user-interactive work first, background work last. On Apple silicon, background work goes to the slower, energy-saving cores.", nl: "**Prioriteitsbanden**, gevuld via *quality of service*-klassen: werk waar de gebruiker op wacht eerst, achtergrondwerk als laatste. Op Apple silicon gaat achtergrondwerk naar de tragere, zuinige kernen." }],
+          ["Linux", { en: "**EEVDF** (since 2023, before that CFS): every process should get its fair share of time; whoever had least so far, and has an early deadline, goes first [@eevdf]. `nice` values from −20 to 19 change the share.", nl: "**EEVDF** (sinds 2023, daarvoor CFS): elk proces hoort zijn eerlijke deel van de tijd te krijgen; wie tot nu toe het minst had, en een vroege deadline heeft, gaat eerst [@eevdf]. `nice`-waarden van −20 tot 19 veranderen het deel." }],
+          ["Windows", { en: "**Priorities** from 0 to 31; the highest ready one always runs, in turns (quanta) with others at the same level [@winprio]. The window in front gets a small boost, so it feels fast.", nl: "**Prioriteiten** van 0 tot 31; de hoogste die klaar is draait altijd, in beurten (quanta) met anderen op hetzelfde niveau [@winprio]. Het venster op de voorgrond krijgt een klein duwtje, zodat het snel aanvoelt." }],
+          ["macOS", { en: "**Priority bands**, filled by *quality of service* classes: user-interactive work first, background work last [@appleqos; @appleperf]. On Apple silicon, background work goes to the slower, energy-saving cores.", nl: "**Prioriteitsbanden**, gevuld via *quality of service*-klassen: werk waar de gebruiker op wacht eerst, achtergrondwerk als laatste [@appleqos; @appleperf]. Op Apple silicon gaat achtergrondwerk naar de tragere, zuinige kernen." }],
         ],
       },
     },
@@ -127,7 +127,7 @@ OS.topics.push({
           q: { en: "Which rule can make an unimportant process wait forever?", nl: "Welke regel kan een onbelangrijk proces eeuwig laten wachten?" },
           options: [{ en: "Round robin", nl: "Round robin" }, { en: "Strict priority", nl: "Strikte prioriteit" }, { en: "First come, first served", nl: "Wie eerst komt, eerst maalt" }],
           answer: 1,
-          explain: { en: "If more important work keeps coming, the low one never gets a turn. Real schedulers slowly raise the priority of processes that waited long.", nl: "Als er steeds belangrijker werk bijkomt, krijgt het lage proces nooit een beurt. Echte planners verhogen langzaam de prioriteit van processen die lang wachten." },
+          explain: { en: "If more important work keeps coming, the low one never gets a turn. Real schedulers slowly raise the priority of processes that waited long [@ostep].", nl: "Als er steeds belangrijker werk bijkomt, krijgt het lage proces nooit een beurt. Echte planners verhogen langzaam de prioriteit van processen die lang wachten [@ostep]." },
         },
       ],
     },

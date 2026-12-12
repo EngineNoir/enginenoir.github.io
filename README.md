@@ -43,6 +43,10 @@ js/ctf/challenges/*.js     the (deliberately obfuscated) challenge scripts
 js/shared/progress.js      progress of all courses: in the browser's localStorage, and one hashed .txt file
 js/shared/review.js        the feedback page and progress bar of the courses
 css/shared/progress.css    their look (classes start with pg-)
+js/shared/cite.js          numbered citations ([@id] in a text) and the list of sources under a page
+css/shared/cite.css        their look (classes start with ct-)
+js/*/sources.js            the sources of one course (numbers, os, automata, sql, dutch, python,
+                           pydeep, rust, hardware), with the hook that turns [@id] into citations
 
 images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
                            (after changing favicon.svg, raise ?v=2 in the icon links so browsers reload it)
@@ -236,6 +240,33 @@ in its part of the same store and file; see below):
 | Python in depth | `#/feedback` | one per lesson; also misconceptions, reading versus writing code, extra exercises and projects that fit |
 | Rust in depth | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
 | AI in depth | `#/feedback` | one per chapter (its quiz), as How AI learns (the same engine, `js/ai/`) |
+
+## Sources and citations
+
+Every course backs up its claims with sources, the way *How AI learns* does. *How AI learns* and
+*AI in depth* have their own system (see their sections); the other courses and projects share
+`js/shared/cite.js` (global `Cite`):
+
+- Each course has a `sources.js`, loaded right after its `core.js`. It calls `Cite.add({ id: {
+  authors, year, title, venue, url, kind, note? } })`, where `kind` is book, paper, standard, docs,
+  report, law, article, web or video, and then wraps the course's text function:
+  `NB.rich = Cite.wrap(NB.rich, NB.L)`.
+- In any lesson text, `[@id]` or `[@id1; @id2]` becomes a numbered link. Put it at the end of the
+  sentence it supports, before the full stop, in **both** languages.
+- The lesson view calls `Cite.begin()` before it draws a page and puts `Cite.list()` under it: the
+  numbered list of the sources cited on that page. The list is live, so a source first cited in a
+  quiz explanation that appears later is added to it then.
+- Clicking a citation scrolls to its source without changing `location.hash`, so the hash routers
+  never see it. On a view without a list it opens the source in a new tab.
+- Pages written in HTML (the Rules tab of Dutch practice) write `[@id]` in the HTML and call
+  `Cite.scan(element)`. The hardware simulator draws its panels with template strings, so
+  `js/hardware/sources.js` runs `Cite.scan` from a `MutationObserver` and keeps one list at the
+  bottom of the page.
+- A source's title, venue and note can be `{ en, nl }`; the headings follow `<html lang>`.
+
+Prefer the original source (a standard, the official documentation, the paper) over a summary of
+it, and link to a stable address: a DOI, an RFC, a documentation page, or for a book a WorldCat
+search on its ISBN.
 
 ## Learn Python
 

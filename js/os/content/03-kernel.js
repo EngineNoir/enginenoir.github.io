@@ -15,8 +15,8 @@ OS.topics.push({
     { h: { en: "Two modes of the processor", nl: "Twee standen van de processor" } },
     {
       p: {
-        en: "The processor itself has a switch with (at least) two positions. In **user mode** some instructions are forbidden: talking to devices, changing the page tables, turning off interrupts. In **kernel mode** everything is allowed. On x86 processors these are called *ring 3* and *ring 0*; on ARM (Apple silicon, phones) *EL0* and *EL1*.",
-        nl: "De processor zelf heeft een schakelaar met (minstens) twee standen. In **gebruikersmodus** zijn sommige instructies verboden: met apparaten praten, de paginatabellen veranderen, interrupts uitzetten. In **kernelmodus** mag alles. Op x86-processors heten die *ring 3* en *ring 0*; op ARM (Apple silicon, telefoons) *EL0* en *EL1*.",
+        en: "The processor itself has a switch with (at least) two positions. In **user mode** some instructions are forbidden: talking to devices, changing the page tables, turning off interrupts. In **kernel mode** everything is allowed. On x86 processors these are called *ring 3* and *ring 0*; on ARM (Apple silicon, phones) *EL0* and *EL1* [@intelsdm; @armel].",
+        nl: "De processor zelf heeft een schakelaar met (minstens) twee standen. In **gebruikersmodus** zijn sommige instructies verboden: met apparaten praten, de paginatabellen veranderen, interrupts uitzetten. In **kernelmodus** mag alles. Op x86-processors heten die *ring 3* en *ring 0*; op ARM (Apple silicon, telefoons) *EL0* en *EL1* [@intelsdm; @armel].",
       },
     },
     {
@@ -35,8 +35,8 @@ OS.topics.push({
     { h: { en: "System calls", nl: "System calls" } },
     {
       p: {
-        en: "A **system call** is a request from a program to the kernel: \"open this file\", \"give me more memory\", \"start this program\". Each kind of request has a **number**. The kernel keeps a **lookup table** from number to the piece of kernel code that handles it.",
-        nl: "Een **system call** is een verzoek van een programma aan de kernel: \"open dit bestand\", \"geef me meer geheugen\", \"start dit programma\". Elk soort verzoek heeft een **nummer**. De kernel houdt een **opzoektabel** bij van nummer naar het stuk kernelcode dat het afhandelt.",
+        en: "A **system call** is a request from a program to the kernel: \"open this file\", \"give me more memory\", \"start this program\". Each kind of request has a **number** [@syscall2]. The kernel keeps a **lookup table** from number to the piece of kernel code that handles it.",
+        nl: "Een **system call** is een verzoek van een programma aan de kernel: \"open dit bestand\", \"geef me meer geheugen\", \"start dit programma\". Elk soort verzoek heeft een **nummer** [@syscall2]. De kernel houdt een **opzoektabel** bij van nummer naar het stuk kernelcode dat het afhandelt.",
       },
     },
     {
@@ -52,8 +52,8 @@ OS.topics.push({
     {
       note: {
         kind: "think",
-        en: "This explains why a Windows program does not run on Linux. Even if the processor understands the instructions, the program asks for `NtWriteFile` with a Windows number, and the Linux kernel's table has something else at that number. Tools like *Wine* translate these requests.",
-        nl: "Dit verklaart waarom een Windows-programma niet op Linux draait. Ook al begrijpt de processor de instructies, het programma vraagt om `NtWriteFile` met een Windows-nummer, en in de tabel van de Linux-kernel staat op dat nummer iets anders. Programma's als *Wine* vertalen deze verzoeken.",
+        en: "This explains why a Windows program does not run on Linux. Even if the processor understands the instructions, the program asks for `NtWriteFile` with a Windows number, and the Linux kernel's table has something else at that number. Tools like *Wine* translate these requests [@wine].",
+        nl: "Dit verklaart waarom een Windows-programma niet op Linux draait. Ook al begrijpt de processor de instructies, het programma vraagt om `NtWriteFile` met een Windows-nummer, en in de tabel van de Linux-kernel staat op dat nummer iets anders. Programma's als *Wine* vertalen deze verzoeken [@wine].",
       },
     },
     {
@@ -72,8 +72,8 @@ OS.topics.push({
     {
       note: {
         kind: "tip",
-        en: "Windows changes its numbers with almost every version. That is fine, because programs never use them directly: they always go through `ntdll.dll`, which knows the right numbers. On Linux the numbers never change, so old programs keep working.",
-        nl: "Windows verandert zijn nummers bij bijna elke versie. Dat geeft niet, want programma's gebruiken ze nooit rechtstreeks: ze gaan altijd via `ntdll.dll`, die de juiste nummers kent. Op Linux veranderen de nummers nooit, zodat oude programma's blijven werken.",
+        en: "Windows changes its numbers with almost every version [@j00ru]. That is fine, because programs never use them directly: they always go through `ntdll.dll`, which knows the right numbers. On Linux the numbers never change, so old programs keep working [@noregress].",
+        nl: "Windows verandert zijn nummers bij bijna elke versie [@j00ru]. Dat geeft niet, want programma's gebruiken ze nooit rechtstreeks: ze gaan altijd via `ntdll.dll`, die de juiste nummers kent. Op Linux veranderen de nummers nooit, zodat oude programma's blijven werken [@noregress].",
       },
     },
 
@@ -83,8 +83,8 @@ OS.topics.push({
         head: [{ en: "Design", nl: "Ontwerp" }, { en: "Idea", nl: "Idee" }, { en: "Who", nl: "Wie" }],
         rows: [
           [{ en: "Monolithic", nl: "Monolithisch" }, { en: "Everything (file systems, drivers, network) in kernel space. Fast, but a bad driver can crash everything. Drivers can be loaded as *modules*.", nl: "Alles (bestandssystemen, drivers, netwerk) in de kernelruimte. Snel, maar een slechte driver kan alles laten crashen. Drivers kunnen als *modules* worden geladen." }, "Linux"],
-          [{ en: "Microkernel", nl: "Microkernel" }, { en: "Only the bare minimum in kernel space; drivers and file systems are separate programs in user space. Safer, but more switching.", nl: "Alleen het hoognodige in de kernelruimte; drivers en bestandssystemen zijn aparte programma's in de gebruikersruimte. Veiliger, maar meer heen en weer." }, { en: "Mach (in part), MINIX, QNX", nl: "Mach (deels), MINIX, QNX" }],
-          [{ en: "Hybrid", nl: "Hybride" }, { en: "A mix: microkernel ideas, but most parts still in kernel space for speed.", nl: "Een mengvorm: ideeën van een microkernel, maar de meeste delen toch in de kernelruimte, voor de snelheid." }, { en: "Windows NT, XNU (Mach + BSD) of macOS", nl: "Windows NT, XNU (Mach + BSD) van macOS" }],
+          [{ en: "Microkernel", nl: "Microkernel" }, { en: "Only the bare minimum in kernel space; drivers and file systems are separate programs in user space. Safer, but more switching.", nl: "Alleen het hoognodige in de kernelruimte; drivers en bestandssystemen zijn aparte programma's in de gebruikersruimte. Veiliger, maar meer heen en weer." }, { en: "Mach (in part), MINIX, QNX [@tanenbaum2014]", nl: "Mach (deels), MINIX, QNX [@tanenbaum2014]" }],
+          [{ en: "Hybrid", nl: "Hybride" }, { en: "A mix: microkernel ideas, but most parts still in kernel space for speed.", nl: "Een mengvorm: ideeën van een microkernel, maar de meeste delen toch in de kernelruimte, voor de snelheid." }, { en: "Windows NT, XNU (Mach + BSD) of macOS [@applekernel; @wininternals]", nl: "Windows NT, XNU (Mach + BSD) van macOS [@applekernel; @wininternals]" }],
         ],
       },
     },

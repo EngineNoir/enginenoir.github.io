@@ -266,8 +266,8 @@
   function draw() {
     container.innerHTML = `
       <p>${L(
-        "Every program, from a game to this web page, is a long list of tiny instructions in RAM. The CPU handles them one by one in the same three steps: <strong>fetch</strong> the instruction from RAM, <strong>decode</strong> what it means, <strong>execute</strong> it. Follow this mini computer as it adds up all numbers from the counter down to 1 (with 5: 5 + 4 + 3 + 2 + 1 = 15).",
-        "Elk programma, van een game tot deze webpagina, is een lange lijst kleine instructies in het RAM. De CPU verwerkt ze één voor één in dezelfde drie stappen: de instructie <strong>ophalen</strong> uit het RAM, <strong>decoderen</strong> wat ze betekent, en <strong>uitvoeren</strong>. Volg deze minicomputer terwijl hij alle getallen van de teller tot en met 1 optelt (met 5: 5 + 4 + 3 + 2 + 1 = 15)."
+        "Every program, from a game to this web page, is a long list of tiny instructions in RAM [@patterson2020]. The CPU handles them one by one in the same three steps: <strong>fetch</strong> the instruction from RAM, <strong>decode</strong> what it means, <strong>execute</strong> it. Follow this mini computer as it adds up all numbers from the counter down to 1 (with 5: 5 + 4 + 3 + 2 + 1 = 15).",
+        "Elk programma, van een game tot deze webpagina, is een lange lijst kleine instructies in het RAM [@patterson2020]. De CPU verwerkt ze één voor één in dezelfde drie stappen: de instructie <strong>ophalen</strong> uit het RAM, <strong>decoderen</strong> wat ze betekent, en <strong>uitvoeren</strong>. Volg deze minicomputer terwijl hij alle getallen van de teller tot en met 1 optelt (met 5: 5 + 4 + 3 + 2 + 1 = 15)."
       )}</p>
       <div class="defrag-actions">
         <button type="button" class="btn-mini" data-cpu="step">${L("Step", "Stap")}</button>

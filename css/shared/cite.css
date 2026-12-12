@@ -1,0 +1,31 @@
+/* shared/cite.css: numbered citations and source lists (js/shared/cite.js); classes start with ct-. */
+
+.ct-cite { font-size: 0.72em; line-height: 0; margin-left: 0.15em; white-space: nowrap; }
+.ct-cite a { text-decoration: none; padding: 0 0.1em; color: var(--accent); }
+.ct-cite a:hover,
+.ct-cite a:focus-visible { text-decoration: underline; }
+.ct-cite::before { content: "["; color: var(--text-dim); }
+.ct-cite::after { content: "]"; color: var(--text-dim); }
+
+.ct-sources { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.ct-sources[hidden] { display: none; }
+.ct-sources-title { font: 600 1.15rem var(--font-display); margin: 0 0 0.75rem; }
+.ct-source-list { padding-left: 1.75rem; margin: 0; font-size: 0.92rem; }
+.ct-source { padding: 0.35rem 0.3rem; scroll-margin-top: 6rem; overflow-wrap: anywhere; }
+.ct-source + .ct-source { border-top: 1px solid var(--line); }
+.ct-source:focus { outline: none; }
+.ct-kind {
+  display: inline-block;
+  padding: 0 0.35rem;
+  font: 600 0.68rem var(--font-display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  border: 1px solid var(--line-strong);
+}
+.ct-note { color: var(--text-dim); }
+.ct-source.is-flash { animation: ct-flash 1.6s ease-out; }
+@keyframes ct-flash { from { background: rgba(227, 193, 73, 0.25); } to { background: transparent; } }
+@media (prefers-reduced-motion: reduce) {
+  .ct-source.is-flash { animation: none; }
+}

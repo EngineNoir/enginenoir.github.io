@@ -49,13 +49,13 @@
         list: {
           ordered: true,
           en: [
-            "Every name becomes a **state**. The start symbol becomes the **start state**.",
+            "Every name becomes a **state** [@hopcroft2006]. The start symbol becomes the **start state**.",
             "Every alternative `A := \"a\" B` becomes an **arrow** from A to B with label `a`.",
             "Every alternative `A := \"a\"` becomes an arrow with label `a` from A to one extra **final state** F (add F only if you need it).",
             "Every name with an alternative `ε` becomes a **final state**.",
           ],
           nl: [
-            "Elke naam wordt een **toestand**. Het startsymbool wordt de **begintoestand**.",
+            "Elke naam wordt een **toestand** [@hopcroft2006]. Het startsymbool wordt de **begintoestand**.",
             "Elk alternatief `A := \"a\" B` wordt een **pijl** van A naar B met label `a`.",
             "Elk alternatief `A := \"a\"` wordt een pijl met label `a` van A naar één extra **eindtoestand** F (voeg F alleen toe als je hem nodig hebt).",
             "Elke naam met een alternatief `ε` wordt een **eindtoestand**.",
@@ -74,8 +74,8 @@
       { widget: "convert" },
       {
         note: {
-          en: "Notice that the conversion goes step by step, without any creativity. That is exactly why a computer can do it, and tools do: a *lexer generator* (like lex or flex) takes patterns and builds the automaton for you, and regex engines turn a pattern into an NFA (Thompson's construction, 1968).",
-          nl: "Merk op dat de omzetting stap voor stap gaat, zonder creativiteit. Daarom kan een computer het, en gereedschap doet het ook: een *lexergenerator* (zoals lex of flex) neemt patronen en bouwt de automaat voor je, en regex-engines maken van een patroon een NFA (de constructie van Thompson, 1968).",
+          en: "Notice that the conversion goes step by step, without any creativity. That is exactly why a computer can do it, and tools do: a *lexer generator* (like lex or flex) takes patterns and builds the automaton for you, and regex engines turn a pattern into an NFA (Thompson's construction, 1968) [@flex; @thompson1968].",
+          nl: "Merk op dat de omzetting stap voor stap gaat, zonder creativiteit. Daarom kan een computer het, en gereedschap doet het ook: een *lexergenerator* (zoals lex of flex) neemt patronen en bouwt de automaat voor je, en regex-engines maken van een patroon een NFA (de constructie van Thompson, 1968) [@flex; @thompson1968].",
         },
         kind: "deeper",
       },

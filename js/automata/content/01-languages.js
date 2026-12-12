@@ -20,12 +20,12 @@ AU.CHAPTERS.push({
     {
       list: {
         en: [
-          "An **alphabet** (Σ, sigma) is a finite set of symbols, for example Σ = {0, 1} or all letters and digits.",
+          "An **alphabet** (Σ, sigma) is a finite set of symbols, for example Σ = {0, 1} or all letters and digits [@sipser2012].",
           "A **string** is a row of symbols from the alphabet, like `0110` or `1234AB`. Its **length** is the number of symbols. The **empty string**, with length 0, is written **ε** (epsilon).",
           "A **language** is a set of strings: the strings that are \"right\". It can be small (the two strings `yes` and `no`) or infinite (all even binary numbers, all Python programs).",
         ],
         nl: [
-          "Een **alfabet** (Σ, sigma) is een eindige verzameling symbolen, bijvoorbeeld Σ = {0, 1} of alle letters en cijfers.",
+          "Een **alfabet** (Σ, sigma) is een eindige verzameling symbolen, bijvoorbeeld Σ = {0, 1} of alle letters en cijfers [@sipser2012].",
           "Een **string** (woord) is een rij symbolen uit het alfabet, zoals `0110` of `1234AB`. De **lengte** is het aantal symbolen. De **lege string**, met lengte 0, schrijf je als **ε** (epsilon).",
           "Een **taal** is een verzameling strings: de strings die \"goed\" zijn. Die kan klein zijn (de twee strings `ja` en `nee`) of oneindig (alle even binaire getallen, alle Python-programma's).",
         ],
@@ -93,8 +93,8 @@ AU.CHAPTERS.push({
     },
     {
       note: {
-        en: "This notation is a form of **EBNF** (Extended Backus–Naur Form). The original BNF was used in 1960 to describe the programming language ALGOL 60, and the same idea is still used for Python, JSON, SQL and internet standards. Notations differ a little (`::=` or `=`, `{ }` for repetition), but the idea is always the same.",
-        nl: "Deze notatie is een vorm van **EBNF** (Extended Backus–Naur Form). De oorspronkelijke BNF werd in 1960 gebruikt om de programmeertaal ALGOL 60 te beschrijven, en hetzelfde idee wordt nog steeds gebruikt voor Python, JSON, SQL en internetstandaarden. Notaties verschillen een beetje (`::=` of `=`, `{ }` voor herhaling), maar het idee is altijd hetzelfde.",
+        en: "This notation is a form of **EBNF** (Extended Backus–Naur Form). The original BNF was used in 1960 to describe the programming language ALGOL 60, and the same idea is still used for Python, JSON, SQL and internet standards [@naur1960; @pygrammar; @rfc5234]. Notations differ a little (`::=` or `=`, `{ }` for repetition), but the idea is always the same [@iso14977].",
+        nl: "Deze notatie is een vorm van **EBNF** (Extended Backus–Naur Form). De oorspronkelijke BNF werd in 1960 gebruikt om de programmeertaal ALGOL 60 te beschrijven, en hetzelfde idee wordt nog steeds gebruikt voor Python, JSON, SQL en internetstandaarden [@naur1960; @pygrammar; @rfc5234]. Notaties verschillen een beetje (`::=` of `=`, `{ }` voor herhaling), maar het idee is altijd hetzelfde [@iso14977].",
       },
       kind: "deeper",
     },
@@ -147,8 +147,8 @@ AU.CHAPTERS.push({
     { h: { en: "The Chomsky hierarchy", nl: "De Chomsky-hiërarchie" }, id: "chomsky" },
     {
       p: {
-        en: "In 1956 the linguist Noam Chomsky sorted grammars into four types, by what the rules are allowed to look like. Each type belongs to a kind of machine that can recognize exactly those languages. Each type contains all languages of the types below it. This table is the map of the rest of the course:",
-        nl: "In 1956 deelde de taalkundige Noam Chomsky grammatica's in vier typen in, naar hoe de regels eruit mogen zien. Bij elk type hoort een soort machine die precies die talen kan herkennen. Elk type bevat alle talen van de typen eronder. Deze tabel is de kaart van de rest van de cursus:",
+        en: "In 1956 the linguist Noam Chomsky sorted grammars into four types, by what the rules are allowed to look like [@chomsky1956]. Each type belongs to a kind of machine that can recognize exactly those languages. Each type contains all languages of the types below it [@hopcroft2006]. This table is the map of the rest of the course:",
+        nl: "In 1956 deelde de taalkundige Noam Chomsky grammatica's in vier typen in, naar hoe de regels eruit mogen zien [@chomsky1956]. Bij elk type hoort een soort machine die precies die talen kan herkennen. Elk type bevat alle talen van de typen eronder [@hopcroft2006]. Deze tabel is de kaart van de rest van de cursus:",
       },
     },
     {

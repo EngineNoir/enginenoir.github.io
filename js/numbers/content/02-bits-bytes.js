@@ -8,8 +8,8 @@ NB.topics.push({
   title: { en: "Bits and bytes", nl: "Bits en bytes" },
   summary: { en: "Why computers use binary, and how much fits in n bits.", nl: "Waarom computers binair gebruiken, en hoeveel er in n bits past." },
   intro: {
-    en: "Inside a computer everything, from your photos to this sentence, is stored as long rows of 0s and 1s. One 0 or 1 is a **bit** (binary digit). Eight bits together are a **byte**.",
-    nl: "In een computer wordt alles, van je foto's tot deze zin, opgeslagen als lange rijen nullen en enen. Eén 0 of 1 is een **bit** (binary digit, binair cijfer). Acht bits samen zijn een **byte**.",
+    en: "Inside a computer everything, from your photos to this sentence, is stored as long rows of 0s and 1s. One 0 or 1 is a **bit** (binary digit) [@shannon1948]. Eight bits together are a **byte**.",
+    nl: "In een computer wordt alles, van je foto's tot deze zin, opgeslagen als lange rijen nullen en enen. Eén 0 of 1 is een **bit** (binary digit, binair cijfer) [@shannon1948]. Acht bits samen zijn een **byte**.",
   },
   blocks: [
     { h: { en: "Why binary?", nl: "Waarom binair?" } },
@@ -43,8 +43,8 @@ NB.topics.push({
           ["1", "2", "1", { en: "yes/no, on/off", nl: "ja/nee, aan/uit" }],
           ["4", "16", "15", { en: "one hex digit (a *nibble*)", nl: "één hexcijfer (een *nibble*)" }],
           ["8", "256", "255", { en: "one byte: a colour channel, an ASCII character", nl: "één byte: een kleurkanaal, een ASCII-teken" }],
-          ["16", "65 536", "65 535", { en: "port numbers, sound samples on a CD", nl: "poortnummers, geluidssamples op een cd" }],
-          ["32", "4 294 967 296", "4 294 967 295", { en: "IPv4 addresses, colours with transparency", nl: "IPv4-adressen, kleuren met transparantie" }],
+          ["16", "65 536", "65 535", { en: "port numbers, sound samples on a CD [@rfc9293]", nl: "poortnummers, geluidssamples op een cd [@rfc9293]" }],
+          ["32", "4 294 967 296", "4 294 967 295", { en: "IPv4 addresses, colours with transparency [@rfc791]", nl: "IPv4-adressen, kleuren met transparantie [@rfc791]" }],
           ["64", "18 446 744 073 709 551 616", { en: "≈ 1.8 × 10^19", nl: "≈ 1,8 × 10^19" }, { en: "whole numbers in most programs today", nl: "gehele getallen in de meeste programma's nu" }],
         ],
       },
@@ -70,16 +70,16 @@ NB.topics.push({
     },
     {
       note: {
-        en: "What happens when a number no longer fits? In 8 bits, 255 + 1 needs a ninth bit. That bit has nowhere to go, so it is lost and the result is 0. This is called **overflow**. In 1996 the first Ariane 5 rocket was lost less than a minute after launch: its software put a 64-bit number into a 16-bit whole number, the value did not fit, and the guidance system stopped.",
-        nl: "Wat gebeurt er als een getal niet meer past? In 8 bits heeft 255 + 1 een negende bit nodig. Dat bit kan nergens heen, dus het verdwijnt en de uitkomst is 0. Dit heet **overflow** (overloop). In 1996 ging de eerste Ariane 5-raket binnen een minuut na de lancering verloren: de software zette een 64-bitsgetal om naar een geheel getal van 16 bits, de waarde paste niet, en het geleidingssysteem van de raket viel uit.",
+        en: "What happens when a number no longer fits? In 8 bits, 255 + 1 needs a ninth bit. That bit has nowhere to go, so it is lost and the result is 0. This is called **overflow**. In 1996 the first Ariane 5 rocket was lost less than a minute after launch: its software put a 64-bit number into a 16-bit whole number, the value did not fit, and the guidance system stopped [@lions1996].",
+        nl: "Wat gebeurt er als een getal niet meer past? In 8 bits heeft 255 + 1 een negende bit nodig. Dat bit kan nergens heen, dus het verdwijnt en de uitkomst is 0. Dit heet **overflow** (overloop). In 1996 ging de eerste Ariane 5-raket binnen een minuut na de lancering verloren: de software zette een 64-bitsgetal om naar een geheel getal van 16 bits, de waarde paste niet, en het geleidingssysteem van de raket viel uit [@lions1996].",
       },
       kind: "careful",
     },
     { h: { en: "Bytes, kilobytes and kibibytes", nl: "Bytes, kilobytes en kibibytes" } },
     {
       p: {
-        en: "Computers almost always handle bits in groups of 8: a **byte**. A byte can hold 256 different values (0 to 255). Half a byte, 4 bits, is sometimes called a **nibble**. For large amounts we use prefixes, and here there are two systems. The decimal one counts in thousands, like kilometres. The binary one counts in steps of 2^10 = 1024, the power of 2 closest to 1000: computer memory is built in powers of 2, because n address bits can point to exactly 2^n places.",
-        nl: "Computers verwerken bits bijna altijd in groepjes van 8: een **byte**. Een byte kan 256 verschillende waarden bevatten (0 tot en met 255). Een halve byte, 4 bits, heet soms een **nibble**. Voor grote hoeveelheden gebruiken we voorvoegsels, en daarvan zijn er twee systemen. Het decimale systeem telt in duizendtallen, net als bij kilometers. Het binaire systeem telt in stappen van 2^10 = 1024, de macht van 2 die het dichtst bij 1000 ligt: computergeheugen wordt in machten van 2 gebouwd, omdat n adresbits precies 2^n plaatsen kunnen aanwijzen.",
+        en: "Computers almost always handle bits in groups of 8: a **byte**. A byte can hold 256 different values (0 to 255). Half a byte, 4 bits, is sometimes called a **nibble**. For large amounts we use prefixes, and here there are two systems. The decimal one counts in thousands, like kilometres. The binary one counts in steps of 2^10 = 1024, the power of 2 closest to 1000: computer memory is built in powers of 2, because n address bits can point to exactly 2^n places [@nistbinary].",
+        nl: "Computers verwerken bits bijna altijd in groepjes van 8: een **byte**. Een byte kan 256 verschillende waarden bevatten (0 tot en met 255). Een halve byte, 4 bits, heet soms een **nibble**. Voor grote hoeveelheden gebruiken we voorvoegsels, en daarvan zijn er twee systemen. Het decimale systeem telt in duizendtallen, net als bij kilometers. Het binaire systeem telt in stappen van 2^10 = 1024, de macht van 2 die het dichtst bij 1000 ligt: computergeheugen wordt in machten van 2 gebouwd, omdat n adresbits precies 2^n plaatsen kunnen aanwijzen [@nistbinary].",
       },
     },
     {
@@ -95,8 +95,8 @@ NB.topics.push({
     },
     {
       note: {
-        en: "A shop sells a disk of 1 TB = 1 000 000 000 000 bytes. Windows divides by 2^30 but still writes \"GB\", so it shows that disk as 931 \"GB\" (really 931 GiB). No space is missing: the two numbers just use different units. Also watch the small b: internet speeds are in **bits** per second, so 100 Mbit/s is at most 12.5 MB per second.",
-        nl: "Een winkel verkoopt een schijf van 1 TB = 1 000 000 000 000 bytes. Windows deelt door 2^30 maar schrijft toch \"GB\", en laat die schijf daarom zien als 931 \"GB\" (eigenlijk 931 GiB). Er is geen ruimte kwijt: de twee getallen gebruiken alleen andere eenheden. Let ook op de kleine b: internetsnelheden zijn in **bits** per seconde, dus 100 Mbit/s is hoogstens 12,5 MB per seconde.",
+        en: "A shop sells a disk of 1 TB = 1 000 000 000 000 bytes. Windows divides by 2^30 but still writes \"GB\", so it shows that disk as 931 \"GB\" (really 931 GiB) [@nistbinary]. No space is missing: the two numbers just use different units. Also watch the small b: internet speeds are in **bits** per second, so 100 Mbit/s is at most 12.5 MB per second.",
+        nl: "Een winkel verkoopt een schijf van 1 TB = 1 000 000 000 000 bytes. Windows deelt door 2^30 maar schrijft toch \"GB\", en laat die schijf daarom zien als 931 \"GB\" (eigenlijk 931 GiB) [@nistbinary]. Er is geen ruimte kwijt: de twee getallen gebruiken alleen andere eenheden. Let ook op de kleine b: internetsnelheden zijn in **bits** per seconde, dus 100 Mbit/s is hoogstens 12,5 MB per seconde.",
       },
       kind: "careful",
     },

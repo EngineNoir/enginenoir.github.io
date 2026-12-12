@@ -172,8 +172,9 @@ PY.views = PY.views || {};
 
   /* A guide: a page made of the same blocks as a lesson, without mastery or pager. */
   PY.views.guide = function (view, doc, label) {
+    Cite.begin();
     const body = renderBlocks(doc.blocks, doc, PY.el("div", { class: "py-lesson-body" }));
-    PY.fill(view, PY.el("article", { class: "py-lesson" }, renderHead(doc, label), body));
+    PY.fill(view, PY.el("article", { class: "py-lesson" }, renderHead(doc, label), body, Cite.list()));
     document.title = `${PY.rich(doc.title).textContent} · ${PY.t("siteTitle")}`;
   };
 
@@ -187,6 +188,7 @@ PY.views = PY.views || {};
     const previous = PY.lessons[index - 1];
     const next = PY.lessons[index + 1];
 
+    Cite.begin();
     const header = renderHead(lesson, `${PY.levelName(lesson.level)} · ${PY.t("lessonN", { n: index + 1 })}`);
     const body = renderBlocks(lesson.blocks, lesson, PY.el("div", { class: "py-lesson-body" }));
 
@@ -214,7 +216,7 @@ PY.views = PY.views || {};
       )
     );
 
-    PY.fill(view, PY.el("article", { class: "py-lesson" }, header, body, footer));
+    PY.fill(view, PY.el("article", { class: "py-lesson" }, header, body, Cite.list(), footer));
     document.title = `${PY.rich(lesson.title).textContent} · ${PY.t("siteTitle")}`;
   };
 })();

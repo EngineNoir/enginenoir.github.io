@@ -16,7 +16,7 @@ Course.lessons = Course.lessons || [];
     book: "16",
     title: "Fearless concurrency: threads, channels and Mutex",
     summary: "Spawn threads, move data into them, pass messages over channels, and share state with `Arc<Mutex<T>>`.",
-    intro: "Concurrent code is famous for bugs that appear once in a thousand runs. Rust's ownership and type system catch most of them at compile time: a data race is simply a program that does not compile. The traits `Send` and `Sync` are how the compiler knows what may cross or be shared between threads.",
+    intro: "Concurrent code is famous for bugs that appear once in a thousand runs. Rust's ownership and type system catch most of them at compile time: a data race is simply a program that does not compile [@rb_threads; @jung2018]. The traits `Send` and `Sync` are how the compiler knows what may cross or be shared between threads.",
     goals: [
       "start threads with `thread::spawn` and wait for them with `join`",
       "explain why spawned closures need `move`",
@@ -86,10 +86,10 @@ fn main() {
         s.spawn(move || b[0] = right.iter().sum());
     });
     println!("{} + {} = {}", halves[0], halves[1], halves[0] + halves[1]);
-}`, after: "`thread::scope` guarantees that every thread spawned in it is finished when the scope ends, so threads may **borrow** local data, even mutably, as long as the borrow rules hold: `split_at_mut` gives two separate mutable parts." },
+}`, after: "`thread::scope` guarantees that every thread spawned in it is finished when the scope ends, so threads may **borrow** local data, even mutably, as long as the borrow rules hold: `split_at_mut` gives two separate mutable parts [@stdscope]." },
 
       { t: "h", id: "channels", text: "Message passing with channels" },
-      { t: "p", text: "*Do not communicate by sharing memory; share memory by communicating.* A **channel** has a sending end (`Sender`, transmitter) and a receiving end (`Receiver`). `mpsc` means *multiple producer, single consumer*: you can clone the sender for several threads." },
+      { t: "p", text: "*Do not communicate by sharing memory; share memory by communicating.* [@rb_channels] A **channel** has a sending end (`Sender`, transmitter) and a receiving end (`Receiver`). `mpsc` means *multiple producer, single consumer*: you can clone the sender for several threads." },
       { t: "code", id: "ex-channel", title: "Sending values", code: C`use std::sync::mpsc;
 use std::thread;
 
@@ -159,7 +159,7 @@ fn main() {
     });
     handle.join().unwrap();
 }`, after: "`Rc` updates its count without synchronisation, so two threads cloning it at once could corrupt the count. It doesn't implement **`Send`**, and `thread::spawn` requires its closure to be `Send`. The compiler catches it." },
-      { t: "note", kind: "deeper", title: "Send and Sync", text: ["A type is **`Send`** when ownership of it may move to another thread, and **`Sync`** when a shared reference `&T` to it may be used from several threads. Almost all types are both; exceptions are `Rc` (neither), `RefCell` and `Cell` (`Send` but not `Sync`), and raw pointers.", "They are *marker traits*: no methods, and the compiler implements them automatically for types made only of `Send`/`Sync` parts. Implementing them by hand is `unsafe`, because then *you* promise it is safe."] },
+      { t: "note", kind: "deeper", title: "Send and Sync", text: ["A type is **`Send`** when ownership of it may move to another thread, and **`Sync`** when a shared reference `&T` to it may be used from several threads [@rb_sendsync]. Almost all types are both; exceptions are `Rc` (neither), `RefCell` and `Cell` (`Send` but not `Sync`), and raw pointers.", "They are *marker traits*: no methods, and the compiler implements them automatically for types made only of `Send`/`Sync` parts. Implementing them by hand is `unsafe`, because then *you* promise it is safe."] },
       {
         t: "predict",
         id: "pr-guard",
@@ -330,7 +330,7 @@ fn square_all(numbers: Vec<i32>, workers: usize) -> Vec<i32> {
     ],
     blocks: [
       { t: "h", id: "futures", text: "Futures and async fn" },
-      { t: "p", text: "An `async fn` doesn't run when you call it: it returns a **future**, a value that implements the `Future` trait. Only when you `.await` it (inside another async function) does it make progress. At the top, a **runtime** drives the futures. The standard library has the `Future` trait but no runtime; the book uses its small crate `trpl`, which wraps the popular runtime Tokio. Add `trpl = \"0.3\"` to `[dependencies]`." },
+      { t: "p", text: "An `async fn` doesn't run when you call it: it returns a **future**, a value that implements the `Future` trait [@rb_async]. Only when you `.await` it (inside another async function) does it make progress. At the top, a **runtime** drives the futures. The standard library has the `Future` trait but no runtime; the book uses its small crate `trpl`, which wraps the popular runtime Tokio. Add `trpl = \"0.3\"` to `[dependencies]`." },
       { t: "code", id: "ex-async-basic", title: "A first async program", deps: ["trpl"], code: C`async fn fetch_title(page: u32) -> String {
     trpl::sleep(std::time::Duration::from_millis(10)).await;
     format!("Title of page {page}")
@@ -453,7 +453,7 @@ pub enum Poll<T> {
     Pending,
 }` },
       { t: "p", text: "The runtime calls `poll`. A future answers `Pending` (and arranges, through the `Context`, to be woken when it can go on) or `Ready(value)`. The compiler turns every `async` block into a **state machine**: an enum with one state per `.await` point, holding the local variables that live across it." },
-      { t: "p", text: "Such a state machine may hold references to its *own* fields. Moving it in memory would break those references, so `poll` takes it as `Pin<&mut Self>`: a **pinned** value promises not to move again. Most types don't care (they are `Unpin`). You meet `Pin` when you store futures yourself, for example in a `Vec<Pin<Box<dyn Future<Output = ()>>>>`; `Box::pin(fut)` or the `pin!` macro pins a future." },
+      { t: "p", text: "Such a state machine may hold references to its *own* fields. Moving it in memory would break those references, so `poll` takes it as `Pin<&mut Self>`: a **pinned** value promises not to move again [@stdpin]. Most types don't care (they are `Unpin`). You meet `Pin` when you store futures yourself, for example in a `Vec<Pin<Box<dyn Future<Output = ()>>>>`; `Box::pin(fut)` or the `pin!` macro pins a future." },
 
       { t: "h", id: "streams", text: "Streams" },
       { t: "code", id: "ex-stream", title: "An async iterator", deps: ["trpl"], code: C`use trpl::StreamExt;
@@ -597,7 +597,7 @@ async fn download_all(sizes: Vec<u64>) -> (Vec<String>, Vec<usize>) {
     book: "18",
     title: "Object-oriented features: trait objects and state",
     summary: "Encapsulation without inheritance, polymorphism with `dyn Trait`, and two ways to write the state pattern.",
-    intro: "Is Rust object-oriented? It has objects (structs with methods) and encapsulation (privacy), but no inheritance of data. For polymorphism it offers generics (decided at compile time) and **trait objects** (decided at run time). This lesson shows both, and how a classic OO design pattern looks in Rust.",
+    intro: "Is Rust object-oriented? It has objects (structs with methods) and encapsulation (privacy), but no inheritance of data [@rb_oop]. For polymorphism it offers generics (decided at compile time) and **trait objects** (decided at run time). This lesson shows both, and how a classic OO design pattern looks in Rust.",
     goals: [
       "use privacy to hide how a type works",
       "store values of different types that share a trait in a `Vec<Box<dyn Trait>>`",
@@ -696,7 +696,7 @@ fn main() {
     };
     screen.run();
 }`, after: "`dyn Draw` is a **trait object**: some value of a type that implements `Draw`, decided while the program runs. It must sit behind a pointer (`Box<dyn Draw>`, `&dyn Draw`), because different types have different sizes. A generic `Screen<T: Draw>` with `Vec<T>` would only hold **one** type of component." },
-      { t: "note", kind: "deeper", title: "Static and dynamic dispatch", text: ["With generics, the compiler knows the exact type and calls the method directly (*static dispatch*); it can even inline it. With `dyn Trait`, the pointer is *fat*: it holds the data's address and the address of a **vtable**, a table with the type's methods. Each call looks the method up there (*dynamic dispatch*): a little slower, and no inlining, but one piece of code works for any type.", "A trait can be used as `dyn` only if it is *dyn compatible* (once called *object safe*): roughly, its methods don't return `Self` and have no generic type parameters, because the vtable needs one fixed entry per method."] },
+      { t: "note", kind: "deeper", title: "Static and dynamic dispatch", text: ["With generics, the compiler knows the exact type and calls the method directly (*static dispatch*); it can even inline it. With `dyn Trait`, the pointer is *fat*: it holds the data's address and the address of a **vtable**, a table with the type's methods. Each call looks the method up there (*dynamic dispatch*): a little slower, and no inlining, but one piece of code works for any type.", "A trait can be used as `dyn` only if it is *dyn compatible* (once called *object safe*): roughly, its methods don't return `Self` and have no generic type parameters, because the vtable needs one fixed entry per method [@refdyn]."] },
       {
         t: "predict",
         id: "pr-dyn",

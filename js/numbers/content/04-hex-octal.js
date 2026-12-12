@@ -68,8 +68,8 @@ NB.topics.push({
         rows: [
           [{ en: "Colours on the web", nl: "Kleuren op het web" }, "`#FF8800`", { en: "3 bytes: red, green, blue", nl: "3 bytes: rood, groen, blauw" }],
           [{ en: "Unicode characters", nl: "Unicode-tekens" }, "`U+20AC`", { en: "the euro sign €", nl: "het euroteken €" }],
-          [{ en: "Network cards (MAC address)", nl: "Netwerkkaarten (MAC-adres)" }, "`3C:22:FB:0A:91:7E`", { en: "6 bytes", nl: "6 bytes" }],
-          [{ en: "IPv6 addresses", nl: "IPv6-adressen" }, "`2001:db8::1`", { en: "16 bytes, in groups of 2 bytes", nl: "16 bytes, in groepen van 2 bytes" }],
+          [{ en: "Network cards (MAC address) [@ieeeeui]", nl: "Netwerkkaarten (MAC-adres) [@ieeeeui]" }, "`3C:22:FB:0A:91:7E`", { en: "6 bytes", nl: "6 bytes" }],
+          [{ en: "IPv6 addresses", nl: "IPv6-adressen" }, "`2001:db8::1`", { en: "16 bytes, in groups of 2 bytes [@rfc4291]", nl: "16 bytes, in groepen van 2 bytes [@rfc4291]" }],
           [{ en: "Memory addresses, error codes", nl: "Geheugenadressen, foutcodes" }, "`0x7FFE0000`", { en: "where something is in memory", nl: "waar iets in het geheugen staat" }],
           [{ en: "File permissions (Linux, macOS)", nl: "Bestandsrechten (Linux, macOS)" }, "`chmod 755`", { en: "octal, see below", nl: "octaal, zie hieronder" }],
         ],
@@ -77,8 +77,8 @@ NB.topics.push({
     },
     {
       p: {
-        en: "In `chmod 755` each octal digit is three bits: **r**ead (4), **w**rite (2), e**x**ecute (1), for the owner, the group and everyone else. 7 = `111` = rwx, 5 = `101` = r-x. So 755 means: the owner may do everything, the others may read and run the file but not change it.",
-        nl: "In `chmod 755` is elk octaalcijfer drie bits: **r**ead (lezen, 4), **w**rite (schrijven, 2), e**x**ecute (uitvoeren, 1), voor de eigenaar, de groep en alle anderen. 7 = `111` = rwx, 5 = `101` = r-x. 755 betekent dus: de eigenaar mag alles, de anderen mogen het bestand lezen en uitvoeren maar niet veranderen.",
+        en: "In `chmod 755` each octal digit is three bits: **r**ead (4), **w**rite (2), e**x**ecute (1), for the owner, the group and everyone else [@posixchmod]. 7 = `111` = rwx, 5 = `101` = r-x. So 755 means: the owner may do everything, the others may read and run the file but not change it.",
+        nl: "In `chmod 755` is elk octaalcijfer drie bits: **r**ead (lezen, 4), **w**rite (schrijven, 2), e**x**ecute (uitvoeren, 1), voor de eigenaar, de groep en alle anderen [@posixchmod]. 7 = `111` = rwx, 5 = `101` = r-x. 755 betekent dus: de eigenaar mag alles, de anderen mogen het bestand lezen en uitvoeren maar niet veranderen.",
       },
     },
     {

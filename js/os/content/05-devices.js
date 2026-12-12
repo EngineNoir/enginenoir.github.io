@@ -32,16 +32,16 @@ OS.topics.push({
     },
     {
       note: {
-        en: "On Linux and macOS a device looks like a file in `/dev`. A program can *open* `/dev/…` and read from it, with the same system calls as for a normal file. This is the Unix idea: *everything is a file*.",
-        nl: "Op Linux en macOS ziet een apparaat eruit als een bestand in `/dev`. Een programma kan `/dev/…` *openen* en eruit lezen, met dezelfde system calls als voor een gewoon bestand. Dit is het Unix-idee: *alles is een bestand*.",
+        en: "On Linux and macOS a device looks like a file in `/dev`. A program can *open* `/dev/…` and read from it, with the same system calls as for a normal file. This is the Unix idea: *everything is a file* [@ritchie1974].",
+        nl: "Op Linux en macOS ziet een apparaat eruit als een bestand in `/dev`. Een programma kan `/dev/…` *openen* en eruit lezen, met dezelfde system calls als voor een gewoon bestand. Dit is het Unix-idee: *alles is een bestand* [@ritchie1974].",
       },
     },
 
     { h: { en: "Interrupts: the device rings the bell", nl: "Interrupts: het apparaat belt aan" } },
     {
       p: {
-        en: "The kernel could ask every device, over and over, \"anything new?\". That wastes time. Instead, a device sends an **interrupt** when it needs attention. The processor stops what it was doing, looks up the interrupt number in the **interrupt table**, and jumps to the driver that belongs to it.",
-        nl: "De kernel zou elk apparaat steeds kunnen vragen: \"iets nieuws?\". Dat kost veel tijd. In plaats daarvan stuurt een apparaat een **interrupt** als het aandacht nodig heeft. De processor stopt met wat hij deed, zoekt het interruptnummer op in de **interrupttabel**, en springt naar de driver die erbij hoort.",
+        en: "The kernel could ask every device, over and over, \"anything new?\". That wastes time. Instead, a device sends an **interrupt** when it needs attention [@ostep; @intelsdm]. The processor stops what it was doing, looks up the interrupt number in the **interrupt table**, and jumps to the driver that belongs to it.",
+        nl: "De kernel zou elk apparaat steeds kunnen vragen: \"iets nieuws?\". Dat kost veel tijd. In plaats daarvan stuurt een apparaat een **interrupt** als het aandacht nodig heeft [@ostep; @intelsdm]. De processor stopt met wat hij deed, zoekt het interruptnummer op in de **interrupttabel**, en springt naar de driver die erbij hoort.",
       },
     },
     {
@@ -57,15 +57,15 @@ OS.topics.push({
     {
       note: {
         kind: "think",
-        en: "USB devices say what **class** they are. Every keyboard, mouse and USB stick follows the same class rules, so one standard driver works for all of them. Only special devices need a driver from their maker.",
-        nl: "USB-apparaten zeggen tot welke **klasse** ze horen. Elk toetsenbord, elke muis en elke USB-stick volgt dezelfde klasseregels, dus één standaarddriver werkt voor allemaal. Alleen bijzondere apparaten hebben een driver van de fabrikant nodig.",
+        en: "USB devices say what **class** they are. Every keyboard, mouse and USB stick follows the same class rules, so one standard driver works for all of them [@usbclass]. Only special devices need a driver from their maker.",
+        nl: "USB-apparaten zeggen tot welke **klasse** ze horen. Elk toetsenbord, elke muis en elke USB-stick volgt dezelfde klasseregels, dus één standaarddriver werkt voor allemaal [@usbclass]. Alleen bijzondere apparaten hebben een driver van de fabrikant nodig.",
       },
     },
     {
       note: {
         kind: "careful",
-        en: "A driver runs in kernel space, with full power. A bad driver can crash the whole computer, and a malicious one can do anything. That is why Windows only loads drivers with a Microsoft signature, and why Apple moved most drivers out of the kernel (DriverKit).",
-        nl: "Een driver draait in de kernelruimte, met alle macht. Een slechte driver kan de hele computer laten crashen, en een kwaadaardige kan alles. Daarom laadt Windows alleen drivers met een handtekening van Microsoft, en daarom haalde Apple de meeste drivers uit de kernel (DriverKit).",
+        en: "A driver runs in kernel space, with full power. A bad driver can crash the whole computer, and a malicious one can do anything. That is why Windows only loads drivers with a Microsoft signature, and why Apple moved most drivers out of the kernel (DriverKit) [@driversign; @driverkit].",
+        nl: "Een driver draait in de kernelruimte, met alle macht. Een slechte driver kan de hele computer laten crashen, en een kwaadaardige kan alles. Daarom laadt Windows alleen drivers met een handtekening van Microsoft, en daarom haalde Apple de meeste drivers uit de kernel (DriverKit) [@driversign; @driverkit].",
       },
     },
 
@@ -92,7 +92,7 @@ OS.topics.push({
           q: { en: "Why does a new USB mouse work without installing anything?", nl: "Waarom werkt een nieuwe USB-muis zonder iets te installeren?" },
           options: [{ en: "The mouse has the driver inside", nl: "De muis heeft de driver in zich" }, { en: "It reports a standard class, and the system has a driver for that class", nl: "Hij meldt een standaardklasse, en het systeem heeft een driver voor die klasse" }, { en: "Mice do not need drivers", nl: "Muizen hebben geen drivers nodig" }],
           answer: 1,
-          explain: { en: "Class 0x03 (human interface device) has a standard driver on all three systems.", nl: "Klasse 0x03 (invoerapparaat) heeft op alle drie de systemen een standaarddriver." },
+          explain: { en: "Class 0x03 (human interface device) has a standard driver on all three systems [@usbclass].", nl: "Klasse 0x03 (invoerapparaat) heeft op alle drie de systemen een standaarddriver [@usbclass]." },
         },
         {
           q: { en: "Where does a driver run?", nl: "Waar draait een driver?" },

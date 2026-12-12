@@ -134,7 +134,7 @@ fn main() {
     notify(&p);
     println!("{}", p.text);
 }`, after: "A trait lists method signatures; a type implements it with `impl Trait for Type`. A method with a body is a **default**: `Post` uses it, `Article` overrides it. `&impl Summary` means *a reference to any type that implements `Summary`*." },
-      { t: "p", text: "You may implement a trait for a type only if the trait or the type is defined in your crate (the **orphan rule**). So you can implement `Display` for your `Article`, or `Summary` for `Vec<i32>`, but not `Display` for `Vec<i32>`: two crates could otherwise both do it and clash." },
+      { t: "p", text: "You may implement a trait for a type only if the trait or the type is defined in your crate (the **orphan rule**) [@rb_traits]. So you can implement `Display` for your `Article`, or `Summary` for `Vec<i32>`, but not `Display` for `Vec<i32>`: two crates could otherwise both do it and clash." },
       { t: "code", id: "ex-bounds", title: "Ways to write a bound", code: C`use std::fmt::{Debug, Display};
 
 fn show_twice<T: Display>(x: T) -> String {
@@ -287,7 +287,7 @@ fn main() {
     println!("{word}");
 }`,
         line: 9,
-        explain: "By elision rule 2, `word` borrows from `line`, which is dropped at the `}` on line 10 while `word` is used on line 11. The error points at the borrow `&line`: *`line` does not live long enough*. Move the `println!` inside the block, or make `line` live longer.",
+        explain: "By elision rule 2, `word` borrows from `line`, which is dropped at the `}` on line 10 while `word` is used on line 11 [@rb_lifetimes]. The error points at the borrow `&line`: *`line` does not live long enough*. Move the `println!` inside the block, or make `line` live longer.",
         tag: "lifetime",
       },
 
@@ -402,7 +402,7 @@ fn longest_line(text: &str) -> &str {
     book: "11",
     title: "Writing automated tests",
     summary: "`#[test]`, `assert!` and friends, `should_panic`, `Result` tests, `cargo test` options, unit and integration tests.",
-    intro: "Rust's type system catches a lot, but not whether `add(2, 2)` returns 4. Tests check behaviour, and Rust has them built in: functions marked `#[test]` are found, compiled and run by `cargo test`.",
+    intro: "Rust's type system catches a lot, but not whether `add(2, 2)` returns 4. Tests check behaviour, and Rust has them built in: functions marked `#[test]` are found, compiled and run by `cargo test` [@rb_tests].",
     goals: [
       "write tests with `#[test]`, `assert!`, `assert_eq!` and `assert_ne!`",
       "add custom failure messages",
@@ -436,7 +436,7 @@ mod tests {
         let r = add(100, 23);
         assert!(r > 100, "expected more than 100, got {r}");
     }
-}`, after: "`#[cfg(test)]` compiles the module only for `cargo test`. `use super::*;` brings the code under test into the module. Each `#[test]` function runs in its own thread; a test fails when it panics. The output above is what `cargo test` prints for the test binary." },
+}`, after: "`#[cfg(test)]` compiles the module only for `cargo test`. `use super::*;` brings the code under test into the module. Each `#[test]` function runs in its own thread; a test fails when it panics [@rb_tests]. The output above is what `cargo test` prints for the test binary." },
       { t: "code", id: "ex-test-fail", title: "A failing test", test: true, code: C`pub fn greeting(name: &str) -> String {
     format!("Hello {name}!").replace("Hello ", "Hi ")
 }
@@ -682,7 +682,7 @@ fn main() {
     let file_path = &args[2];
     println!("Searching for {query}");
     println!("In file {file_path}");
-}`, after: "`env::args()` is an iterator over the arguments; `collect()` makes a `Vec` of them (the type annotation tells it which collection). The first item is the program's own path, so the user's arguments start at index 1. With too few arguments this panics on an index: we'll fix that." },
+}`, after: "`env::args()` is an iterator over the arguments; `collect()` makes a `Vec` of them (the type annotation tells it which collection). The first item is the program's own path, so the user's arguments start at index 1 [@rb_io]. With too few arguments this panics on an index: we'll fix that." },
       { t: "code", id: "ex-read-file", title: "Reading the file", args: ["the", "poem.txt"], files: { "poem.txt": "I'm nobody! Who are you?\nAre you nobody, too?\nThen there's a pair of us - don't tell!\nThey'd banish us, you know.\n\nHow dreary to be somebody!\nHow public, like a frog\nTo tell your name the livelong day\nTo an admiring bog!\n" }, code: C`use std::env;
 use std::fs;
 
@@ -829,7 +829,7 @@ fn main() {
         Err(e) => println!("no MINIGREP_COLOR: {e}"),
     }
 }`, after: "`env::var` returns a `Result`: `Ok` with the value when the variable is set. Run it as `IGNORE_CASE=1 cargo run -- to poem.txt` (in PowerShell: `$Env:IGNORE_CASE=1; cargo run -- to poem.txt`)." },
-      { t: "p", text: "Normal output goes to **stdout** (`println!`), error messages to **stderr** (`eprintln!`). Then `cargo run -- to poem.txt > output.txt` puts the results in the file while errors still appear on the screen." },
+      { t: "p", text: "Normal output goes to **stdout** (`println!`), error messages to **stderr** (`eprintln!`) [@rb_io]. Then `cargo run -- to poem.txt > output.txt` puts the results in the file while errors still appear on the screen." },
       {
         t: "quiz",
         id: "q-minigrep",

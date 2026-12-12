@@ -217,6 +217,7 @@
       fill(view, el("p", { text: t("notFound") }));
       return;
     }
+    Cite.begin(); // number the sources of this page from 1
     const head = el("header", { class: "sq-page-head" },
       content.label ? el("p", { class: "label", text: L(content.label) }) : null,
       el("h1", { attrs: { tabindex: "-1" } }, rich(content.title)),
@@ -235,7 +236,7 @@
           }
         } } }))
       : null;
-    fill(view, head, toc, body, foot);
+    fill(view, head, toc, body, foot, Cite.list());
     document.title = `${String(L(content.title)).replace(/[*`]/g, "")} · ${document.body.dataset.site}`;
     if (section) {
       const target = document.getElementById("sec-" + section) || (/^step-\d+$/.test(section) && document.getElementById(section));

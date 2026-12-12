@@ -75,8 +75,8 @@ HW.CATEGORIES = [
     group: "core",
     name: { en: "BIOS / UEFI firmware", nl: "BIOS / UEFI-firmware" },
     description: {
-      en: "Small program stored in a chip on the motherboard. It runs first when you press the power button: it tests the hardware (POST, Power-On Self-Test), then looks for a drive with an operating system and hands over control. Old-style BIOS is replaced by UEFI, which starts faster, supports Secure Boot and can boot from NVMe SSDs. New processors often need a firmware update.",
-      nl: "Klein programma in een chip op het moederbord. Het draait als eerste als je op de aan-knop drukt: het test de hardware (POST, Power-On Self-Test), zoekt een schijf met een besturingssysteem en geeft de controle door. De ouderwetse BIOS is vervangen door UEFI, dat sneller start, Secure Boot ondersteunt en kan opstarten vanaf NVMe-SSD's. Nieuwe processors hebben vaak een firmware-update nodig.",
+      en: "Small program stored in a chip on the motherboard. It runs first when you press the power button: it tests the hardware (POST, Power-On Self-Test), then looks for a drive with an operating system and hands over control [@uefi]. Old-style BIOS is replaced by UEFI, which starts faster, supports Secure Boot and can boot from NVMe SSDs [@uefi]. New processors often need a firmware update.",
+      nl: "Klein programma in een chip op het moederbord. Het draait als eerste als je op de aan-knop drukt: het test de hardware (POST, Power-On Self-Test), zoekt een schijf met een besturingssysteem en geeft de controle door [@uefi]. De ouderwetse BIOS is vervangen door UEFI, dat sneller start, Secure Boot ondersteunt en kan opstarten vanaf NVMe-SSD's [@uefi]. Nieuwe processors hebben vaak een firmware-update nodig.",
     },
     specs: [
       { key: "firmware", label: { en: "Type", nl: "Type" } },
@@ -95,8 +95,8 @@ HW.CATEGORIES = [
     group: "core",
     name: { en: "Processor (CPU)", nl: "Processor (CPU)" },
     description: {
-      en: "The brain that runs every program. More cores means more tasks at the same time (good for video editing and compiling); a higher clock speed (GHz) and IPC (instructions per clock) make each single task faster (good for games). TDP is how much heat it makes, which the cooler must remove. Some CPUs have integrated graphics, so they can show a picture without a graphics card.",
-      nl: "Het brein dat elk programma uitvoert. Meer cores betekent meer taken tegelijk (goed voor video bewerken en compileren); een hogere kloksnelheid (GHz) en IPC (instructies per kloktik) maken elke losse taak sneller (goed voor games). TDP is hoeveel warmte hij maakt, die de koeler moet afvoeren. Sommige CPU's hebben ingebouwde graphics, zodat ze beeld kunnen geven zonder videokaart.",
+      en: "The brain that runs every program. More cores means more tasks at the same time (good for video editing and compiling); a higher clock speed (GHz) and IPC (instructions per clock) make each single task faster (good for games) [@hennessy2019]. TDP is how much heat it makes, which the cooler must remove. Some CPUs have integrated graphics, so they can show a picture without a graphics card.",
+      nl: "Het brein dat elk programma uitvoert. Meer cores betekent meer taken tegelijk (goed voor video bewerken en compileren); een hogere kloksnelheid (GHz) en IPC (instructies per kloktik) maken elke losse taak sneller (goed voor games) [@hennessy2019]. TDP is hoeveel warmte hij maakt, die de koeler moet afvoeren. Sommige CPU's hebben ingebouwde graphics, zodat ze beeld kunnen geven zonder videokaart.",
     },
     specs: [
       { key: "socket", label: { en: "Socket", nl: "Socket" } },
@@ -119,8 +119,8 @@ HW.CATEGORIES = [
     group: "core",
     name: { en: "CPU cooling", nl: "CPU-koeling" },
     description: {
-      en: "Moves heat away from the processor. Passive coolers are just a large metal heatsink: silent, but only for low-power chips. Active air coolers add a fan. Water cooling pumps liquid to a radiator with fans, which moves a lot of heat quietly. If the cooler can't keep up, the CPU slows itself down to protect itself (thermal throttling).",
-      nl: "Voert warmte af van de processor. Passieve koelers zijn alleen een groot metalen koelblok: stil, maar alleen voor zuinige chips. Actieve luchtkoelers hebben een ventilator. Waterkoeling pompt vloeistof naar een radiator met ventilatoren en voert veel warmte stil af. Als de koeler het niet bijhoudt, remt de CPU zichzelf af om zichzelf te beschermen (thermal throttling).",
+      en: "Moves heat away from the processor. Passive coolers are just a large metal heatsink: silent, but only for low-power chips. Active air coolers add a fan. Water cooling pumps liquid to a radiator with fans, which moves a lot of heat quietly. If the cooler can't keep up, the CPU slows itself down to protect itself (thermal throttling) [@intelsdm].",
+      nl: "Voert warmte af van de processor. Passieve koelers zijn alleen een groot metalen koelblok: stil, maar alleen voor zuinige chips. Actieve luchtkoelers hebben een ventilator. Waterkoeling pompt vloeistof naar een radiator met ventilatoren en voert veel warmte stil af. Als de koeler het niet bijhoudt, remt de CPU zichzelf af om zichzelf te beschermen (thermal throttling) [@intelsdm].",
     },
     specs: [
       {
@@ -145,8 +145,8 @@ HW.CATEGORIES = [
     group: "core",
     name: { en: "Memory (RAM)", nl: "Werkgeheugen (RAM)" },
     description: {
-      en: "Fast, temporary workspace for running programs. It is emptied when the power goes off. More GB means more programs and browser tabs open without slowing down. Speed (MT/s) and channels decide how fast the CPU can read it: two modules work in dual channel, which doubles the bandwidth. DDR4 and DDR5 do not fit in each other's slots.",
-      nl: "Snelle, tijdelijke werkruimte voor programma's die draaien. Het wordt leeggemaakt als de stroom uitgaat. Meer GB betekent meer programma's en tabbladen open zonder dat het traag wordt. Snelheid (MT/s) en kanalen bepalen hoe snel de CPU het kan lezen: twee modules werken in dual channel, wat de bandbreedte verdubbelt. DDR4 en DDR5 passen niet in elkaars slots.",
+      en: "Fast, temporary workspace for running programs. It is emptied when the power goes off. More GB means more programs and browser tabs open without slowing down. Speed (MT/s) and channels decide how fast the CPU can read it: two modules work in dual channel, which doubles the bandwidth [@hennessy2019]. DDR4 and DDR5 do not fit in each other's slots [@jedecddr5].",
+      nl: "Snelle, tijdelijke werkruimte voor programma's die draaien. Het wordt leeggemaakt als de stroom uitgaat. Meer GB betekent meer programma's en tabbladen open zonder dat het traag wordt. Snelheid (MT/s) en kanalen bepalen hoe snel de CPU het kan lezen: twee modules werken in dual channel, wat de bandbreedte verdubbelt [@hennessy2019]. DDR4 en DDR5 passen niet in elkaars slots [@jedecddr5].",
     },
     specs: [
       { key: "ramType", label: { en: "Type", nl: "Type" } },
@@ -165,8 +165,8 @@ HW.CATEGORIES = [
     group: "core",
     name: { en: "Graphics card (GPU)", nl: "Videokaart (GPU)" },
     description: {
-      en: "A processor with thousands of small cores that all do the same calculation at once: perfect for drawing millions of pixels, but also for video editing and AI. It has its own fast memory, VRAM, for textures, 3D models and AI models. When VRAM runs out, data spills into the much slower system RAM. Open the VRAM deep dive below to see what fills it.",
-      nl: "Een processor met duizenden kleine cores die allemaal tegelijk dezelfde berekening doen: perfect om miljoenen pixels te tekenen, maar ook voor video bewerken en AI. Hij heeft zijn eigen snelle geheugen, VRAM, voor textures, 3D-modellen en AI-modellen. Als het VRAM vol is, loopt data over naar het veel tragere werkgeheugen. Open de VRAM-verdieping hieronder om te zien wat erin zit.",
+      en: "A processor with thousands of small cores that all do the same calculation at once: perfect for drawing millions of pixels, but also for video editing and AI [@cuda; @hennessy2019]. It has its own fast memory, VRAM, for textures, 3D models and AI models. When VRAM runs out, data spills into the much slower system RAM. Open the VRAM deep dive below to see what fills it.",
+      nl: "Een processor met duizenden kleine cores die allemaal tegelijk dezelfde berekening doen: perfect om miljoenen pixels te tekenen, maar ook voor video bewerken en AI [@cuda; @hennessy2019]. Hij heeft zijn eigen snelle geheugen, VRAM, voor textures, 3D-modellen en AI-modellen. Als het VRAM vol is, loopt data over naar het veel tragere werkgeheugen. Open de VRAM-verdieping hieronder om te zien wat erin zit.",
     },
     specs: [
       { key: "perf", label: { en: "Graphics performance (points)", nl: "Grafische prestaties (punten)" } },
@@ -185,8 +185,8 @@ HW.CATEGORIES = [
     group: "core",
     name: { en: "Power supply (PSU)", nl: "Voeding (PSU)" },
     description: {
-      en: "Turns 230 V from the wall socket into the 12 V, 5 V and 3.3 V the parts use. Its wattage must cover everything at full load, with some headroom. Efficiency (80 PLUS Bronze, Gold, Platinum…) tells how much is lost as heat: a 90% efficient PSU takes 111 W from the wall to deliver 100 W.",
-      nl: "Zet 230 V uit het stopcontact om in de 12 V, 5 V en 3,3 V die de onderdelen gebruiken. Het vermogen moet alles bij volle belasting aankunnen, met wat marge. Efficiëntie (80 PLUS Bronze, Gold, Platinum…) zegt hoeveel als warmte verloren gaat: een voeding van 90% neemt 111 W uit het stopcontact om 100 W te leveren.",
+      en: "Turns 230 V from the wall socket into the 12 V, 5 V and 3.3 V the parts use. Its wattage must cover everything at full load, with some headroom. Efficiency (80 PLUS Bronze, Gold, Platinum…) tells how much is lost as heat: a 90% efficient PSU takes 111 W from the wall to deliver 100 W [@plus80].",
+      nl: "Zet 230 V uit het stopcontact om in de 12 V, 5 V en 3,3 V die de onderdelen gebruiken. Het vermogen moet alles bij volle belasting aankunnen, met wat marge. Efficiëntie (80 PLUS Bronze, Gold, Platinum…) zegt hoeveel als warmte verloren gaat: een voeding van 90% neemt 111 W uit het stopcontact om 100 W te leveren [@plus80].",
     },
     specs: [
       { key: "capacityW", label: { en: "Capacity", nl: "Vermogen" }, unit: "W" },
@@ -204,8 +204,8 @@ HW.CATEGORIES = [
     group: "storage",
     name: { en: "SSD", nl: "SSD" },
     description: {
-      en: "Stores files permanently on flash memory chips, with no moving parts. SATA SSDs use the same cable as hard drives and reach about 550 MB/s. NVMe SSDs plug straight into an M.2 slot and use PCIe lanes: 3,500 to 12,000 MB/s. The operating system on an SSD makes a PC start in seconds.",
-      nl: "Slaat bestanden permanent op in flashgeheugenchips, zonder bewegende delen. SATA-SSD's gebruiken dezelfde kabel als harde schijven en halen ongeveer 550 MB/s. NVMe-SSD's gaan direct in een M.2-slot en gebruiken PCIe-lanes: 3.500 tot 12.000 MB/s. Met het besturingssysteem op een SSD start een computer in een paar seconden.",
+      en: "Stores files permanently on flash memory chips, with no moving parts. SATA SSDs use the same cable as hard drives and reach about 550 MB/s [@sataio]. NVMe SSDs plug straight into an M.2 slot and use PCIe lanes: 3,500 to 12,000 MB/s [@nvme; @pcisig]. The operating system on an SSD makes a PC start in seconds.",
+      nl: "Slaat bestanden permanent op in flashgeheugenchips, zonder bewegende delen. SATA-SSD's gebruiken dezelfde kabel als harde schijven en halen ongeveer 550 MB/s [@sataio]. NVMe-SSD's gaan direct in een M.2-slot en gebruiken PCIe-lanes: 3.500 tot 12.000 MB/s [@nvme; @pcisig]. Met het besturingssysteem op een SSD start een computer in een paar seconden.",
     },
     specs: [
       {
@@ -227,8 +227,8 @@ HW.CATEGORIES = [
     group: "storage",
     name: { en: "Hard drive (HDD)", nl: "Harde schijf (HDD)" },
     description: {
-      en: "Stores files magnetically on spinning platters. A read/write head on an arm moves to the right track and waits for the data to spin past: that is the seek time. Very cheap per terabyte, so great for photos, backups and video, but slow to start programs from. Files spread over the disk (fragmented) make it even slower.",
-      nl: "Slaat bestanden magnetisch op draaiende platen op. Een lees-/schrijfkop op een arm beweegt naar het juiste spoor en wacht tot de data voorbij draait: dat is de zoektijd. Heel goedkoop per terabyte, dus ideaal voor foto's, back-ups en video, maar traag om programma's vanaf te starten. Bestanden verspreid over de schijf (gefragmenteerd) maken het nog trager.",
+      en: "Stores files magnetically on spinning platters. A read/write head on an arm moves to the right track and waits for the data to spin past: that is the seek time [@ostepdisks]. Very cheap per terabyte, so great for photos, backups and video, but slow to start programs from. Files spread over the disk (fragmented) make it even slower.",
+      nl: "Slaat bestanden magnetisch op draaiende platen op. Een lees-/schrijfkop op een arm beweegt naar het juiste spoor en wacht tot de data voorbij draait: dat is de zoektijd [@ostepdisks]. Heel goedkoop per terabyte, dus ideaal voor foto's, back-ups en video, maar traag om programma's vanaf te starten. Bestanden verspreid over de schijf (gefragmenteerd) maken het nog trager.",
     },
     specs: [
       { key: "capacityGB", label: { en: "Capacity", nl: "Capaciteit" }, unit: "GB" },

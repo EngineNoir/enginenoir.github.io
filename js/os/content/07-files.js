@@ -27,16 +27,16 @@ OS.topics.push({
     {
       note: {
         kind: "tip",
-        en: "Want one USB stick for all three systems? Format it as **exFAT**: Linux, Windows and macOS can all read and write it.",
-        nl: "Wil je één USB-stick voor alle drie de systemen? Formatteer hem als **exFAT**: Linux, Windows en macOS kunnen er allemaal op lezen en schrijven.",
+        en: "Want one USB stick for all three systems? Format it as **exFAT**: Linux, Windows and macOS can all read and write it [@exfat].",
+        nl: "Wil je één USB-stick voor alle drie de systemen? Formatteer hem als **exFAT**: Linux, Windows en macOS kunnen er allemaal op lezen en schrijven [@exfat].",
       },
     },
 
     { h: { en: "How a path is found", nl: "Hoe een pad gevonden wordt" } },
     {
       p: {
-        en: "A folder is really a small table: *name → number*. The number points to the inode (or MFT record) that holds everything about the file **except its name**: owner, rights, size, dates, and which blocks hold the data. To open `/home/student/Documents/report.txt`, the kernel walks through the folders one by one.",
-        nl: "Een map is eigenlijk een kleine tabel: *naam → nummer*. Het nummer wijst naar de inode (of het MFT-record) met alles over het bestand **behalve de naam**: eigenaar, rechten, grootte, datums, en welke blokken de gegevens bevatten. Om `/home/student/Documents/report.txt` te openen, loopt de kernel de mappen een voor een af.",
+        en: "A folder is really a small table: *name → number*. The number points to the inode (or MFT record) that holds everything about the file **except its name**: owner, rights, size, dates, and which blocks hold the data [@ext4; @mft; @apfs]. To open `/home/student/Documents/report.txt`, the kernel walks through the folders one by one.",
+        nl: "Een map is eigenlijk een kleine tabel: *naam → nummer*. Het nummer wijst naar de inode (of het MFT-record) met alles over het bestand **behalve de naam**: eigenaar, rechten, grootte, datums, en welke blokken de gegevens bevatten [@ext4; @mft; @apfs]. Om `/home/student/Documents/report.txt` te openen, loopt de kernel de mappen een voor een af.",
       },
     },
     {
@@ -50,16 +50,16 @@ OS.topics.push({
     },
     {
       p: {
-        en: "When a program opens a file, the kernel adds a row to the process's **file descriptor table** (Windows: *handle table*) and gives back the row number. From then on the program says \"read from 3\" instead of the whole path. Rows 0, 1 and 2 are always there: input, output and error output. That is how a terminal knows where to send `echo hello`.",
-        nl: "Als een programma een bestand opent, zet de kernel een regel in de **tabel met bestandsdescriptoren** van het proces (Windows: *handletabel*) en geeft het regelnummer terug. Daarna zegt het programma \"lees uit 3\" in plaats van het hele pad. Regel 0, 1 en 2 zijn er altijd: invoer, uitvoer en foutuitvoer. Zo weet een terminal waar `echo hello` heen moet.",
+        en: "When a program opens a file, the kernel adds a row to the process's **file descriptor table** (Windows: *handle table*) and gives back the row number. From then on the program says \"read from 3\" instead of the whole path. Rows 0, 1 and 2 are always there: input, output and error output [@posixstdin]. That is how a terminal knows where to send `echo hello`.",
+        nl: "Als een programma een bestand opent, zet de kernel een regel in de **tabel met bestandsdescriptoren** van het proces (Windows: *handletabel*) en geeft het regelnummer terug. Daarna zegt het programma \"lees uit 3\" in plaats van het hele pad. Regel 0, 1 en 2 zijn er altijd: invoer, uitvoer en foutuitvoer [@posixstdin]. Zo weet een terminal waar `echo hello` heen moet.",
       },
     },
 
     { h: { en: "Rights", nl: "Rechten" } },
     {
       p: {
-        en: "On Linux and macOS `ls -l` shows rights like `-rw-r--r--`: three groups of three, for the **owner**, the **group** and **others**. `r` = read, `w` = write, `x` = run (for a folder: enter). Windows keeps a list per file instead: *student: Full control*, *Users: Read*. You see it under *Properties → Security*, or with `Get-Acl`.",
-        nl: "Op Linux en macOS laat `ls -l` rechten zien als `-rw-r--r--`: drie groepjes van drie, voor de **eigenaar**, de **groep** en **anderen**. `r` = lezen, `w` = schrijven, `x` = uitvoeren (bij een map: binnengaan). Windows houdt per bestand een lijst bij: *student: Volledig beheer*, *Gebruikers: Lezen*. Je ziet die bij *Eigenschappen → Beveiliging*, of met `Get-Acl`.",
+        en: "On Linux and macOS `ls -l` shows rights like `-rw-r--r--`: three groups of three, for the **owner**, the **group** and **others** [@posixchmod]. `r` = read, `w` = write, `x` = run (for a folder: enter). Windows keeps a list per file instead: *student: Full control*, *Users: Read* [@winacl]. You see it under *Properties → Security*, or with `Get-Acl`.",
+        nl: "Op Linux en macOS laat `ls -l` rechten zien als `-rw-r--r--`: drie groepjes van drie, voor de **eigenaar**, de **groep** en **anderen** [@posixchmod]. `r` = lezen, `w` = schrijven, `x` = uitvoeren (bij een map: binnengaan). Windows houdt per bestand een lijst bij: *student: Volledig beheer*, *Gebruikers: Lezen* [@winacl]. Je ziet die bij *Eigenschappen → Beveiliging*, of met `Get-Acl`.",
       },
     },
 

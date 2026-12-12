@@ -6,8 +6,8 @@ AU.CHAPTERS.push({
   title: { en: "Turing machines", nl: "Turingmachines" },
   summary: { en: "A tape, a head and a table of rules: the model of every computer. Universal machines.", nl: "Een tape, een kop en een tabel met regels: het model van elke computer. Universele machines." },
   lead: {
-    en: "In 1936, before electronic computers existed, Alan Turing asked: what can a person compute with pencil and paper, following fixed rules? His answer, the **Turing machine**, is still the definition of what *computing* means.",
-    nl: "In 1936, voordat er elektronische computers bestonden, vroeg Alan Turing zich af: wat kan een mens uitrekenen met potlood en papier, volgens vaste regels? Zijn antwoord, de **Turingmachine**, is nog steeds de definitie van wat *berekenen* betekent.",
+    en: "In 1936, before electronic computers existed, Alan Turing asked: what can a person compute with pencil and paper, following fixed rules [@turing1936]? His answer, the **Turing machine**, is still the definition of what *computing* means.",
+    nl: "In 1936, voordat er elektronische computers bestonden, vroeg Alan Turing zich af: wat kan een mens uitrekenen met potlood en papier, volgens vaste regels [@turing1936]? Zijn antwoord, de **Turingmachine**, is nog steeds de definitie van wat *berekenen* betekent.",
   },
   blocks: [
     { h: { en: "The parts", nl: "De onderdelen" }, id: "parts" },
@@ -79,8 +79,8 @@ AU.CHAPTERS.push({
     { h: { en: "As powerful as any computer", nl: "Zo krachtig als elke computer" }, id: "power" },
     {
       p: {
-        en: "It looks primitive, but a Turing machine can compute everything your laptop can: add, multiply, sort, run a chess program, run Python. It may need a gigantic table and billions of steps, but speed is not the point; *what is possible* is. Making the machine fancier does not help either: more tapes, more heads, a two-dimensional tape or a nondeterministic machine can all be simulated by an ordinary one. They are sometimes faster, never more powerful.",
-        nl: "Het ziet er primitief uit, maar een Turingmachine kan alles uitrekenen wat jouw laptop kan: optellen, vermenigvuldigen, sorteren, een schaakprogramma draaien, Python draaien. Misschien is er een gigantische tabel en zijn er miljarden stappen nodig, maar snelheid is niet het punt; *wat mogelijk is* wel. De machine ingewikkelder maken helpt ook niet: meer tapes, meer koppen, een tweedimensionale tape of een niet-deterministische machine kunnen allemaal door een gewone worden nagedaan. Ze zijn soms sneller, nooit krachtiger.",
+        en: "It looks primitive, but a Turing machine can compute everything your laptop can: add, multiply, sort, run a chess program, run Python. It may need a gigantic table and billions of steps, but speed is not the point; *what is possible* is. Making the machine fancier does not help either: more tapes, more heads, a two-dimensional tape or a nondeterministic machine can all be simulated by an ordinary one [@sipser2012]. They are sometimes faster, never more powerful.",
+        nl: "Het ziet er primitief uit, maar een Turingmachine kan alles uitrekenen wat jouw laptop kan: optellen, vermenigvuldigen, sorteren, een schaakprogramma draaien, Python draaien. Misschien is er een gigantische tabel en zijn er miljarden stappen nodig, maar snelheid is niet het punt; *wat mogelijk is* wel. De machine ingewikkelder maken helpt ook niet: meer tapes, meer koppen, een tweedimensionale tape of een niet-deterministische machine kunnen allemaal door een gewone worden nagedaan [@sipser2012]. Ze zijn soms sneller, nooit krachtiger.",
       },
     },
     {
@@ -93,8 +93,8 @@ AU.CHAPTERS.push({
     { h: { en: "The universal machine", nl: "De universele machine" }, id: "universal" },
     {
       p: {
-        en: "Turing's most important idea: the rule table of a machine can itself be written on a tape, as symbols. Then you can build **one** machine, the **universal Turing machine**, that reads the description of *any* other machine plus its input, and does what that machine would do. That is the idea behind every computer today: one machine, and the program is just data in memory. Your laptop does not need different hardware for a game and a spreadsheet.",
-        nl: "Turings belangrijkste idee: de regeltabel van een machine kan zelf op een tape geschreven worden, als symbolen. Dan kun je **één** machine bouwen, de **universele Turingmachine**, die de beschrijving van *elke* andere machine plus de invoer leest, en doet wat die machine zou doen. Dat is het idee achter elke computer van nu: één machine, en het programma is gewoon data in het geheugen. Je laptop heeft geen andere hardware nodig voor een spel en een spreadsheet.",
+        en: "Turing's most important idea: the rule table of a machine can itself be written on a tape, as symbols. Then you can build **one** machine, the **universal Turing machine**, that reads the description of *any* other machine plus its input, and does what that machine would do [@turing1936]. That is the idea behind every computer today: one machine, and the program is just data in memory. Your laptop does not need different hardware for a game and a spreadsheet.",
+        nl: "Turings belangrijkste idee: de regeltabel van een machine kan zelf op een tape geschreven worden, als symbolen. Dan kun je **één** machine bouwen, de **universele Turingmachine**, die de beschrijving van *elke* andere machine plus de invoer leest, en doet wat die machine zou doen [@turing1936]. Dat is het idee achter elke computer van nu: één machine, en het programma is gewoon data in het geheugen. Je laptop heeft geen andere hardware nodig voor een spel en een spreadsheet.",
       },
     },
   ],

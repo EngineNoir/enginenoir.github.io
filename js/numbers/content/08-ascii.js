@@ -8,15 +8,15 @@ NB.topics.push({
   title: { en: "Text as numbers: ASCII", nl: "Tekst als getallen: ASCII" },
   summary: { en: "Every character has a number; A is 65.", nl: "Elk teken heeft een nummer; A is 65." },
   intro: {
-    en: "A computer cannot store a letter, only bits. To store text, everyone has to agree on a number for every character: a **character code**. The oldest one still used everywhere is **ASCII** (American Standard Code for Information Interchange), from 1963.",
-    nl: "Een computer kan geen letter opslaan, alleen bits. Om tekst op te slaan moet iedereen afspreken welk nummer bij welk teken hoort: een **tekencode**. De oudste die nog overal wordt gebruikt is **ASCII** (American Standard Code for Information Interchange), uit 1963.",
+    en: "A computer cannot store a letter, only bits. To store text, everyone has to agree on a number for every character: a **character code**. The oldest one still used everywhere is **ASCII** (American Standard Code for Information Interchange), from 1963 [@nistascii].",
+    nl: "Een computer kan geen letter opslaan, alleen bits. Om tekst op te slaan moet iedereen afspreken welk nummer bij welk teken hoort: een **tekencode**. De oudste die nog overal wordt gebruikt is **ASCII** (American Standard Code for Information Interchange), uit 1963 [@nistascii].",
   },
   blocks: [
     { h: { en: "128 characters in 7 bits", nl: "128 tekens in 7 bits" } },
     {
       p: {
-        en: "ASCII uses 7 bits, so it has 2^7 = 128 codes, 0 to 127. Codes 32 to 126 are characters you can see: the space, digits, upper and lower case letters and punctuation. Codes 0 to 31 and 127 are **control codes**: instructions such as *new line* (10) or *tab* (9), from the time of teleprinters. In a computer each ASCII character is stored in one byte, with the first bit 0.",
-        nl: "ASCII gebruikt 7 bits, dus er zijn 2^7 = 128 codes, 0 tot en met 127. Codes 32 tot en met 126 zijn tekens die je kunt zien: de spatie, cijfers, hoofdletters, kleine letters en leestekens. Codes 0 tot en met 31 en 127 zijn **besturingscodes**: opdrachten zoals *nieuwe regel* (10) of *tab* (9), uit de tijd van telexmachines. In een computer wordt elk ASCII-teken in één byte opgeslagen, met het eerste bit 0.",
+        en: "ASCII uses 7 bits, so it has 2^7 = 128 codes, 0 to 127. Codes 32 to 126 are characters you can see: the space, digits, upper and lower case letters and punctuation. Codes 0 to 31 and 127 are **control codes**: instructions such as *new line* (10) or *tab* (9), from the time of teleprinters [@rfc20]. In a computer each ASCII character is stored in one byte, with the first bit 0.",
+        nl: "ASCII gebruikt 7 bits, dus er zijn 2^7 = 128 codes, 0 tot en met 127. Codes 32 tot en met 126 zijn tekens die je kunt zien: de spatie, cijfers, hoofdletters, kleine letters en leestekens. Codes 0 tot en met 31 en 127 zijn **besturingscodes**: opdrachten zoals *nieuwe regel* (10) of *tab* (9), uit de tijd van telexmachines [@rfc20]. In een computer wordt elk ASCII-teken in één byte opgeslagen, met het eerste bit 0.",
       },
     },
     {
@@ -90,8 +90,8 @@ NB.topics.push({
     },
     {
       note: {
-        en: "Line endings are a famous difference between systems: Linux and macOS end a line with code 10 (LF, *line feed*); Windows uses two codes, 13 10 (CR LF, *carriage return* + *line feed*), like a typewriter: first the carriage goes back to the start of the line, then the paper turns up one line.",
-        nl: "Regeleinden zijn een bekend verschil tussen systemen: Linux en macOS eindigen een regel met code 10 (LF, *line feed*); Windows gebruikt twee codes, 13 10 (CR LF, *carriage return* + *line feed*), zoals bij een typemachine: eerst gaat de wagen terug naar het begin van de regel, dan draait het papier een regel verder.",
+        en: "Line endings are a famous difference between systems: Linux and macOS end a line with code 10 (LF, *line feed*); Windows uses two codes, 13 10 (CR LF, *carriage return* + *line feed*), like a typewriter: first the carriage goes back to the start of the line, then the paper turns up one line [@unicodestd].",
+        nl: "Regeleinden zijn een bekend verschil tussen systemen: Linux en macOS eindigen een regel met code 10 (LF, *line feed*); Windows gebruikt twee codes, 13 10 (CR LF, *carriage return* + *line feed*), zoals bij een typemachine: eerst gaat de wagen terug naar het begin van de regel, dan draait het papier een regel verder [@unicodestd].",
       },
       kind: "think",
       title: { en: "Did you know?", nl: "Wist je dat?" },
@@ -100,8 +100,8 @@ NB.topics.push({
     { h: { en: "Not enough: é, ß, € and 你", nl: "Niet genoeg: é, ß, € en 你" } },
     {
       p: {
-        en: "ASCII only has the 26 letters of the English alphabet, without accents. Because a byte has 8 bits, countries and companies used the other 128 codes (128 to 255) for their own letters. But everyone filled them in differently: in Windows-1252 (Western Europe) code 233 is `é`, in the Russian code page Windows-1251 it is `й`, and Chinese needs thousands of characters, which never fit in one byte. A file written with one code page and read with another showed the wrong characters. The solution is Unicode: the next topic.",
-        nl: "ASCII heeft alleen de 26 letters van het Engelse alfabet, zonder accenten. Omdat een byte 8 bits heeft, gebruikten landen en bedrijven de andere 128 codes (128 tot en met 255) voor hun eigen letters. Maar iedereen vulde die anders in: in Windows-1252 (West-Europa) is code 233 `é`, in de Russische codetabel Windows-1251 is het `й`, en Chinees heeft duizenden tekens nodig, die nooit in één byte passen. Een bestand geschreven met de ene codetabel en gelezen met de andere toonde de verkeerde tekens. De oplossing is Unicode: het volgende onderwerp.",
+        en: "ASCII only has the 26 letters of the English alphabet, without accents. Because a byte has 8 bits, countries and companies used the other 128 codes (128 to 255) for their own letters. But everyone filled them in differently: in Windows-1252 (Western Europe) code 233 is `é`, in the Russian code page Windows-1251 it is `й`, and Chinese needs thousands of characters, which never fit in one byte [@cp1252; @cp1251]. A file written with one code page and read with another showed the wrong characters. The solution is Unicode: the next topic.",
+        nl: "ASCII heeft alleen de 26 letters van het Engelse alfabet, zonder accenten. Omdat een byte 8 bits heeft, gebruikten landen en bedrijven de andere 128 codes (128 tot en met 255) voor hun eigen letters. Maar iedereen vulde die anders in: in Windows-1252 (West-Europa) is code 233 `é`, in de Russische codetabel Windows-1251 is het `й`, en Chinees heeft duizenden tekens nodig, die nooit in één byte passen [@cp1252; @cp1251]. Een bestand geschreven met de ene codetabel en gelezen met de andere toonde de verkeerde tekens. De oplossing is Unicode: het volgende onderwerp.",
       },
     },
     { exercises: { types: ["asciiCode"], count: 4, level: 2 }, title: { en: "ASCII in hex and binary", nl: "ASCII in hex en binair" } },
