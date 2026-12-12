@@ -19,16 +19,16 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  spLabel: "The five feature directions in the two-dimensional hidden layer",
-  spSparsity: "Sparsity S: chance that a feature is 0",
-  spTrain: "Train",
-  spPause: "Pause",
-  spNew: "New random start",
-  spSteps: "Training steps",
-  spLoss: "Loss",
-  spFeature: "feature {i}",
-  spNorms: "How strongly each feature is stored (length of its arrow)",
-  spIn: "Features stored (length > 0.5): {n} of 5 in 2 dimensions.",
+  spLabel: { en: "The five feature directions in the two-dimensional hidden layer", nl: "De vijf featurerichtingen in de tweedimensionale verborgen laag" },
+  spSparsity: { en: "Sparsity S: chance that a feature is 0", nl: "Sparsity S: kans dat een feature 0 is" },
+  spTrain: { en: "Train", nl: "Train" },
+  spPause: { en: "Pause", nl: "Pauze" },
+  spNew: { en: "New random start", nl: "Nieuwe willekeurige start" },
+  spSteps: { en: "Training steps", nl: "Trainingsstappen" },
+  spLoss: { en: "Loss", nl: "Loss" },
+  spFeature: { en: "feature {i}", nl: "feature {i}" },
+  spNorms: { en: "How strongly each feature is stored (length of its arrow)", nl: "Hoe sterk elke feature is opgeslagen (lengte van de pijl)" },
+  spIn: { en: "Features stored (length > 0.5): {n} of 5 in 2 dimensions.", nl: "Opgeslagen features (lengte > 0,5): {n} van 5 in 2 dimensies." },
 });
 
 AI.widgets.superposition = function () {

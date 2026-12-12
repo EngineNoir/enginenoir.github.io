@@ -16,17 +16,23 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  hzLabel: "Task length that agents complete half of the time, extended from early 2025",
-  hzDoubling: "Doubling time",
-  hzStart: "Time horizon in March 2025",
-  hzYear: "year",
-  hzLength: "task length (log scale)",
-  hzTrend: "trend",
-  hzDay: "1 working day (8 h)",
-  hzWeek: "1 working week (40 h)",
-  hzMonth: "1 working month (167 h)",
-  hzWhen: "{what}: around {y} (band: {a} to {b})",
-  hzMonths: "{n} months",
+  hzLabel: { en: "Task length that agents complete half of the time, extended from early 2025", nl: "Taaklengte die agents de helft van de keren afmaken, doorgetrokken vanaf begin 2025" },
+  hzDoubling: { en: "Doubling time", nl: "Verdubbelingstijd" },
+  hzStart: { en: "Time horizon in March 2025", nl: "Tijdshorizon in maart 2025" },
+  hzYear: { en: "year", nl: "jaar" },
+  hzLength: { en: "task length (log scale)", nl: "taaklengte (logaritmische schaal)" },
+  hzTrend: { en: "trend", nl: "trend" },
+  hzDay: { en: "1 working day (8 h)", nl: "1 werkdag (8 u)" },
+  hzWeek: { en: "1 working week (40 h)", nl: "1 werkweek (40 u)" },
+  hzMonth: { en: "1 working month (167 h)", nl: "1 werkmaand (167 u)" },
+  hzWhen: { en: "{what}: around {y} (band: {a} to {b})", nl: "{what}: rond {y} (band: {a} tot {b})" },
+  hzAfter: { en: "after 2100", nl: "na 2100" },
+  hzFirst: { en: " (first half)", nl: " (eerste helft)" },
+  hzSecond: { en: " (second half)", nl: " (tweede helft)" },
+  hzTickDay: { en: "1 day", nl: "1 dag" },
+  hzTickMonth: { en: "1 month", nl: "1 maand" },
+  hzTickYear: { en: "1 year", nl: "1 jaar" },
+  hzMonths: { en: "{n} months", nl: "{n} maanden" },
 });
 
 AI.widgets.horizon = function () {
@@ -36,7 +42,7 @@ AI.widgets.horizon = function () {
   const list = AI.el("ul", { class: "ad-checks" });
   const at = (year, d) => s.start * Math.pow(2, ((year - T0) * 12) / d);
   const when = (minutes, d) => T0 + (Math.log2(minutes / s.start) * d) / 12;
-  const fmtY = (y) => (y > 2100 ? "after 2100" : String(Math.floor(y)) + (y % 1 < 0.5 ? " (first half)" : " (second half)"));
+  const fmtY = (y) => (y > 2100 ? AI.t("hzAfter") : String(Math.floor(y)) + AI.t(y % 1 < 0.5 ? "hzFirst" : "hzSecond"));
   const fmtMin = (v) => (v < 1 ? Math.round(v * 60) + " s" : v < 60 ? Math.round(v) + " min" : v < 60 * 24 ? Math.round(v / 60) + " h" : Math.round(v / 60 / 24) + " d");
 
   function draw() {
@@ -45,7 +51,7 @@ AI.widgets.horizon = function () {
     const line = (d) => years.map((y) => [y, at(y, d)]);
     AI.chart(canvas, {
       x: { min: 2019, max: 2032, label: AI.t("hzYear"), ticks: [2019, 2021, 2023, 2025, 2027, 2029, 2031], format: String },
-      y: { min: 1 / 60, max: 60 * 24 * 365, log: true, label: AI.t("hzLength"), ticks: [1 / 60, 1, 60, 60 * 24, 60 * 24 * 30, 60 * 24 * 365], format: (v) => ({ [1 / 60]: "1 s", 1: "1 min", 60: "1 h", 1440: "1 day", 43200: "1 month", 525600: "1 year" })[v] || fmtMin(v) },
+      y: { min: 1 / 60, max: 60 * 24 * 365, log: true, label: AI.t("hzLength"), ticks: [1 / 60, 1, 60, 60 * 24, 60 * 24 * 30, 60 * 24 * 365], format: (v) => ({ [1 / 60]: "1 s", 1: "1 min", 60: "1 h", 1440: AI.t("hzTickDay"), 43200: AI.t("hzTickMonth"), 525600: AI.t("hzTickYear") })[v] || fmtMin(v) },
       bands: [{ upper: line(s.doubling * 0.75), lower: line(s.doubling * 1.5), color: "rgba(51,140,237,0.15)" }],
       series: [{ points: line(s.doubling), color: AI.color.get("--ai-c1"), label: AI.t("hzTrend"), labelAt: 60 }],
       hlines: [

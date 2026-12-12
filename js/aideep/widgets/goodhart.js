@@ -19,15 +19,15 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  ghLabel: "Proxy reward and true quality of the chosen answer, against how hard we optimise",
-  ghBias: "Reward model likes length (b)",
-  ghNoise: "Reward model errors (σ)",
-  ghKL: "KL from the original model (nats); N = 1 … 4096",
-  ghScore: "average score",
-  ghProxy: "proxy reward",
-  ghTrue: "true quality",
-  ghPeak: "Best true quality at N = {n} (KL {kl}). Beyond that, more optimisation makes answers worse while the proxy keeps rising.",
-  ghNoPeak: "No peak in this range: with an unbiased, accurate reward model, optimising harder keeps helping.",
+  ghLabel: { en: "Proxy reward and true quality of the chosen answer, against how hard we optimise", nl: "Proxybeloning en echte kwaliteit van het gekozen antwoord, tegen hoe hard we optimaliseren" },
+  ghBias: { en: "Reward model likes length (b)", nl: "Beloningsmodel houdt van lengte (b)" },
+  ghNoise: { en: "Reward model errors (σ)", nl: "Fouten van het beloningsmodel (σ)" },
+  ghKL: { en: "KL from the original model (nats); N = 1 … 4096", nl: "KL ten opzichte van het oorspronkelijke model (nats); N = 1 … 4096" },
+  ghScore: { en: "average score", nl: "gemiddelde score" },
+  ghProxy: { en: "proxy reward", nl: "proxybeloning" },
+  ghTrue: { en: "true quality", nl: "echte kwaliteit" },
+  ghPeak: { en: "Best true quality at N = {n} (KL {kl}). Beyond that, more optimisation makes answers worse while the proxy keeps rising.", nl: "Beste echte kwaliteit bij N = {n} (KL {kl}). Daarna maakt meer optimaliseren de antwoorden slechter, terwijl de proxy blijft stijgen." },
+  ghNoPeak: { en: "No peak in this range: with an unbiased, accurate reward model, optimising harder keeps helping.", nl: "Geen piek in dit bereik: met een onbevooroordeeld, nauwkeurig beloningsmodel blijft harder optimaliseren helpen." },
 });
 
 AI.widgets.goodhart = function () {

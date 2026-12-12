@@ -53,6 +53,7 @@ images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
 tools/hash-flags.js        generates verifiers for new flags
 tools/pydeep-record.js     records the outputs of "Python in depth" with real Python, and checks its content
 tools/rust-record.js       records the outputs and compiler messages of "Rust in depth" with real Rust, and checks its content
+tools/nl-check.js          checks that the Dutch lessons of the personal projects match the English ones
 ```
 
 ## How flags are checked and saved
@@ -663,8 +664,8 @@ word is used in. **Adding sentences**: a line in `js/dutch/phrases.js`, or a pat
 
 ## Python in depth
 
-`pydeep/learn.html` is a personal project (listed under "Personal projects" on the home page, English
-only): Python beyond the basics, for students who finished "Learn Python". 16 lessons in 8 parts:
+`pydeep/learn.html` is a personal project (listed under "Personal projects" on the home page; Dutch
+version `pydeep/learn_nl.html`, see "Dutch versions of the personal projects" below): Python beyond the basics, for students who finished "Learn Python". 16 lessons in 8 parts:
 names and objects, collections and unpacking, iterators, generators, itertools, functions and closures,
 decorators, exceptions, context managers, classes and special methods, inheritance (MRO, mixins,
 abstract classes, protocols), binary and bitwise operations, bytes and encodings (`struct`, binary
@@ -707,6 +708,7 @@ js/pydeep/content/parts.js        the parts, and the misconceptions (tags) wrong
 js/pydeep/content/part1–5.js      the lessons (the format is explained at the top of part1.js)
 js/pydeep/content/projects.js     the project ideas
 js/pydeep/content/recorded.js     made by tools/pydeep-record.js: what each example and prediction prints
+pydeep/learn_nl.html              the Dutch page; its lessons are in js/pydeep/content/nl/ (recorded.js is shared)
 tools/pydeep-record.js            runs every example, prediction and model solution, and checks the content
 ```
 
@@ -727,8 +729,8 @@ their output in the block itself (`output`, `varies`).
 
 ## Rust in depth
 
-`rust/learn.html` is a personal project (listed under "Personal projects" on the home page, English
-only): a complete Rust course that follows the chapters of *The Rust Programming Language* (3rd
+`rust/learn.html` is a personal project (listed under "Personal projects" on the home page; Dutch
+version `rust/learn_nl.html`): a complete Rust course that follows the chapters of *The Rust Programming Language* (3rd
 edition, Rust 2024), plus two lessons on Rust for WebAssembly. 23 lessons in 8 parts:
 
 | Part | Lessons (book chapter) |
@@ -761,6 +763,7 @@ js/rust/content/parts.js          the parts, and the misconceptions (tags) wrong
 js/rust/content/part1–8.js        the lessons (the format is explained at the top of part1.js)
 js/rust/content/projects.js       the project ideas
 js/rust/content/recorded.js       made by tools/rust-record.js: outputs and compiler messages
+rust/learn_nl.html                the Dutch page; its lessons are in js/rust/content/nl/ (recorded.js is shared)
 tools/rust-record.js              compiles and runs every example, prediction, bug and model solution
 ```
 
@@ -790,8 +793,8 @@ there are any.
 
 ## AI in depth
 
-`aideep/learn.html` is a personal project (listed under "Personal projects" on the home page, English
-only): the advanced follow-up to "How AI learns", on agentic AI, AI safety, alignment and their
+`aideep/learn.html` is a personal project (listed under "Personal projects" on the home page; Dutch
+version `aideep/learn_nl.html`): the advanced follow-up to "How AI learns", on agentic AI, AI safety, alignment and their
 foundations. 12 chapters in four parts:
 
 | Part | Chapters |
@@ -803,7 +806,8 @@ foundations. 12 chapters in four parts:
 
 It runs on the engine of "How AI learns" (`js/ai/core.js`, `js/ai/app.js`, `js/ai/feedback.js`, the
 quiz and plot widgets), so the chapter format, the markup and the `[@source]` citations are the ones
-described there, except that texts are plain English strings instead of `{ en, nl }`. The course sets
+described there, except that the chapters are kept per language (`js/aideep/content/` and
+`js/aideep/content/nl/`, see below) instead of as `{ en, nl }` texts. The course sets
 `AI.course = { id: "aideep", title }` before `js/ai/feedback.js`, which therefore keeps its progress
 under `aideep` in the shared store and file. Everything runs in the browser; nothing is sent anywhere.
 
@@ -821,7 +825,37 @@ js/aideep/widgets/*.js           22 demos: compound errors, agent loop, context 
                                  time-horizon trend, training compute
 js/aideep/content/home.js        the start page
 js/aideep/content/NN-*.js        the chapters, in order (the order of the <script> tags in the page)
+aideep/learn_nl.html             the Dutch page: the same scripts, with the chapters from content/nl/
+js/aideep/content/nl/*.js        the Dutch start page and chapters
 ```
 
 Each widget explains its model, and which of its numbers are made up for illustration, in the comment
 at the top of its file; the page says so too. A widget is `AI.widgets.<name>() → element`.
+
+## Dutch versions of the personal projects
+
+"Python in depth", "Rust in depth" and "AI in depth" each have a Dutch page next to the English one
+(`<course>/learn_nl.html`, linked both ways in the menu and from the home page). The Dutch page loads
+the same engine and widgets, and its lessons or chapters from `js/<course>/content/nl/`. Each file
+there is a copy of the English file with only the prose translated: ids, code, answers, outputs,
+links and `[@source]` citations are the same, so the recordings (`recorded.js`) are shared and the
+progress (kept per lesson id) carries over between the two languages.
+
+- **Course engine** (`js/course/`): `Course.lang` comes from `<html lang>`; `Course.T(en, nl)` gives
+  the interface word for the page. A course config gives `title`/`titleNl` and `text`/`textNl` (the
+  words that differ per course). `textNl.optionLines` maps whole lines of a prediction option to
+  Dutch for display (for example *It does not compile*); the answer is still checked against the
+  original option. Code spans in texts may use several backticks to hold a backtick, as in Markdown.
+- **AI in depth** uses the engine of "How AI learns": every interface text and every widget text is
+  `{ en, nl }` (`AI.addText`, `AI.L`), and so are the course title and the notes of the sources.
+
+**After changing an English lesson or chapter**, change the Dutch file the same way, then run
+
+```
+node tools/nl-check.js
+```
+
+It loads every file in `js/*/content/nl/` and its English original, and checks that they have the
+same structure, the same ids, code and answers (only links from `learn.html` to `learn_nl.html` may
+differ), and the same code spans, links and citations inside every text. It also lists English
+content files that have no Dutch version. It exits with code 1 if there are problems.

@@ -19,20 +19,20 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  dbNumbers: "The sixteen numbers",
-  dbNew: "New debate",
-  dbHere: "Now discussing: {what}",
-  dbAll: "the total of all 16 numbers",
-  dbRange: "the sum of numbers {a} to {b}",
-  dbSays: "{who} says {v}",
-  dbLeft: "Dig into numbers {a}–{b}",
-  dbCheck: "Check this addition yourself",
-  dbParts: "Their claims for the two halves:",
-  dbAgreeBoth: "They agree about both halves but not about the sum: one of them added wrongly here. Check it.",
-  dbSame: "They agree about this part. Go back up and ask about the other half.",
-  dbVerdict: "{l} + {r} = {sum}. {liar} lied. You found it with {q} questions and one check.",
-  dbWrongCheck: "You checked an addition where both agree with the numbers you can see: nothing found, and your one check is used. Start a new debate and follow the disagreement.",
-  dbUp: "Back to the total",
+  dbNumbers: { en: "The sixteen numbers", nl: "De zestien getallen" },
+  dbNew: { en: "New debate", nl: "Nieuw debat" },
+  dbHere: { en: "Now discussing: {what}", nl: "Nu besproken: {what}" },
+  dbAll: { en: "the total of all 16 numbers", nl: "het totaal van alle 16 getallen" },
+  dbRange: { en: "the sum of numbers {a} to {b}", nl: "de som van getal {a} tot {b}" },
+  dbSays: { en: "{who} says {v}", nl: "{who} zegt {v}" },
+  dbLeft: { en: "Dig into numbers {a}–{b}", nl: "Duik in getal {a}–{b}" },
+  dbCheck: { en: "Check this addition yourself", nl: "Controleer deze optelling zelf" },
+  dbParts: { en: "Their claims for the two halves:", nl: "Hun beweringen over de twee helften:" },
+  dbAgreeBoth: { en: "They agree about both halves but not about the sum: one of them added wrongly here. Check it.", nl: "Ze zijn het eens over beide helften, maar niet over de som: een van hen heeft hier verkeerd opgeteld. Controleer het." },
+  dbSame: { en: "They agree about this part. Go back up and ask about the other half.", nl: "Ze zijn het eens over dit deel. Ga terug naar boven en vraag naar de andere helft." },
+  dbVerdict: { en: "{l} + {r} = {sum}. {liar} lied. You found it with {q} questions and one check.", nl: "{l} + {r} = {sum}. {liar} loog. Je vond het met {q} vragen en één controle." },
+  dbWrongCheck: { en: "You checked an addition where both agree with the numbers you can see: nothing found, and your one check is used. Start a new debate and follow the disagreement.", nl: "Je controleerde een optelling waarbij beide het eens zijn met de getallen die je kunt zien: niets gevonden, en je ene controle is op. Begin een nieuw debat en volg het meningsverschil." },
+  dbUp: { en: "Back to the total", nl: "Terug naar het totaal" },
 });
 
 AI.widgets.debate = function () {

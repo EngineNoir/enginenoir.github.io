@@ -17,17 +17,17 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  mcSims: "Simulations per move (thinking time)",
-  mcC: "Exploration constant c",
-  mcNew: "New game",
-  mcFirst: "Let the computer start",
-  mcYour: "Your move: you are X.",
-  mcThought: "The computer tried {n} simulations. The numbers show, per move, how often it was tried and its average result for O (a win counts 1, a draw ½). It plays the most tried move.",
-  mcWinX: "You win! Try more simulations.",
-  mcWinO: "The computer wins.",
-  mcDraw: "A draw: with enough search, nobody can win noughts and crosses.",
-  mcCell: "Square {n}",
-  mcTried: "tried {n}×",
+  mcSims: { en: "Simulations per move (thinking time)", nl: "Simulaties per zet (denktijd)" },
+  mcC: { en: "Exploration constant c", nl: "Exploratieconstante c" },
+  mcNew: { en: "New game", nl: "Nieuw spel" },
+  mcFirst: { en: "Let the computer start", nl: "Laat de computer beginnen" },
+  mcYour: { en: "Your move: you are X.", nl: "Jouw zet: jij bent X." },
+  mcThought: { en: "The computer tried {n} simulations. The numbers show, per move, how often it was tried and its average result for O (a win counts 1, a draw ½). It plays the most tried move.", nl: "De computer probeerde {n} simulaties. De getallen tonen per zet hoe vaak die werd geprobeerd en het gemiddelde resultaat voor O (winst telt als 1, gelijkspel als ½). Hij speelt de zet die het vaakst is geprobeerd." },
+  mcWinX: { en: "You win! Try more simulations.", nl: "Je wint! Probeer meer simulaties." },
+  mcWinO: { en: "The computer wins.", nl: "De computer wint." },
+  mcDraw: { en: "A draw: with enough search, nobody can win noughts and crosses.", nl: "Gelijkspel: met genoeg zoeken kan niemand winnen bij boter-kaas-en-eieren." },
+  mcCell: { en: "Square {n}", nl: "Vakje {n}" },
+  mcTried: { en: "tried {n}×", nl: "{n}× geprobeerd" },
 });
 
 AI.widgets.mcts = function () {

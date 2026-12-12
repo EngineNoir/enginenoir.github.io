@@ -1,13 +1,17 @@
 /*
- * core.js: shared helpers of the in-depth courses (personal projects, English): "Python in depth"
- * and "Rust in depth" use the same engine (js/course/) with their own content.
+ * core.js: shared helpers of the in-depth courses (personal projects, in English and Dutch):
+ * "Python in depth" and "Rust in depth" use the same engine (js/course/) with their own content.
+ * The Dutch page (learn_nl.html, <html lang="nl">) loads the Dutch content files (content/nl/).
  *
  * The page loads the course's config first (js/<course>/course.js), which sets Course.config:
  *   id, title          progress key and name of the course
  *   highlight(text)    a function that returns highlighted nodes for a piece of code
- *   text               the words that differ per course (see Course.t below and js/pydeep/course.js)
+ *   text, textNl       the words that differ per course, in English and Dutch (see Course.t below)
+ *   titleNl            the name of the course in Dutch
  *
  * Everything lives on one global object, window.Course:
+ *   Course.lang             "en" or "nl", from <html lang>
+ *   Course.T(en, nl)        the text in the page's language (for the words of the engine itself)
  *   Course.el(tag, props, ...children)   make an element (text is always added as text, never as HTML)
  *   Course.fill(node, ...children)       replace the children of a node
  *   Course.rich(text)       text with a tiny markup: `code`, **bold**, *italic*, [label](https://…, #/… or ../…)
@@ -38,8 +42,15 @@ window.Course = window.Course || {};
   Course.config = Course.config || {};
   const cfg = Course.config;
 
+  Course.lang = document.documentElement.lang === "nl" ? "nl" : "en";
+  Course.T = (en, nl) => (Course.lang === "nl" ? nl : en);
+  if (Course.lang === "nl" && cfg.titleNl) cfg.title = cfg.titleNl;
+
   /* a course text: Course.t("printed"); a missing one shows its key, so it is easy to spot */
-  Course.t = (key) => (cfg.text && cfg.text[key] != null ? cfg.text[key] : key);
+  Course.t = function (key) {
+    const nl = Course.lang === "nl" && cfg.textNl && cfg.textNl[key];
+    return nl != null && nl !== false ? nl : cfg.text && cfg.text[key] != null ? cfg.text[key] : key;
+  };
 
   /* highlighted nodes (or plain text) for a piece of code; lang is for courses that show more than one language */
   Course.hl = (text, lang) => (cfg.highlight ? cfg.highlight(String(text), lang) : String(text));
@@ -75,17 +86,18 @@ window.Course = window.Course || {};
   Course.rich = function (text) {
     const fragment = document.createDocumentFragment();
     const source = String(text ?? "");
-    const pattern = /`([^`]+)`|\*\*([^*]+)\*\*|\*([^*\s][^*]*)\*|\[([^\]]+)\]\((https:\/\/[^)\s]+|#[^)\s]*|\.\.\/[\w./-]+)\)/g;
+    // a code span may use more backticks to contain backticks: ```` ```text ```` shows ```text
+    const pattern = /(`+)(?!`)([\s\S]*?[^`])\1(?!`)|\*\*([^*]+)\*\*|\*([^*\s][^*]*)\*|\[([^\]]+)\]\((https:\/\/[^)\s]+|#[^)\s]*|\.\.\/[\w./-]+)\)/g;
     let last = 0;
     let m;
     while ((m = pattern.exec(source))) {
       if (m.index > last) fragment.append(source.slice(last, m.index));
-      if (m[1] != null) fragment.append(Course.el("code", { class: "py-inline", text: m[1] }));
-      else if (m[2] != null) fragment.append(Course.el("strong", null, Course.rich(m[2])));
-      else if (m[3] != null) fragment.append(Course.el("em", { text: m[3] }));
+      if (m[2] != null) fragment.append(Course.el("code", { class: "py-inline", text: m[1].length > 1 ? m[2].replace(/^ (.*) $/s, "$1") : m[2] }));
+      else if (m[3] != null) fragment.append(Course.el("strong", null, Course.rich(m[3])));
+      else if (m[4] != null) fragment.append(Course.el("em", { text: m[4] }));
       else {
-        const external = m[5].startsWith("https://");
-        fragment.append(Course.el("a", { href: m[5], text: m[4], target: external ? "_blank" : null, rel: external ? "noopener" : null }));
+        const external = m[6].startsWith("https://");
+        fragment.append(Course.el("a", { href: m[6], text: m[5], target: external ? "_blank" : null, rel: external ? "noopener" : null }));
       }
       last = pattern.lastIndex;
     }
@@ -113,7 +125,7 @@ window.Course = window.Course || {};
     if (button) {
       const label = button.dataset.label || button.textContent;
       button.dataset.label = label;
-      button.textContent = ok ? "Copied" : "Select and copy it yourself";
+      button.textContent = ok ? Course.T("Copied", "Gekopieerd") : Course.T("Select and copy it yourself", "Selecteer en kopieer het zelf");
       setTimeout(() => (button.textContent = label), 1600);
     }
     return ok;
@@ -188,7 +200,7 @@ window.Course = window.Course || {};
     summary: (P) => {
       const tot = P.totals();
       const done = Object.values(P.data.items).filter((it) => it.skill && it.solved).length;
-      return `${tot.items} questions and exercises answered, ${tot.first} right the first time, ${done} solved.`;
+      return Course.T(`${tot.items} questions and exercises answered, ${tot.first} right the first time, ${done} solved.`, `${tot.items} vragen en opgaven beantwoord, ${tot.first} in één keer goed, ${done} opgelost.`);
     },
   });
 

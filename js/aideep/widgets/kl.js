@@ -19,15 +19,15 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  klLabel: "The target with two bumps and the two single-bump fits",
-  klSep: "Distance between the bumps",
-  klWeight: "Weight of the right bump",
-  klX: "x",
-  klDensity: "probability density",
-  klP: "target p",
-  klF: "min KL(p‖q): covers both",
-  klR: "min KL(q‖p): picks one",
-  klValues: "Forward fit: KL(p‖q) = {f1}, KL(q‖p) = {f2}. Reverse fit: KL(p‖q) = {r1}, KL(q‖p) = {r2}.",
+  klLabel: { en: "The target with two bumps and the two single-bump fits", nl: "Het doel met twee bulten en de twee fits met één bult" },
+  klSep: { en: "Distance between the bumps", nl: "Afstand tussen de bulten" },
+  klWeight: { en: "Weight of the right bump", nl: "Gewicht van de rechterbult" },
+  klX: { en: "x", nl: "x" },
+  klDensity: { en: "probability density", nl: "kansdichtheid" },
+  klP: { en: "target p", nl: "doel p" },
+  klF: { en: "min KL(p‖q): covers both", nl: "min KL(p‖q): dekt beide" },
+  klR: { en: "min KL(q‖p): picks one", nl: "min KL(q‖p): kiest er één" },
+  klValues: { en: "Forward fit: KL(p‖q) = {f1}, KL(q‖p) = {f2}. Reverse fit: KL(p‖q) = {r1}, KL(q‖p) = {r2}.", nl: "Voorwaartse fit: KL(p‖q) = {f1}, KL(q‖p) = {f2}. Omgekeerde fit: KL(p‖q) = {r1}, KL(q‖p) = {r2}." },
 });
 
 AI.widgets.kl = function () {

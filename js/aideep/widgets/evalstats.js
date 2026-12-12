@@ -15,19 +15,19 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  esLabel: "pass@k and pass^k against the number of attempts k",
-  esP: "Chance that one attempt succeeds (p)",
-  esK: "attempts k",
-  esChance: "chance",
-  esAt: "pass@k: at least one works",
-  esAll: "pass^k: all work",
-  esAt8: "With 8 attempts: pass@8 = {a}, pass^8 = {b}.",
-  esN: "Tasks in the benchmark (n)",
-  esA: "Model A scores",
-  esB: "Model B scores",
-  esCI: "{m}: {acc}, 95% interval {lo} to {hi}",
-  esSig: "The difference ({d} points) is larger than chance would easily explain (p = {p}).",
-  esNotSig: "The difference ({d} points) could easily be noise (p = {p}): with {n} tasks you cannot tell these models apart.",
+  esLabel: { en: "pass@k and pass^k against the number of attempts k", nl: "pass@k en pass^k tegen het aantal pogingen k" },
+  esP: { en: "Chance that one attempt succeeds (p)", nl: "Kans dat één poging slaagt (p)" },
+  esK: { en: "attempts k", nl: "pogingen k" },
+  esChance: { en: "chance", nl: "kans" },
+  esAt: { en: "pass@k: at least one works", nl: "pass@k: minstens één werkt" },
+  esAll: { en: "pass^k: all work", nl: "pass^k: alle werken" },
+  esAt8: { en: "With 8 attempts: pass@8 = {a}, pass^8 = {b}.", nl: "Met 8 pogingen: pass@8 = {a}, pass^8 = {b}." },
+  esN: { en: "Tasks in the benchmark (n)", nl: "Taken in de benchmark (n)" },
+  esA: { en: "Model A scores", nl: "Model A scoort" },
+  esB: { en: "Model B scores", nl: "Model B scoort" },
+  esCI: { en: "{m}: {acc}, 95% interval {lo} to {hi}", nl: "{m}: {acc}, 95%-interval {lo} tot {hi}" },
+  esSig: { en: "The difference ({d} points) is larger than chance would easily explain (p = {p}).", nl: "Het verschil ({d} punten) is groter dan toeval makkelijk kan verklaren (p = {p})." },
+  esNotSig: { en: "The difference ({d} points) could easily be noise (p = {p}): with {n} tasks you cannot tell these models apart.", nl: "Het verschil ({d} punten) kan makkelijk ruis zijn (p = {p}): met {n} taken kun je deze modellen niet uit elkaar houden." },
 });
 
 AI.widgets.evalstats = function () {

@@ -18,20 +18,20 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  biRule: "Examples come from the rule",
-  biX: "Input of the next example",
-  biAdd: "Add an example",
-  biAddWrong: "Add a wrong example",
-  biClear: "Empty the prompt",
-  biPrior: "What pre-training saw",
-  bi_uniform: "every rule equally often",
-  bi_skewed: "mostly \"double\" (a strong prior)",
-  biNoise: "Chance that an example is wrong (ε)",
-  biPrompt: "The prompt",
-  biEmpty: "(no examples yet: the model can only use its prior)",
-  biPosterior: "Which rule produced these examples? (posterior)",
-  biPredict: "Prediction for {q} → ?",
-  biNone: "No rule fits these examples.",
+  biRule: { en: "Examples come from the rule", nl: "Voorbeelden komen van de regel" },
+  biX: { en: "Input of the next example", nl: "Invoer van het volgende voorbeeld" },
+  biAdd: { en: "Add an example", nl: "Voorbeeld toevoegen" },
+  biAddWrong: { en: "Add a wrong example", nl: "Fout voorbeeld toevoegen" },
+  biClear: { en: "Empty the prompt", nl: "Prompt leegmaken" },
+  biPrior: { en: "What pre-training saw", nl: "Wat de pre-training zag" },
+  bi_uniform: { en: "every rule equally often", nl: "elke regel even vaak" },
+  bi_skewed: { en: "mostly \"double\" (a strong prior)", nl: "vooral \"verdubbel\" (een sterke prior)" },
+  biNoise: { en: "Chance that an example is wrong (ε)", nl: "Kans dat een voorbeeld fout is (ε)" },
+  biPrompt: { en: "The prompt", nl: "De prompt" },
+  biEmpty: { en: "(no examples yet: the model can only use its prior)", nl: "(nog geen voorbeelden: het model kan alleen zijn prior gebruiken)" },
+  biPosterior: { en: "Which rule produced these examples? (posterior)", nl: "Welke regel maakte deze voorbeelden? (posterior)" },
+  biPredict: { en: "Prediction for {q} → ?", nl: "Voorspelling voor {q} → ?" },
+  biNone: { en: "No rule fits these examples.", nl: "Geen enkele regel past bij deze voorbeelden." },
 });
 
 AI.widgets.bayesicl = function () {

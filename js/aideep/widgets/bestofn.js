@@ -16,17 +16,17 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  bnLabel: "Accuracy against the number of answers sampled, for three ways of choosing",
-  bnP: "One answer is right",
-  bnK: "Different wrong answers",
-  bnD: "How well the verifier separates right from wrong (d)",
-  bnN: "answers sampled per question (N)",
-  bnAcc: "final answer right",
-  bnPass: "pass@N (perfect checker)",
-  bnVote: "majority vote",
-  bnBest: "best-of-N with verifier",
-  bnOne: "one answer",
-  bnAt: "With N = 64: majority vote {vote}, best-of-N {best}, a perfect checker {pass}.",
+  bnLabel: { en: "Accuracy against the number of answers sampled, for three ways of choosing", nl: "Nauwkeurigheid tegen het aantal gesamplede antwoorden, voor drie manieren van kiezen" },
+  bnP: { en: "One answer is right", nl: "Eén antwoord is goed" },
+  bnK: { en: "Different wrong answers", nl: "Verschillende foute antwoorden" },
+  bnD: { en: "How well the verifier separates right from wrong (d)", nl: "Hoe goed de verifier goed van fout scheidt (d)" },
+  bnN: { en: "answers sampled per question (N)", nl: "gesamplede antwoorden per vraag (N)" },
+  bnAcc: { en: "final answer right", nl: "eindantwoord goed" },
+  bnPass: { en: "pass@N (perfect checker)", nl: "pass@N (perfecte controleur)" },
+  bnVote: { en: "majority vote", nl: "meerderheid van stemmen" },
+  bnBest: { en: "best-of-N with verifier", nl: "best-of-N met verifier" },
+  bnOne: { en: "one answer", nl: "één antwoord" },
+  bnAt: { en: "With N = 64: majority vote {vote}, best-of-N {best}, a perfect checker {pass}.", nl: "Met N = 64: meerderheid van stemmen {vote}, best-of-N {best}, een perfecte controleur {pass}." },
 });
 
 AI.widgets.bestofn = function () {

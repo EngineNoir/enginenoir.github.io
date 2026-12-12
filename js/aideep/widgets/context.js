@@ -24,35 +24,35 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  cxLabel: "Size of the context in tokens at every turn of the session, with the size of the context window",
-  cxWindow: "Context window",
-  cxStrategy: "When the context is full",
-  cx_none: "do nothing (the request fails)",
-  cx_drop: "drop the oldest turns",
-  cx_trim: "trim old tool results, then drop",
-  cx_compact: "compact: summarise the old part",
-  cxSub: "Sub-agents read the big files and logs",
-  cxNotes: "The agent keeps a notes file",
-  cxTurn: "turn",
-  cxTokens: "tokens in context",
-  cxWindowLine: "window",
-  cxFacts: "At the end, does the agent still know …",
-  cxF1: "F1 (turn 1): keep it compatible with Python 3.9",
-  cxF2: "F2 (turn 6): the failing test is tests/test_io.py",
-  cxF3: "F3 (turn 12): never write the API key to the log",
-  cxKnown: "yes",
-  cxNotesKnown: "yes, from the notes file",
-  cxLost: "no, forgotten",
-  cxOverflow: "The run stopped at turn {t}: the context no longer fits in the window.",
-  cxRead: "Tokens read by the model over the whole session: {n} (every call reads the whole context again, so cost grows faster than the session).",
-  cxEnd: "Context at the end: {n} tokens",
-  cxPart_system: "system prompt and tools",
-  cxPart_summary: "summary",
-  cxPart_user: "user messages",
-  cxPart_model: "model messages and calls",
-  cxPart_result: "tool results",
-  cxPart_stub: "stubs of removed results",
-  cxPart_notes: "notes",
+  cxLabel: { en: "Size of the context in tokens at every turn of the session, with the size of the context window", nl: "Grootte van de context in tokens bij elke beurt van de sessie, met de grootte van het contextvenster" },
+  cxWindow: { en: "Context window", nl: "Contextvenster" },
+  cxStrategy: { en: "When the context is full", nl: "Als de context vol is" },
+  cx_none: { en: "do nothing (the request fails)", nl: "niets doen (het verzoek mislukt)" },
+  cx_drop: { en: "drop the oldest turns", nl: "de oudste beurten weggooien" },
+  cx_trim: { en: "trim old tool results, then drop", nl: "oude toolresultaten inkorten, dan weggooien" },
+  cx_compact: { en: "compact: summarise the old part", nl: "comprimeren: het oude deel samenvatten" },
+  cxSub: { en: "Sub-agents read the big files and logs", nl: "Sub-agents lezen de grote bestanden en logs" },
+  cxNotes: { en: "The agent keeps a notes file", nl: "De agent houdt een notitiebestand bij" },
+  cxTurn: { en: "turn", nl: "beurt" },
+  cxTokens: { en: "tokens in context", nl: "tokens in de context" },
+  cxWindowLine: { en: "window", nl: "venster" },
+  cxFacts: { en: "At the end, does the agent still know …", nl: "Weet de agent aan het einde nog …" },
+  cxF1: { en: "F1 (turn 1): keep it compatible with Python 3.9", nl: "F1 (beurt 1): houd het compatibel met Python 3.9" },
+  cxF2: { en: "F2 (turn 6): the failing test is tests/test_io.py", nl: "F2 (beurt 6): de falende test is tests/test_io.py" },
+  cxF3: { en: "F3 (turn 12): never write the API key to the log", nl: "F3 (beurt 12): schrijf de API-sleutel nooit naar de log" },
+  cxKnown: { en: "yes", nl: "ja" },
+  cxNotesKnown: { en: "yes, from the notes file", nl: "ja, uit het notitiebestand" },
+  cxLost: { en: "no, forgotten", nl: "nee, vergeten" },
+  cxOverflow: { en: "The run stopped at turn {t}: the context no longer fits in the window.", nl: "De run stopte bij beurt {t}: de context past niet meer in het venster." },
+  cxRead: { en: "Tokens read by the model over the whole session: {n} (every call reads the whole context again, so cost grows faster than the session).", nl: "Tokens die het model in de hele sessie las: {n} (elke aanroep leest de hele context opnieuw, dus de kosten groeien sneller dan de sessie)." },
+  cxEnd: { en: "Context at the end: {n} tokens", nl: "Context aan het einde: {n} tokens" },
+  cxPart_system: { en: "system prompt and tools", nl: "systeemprompt en tools" },
+  cxPart_summary: { en: "summary", nl: "samenvatting" },
+  cxPart_user: { en: "user messages", nl: "berichten van de gebruiker" },
+  cxPart_model: { en: "model messages and calls", nl: "berichten en aanroepen van het model" },
+  cxPart_result: { en: "tool results", nl: "toolresultaten" },
+  cxPart_stub: { en: "stubs of removed results", nl: "resten van verwijderde resultaten" },
+  cxPart_notes: { en: "notes", nl: "notities" },
 });
 
 AI.widgets.context = function () {
@@ -133,7 +133,7 @@ AI.widgets.context = function () {
       facts,
       ["F1", "F2", "F3"].map((f) => AI.el("li", { class: r.known[f] === "lost" ? "is-bad" : "is-good" }, AI.el("span", { text: AI.t("cx" + f) }), AI.el("strong", { text: mark[r.known[f]] })))
     );
-    info.textContent = r.overflow ? AI.t("cxOverflow", { t: r.overflow }) : AI.t("cxRead", { n: r.read.toLocaleString("en") });
+    info.textContent = r.overflow ? AI.t("cxOverflow", { t: r.overflow }) : AI.t("cxRead", { n: r.read.toLocaleString(AI.lang) });
     // what fills the context at the end
     const kinds = ["system", "summary", "user", "model", "result", "stub", "notes"];
     const bar = AI.el("div", { class: "ad-stackbar", attrs: { "aria-hidden": "true" } });
@@ -144,9 +144,9 @@ AI.widgets.context = function () {
       const seg = AI.el("span", { class: "ad-seg is-" + k });
       seg.style.width = `${(n / Math.max(s.window, r.total)) * 100}%`;
       bar.append(seg);
-      legend.append(AI.el("li", null, AI.el("span", { class: "ad-swatch is-" + k }), `${AI.t("cxPart_" + k)}: ${n.toLocaleString("en")}`));
+      legend.append(AI.el("li", null, AI.el("span", { class: "ad-swatch is-" + k }), `${AI.t("cxPart_" + k)}: ${n.toLocaleString(AI.lang)}`));
     }
-    AI.fill(parts, AI.el("p", { class: "ai-small ai-muted", text: AI.t("cxEnd", { n: r.total.toLocaleString("en") }) }), bar, legend);
+    AI.fill(parts, AI.el("p", { class: "ai-small ai-muted", text: AI.t("cxEnd", { n: r.total.toLocaleString(AI.lang) }) }), bar, legend);
   }
 
   const root = AI.el(

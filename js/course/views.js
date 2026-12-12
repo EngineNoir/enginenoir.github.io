@@ -13,8 +13,8 @@
 window.Course = window.Course || {};
 
 (function () {
-  const { el } = Course;
-  const NOTE_TITLES = { tip: "Tip", warn: "Watch out", deeper: "Going deeper", notebook: Course.t("noteNotebook") };
+  const { el, T } = Course;
+  const NOTE_TITLES = { tip: "Tip", warn: T("Watch out", "Let op"), deeper: T("Going deeper", "Verder graven"), notebook: Course.t("noteNotebook") };
   const SITE = () => `${Course.config.title} · EngineNoir`;
 
   /* the status of every lesson, from the feedback rules (js/shared/review.js) */
@@ -23,7 +23,7 @@ window.Course = window.Course || {};
     for (const s of Progress.assess(Course.progress, Course.skills())) out[s.id] = s;
     return out;
   };
-  const STATUS_TEXT = { new: "not started", practise: "needs practice", almost: "almost", strong: "going well" };
+  const STATUS_TEXT = { new: T("not started", "nog niet begonnen"), practise: T("needs practice", "nog oefenen"), almost: T("almost", "bijna"), strong: T("going well", "gaat goed") };
   Course.statusChip = (status) => el("span", { class: "pg-chip pg-" + status, text: STATUS_TEXT[status] });
 
   /* ------------------------------------------------------------ blocks */
@@ -58,7 +58,7 @@ window.Course = window.Course || {};
       return render(b, { lesson, key: `${lesson.id}/${b.id}` });
     } catch (error) {
       console.error(`Block ${lesson.id}/${b.id || b.t}:`, error);
-      return el("p", { class: "py-bad", text: "This part could not be shown." });
+      return el("p", { class: "py-bad", text: T("This part could not be shown.", "Dit deel kon niet worden getoond.") });
     }
   }
 
@@ -70,42 +70,42 @@ window.Course = window.Course || {};
     const next = Course.lessons.find((l) => status[l.id].status === "new") || Course.lessons[0];
     Course.fill(view,
       el("header", { class: "py-home-intro" },
-        el("p", { class: "label", text: "Personal project" }),
+        el("p", { class: "label", text: T("Personal project", "Persoonlijk project") }),
         el("h1", { tabindex: "-1", text: Course.config.title }),
         el("p", { class: "py-lead" }, Course.rich(Course.t("homeLead"))),
         [].concat(Course.t("homeIntro")).map((x) => el("p", null, Course.rich(x))),
         el("div", { class: "py-actions" },
-          el("a", { class: "btn", href: `#/lesson/${next.id}`, text: started ? `Go on: ${Course.plain(next.title)}` : "Start with lesson 1" }),
-          el("a", { class: "btn btn-outline", href: "#/feedback", text: "Feedback and review" }))),
+          el("a", { class: "btn", href: `#/lesson/${next.id}`, text: started ? T("Go on: ", "Ga verder: ") + Course.plain(next.title) : T("Start with lesson 1", "Begin met les 1") }),
+          el("a", { class: "btn btn-outline", href: "#/feedback", text: T("Feedback and review", "Feedback en herhaling") }))),
       el("section", { class: "py-how" },
-        el("h2", { text: "How each lesson works" }),
+        el("h2", { text: T("How each lesson works", "Hoe elke les werkt") }),
         el("ol", { class: "py-steps" }, [
-          ["Read", "Short explanations with examples and what they print."],
-          ["Predict", Course.t("stepPredict")],
-          ["Check", "Quizzes, find-the-bug and put-in-order puzzles, answered on the page."],
-          ["Write", Course.t("stepWrite")],
-          ["Review", "The feedback page shows what is going well, what to practise, and exercise and project ideas that fit."],
+          [T("Read", "Lees"), T("Short explanations with examples and what they print.", "Korte uitleg met voorbeelden en wat ze printen.")],
+          [T("Predict", "Voorspel"), Course.t("stepPredict")],
+          [T("Check", "Controleer"), T("Quizzes, find-the-bug and put-in-order puzzles, answered on the page.", "Quizzen, zoek-de-fout- en zet-op-volgorde-puzzels, die je op de pagina beantwoordt.")],
+          [T("Write", "Schrijf"), Course.t("stepWrite")],
+          [T("Review", "Herhaal"), T("The feedback page shows what is going well, what to practise, and exercise and project ideas that fit.", "De feedbackpagina laat zien wat goed gaat, wat je moet oefenen, en opgaven en projectideeën die daarbij passen.")],
         ].map(([title, text], i) => el("li", { class: "py-step" }, el("span", { class: "py-step-n", text: String(i + 1) }), el("strong", { text: title }), el("span", { text: text }))))),
       Course.parts.map((part) => el("section", { class: "py-level" },
         el("h2", { text: part.title }),
         part.text ? el("p", { class: "py-muted" }, Course.rich(part.text)) : null,
         el("div", { class: "py-lesson-grid" }, Course.lessons.filter((l) => l.part === part.id).map((l) =>
           el("a", { class: "card py-lesson-card", href: `#/lesson/${l.id}` },
-            el("p", { class: "label", text: `Lesson ${Course.lessonNumber(l)}` }),
+            el("p", { class: "label", text: `${T("Lesson", "Les")} ${Course.lessonNumber(l)}` }),
             el("h3", null, Course.rich(l.title)),
             el("p", null, Course.rich(l.summary)),
             el("p", { class: "cr-card-status" }, Course.statusChip(status[l.id].status))))))),
       el("section", { class: "py-level" },
-        el("h2", { text: "More" }),
+        el("h2", { text: T("More", "Meer") }),
         el("ul", { class: "py-list" },
-          el("li", null, Course.rich("[Mixed practice](#/review): questions from every lesson, the topics you find hardest first.")),
-          el("li", null, Course.rich("[Projects](#/projects): bigger programs that combine the lessons.")),
-          el("li", null, Course.rich("[Feedback and review](#/feedback): your overview, and where you save your progress file.")))));
+          el("li", null, Course.rich(T("[Mixed practice](#/review): questions from every lesson, the topics you find hardest first.", "[Gemengd oefenen](#/review): vragen uit alle lessen, de onderwerpen die je het moeilijkst vindt eerst."))),
+          el("li", null, Course.rich(T("[Projects](#/projects): bigger programs that combine the lessons.", "[Projecten](#/projects): grotere programma's die de lessen combineren."))),
+          el("li", null, Course.rich(T("[Feedback and review](#/feedback): your overview, and where you save your progress file.", "[Feedback en herhaling](#/feedback): je overzicht, en de plek waar je je voortgangsbestand opslaat."))))));
   };
 
   /* ------------------------------------------------------------ lesson */
   /* a course that follows a book gives each lesson its chapter: book: "4", or "extra" for a lesson beyond it */
-  const bookLabel = (lesson) => (!lesson.book ? "" : lesson.book === "extra" ? " · beyond the book" : ` · book chapter ${lesson.book}`);
+  const bookLabel = (lesson) => (!lesson.book ? "" : lesson.book === "extra" ? T(" · beyond the book", " · buiten het boek") : T(" · book chapter ", " · hoofdstuk ") + lesson.book);
 
   Course.views.lesson = function (view, id) {
     const lesson = Course.lesson(id);
@@ -122,19 +122,19 @@ window.Course = window.Course || {};
     Cite.begin();
     Course.fill(view,
       el("header", { class: "py-lesson-head" },
-        el("p", { class: "label", text: `Lesson ${i + 1}${part ? " · " + part.title : ""}${bookLabel(lesson)}` }),
+        el("p", { class: "label", text: `${T("Lesson", "Les")} ${i + 1}${part ? " · " + part.title : ""}${bookLabel(lesson)}` }),
         el("h1", { tabindex: "-1" }, Course.rich(lesson.title)),
         el("p", { class: "py-lead" }, Course.rich(lesson.intro)),
-        el("div", { class: "py-goals" }, el("p", { class: "py-panel-title", text: "After this lesson you can" }), el("ul", null, lesson.goals.map((g) => el("li", null, Course.rich(g))))),
-        el("nav", { class: "py-toc", "aria-label": "Sections" }, el("p", { class: "py-panel-title", text: "In this lesson" }),
+        el("div", { class: "py-goals" }, el("p", { class: "py-panel-title", text: T("After this lesson you can", "Na deze les kun je") }), el("ul", null, lesson.goals.map((g) => el("li", null, Course.rich(g))))),
+        el("nav", { class: "py-toc", "aria-label": T("Sections", "Onderdelen") }, el("p", { class: "py-panel-title", text: T("In this lesson", "In deze les") }),
           el("ol", null, sections.map((s) => el("li", null, el("a", { href: `#/lesson/${lesson.id}/${s.id}` }, Course.rich(s.text))))))),
       el("div", { class: "py-lesson-body" }, lesson.blocks.map((b) => renderBlock(b, lesson))),
       Cite.list(),
       el("footer", { class: "py-lesson-foot" },
-        el("p", { class: "py-lesson-summary" }, "This lesson: ", Course.statusChip(status.status), status.items ? ` ${status.why}. ` : " ", el("a", { href: "#/feedback", text: "See your feedback" })),
+        el("p", { class: "py-lesson-summary" }, T("This lesson: ", "Deze les: "), Course.statusChip(status.status), status.items ? ` ${status.why}. ` : " ", el("a", { href: "#/feedback", text: T("See your feedback", "Bekijk je feedback") })),
         el("div", { class: "py-pager" },
           prev ? el("a", { class: "btn btn-outline", href: `#/lesson/${prev.id}` }, "← ", Course.plain(prev.title)) : el("span"),
-          next ? el("a", { class: "btn", href: `#/lesson/${next.id}` }, Course.plain(next.title), " →") : el("a", { class: "btn", href: "#/projects", text: "On to the projects →" }))));
+          next ? el("a", { class: "btn", href: `#/lesson/${next.id}` }, Course.plain(next.title), " →") : el("a", { class: "btn", href: "#/projects", text: T("On to the projects →", "Door naar de projecten →") }))));
   };
 
   /* ------------------------------------------------------------ mixed practice */
@@ -151,7 +151,7 @@ window.Course = window.Course || {};
   }
 
   Course.views.review = function (view) {
-    document.title = `Mixed practice · ${SITE()}`;
+    document.title = `${T("Mixed practice", "Gemengd oefenen")} · ${SITE()}`;
     const status = Course.lessonStatus();
     const visited = (l) => Course.progress.visited(l.id) || status[l.id].items;
     const anyVisited = Course.lessons.some(visited);
@@ -173,17 +173,19 @@ window.Course = window.Course || {};
     Cite.begin();
     Course.fill(view,
       el("header", { class: "py-lesson-head" },
-        el("p", { class: "label", text: "Practice" }),
-        el("h1", { tabindex: "-1", text: "Mixed practice" }),
+        el("p", { class: "label", text: T("Practice", "Oefenen") }),
+        el("h1", { tabindex: "-1", text: T("Mixed practice", "Gemengd oefenen") }),
         el("p", { class: "py-lead" }, Course.rich(anyVisited
-          ? "Eight questions from the lessons you have opened. Topics that need practice and questions you got wrong before come up more often. These answers count for your feedback page too, so you can see a topic improve."
-          : "Eight questions from all lessons. Open a few lessons first and this page picks questions from those, with the topics you find hardest first.")),
-        el("div", { class: "py-actions" }, el("button", { type: "button", class: "btn btn-outline", text: "New questions", on: { click: () => Course.views.review(view) } }))),
+          ? T("Eight questions from the lessons you have opened. Topics that need practice and questions you got wrong before come up more often. These answers count for your feedback page too, so you can see a topic improve.",
+            "Acht vragen uit de lessen die je hebt geopend. Onderwerpen waar je nog op moet oefenen en vragen die je eerder fout had, komen vaker langs. Deze antwoorden tellen ook mee voor je feedbackpagina, zodat je een onderwerp ziet verbeteren.")
+          : T("Eight questions from all lessons. Open a few lessons first and this page picks questions from those, with the topics you find hardest first.",
+            "Acht vragen uit alle lessen. Open eerst een paar lessen, dan kiest deze pagina vragen uit die lessen, met de onderwerpen die je het moeilijkst vindt eerst."))),
+        el("div", { class: "py-actions" }, el("button", { type: "button", class: "btn btn-outline", text: T("New questions", "Nieuwe vragen"), on: { click: () => Course.views.review(view) } }))),
       chosen.map((q) => {
         const section = Course.sectionAbove(q.lesson, q.index);
         return el("div", { class: "cr-review-item" },
           Course.widgets[q.block.t === "quiz" ? "quiz" : q.block.t](q.block, { lesson: q.lesson, key: `review:${stamp}:${q.block.t === "quiz" ? q.key.replace(/\/\d+$/, "") : q.key}` }),
-          el("p", { class: "py-muted cr-from" }, "From ", el("a", { href: `#/lesson/${q.lesson.id}${section ? "/" + section.id : ""}` }, Course.plain(q.lesson.title), section ? ": " + Course.plain(section.text) : "")));
+          el("p", { class: "py-muted cr-from" }, T("From ", "Uit "), el("a", { href: `#/lesson/${q.lesson.id}${section ? "/" + section.id : ""}` }, Course.plain(q.lesson.title), section ? ": " + Course.plain(section.text) : "")));
       }),
       Cite.list());
   };
@@ -193,7 +195,7 @@ window.Course = window.Course || {};
     const weak = project.needs.filter((id) => ["new", "practise"].includes(status[id].status));
     return { weak, level: weak.length === 0 ? "ready" : weak.length <= 1 ? "nearly" : "later" };
   };
-  const READY_TEXT = { ready: "you're ready for this", nearly: "nearly ready", later: "for later" };
+  const READY_TEXT = { ready: T("you're ready for this", "je bent er klaar voor"), nearly: T("nearly ready", "bijna klaar"), later: T("for later", "voor later") };
 
   Course.projectCard = function (project, status, open) {
     const r = Course.projectReadiness(project, status);
@@ -201,29 +203,29 @@ window.Course = window.Course || {};
       el("p", { class: "label" }, el("span", { class: "cr-ready is-" + r.level, text: READY_TEXT[r.level] })),
       el("h3", null, Course.rich(project.title)),
       el("p", null, Course.rich(project.summary)),
-      el("p", { class: "py-muted" }, "Uses: ", project.needs.map((id, i) => [i ? ", " : "", el("a", { href: `#/lesson/${id}` }, Course.plain(Course.lesson(id).title))])),
-      r.weak.length ? el("p", { class: "py-muted" }, "Practise first: ", r.weak.map((id, i) => [i ? ", " : "", el("a", { href: `#/lesson/${id}/practice` }, Course.plain(Course.lesson(id).title))])) : null,
+      el("p", { class: "py-muted" }, T("Uses: ", "Gebruikt: "), project.needs.map((id, i) => [i ? ", " : "", el("a", { href: `#/lesson/${id}` }, Course.plain(Course.lesson(id).title))])),
+      r.weak.length ? el("p", { class: "py-muted" }, T("Practise first: ", "Oefen eerst: "), r.weak.map((id, i) => [i ? ", " : "", el("a", { href: `#/lesson/${id}/practice` }, Course.plain(Course.lesson(id).title))])) : null,
       el("details", { class: "py-details", open: open || null },
-        el("summary", { text: "Steps and ideas" }),
+        el("summary", { text: T("Steps and ideas", "Stappen en ideeën") }),
         el("ol", { class: "py-list" }, project.steps.map((s) => el("li", null, Course.rich(s)))),
-        project.stretch ? [el("p", { class: "py-try-title", text: "Make it harder" }), el("ul", { class: "py-list" }, project.stretch.map((s) => el("li", null, Course.rich(s))))] : null));
+        project.stretch ? [el("p", { class: "py-try-title", text: T("Make it harder", "Maak het moeilijker") }), el("ul", { class: "py-list" }, project.stretch.map((s) => el("li", null, Course.rich(s))))] : null));
   };
 
   Course.views.projects = function (view) {
-    document.title = `Projects · ${SITE()}`;
+    document.title = `${T("Projects", "Projecten")} · ${SITE()}`;
     const status = Course.lessonStatus();
     const order = { ready: 0, nearly: 1, later: 2 };
     const list = Course.projects.slice().sort((a, b) => order[Course.projectReadiness(a, status).level] - order[Course.projectReadiness(b, status).level]);
     Course.fill(view,
       el("header", { class: "py-lesson-head" },
-        el("p", { class: "label", text: "Projects" }),
-        el("h1", { tabindex: "-1", text: "Projects" }),
+        el("p", { class: "label", text: T("Projects", "Projecten") }),
+        el("h1", { tabindex: "-1", text: T("Projects", "Projecten") }),
         el("p", { class: "py-lead" }, Course.rich(Course.t("projectsLead"))),
-        el("p", { class: "py-muted" }, Course.rich("*Ready* means the lessons it needs are going well or almost; the list is ordered by that. It is only a suggestion: any project is a good way to practise."))),
+        el("p", { class: "py-muted" }, Course.rich(T("*Ready* means the lessons it needs are going well or almost; the list is ordered by that. It is only a suggestion: any project is a good way to practise.", "*Klaar* betekent dat de lessen die het nodig heeft goed of bijna goed gaan; de lijst staat in die volgorde. Het is alleen een suggestie: elk project is een goede manier om te oefenen.")))),
       el("div", { class: "cr-projects" }, list.map((p) => Course.projectCard(p, status))));
   };
 
   Course.views.notFound = function (view) {
-    Course.fill(view, el("h1", { tabindex: "-1", text: "Page not found" }), el("p", null, el("a", { href: "#/", text: "Back to the start" })));
+    Course.fill(view, el("h1", { tabindex: "-1", text: T("Page not found", "Pagina niet gevonden") }), el("p", null, el("a", { href: "#/", text: T("Back to the start", "Terug naar het begin") })));
   };
 })();
