@@ -18,7 +18,7 @@ sql/mystery(_nl).html      "SQL murder mysteries": two cases with downloadable C
 automata/learn(_nl).html   "Automata, grammars and Turing machines" course with question generator (English / Dutch), see below
 dutch/practice.html        personal project: practise de/het/die/dat/deze/dit (English interface), see below
 pydeep/learn.html          personal project: "Python in depth", Python beyond the basics (English), see below
-rust/learn.html            personal project: "Rust in depth", the Rust book chapter by chapter plus WebAssembly (English), see below
+rust/learn.html            personal project: "Rust in depth", a complete Rust course plus WebAssembly (English), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
 css/site.css               look of the main site (home, videos, template)
