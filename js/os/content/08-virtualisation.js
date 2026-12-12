@@ -21,7 +21,7 @@ OS.topics.push({
     },
     {
       list: [
-        { en: "**Type 1** hypervisors run directly on the hardware: Hyper-V, VMware ESXi, Xen, and KVM (part of the Linux kernel). Used in data centres and the cloud.", nl: "**Type 1**-hypervisors draaien direct op de hardware: Hyper-V, VMware ESXi, Xen, en KVM (onderdeel van de Linux-kernel). Gebruikt in datacenters en de cloud." },
+        { en: "**Type 1** hypervisors run directly on the hardware: Hyper-V, VMware ESXi, Xen, and KVM (part of the Linux kernel) [@popek1974; @kivity2007]. Used in data centres and the cloud.", nl: "**Type 1**-hypervisors draaien direct op de hardware: Hyper-V, VMware ESXi, Xen, en KVM (onderdeel van de Linux-kernel) [@popek1974; @kivity2007]. Gebruikt in datacenters en de cloud." },
         { en: "**Type 2** hypervisors are programs on a normal operating system: VirtualBox, VMware Workstation, Parallels, UTM.", nl: "**Type 2**-hypervisors zijn programma's op een gewoon besturingssysteem: VirtualBox, VMware Workstation, Parallels, UTM." },
       ],
     },
@@ -29,8 +29,8 @@ OS.topics.push({
       note: {
         kind: "careful",
         title: { en: "Emulated or not?", nl: "Nagebootst of niet?" },
-        en: "The devices of a VM (disk, network card, screen) are emulated or simplified by the hypervisor. The **processor** usually is not: modern CPUs have special support (Intel VT-x, AMD-V, ARM virtualisation) so the guest's instructions run directly, at almost full speed. Only for another kind of processor, like an x86 guest on an ARM Mac, must the whole CPU be emulated, which is much slower.",
-        nl: "De apparaten van een VM (schijf, netwerkkaart, scherm) worden door de hypervisor nagebootst of vereenvoudigd. De **processor** meestal niet: moderne processors hebben speciale ondersteuning (Intel VT-x, AMD-V, ARM-virtualisatie) zodat de instructies van de gast direct draaien, op bijna volle snelheid. Alleen voor een ander soort processor, zoals een x86-gast op een ARM-Mac, moet de hele processor worden nagebootst, en dat is veel trager.",
+        en: "The devices of a VM (disk, network card, screen) are emulated or simplified by the hypervisor. The **processor** usually is not: modern CPUs have special support (Intel VT-x, AMD-V, ARM virtualisation) so the guest's instructions run directly, at almost full speed [@intelsdm]. Only for another kind of processor, like an x86 guest on an ARM Mac, must the whole CPU be emulated, which is much slower.",
+        nl: "De apparaten van een VM (schijf, netwerkkaart, scherm) worden door de hypervisor nagebootst of vereenvoudigd. De **processor** meestal niet: moderne processors hebben speciale ondersteuning (Intel VT-x, AMD-V, ARM-virtualisatie) zodat de instructies van de gast direct draaien, op bijna volle snelheid [@intelsdm]. Alleen voor een ander soort processor, zoals een x86-gast op een ARM-Mac, moet de hele processor worden nagebootst, en dat is veel trager.",
       },
     },
 
@@ -43,15 +43,15 @@ OS.topics.push({
     },
     {
       list: [
-        { en: "**Namespaces**: its own list of processes (its app is PID 1), its own files (the *image*), its own network, its own host name. It cannot see what is outside.", nl: "**Namespaces**: een eigen lijst met processen (de app is PID 1), eigen bestanden (het *image*), een eigen netwerk, een eigen hostnaam. Het kan niet zien wat erbuiten is." },
-        { en: "**cgroups**: limits on how much processor time and memory it may use, so one container cannot slow down the rest.", nl: "**cgroups**: grenzen aan hoeveel processortijd en geheugen het mag gebruiken, zodat één container de rest niet kan vertragen." },
+        { en: "**Namespaces**: its own list of processes (its app is PID 1), its own files (the *image*), its own network, its own host name [@namespaces7]. It cannot see what is outside.", nl: "**Namespaces**: een eigen lijst met processen (de app is PID 1), eigen bestanden (het *image*), een eigen netwerk, een eigen hostnaam [@namespaces7]. Het kan niet zien wat erbuiten is." },
+        { en: "**cgroups**: limits on how much processor time and memory it may use, so one container cannot slow down the rest [@cgroups7].", nl: "**cgroups**: grenzen aan hoeveel processortijd en geheugen het mag gebruiken, zodat één container de rest niet kan vertragen [@cgroups7]." },
         { en: "The **image** contains only user space: the app and the libraries it needs. Often only a few tens of megabytes.", nl: "Het **image** bevat alleen gebruikersruimte: de app en de bibliotheken die hij nodig heeft. Vaak maar een paar tientallen megabytes." },
       ],
     },
     {
       note: {
-        en: "Namespaces and cgroups are features of the **Linux** kernel. So Linux containers need a Linux kernel. On Windows and macOS, Docker Desktop quietly starts a small **Linux virtual machine** (WSL 2 on Windows) and runs the containers inside it. (Windows also has its own Windows containers, for Windows programs.)",
-        nl: "Namespaces en cgroups zijn onderdelen van de **Linux**-kernel. Linux-containers hebben dus een Linux-kernel nodig. Op Windows en macOS start Docker Desktop stilletjes een kleine **Linux-virtuele machine** (WSL 2 op Windows) en draait de containers daarin. (Windows heeft ook eigen Windows-containers, voor Windows-programma's.)",
+        en: "Namespaces and cgroups are features of the **Linux** kernel. So Linux containers need a Linux kernel. On Windows and macOS, Docker Desktop quietly starts a small **Linux virtual machine** (WSL 2 on Windows) and runs the containers inside it [@wslcontainers]. (Windows also has its own Windows containers, for Windows programs.)",
+        nl: "Namespaces en cgroups zijn onderdelen van de **Linux**-kernel. Linux-containers hebben dus een Linux-kernel nodig. Op Windows en macOS start Docker Desktop stilletjes een kleine **Linux-virtuele machine** (WSL 2 op Windows) en draait de containers daarin [@wslcontainers]. (Windows heeft ook eigen Windows-containers, voor Windows-programma's.)",
       },
     },
 
@@ -84,8 +84,8 @@ OS.topics.push({
     {
       note: {
         kind: "think",
-        en: "Containers protect well against a misbehaving *program*: it cannot see or touch other containers or the host. But a bug in the shared *kernel* is a door into everything. That is why cloud providers often put containers of different customers in separate VMs: the best of both.",
-        nl: "Containers beschermen goed tegen een *programma* dat zich misdraagt: het kan andere containers en de gastheer niet zien of aanraken. Maar een fout in de gedeelde *kernel* is een deur naar alles. Daarom zetten cloudaanbieders containers van verschillende klanten vaak in aparte VM's: het beste van twee werelden.",
+        en: "Containers protect well against a misbehaving *program*: it cannot see or touch other containers or the host. But a bug in the shared *kernel* is a door into everything. That is why cloud providers often put containers of different customers in separate VMs: the best of both [@agache2020].",
+        nl: "Containers beschermen goed tegen een *programma* dat zich misdraagt: het kan andere containers en de gastheer niet zien of aanraken. Maar een fout in de gedeelde *kernel* is een deur naar alles. Daarom zetten cloudaanbieders containers van verschillende klanten vaak in aparte VM's: het beste van twee werelden [@agache2020].",
       },
     },
 

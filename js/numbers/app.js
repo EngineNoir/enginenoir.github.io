@@ -105,6 +105,7 @@ window.NB = window.NB || {};
     if (index < 0) return notFound();
     const c = NB.topics[index];
     document.title = `${NB.L(c.title)} · ${NB.t("courseTitle")} · EngineNoir`;
+    Cite.begin(); // number the sources of this topic from 1
     const headings = c.blocks.filter((b) => b.h);
     const prev = NB.topics[index - 1];
     const next = NB.topics[index + 1];
@@ -121,6 +122,7 @@ window.NB = window.NB || {};
         ? NB.el("nav", { class: "nb-toc", attrs: { "aria-label": NB.t("inThisTopic") } }, NB.el("p", { class: "nb-toc-title", text: NB.t("inThisTopic") }), NB.el("ol", null, headings.map((b) => NB.el("li", null, NB.el("a", { href: "#" + slug(b.h), text: NB.L(b.h).replace(/[*`]/g, "") })))))
         : null,
       NB.el("div", { class: "nb-body" }, c.blocks.map(block)),
+      Cite.list(),
       NB.el(
         "nav",
         { class: "nb-pager", attrs: { "aria-label": NB.t("topics") } },

@@ -8,8 +8,8 @@ NB.topics.push({
   title: { en: "Counting and place value", nl: "Tellen en plaatswaarde" },
   summary: { en: "What a base is, and why 10 is not special.", nl: "Wat een grondtal is, en waarom 10 niet bijzonder is." },
   intro: {
-    en: "We count in tens, probably because we have ten fingers. But the way we write numbers works just as well with two digits, sixteen digits, or any other number of digits. Computers use two.",
-    nl: "Wij tellen in tientallen, waarschijnlijk omdat we tien vingers hebben. Maar de manier waarop we getallen schrijven werkt net zo goed met twee cijfers, zestien cijfers of elk ander aantal. Computers gebruiken er twee.",
+    en: "We count in tens, probably because we have ten fingers [@ifrah2000]. But the way we write numbers works just as well with two digits, sixteen digits, or any other number of digits. Computers use two.",
+    nl: "Wij tellen in tientallen, waarschijnlijk omdat we tien vingers hebben [@ifrah2000]. Maar de manier waarop we getallen schrijven werkt net zo goed met twee cijfers, zestien cijfers of elk ander aantal. Computers gebruiken er twee.",
   },
   blocks: [
     { h: { en: "Digits and places", nl: "Cijfers en plaatsen" } },
@@ -57,8 +57,8 @@ NB.topics.push({
     },
     {
       note: {
-        en: "For bases above 10 we run out of digits, so we use letters: A = 10, B = 11, …, F = 15, and so on up to Z = 35. That is why this course goes up to base 36: 10 digits + 26 letters.",
-        nl: "Boven grondtal 10 hebben we te weinig cijfers, dus gebruiken we letters: A = 10, B = 11, …, F = 15, en zo verder tot Z = 35. Daarom gaat deze cursus tot grondtal 36: 10 cijfers + 26 letters.",
+        en: "For bases above 10 we run out of digits, so we use letters: A = 10, B = 11, …, F = 15, and so on up to Z = 35. That is why this course goes up to base 36: 10 digits + 26 letters [@pyint; @mdnparseint].",
+        nl: "Boven grondtal 10 hebben we te weinig cijfers, dus gebruiken we letters: A = 10, B = 11, …, F = 15, en zo verder tot Z = 35. Daarom gaat deze cursus tot grondtal 36: 10 cijfers + 26 letters [@pyint; @mdnparseint].",
       },
     },
     {
@@ -71,8 +71,8 @@ NB.topics.push({
     { h: { en: "Writing the base", nl: "Het grondtal opschrijven" } },
     {
       p: {
-        en: "Because `101` can mean three different numbers, we write the base as a small number at the bottom right: 101_2. In program code there is no room for that, so programming languages use a **prefix**:",
-        nl: "Omdat `101` drie verschillende getallen kan zijn, schrijven we het grondtal klein rechtsonder: 101_2. In programmacode is daar geen ruimte voor, dus programmeertalen gebruiken een **voorvoegsel**:",
+        en: "Because `101` can mean three different numbers, we write the base as a small number at the bottom right: 101_2. In program code there is no room for that, so programming languages use a **prefix** [@pylex]:",
+        nl: "Omdat `101` drie verschillende getallen kan zijn, schrijven we het grondtal klein rechtsonder: 101_2. In programmacode is daar geen ruimte voor, dus programmeertalen gebruiken een **voorvoegsel** [@pylex]:",
       },
     },
     {

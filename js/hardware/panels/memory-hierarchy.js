@@ -85,8 +85,8 @@
 
     container.innerHTML = `
       <p>${L(
-        "A CPU core can do a calculation in a fraction of a nanosecond, but fetching the numbers from RAM takes far longer. That is why computers stack several kinds of memory: tiny and very fast close to the core, huge and slow further away. The bars use a logarithmic scale: every step to the right is about 10× slower.",
-        "Een CPU-core doet een berekening in een fractie van een nanoseconde, maar de getallen uit het RAM halen duurt veel langer. Daarom stapelen computers verschillende soorten geheugen: piepklein en supersnel dicht bij de core, enorm en traag verder weg. De balken gebruiken een logaritmische schaal: elke stap naar rechts is ongeveer 10× trager."
+        "A CPU core can do a calculation in a fraction of a nanosecond, but fetching the numbers from RAM takes far longer. That is why computers stack several kinds of memory: tiny and very fast close to the core, huge and slow further away [@hennessy2019; @norvig]. The bars use a logarithmic scale: every step to the right is about 10× slower.",
+        "Een CPU-core doet een berekening in een fractie van een nanoseconde, maar de getallen uit het RAM halen duurt veel langer. Daarom stapelen computers verschillende soorten geheugen: piepklein en supersnel dicht bij de core, enorm en traag verder weg [@hennessy2019; @norvig]. De balken gebruiken een logaritmische schaal: elke stap naar rechts is ongeveer 10× trager."
       )}</p>
       <div class="mem-scroll">
         <table class="mem-table">
@@ -99,8 +99,8 @@
       </div>
       <h4 class="mem-sub">${L("Cache hits", "Cache-hits")}</h4>
       <p>${L(
-        "When the CPU needs data, it first looks in its cache. Found it: a <em>hit</em>, fast. Not there: a <em>miss</em>, and it waits for RAM. Programs tend to reuse the same data and read it in order, so caches hit surprisingly often. Slide to see what misses cost.",
-        "Als de CPU data nodig heeft, kijkt hij eerst in zijn cache. Gevonden: een <em>hit</em>, snel. Niet gevonden: een <em>miss</em>, en hij wacht op het RAM. Programma's gebruiken vaak dezelfde data opnieuw en lezen op volgorde, dus caches raken verrassend vaak. Schuif om te zien wat missers kosten."
+        "When the CPU needs data, it first looks in its cache. Found it: a <em>hit</em>, fast. Not there: a <em>miss</em>, and it waits for RAM. Programs tend to reuse the same data and read it in order, so caches hit surprisingly often [@denning2005]. Slide to see what misses cost.",
+        "Als de CPU data nodig heeft, kijkt hij eerst in zijn cache. Gevonden: een <em>hit</em>, snel. Niet gevonden: een <em>miss</em>, en hij wacht op het RAM. Programma's gebruiken vaak dezelfde data opnieuw en lezen op volgorde, dus caches raken verrassend vaak [@denning2005]. Schuif om te zien wat missers kosten."
       )}</p>
       <label class="mem-slider">${L("Hit rate", "Hit rate")} <input type="range" min="50" max="100" step="1" value="${hitRate}" data-mem="hit" /> <output>${hitRate}%</output></label>
       <p class="defrag-result">${L(

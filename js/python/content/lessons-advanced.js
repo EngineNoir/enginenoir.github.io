@@ -55,8 +55,8 @@ print(derde_macht)`
       {
         t: "p",
         text: L(
-          "Read `[x ** 3 for x in range(11)]` from the middle: *for every `x` in `range(11)`, put `x ** 3` in the list*. The part before `for` says **what** goes in the list.",
-          "Lees `[x ** 3 for x in range(11)]` vanuit het midden: *voor elke `x` in `range(11)`, zet `x ** 3` in de lijst*. Het deel vóór `for` zegt **wat** er in de lijst komt."
+          "Read `[x ** 3 for x in range(11)]` from the middle: *for every `x` in `range(11)`, put `x ** 3` in the list*. The part before `for` says **what** goes in the list [@pydatastructs].",
+          "Lees `[x ** 3 for x in range(11)]` vanuit het midden: *voor elke `x` in `range(11)`, zet `x ** 3` in de lijst*. Het deel vóór `for` zegt **wat** er in de lijst komt [@pydatastructs]."
         ),
       },
       { t: "h", id: "filter", text: L("Filtering with if", "Filteren met if") },
@@ -205,8 +205,8 @@ f.close()              # sluit het bestand`),
       {
         t: "p",
         text: L(
-          "`with` closes the file automatically at the end of the block, even when an error happens. Use it whenever the work with the file fits in one block.",
-          "`with` sluit het bestand automatisch aan het eind van het blok, ook als er een fout optreedt. Gebruik het altijd als het werk met het bestand in één blok past."
+          "`with` closes the file automatically at the end of the block, even when an error happens [@pyio]. Use it whenever the work with the file fits in one block.",
+          "`with` sluit het bestand automatisch aan het eind van het blok, ook als er een fout optreedt [@pyio]. Gebruik het altijd als het werk met het bestand in één blok past."
         ),
       },
       { t: "h", id: "write", text: L("Writing: \"a\" and \"w\"", "Schrijven: \"a\" en \"w\"") },
@@ -420,8 +420,8 @@ except Exception:
       {
         t: "p",
         text: L(
-          "Python runs the `try` block. As soon as an error happens, the rest of the `try` block is **skipped**, and Python looks for the first `except` that matches the kind of error. `except Exception:` catches every other error.",
-          "Python voert het `try`-blok uit. Zodra er een fout gebeurt, wordt de rest van het `try`-blok **overgeslagen**, en zoekt Python de eerste `except` die bij de soort fout past. `except Exception:` vangt elke andere fout op."
+          "Python runs the `try` block. As soon as an error happens, the rest of the `try` block is **skipped**, and Python looks for the first `except` that matches the kind of error [@pyerrors]. `except Exception:` catches every other error.",
+          "Python voert het `try`-blok uit. Zodra er een fout gebeurt, wordt de rest van het `try`-blok **overgeslagen**, en zoekt Python de eerste `except` die bij de soort fout past [@pyerrors]. `except Exception:` vangt elke andere fout op."
         ),
       },
       { t: "h", id: "else", text: L("else and finally", "else en finally") },
@@ -445,8 +445,8 @@ finally:
     print("klaar")`),
         tag: "except-else",
         explain: L(
-          "`else` after `except` runs only when the `try` had **no** error. `finally` always runs, error or not, and is used for clean-up. So `else` is *not* a catch-all for other errors: use `except Exception:` for that.",
-          "`else` na `except` draait alleen als de `try` **geen** fout had. `finally` draait altijd, fout of niet, en wordt gebruikt om op te ruimen. `else` is dus *geen* vangnet voor andere fouten: daarvoor gebruik je `except Exception:`."
+          "`else` after `except` runs only when the `try` had **no** error. `finally` always runs, error or not, and is used for clean-up [@pyerrors]. So `else` is *not* a catch-all for other errors: use `except Exception:` for that.",
+          "`else` na `except` draait alleen als de `try` **geen** fout had. `finally` draait altijd, fout of niet, en wordt gebruikt om op te ruimen [@pyerrors]. `else` is dus *geen* vangnet voor andere fouten: daarvoor gebruik je `except Exception:`."
         ),
       },
       {
@@ -680,8 +680,8 @@ print(a.waarde, b.waarde)`),
       {
         t: "p",
         text: L(
-          "Functions inside a class are called **methods**. Their first parameter is always `self`: the object the method is called on. In `player.attack(vampire)`, `self` is `player` and `target` is `vampire`.",
-          "Functies binnen een klasse heten **methodes**. Hun eerste parameter is altijd `self`: het object waarop de methode wordt aangeroepen. Bij `speler.aanvallen(vampier)` is `self` de `speler` en `doelwit` de `vampier`."
+          "Functions inside a class are called **methods**. Their first parameter is always `self`: the object the method is called on [@pyclasses]. In `player.attack(vampire)`, `self` is `player` and `target` is `vampire`.",
+          "Functies binnen een klasse heten **methodes**. Hun eerste parameter is altijd `self`: het object waarop de methode wordt aangeroepen [@pyclasses]. Bij `speler.aanvallen(vampier)` is `self` de `speler` en `doelwit` de `vampier`."
         ),
       },
       {

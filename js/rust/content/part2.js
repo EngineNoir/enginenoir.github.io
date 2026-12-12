@@ -15,7 +15,7 @@ Course.lessons = Course.lessons || [];
     book: "4",
     title: "Ownership, borrowing and slices",
     summary: "The idea that makes Rust Rust: who owns a value, moves, references and the borrow rules.",
-    intro: "Rust has no garbage collector, and you never call `free`. Instead every value has one **owner**, and the value is cleaned up when its owner goes out of scope. The compiler checks a few simple rules about owners and references, and with them it prevents use-after-free, double frees and data races before your program runs.",
+    intro: "Rust has no garbage collector, and you never call `free` [@rb_own]. Instead every value has one **owner**, and the value is cleaned up when its owner goes out of scope. The compiler checks a few simple rules about owners and references, and with them it prevents use-after-free, double frees and data races before your program runs.",
     goals: [
       "state the three ownership rules",
       "explain stack and heap, and why `String` moves but `i32` is copied",
@@ -85,7 +85,7 @@ fn main() {
       },
 
       { t: "h", id: "references", text: "References and borrowing" },
-      { t: "p", text: "Moving values in and out of every function would be tiring. A **reference** `&s` lets a function *borrow* the value: it can read it, but it doesn't own it, so nothing is dropped when the function ends." },
+      { t: "p", text: "Moving values in and out of every function would be tiring. A **reference** `&s` lets a function *borrow* the value: it can read it, but it doesn't own it, so nothing is dropped when the function ends [@rb_borrow]." },
       { t: "code", id: "ex-borrow", title: "Borrowing", code: C`fn length(s: &String) -> usize {
     s.len()
 }
@@ -106,7 +106,7 @@ fn main() {
     let r1 = &mut s;
     let r2 = &mut s;
     println!("{r1}, {r2}");
-}`, after: "Two mutable references to the same data at once could be used to change it from two places: in threaded code that is a *data race*. Rust refuses it at compile time." },
+}`, after: "Two mutable references to the same data at once could be used to change it from two places: in threaded code that is a *data race*. Rust refuses it at compile time [@rb_borrow]." },
       { t: "p", text: "A reference's borrow lasts until its **last use**, not until the end of the block (this is called *non-lexical lifetimes*). So the next program is fine: the shared borrows end before the mutable one starts." },
       { t: "code", id: "ex-nll", title: "Borrows end at their last use", code: C`fn main() {
     let mut s = String::from("hi");
@@ -196,7 +196,7 @@ fn main() {
     println!("{}", &s[0..2]);
 }`,
         options: ["5\nh\nhé", "6\nh\nhé", "6\nh\nthen it panics", "It does not compile"],
-        explain: "Slice ranges count **bytes**, and `é` takes two bytes in UTF-8: the string has 6 bytes. `[0..1]` is `h`, but `[0..2]` would cut `é` in half, so it panics: *byte index 2 is not a char boundary*.",
+        explain: "Slice ranges count **bytes**, and `é` takes two bytes in UTF-8: the string has 6 bytes [@rb_strings]. `[0..1]` is `h`, but `[0..2]` would cut `é` in half, so it panics: *byte index 2 is not a char boundary*.",
         tag: "str-bytes",
       },
       {
@@ -416,7 +416,7 @@ fn main() {
     println!("{} {}", r.area(), r.can_hold(&s));
     r.grow(5);
     println!("{r:?}");
-}`, after: "A **method** has `self` as its first parameter: `&self` reads, `&mut self` changes, and plain `self` takes ownership (used for methods that turn the value into something else). A function in `impl` without `self` is an **associated function**, called with `::`; `new` and `square` are typical. `Self` is the type the `impl` is for." },
+}`, after: "A **method** has `self` as its first parameter: `&self` reads, `&mut self` changes, and plain `self` takes ownership (used for methods that turn the value into something else) [@rb_methods]. A function in `impl` without `self` is an **associated function**, called with `::`; `new` and `square` are typical. `Self` is the type the `impl` is for." },
       { t: "p", text: "When you call `r.area()`, Rust adds the `&`, `&mut` or `*` that the method needs (*automatic referencing*). That is why there is no `->` operator in Rust." },
       {
         t: "predict",
@@ -668,7 +668,7 @@ fn main() {
 }`, after: "Each variant can hold nothing, named fields, or unnamed fields. All of them are values of one type, `Message`, so they fit in one array and one function can take any of them. Enums can have methods, just like structs." },
 
       { t: "h", id: "option", text: "Option instead of null" },
-      { t: "p", text: "Rust has no `null`. A value that might be missing has the type **`Option<T>`**: either `Some(value)` or `None`. Because `Option<i32>` and `i32` are different types, you can't forget the missing case: the compiler makes you handle it before you get the number out." },
+      { t: "p", text: "Rust has no `null` [@rb_enums]. A value that might be missing has the type **`Option<T>`**: either `Some(value)` or `None`. Because `Option<i32>` and `i32` are different types, you can't forget the missing case: the compiler makes you handle it before you get the number out." },
       { t: "code", id: "ex-option", title: "Working with Option", code: C`fn find(names: &[&str], wanted: &str) -> Option<usize> {
     for (i, name) in names.iter().enumerate() {
         if *name == wanted {

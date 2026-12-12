@@ -119,6 +119,7 @@ window.Course = window.Course || {};
     const part = Course.partOf(lesson);
     const status = Course.lessonStatus()[lesson.id];
 
+    Cite.begin();
     Course.fill(view,
       el("header", { class: "py-lesson-head" },
         el("p", { class: "label", text: `Lesson ${i + 1}${part ? " · " + part.title : ""}${bookLabel(lesson)}` }),
@@ -128,6 +129,7 @@ window.Course = window.Course || {};
         el("nav", { class: "py-toc", "aria-label": "Sections" }, el("p", { class: "py-panel-title", text: "In this lesson" }),
           el("ol", null, sections.map((s) => el("li", null, el("a", { href: `#/lesson/${lesson.id}/${s.id}` }, Course.rich(s.text))))))),
       el("div", { class: "py-lesson-body" }, lesson.blocks.map((b) => renderBlock(b, lesson))),
+      Cite.list(),
       el("footer", { class: "py-lesson-foot" },
         el("p", { class: "py-lesson-summary" }, "This lesson: ", Course.statusChip(status.status), status.items ? ` ${status.why}. ` : " ", el("a", { href: "#/feedback", text: "See your feedback" })),
         el("div", { class: "py-pager" },
@@ -168,6 +170,7 @@ window.Course = window.Course || {};
       chosen.push(q);
     }
     const stamp = Date.now().toString(36);
+    Cite.begin();
     Course.fill(view,
       el("header", { class: "py-lesson-head" },
         el("p", { class: "label", text: "Practice" }),
@@ -181,7 +184,8 @@ window.Course = window.Course || {};
         return el("div", { class: "cr-review-item" },
           Course.widgets[q.block.t === "quiz" ? "quiz" : q.block.t](q.block, { lesson: q.lesson, key: `review:${stamp}:${q.block.t === "quiz" ? q.key.replace(/\/\d+$/, "") : q.key}` }),
           el("p", { class: "py-muted cr-from" }, "From ", el("a", { href: `#/lesson/${q.lesson.id}${section ? "/" + section.id : ""}` }, Course.plain(q.lesson.title), section ? ": " + Course.plain(section.text) : "")));
-      }));
+      }),
+      Cite.list());
   };
 
   /* ------------------------------------------------------------ projects */

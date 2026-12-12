@@ -21,7 +21,7 @@ Course.lessons = Course.lessons || [];
     book: "extra",
     title: "Rust for WebAssembly: the raw way",
     summary: "Compile Rust to a `.wasm` module, call it from JavaScript, call JavaScript from Rust, and pass strings through linear memory.",
-    intro: "**WebAssembly** (Wasm) is a compact binary format that browsers (and servers) run at nearly native speed, in the same sandbox as JavaScript. Rust is one of the best languages to write it in: no garbage collector to ship, small output, and the same safety. This lesson does everything by hand, so you see what tools like wasm-bindgen (next lesson) do for you.",
+    intro: "**WebAssembly** (Wasm) is a compact binary format that browsers (and servers) run at nearly native speed, in the same sandbox as JavaScript [@haas2017]. Rust is one of the best languages to write it in: no garbage collector to ship, small output, and the same safety. This lesson does everything by hand, so you see what tools like wasm-bindgen (next lesson) do for you.",
     goals: [
       "describe what a Wasm module is: functions, linear memory, imports and exports, four number types",
       "build a `cdylib` for `wasm32-unknown-unknown` and export functions with `#[unsafe(no_mangle)] pub extern \"C\"`",
@@ -38,12 +38,12 @@ Course.lessons = Course.lessons || [];
     blocks: [
       { t: "h", id: "what", text: "What WebAssembly is" },
       { t: "list", items: [
-        "A **module** is a `.wasm` file with functions in a low-level instruction set for a *stack machine*. The browser compiles it to machine code when it loads.",
-        "Wasm knows only **numbers**: `i32`, `i64`, `f32` and `f64` (plus vector and reference types). Strings, structs and arrays don't exist at the boundary.",
-        "A module has one **linear memory**: a big, growable array of bytes. Rust's stack and heap live in it. JavaScript can read and write it as an `ArrayBuffer`.",
-        "A module **exports** functions (and its memory) and **imports** functions that the host (JavaScript) provides. It can do nothing else: no files, no network, no DOM, unless the host hands in a function for it.",
+        "A **module** is a `.wasm` file with functions in a low-level instruction set for a *stack machine* [@wasmspec]. The browser compiles it to machine code when it loads.",
+        "Wasm knows only **numbers**: `i32`, `i64`, `f32` and `f64` (plus vector and reference types) [@wasmspec]. Strings, structs and arrays don't exist at the boundary.",
+        "A module has one **linear memory**: a big, growable array of bytes [@wasmspec]. Rust's stack and heap live in it. JavaScript can read and write it as an `ArrayBuffer`.",
+        "A module **exports** functions (and its memory) and **imports** functions that the host (JavaScript) provides [@wasmspec]. It can do nothing else: no files, no network, no DOM, unless the host hands in a function for it.",
       ] },
-      { t: "note", kind: "deeper", text: "Rust has several Wasm targets. `wasm32-unknown-unknown` assumes nothing about the host: that's the one for browsers. `wasm32-wasip1` and `wasm32-wasip2` target **WASI**, a standard system interface for running Wasm outside the browser (with runtimes like Wasmtime), where `println!` and files work." },
+      { t: "note", kind: "deeper", text: "Rust has several Wasm targets [@rustcplatforms]. `wasm32-unknown-unknown` assumes nothing about the host: that's the one for browsers. `wasm32-wasip1` and `wasm32-wasip2` target **WASI**, a standard system interface for running Wasm outside the browser (with runtimes like Wasmtime), where `println!` and files work." },
 
       { t: "h", id: "first", text: "A first module" },
       { t: "code", id: "ex-setup", title: "Set up the project", lang: "shell", run: false, code: C`$ rustup target add wasm32-unknown-unknown
@@ -71,7 +71,7 @@ const { add, fib } = instance.exports;
 console.log(add(2, 3));
 console.log(fib(90));
 console.log(typeof fib(90));`, after: "`instantiateStreaming` compiles the module while it downloads and creates an *instance*; its `exports` holds the functions. An `i32` becomes a JavaScript number, but a Rust `u64` becomes an `i64` in Wasm, and JavaScript gets a **BigInt** (printed with an `n`), because a normal JavaScript number can't hold every 64-bit integer exactly. (The outputs of the WebAssembly examples were recorded with Node.js, which runs the same JavaScript; a browser console shows the same values, sometimes formatted a little differently.)" },
-      { t: "note", kind: "warn", title: "Serve it over HTTP", text: "Browsers won't load a `.wasm` file from a `file://` page, and `instantiateStreaming` needs the server to send it with the type `application/wasm`. Use any local web server, for example `python3 -m http.server` in the folder with your `index.html`, and open `http://localhost:8000`. The script must be a module (`<script type=\"module\">`) to use `await` at the top level." },
+      { t: "note", kind: "warn", title: "Serve it over HTTP", text: "Browsers won't load a `.wasm` file from a `file://` page, and `instantiateStreaming` needs the server to send it with the type `application/wasm` [@mdnwasm]. Use any local web server, for example `python3 -m http.server` in the folder with your `index.html`, and open `http://localhost:8000`. The script must be a module (`<script type=\"module\">`) to use `await` at the top level." },
       {
         t: "predict",
         id: "pr-wrap",
@@ -182,7 +182,7 @@ function callShout(text) {
 console.log(callShout("hello wasm"));
 console.log(callShout("straße"));
 console.log(memory.buffer.byteLength / 65536, "pages of memory");`, after: "`memory` is exported automatically. `new Uint8Array(memory.buffer, ptr, len)` is a **view** of a piece of it: writing to the view writes into Wasm memory. `alloc`/`dealloc` let JavaScript borrow heap space from Rust's allocator; `mem::forget` stops Rust from freeing the buffer when `alloc` returns. Memory grows in **pages** of 64 KiB. (`ß` becomes `SS` in capitals, which is why the output buffer must be bigger than the input.)" },
-      { t: "note", kind: "warn", title: "Views go stale when memory grows", text: "When the module needs more memory, it grows, and the old `ArrayBuffer` is **detached**: every view on it becomes empty. Create views right before you use them (as `callShout` does), never keep one across a call into Wasm that might allocate." },
+      { t: "note", kind: "warn", title: "Views go stale when memory grows", text: "When the module needs more memory, it grows, and the old `ArrayBuffer` is **detached**: every view on it becomes empty [@mdnmemory]. Create views right before you use them (as `callShout` does), never keep one across a call into Wasm that might allocate." },
       {
         t: "bug",
         id: "bug-view",
@@ -225,7 +225,7 @@ lto = true          # remove unused code across crates
 codegen-units = 1
 panic = "abort"     # no unwinding code
 strip = true        # no symbol names` },
-      { t: "p", text: "Smaller modules download and start faster. Besides these settings: avoid pulling in formatting (`format!`, `{:?}`) and big crates, and run **`wasm-opt -Oz`** from the Binaryen tools on the result. A module like `add` above then shrinks to a few hundred bytes. Measure before you optimise for speed: calling across the boundary costs a little, so do a lot of work per call (a whole image, not one pixel)." },
+      { t: "p", text: "Smaller modules download and start faster. Besides these settings: avoid pulling in formatting (`format!`, `{:?}`) and big crates, and run **`wasm-opt -Oz`** from the Binaryen tools on the result [@binaryen]. A module like `add` above then shrinks to a few hundred bytes. Measure before you optimise for speed: calling across the boundary costs a little, so do a lot of work per call (a whole image, not one pixel)." },
       {
         t: "predict",
         id: "pr-overflow-debug",
@@ -308,7 +308,7 @@ pub unsafe extern "C" fn stats(ptr: *const f64, len: usize, out: *mut f64) {
     book: "extra",
     title: "WebAssembly with wasm-bindgen and wasm-pack",
     summary: "Let wasm-bindgen write the glue: strings, structs and errors across the boundary, JavaScript and DOM APIs from Rust, and a Game of Life.",
-    intro: "Passing a string by hand took an allocator, two views and a decoder. **wasm-bindgen** generates all of that for you: you mark Rust items with `#[wasm_bindgen]`, and it writes a JavaScript module with nice functions and classes around your Wasm. **wasm-pack** builds everything into a package for the web or npm.",
+    intro: "Passing a string by hand took an allocator, two views and a decoder. **wasm-bindgen** generates all of that for you: you mark Rust items with `#[wasm_bindgen]`, and it writes a JavaScript module with nice functions and classes around your Wasm [@wasmbindgen]. **wasm-pack** builds everything into a package for the web or npm.",
     goals: [
       "set up a project with wasm-bindgen and build it with wasm-pack",
       "export functions that take and return `String`, `&str`, `Vec`, `Option` and `Result`",

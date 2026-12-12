@@ -20,15 +20,15 @@ OS.topics.push({
           [{ en: "Made by", nl: "Gemaakt door" }, { en: "Thousands of volunteers and companies; Ubuntu is one *distribution* of it", nl: "Duizenden vrijwilligers en bedrijven; Ubuntu is één *distributie* ervan" }, "Microsoft", "Apple"],
           [{ en: "Kernel", nl: "Kernel" }, "Linux", "Windows NT", "XNU (Darwin)"],
           [{ en: "Source code", nl: "Broncode" }, { en: "Open: anyone may read and change it", nl: "Open: iedereen mag hem lezen en aanpassen" }, { en: "Closed", nl: "Gesloten" }, { en: "Kernel open, the rest closed", nl: "Kernel open, de rest gesloten" }],
-          [{ en: "Runs on", nl: "Draait op" }, { en: "Almost anything: servers, phones (Android), cars, PCs", nl: "Bijna alles: servers, telefoons (Android), auto's, pc's" }, { en: "PCs and laptops of many brands", nl: "Pc's en laptops van veel merken" }, { en: "Only Apple's own Macs", nl: "Alleen Apples eigen Macs" }],
+          [{ en: "Runs on", nl: "Draait op" }, { en: "Almost anything: servers, phones (Android), cars, PCs [@androidkernel]", nl: "Bijna alles: servers, telefoons (Android), auto's, pc's [@androidkernel]" }, { en: "PCs and laptops of many brands", nl: "Pc's en laptops van veel merken" }, { en: "Only Apple's own Macs", nl: "Alleen Apples eigen Macs" }],
           [{ en: "Family", nl: "Familie" }, { en: "Unix-like", nl: "Unix-achtig" }, { en: "Its own (from VMS and DOS)", nl: "Eigen familie (van VMS en DOS)" }, { en: "Unix (certified)", nl: "Unix (gecertificeerd)" }],
         ],
       },
     },
     {
       note: {
-        en: "Linux and macOS are cousins: both come from the Unix world of the 1970s. That is why their terminals look so alike. Windows grew up separately, which is why so many things are different there.",
-        nl: "Linux en macOS zijn neven: allebei komen ze uit de Unix-wereld van de jaren zeventig. Daarom lijken hun terminals zo op elkaar. Windows groeide apart op, en daarom is daar zoveel anders.",
+        en: "Linux and macOS are cousins: both come from the Unix world of the 1970s [@ritchie1974; @applekernel]. That is why their terminals look so alike. Windows grew up separately, which is why so many things are different there.",
+        nl: "Linux en macOS zijn neven: allebei komen ze uit de Unix-wereld van de jaren zeventig [@ritchie1974; @applekernel]. Daarom lijken hun terminals zo op elkaar. Windows groeide apart op, en daarom is daar zoveel anders.",
       },
     },
 
@@ -69,7 +69,7 @@ OS.topics.push({
           [{ en: "Path of your Documents", nl: "Pad van je Documenten" }, "`/home/student/Documents`", "`C:\\Users\\student\\Documents`", "`/Users/student/Documents`"],
           [{ en: "Separator", nl: "Scheidingsteken" }, "`/`", "`\\`", "`/`"],
           [{ en: "Top of the tree", nl: "Bovenkant van de boom" }, { en: "One root: `/`", nl: "Eén wortel: `/`" }, { en: "One tree per drive: `C:\\`, `D:\\`", nl: "Eén boom per station: `C:\\`, `D:\\`" }, { en: "One root: `/`; other disks under `/Volumes`", nl: "Eén wortel: `/`; andere schijven onder `/Volumes`" }],
-          [{ en: "Capitals in names", nl: "Hoofdletters in namen" }, { en: "Matter: `Notes.txt` and `notes.txt` are two files", nl: "Tellen mee: `Notes.txt` en `notes.txt` zijn twee bestanden" }, { en: "Do not matter", nl: "Tellen niet mee" }, { en: "Do not matter (by default)", nl: "Tellen niet mee (standaard)" }],
+          [{ en: "Capitals in names", nl: "Hoofdletters in namen" }, { en: "Matter: `Notes.txt` and `notes.txt` are two files [@wslcase]", nl: "Tellen mee: `Notes.txt` en `notes.txt` zijn twee bestanden [@wslcase]" }, { en: "Do not matter", nl: "Tellen niet mee" }, { en: "Do not matter (by default)", nl: "Tellen niet mee (standaard)" }],
           [{ en: "Hidden files", nl: "Verborgen bestanden" }, { en: "Name starts with a dot: `.bashrc`", nl: "Naam begint met een punt: `.bashrc`" }, { en: "A *hidden* mark on the file", nl: "Een *verborgen*-kenmerk op het bestand" }, { en: "A dot, or a hidden mark", nl: "Een punt, of een verborgen-kenmerk" }],
           [{ en: "End of a line in a text file", nl: "Einde van een regel in een tekstbestand" }, "LF", "CR LF", "LF"],
           [{ en: "Programs", nl: "Programma's" }, { en: "ELF files, often without extension", nl: "ELF-bestanden, vaak zonder extensie" }, { en: "`.exe` files (PE format)", nl: "`.exe`-bestanden (PE-formaat)" }, { en: "`.app` folders with a Mach-O file inside", nl: "`.app`-mappen met een Mach-O-bestand erin" }],
@@ -97,7 +97,7 @@ OS.topics.push({
           q: { en: "On which system are `Report.txt` and `report.txt` two different files?", nl: "Op welk systeem zijn `Report.txt` en `report.txt` twee verschillende bestanden?" },
           options: ["Linux", "Windows", "macOS"],
           answer: 0,
-          explain: { en: "Linux file systems are case sensitive. Windows and macOS keep the capitals you type, but ignore them when looking a name up.", nl: "Bestandssystemen van Linux letten op hoofdletters. Windows en macOS bewaren de hoofdletters die je typt, maar negeren ze bij het opzoeken." },
+          explain: { en: "Linux file systems are case sensitive [@wslcase]. Windows and macOS keep the capitals you type, but ignore them when looking a name up.", nl: "Bestandssystemen van Linux letten op hoofdletters [@wslcase]. Windows en macOS bewaren de hoofdletters die je typt, maar negeren ze bij het opzoeken." },
         },
         {
           q: { en: "Why do the terminals of Linux and macOS look so alike?", nl: "Waarom lijken de terminals van Linux en macOS zo op elkaar?" },

@@ -15,7 +15,7 @@ Course.lessons = Course.lessons || [];
     book: "7",
     title: "Packages, crates and modules",
     summary: "Split a project into modules and files, control what is public, and bring names in with `use`.",
-    intro: "As a program grows, you group related code and hide details. Rust's **module system** has a few parts: *packages* (a `Cargo.toml`), *crates* (a library or a program), *modules* (namespaces inside a crate) and *paths* (how you name an item).",
+    intro: "As a program grows, you group related code and hide details. Rust's **module system** has a few parts: *packages* (a `Cargo.toml`), *crates* (a library or a program), *modules* (namespaces inside a crate) and *paths* (how you name an item) [@rb_modules].",
     goals: [
       "tell a package, a binary crate and a library crate apart",
       "declare modules inline and in files (`mod x;` → `x.rs`)",
@@ -32,7 +32,7 @@ Course.lessons = Course.lessons || [];
       { t: "h", id: "crates", text: "Packages and crates" },
       { t: "list", items: [
         "A **crate** is the unit the compiler works on: either a **binary crate** (a program with `main`) or a **library crate** (code for other crates, no `main`).",
-        "A **package** is a folder with a `Cargo.toml` that builds one or more crates: at most one library and any number of binaries.",
+        "A **package** is a folder with a `Cargo.toml` that builds one or more crates: at most one library and any number of binaries [@rb_modules].",
         "By convention `src/main.rs` is the root of the binary crate and `src/lib.rs` the root of the library crate, both named after the package. More binaries go in `src/bin/`.",
       ] },
       { t: "code", id: "ex-tree", title: "A package with a library and a program", lang: "text", run: false, code: C`restaurant/
@@ -304,7 +304,7 @@ fn main() {
 }`, after: "A `Vec` holds one type. An enum is one type with several shapes, so a vector of enums can hold a mix, and `match` makes sure you handle each shape. (When you don't know the types in advance, use trait objects: lesson 18.)" },
 
       { t: "h", id: "strings", text: "Strings" },
-      { t: "p", text: "`String` is a growable, owned, **UTF-8** encoded text; `&str` is a borrowed slice of UTF-8 text. Many functions take `&str` and give back `String`." },
+      { t: "p", text: "`String` is a growable, owned, **UTF-8** encoded text; `&str` is a borrowed slice of UTF-8 text [@rb_strings; @stdstring]. Many functions take `&str` and give back `String`." },
       { t: "code", id: "ex-string", title: "Building strings", code: C`fn main() {
     let mut s = String::from("foo");
     s.push_str("bar");
@@ -517,7 +517,7 @@ fn mode(v: &[i32]) -> Option<i32> {
     book: "9",
     title: "Error handling: panic!, Result and ?",
     summary: "Unrecoverable panics, recoverable `Result`s, the `?` operator, and when to use which.",
-    intro: "Rust splits errors in two. A **panic** means a bug: something that should never happen did, and the program stops. A **`Result`** means something that can go wrong in normal use (a missing file, bad input): the caller gets to decide what to do. There are no exceptions.",
+    intro: "Rust splits errors in two [@rb_errors]. A **panic** means a bug: something that should never happen did, and the program stops. A **`Result`** means something that can go wrong in normal use (a missing file, bad input): the caller gets to decide what to do. There are no exceptions.",
     goals: [
       "explain what a panic does and when it is the right choice",
       "handle a `Result` with `match`, `unwrap_or_else`, `expect` and `?`",
@@ -539,8 +539,8 @@ fn mode(v: &[i32]) -> Option<i32> {
         panic!("need at least 5 items, got {}", v.len());
     }
     println!("after");
-}`, after: "`panic!` prints a message with the place in the code, *unwinds* the stack (dropping every value on the way) and stops the thread. Set `RUST_BACKTRACE=1` to see the chain of calls that led there. Panics also come from the standard library: an index out of bounds, `unwrap` on `None`, an integer overflow in a debug build." },
-      { t: "note", kind: "deeper", text: "In `Cargo.toml` you can choose `panic = 'abort'` in a `[profile.release]` section: the program then stops at once without unwinding, which makes it a bit smaller. You'll see this again with WebAssembly." },
+}`, after: "`panic!` prints a message with the place in the code, *unwinds* the stack (dropping every value on the way) and stops the thread [@rb_errors]. Set `RUST_BACKTRACE=1` to see the chain of calls that led there. Panics also come from the standard library: an index out of bounds, `unwrap` on `None`, an integer overflow in a debug build." },
+      { t: "note", kind: "deeper", text: "In `Cargo.toml` you can choose `panic = 'abort'` in a `[profile.release]` section: the program then stops at once without unwinding, which makes it a bit smaller [@cargoprofiles]. You'll see this again with WebAssembly." },
 
       { t: "h", id: "result", text: "Recoverable errors with Result" },
       { t: "code", id: "ex-result", title: "Matching on a Result", code: C`use std::fs::File;

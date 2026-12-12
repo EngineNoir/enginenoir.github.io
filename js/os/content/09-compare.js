@@ -55,8 +55,8 @@ OS.topics.push({
     { h: { en: "Terminal: three dialects", nl: "Terminal: drie dialecten" } },
     {
       p: {
-        en: "bash (Linux) and zsh (macOS) are almost the same. PowerShell uses long names in the form *Verb-Noun* (`Get-ChildItem`), but knows many short Unix names as **aliases** (`ls`, `cd`, `cat`). Watch out: an alias only looks the same. `ls -a` does not work in PowerShell, because its options are different (`ls -Force`).",
-        nl: "bash (Linux) en zsh (macOS) zijn bijna hetzelfde. PowerShell gebruikt lange namen in de vorm *Werkwoord-Zelfstandignaamwoord* (`Get-ChildItem`), maar kent veel korte Unix-namen als **alias** (`ls`, `cd`, `cat`). Let op: een alias lijkt alleen hetzelfde. `ls -a` werkt niet in PowerShell, omdat de opties anders zijn (`ls -Force`).",
+        en: "bash (Linux) and zsh (macOS) are almost the same. PowerShell uses long names in the form *Verb-Noun* (`Get-ChildItem`), but knows many short Unix names as **aliases** (`ls`, `cd`, `cat`) [@psaliases]. Watch out: an alias only looks the same. `ls -a` does not work in PowerShell, because its options are different (`ls -Force`).",
+        nl: "bash (Linux) en zsh (macOS) zijn bijna hetzelfde. PowerShell gebruikt lange namen in de vorm *Werkwoord-Zelfstandignaamwoord* (`Get-ChildItem`), maar kent veel korte Unix-namen als **alias** (`ls`, `cd`, `cat`) [@psaliases]. Let op: een alias lijkt alleen hetzelfde. `ls -a` werkt niet in PowerShell, omdat de opties anders zijn (`ls -Force`).",
       },
     },
     {

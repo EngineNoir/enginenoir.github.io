@@ -91,7 +91,7 @@ print(Point(1, 2) == Point(1, 2))
 print({Point(1, 2)})`,
         options: ["True\n{<__main__.Point object>}", "True\nTypeError: unhashable type: 'Point'", "False\nTypeError: unhashable type: 'Point'", "True\nset()"],
         tag: "eq-hash",
-        explain: "Defining `__eq__` sets `__hash__` to `None`: equal objects must have equal hashes, and Python can't guess one for you. Add `def __hash__(self): return hash((self.x, self.y))` (and keep `x` and `y` from changing).",
+        explain: "Defining `__eq__` sets `__hash__` to `None`: equal objects must have equal hashes, and Python can't guess one for you [@pydatamodel]. Add `def __hash__(self): return hash((self.x, self.y))` (and keep `x` and `y` from changing).",
       },
       {
         t: "code",
@@ -229,13 +229,13 @@ print(Version(1, 2) == Version(1, 2), len({Version(1), Version(1)}))
 o = Order("ada")
 o.items.append("tea")
 print(o, Order("bob"))`,
-        after: "`@dataclass` writes `__init__`, `__repr__` and `__eq__` from the annotated fields. `order=True` adds `<` and friends (comparing fields in order), `frozen=True` makes instances immutable and hashable.",
+        after: "`@dataclass` writes `__init__`, `__repr__` and `__eq__` from the annotated fields [@pydataclasses]. `order=True` adds `<` and friends (comparing fields in order), `frozen=True` makes instances immutable and hashable.",
       },
       {
         t: "note",
         kind: "deeper",
         title: "__slots__",
-        text: "Normally every instance has a dict `__dict__` for its attributes. `__slots__ = ('x', 'y')` in the class replaces it with fixed places: instances take less memory and can't get other attributes by a typo. Worth it when you make millions of small objects; `@dataclass(slots=True)` does it for you.",
+        text: "Normally every instance has a dict `__dict__` for its attributes. `__slots__ = ('x', 'y')` in the class replaces it with fixed places: instances take less memory and can't get other attributes by a typo [@pydatamodel]. Worth it when you make millions of small objects; `@dataclass(slots=True)` does it for you.",
       },
       {
         t: "quiz",
@@ -440,7 +440,7 @@ print(isinstance(d, Animal), issubclass(Dog, Animal))`,
         after: "`describe` is defined in `Animal`, but `self.speak()` finds the method of the actual object: `Dog.speak`. That is what makes overriding useful.",
       },
       { t: "h", id: "mro", text: "The method resolution order" },
-      { t: "p", text: "With several base classes, Python puts all classes in one line: the **MRO** (method resolution order), made with the *C3* algorithm. A child always comes before its parents, and the parents keep the order in which you listed them. An attribute is looked up along that line." },
+      { t: "p", text: "With several base classes, Python puts all classes in one line: the **MRO** (method resolution order), made with the *C3* algorithm [@pymro; @barrett1996]. A child always comes before its parents, and the parents keep the order in which you listed them. An attribute is looked up along that line." },
       {
         t: "code",
         id: "ex-mro",
@@ -570,7 +570,7 @@ Storage()`,
         after: "A class with abstract methods can't be instantiated; a subclass can, once it has implemented all of them. The base class documents (and enforces) what every implementation must have.",
       },
       { t: "h", id: "duck", text: "Duck typing, protocols and composition" },
-      { t: "p", text: "*If it walks like a duck and quacks like a duck…* Python code usually doesn't check the type of an object, only that it has the methods it needs. `typing.Protocol` describes such a set of methods for type checkers, without any inheritance." },
+      { t: "p", text: "*If it walks like a duck and quacks like a duck…* Python code usually doesn't check the type of an object, only that it has the methods it needs. `typing.Protocol` describes such a set of methods for type checkers, without any inheritance [@pep544; @pyglossary]." },
       {
         t: "code",
         id: "ex-protocol",
@@ -791,7 +791,7 @@ for name, value in [("&", a & b), ("|", a | b), ("^", a ^ b)]:
 
 print(3 << 4, 200 >> 3, -9 >> 1)
 print(~5, ~5 & 0xFF, f"{~5 & 0xFF:08b}")`,
-        after: "Python's integers have no fixed size, so there is no *last bit* for `~` to stop at. It is defined as `~x == -x - 1` (which matches two's complement with endless leading bits). Mask with `& 0xFF` to see the 8 bits of one byte.",
+        after: "Python's integers have no fixed size, so there is no *last bit* for `~` to stop at. It is defined as `~x == -x - 1` (which matches two's complement with endless leading bits) [@pystdtypes]. Mask with `& 0xFF` to see the 8 bits of one byte.",
       },
       {
         t: "predict",

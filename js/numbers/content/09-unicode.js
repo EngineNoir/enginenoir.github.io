@@ -8,21 +8,21 @@ NB.topics.push({
   title: { en: "Unicode and UTF-8", nl: "Unicode en UTF-8" },
   summary: { en: "One number for every character in the world, stored in 1 to 4 bytes.", nl: "Eén nummer voor elk teken ter wereld, opgeslagen in 1 tot 4 bytes." },
   intro: {
-    en: "**Unicode** gives every character of every writing system a number of its own: Latin, Greek, Arabic, Chinese, mathematical symbols, emoji and more than 150 000 others. **UTF-8** is the way those numbers are stored as bytes. Almost every web page, including this one, uses UTF-8.",
-    nl: "**Unicode** geeft elk teken van elk schrift een eigen nummer: Latijns, Grieks, Arabisch, Chinees, wiskundige symbolen, emoji en meer dan 150 000 andere. **UTF-8** is de manier waarop die nummers als bytes worden opgeslagen. Bijna elke webpagina, ook deze, gebruikt UTF-8.",
+    en: "**Unicode** gives every character of every writing system a number of its own: Latin, Greek, Arabic, Chinese, mathematical symbols, emoji and more than 150 000 others [@unicode17]. **UTF-8** is the way those numbers are stored as bytes. Almost every web page, including this one, uses UTF-8 [@w3techs].",
+    nl: "**Unicode** geeft elk teken van elk schrift een eigen nummer: Latijns, Grieks, Arabisch, Chinees, wiskundige symbolen, emoji en meer dan 150 000 andere [@unicode17]. **UTF-8** is de manier waarop die nummers als bytes worden opgeslagen. Bijna elke webpagina, ook deze, gebruikt UTF-8 [@w3techs].",
   },
   blocks: [
     { h: { en: "Code points", nl: "Codepunten" } },
     {
       p: {
-        en: "The number of a character is its **code point**, written as `U+` and at least four hex digits. `A` is U+0041 (65, the same as in ASCII), `é` is U+00E9, `€` is U+20AC, and 😀 is U+1F600. Code points go from U+0000 to U+10FFFF: room for 1 114 112 code points.",
-        nl: "Het nummer van een teken is zijn **codepunt**, geschreven als `U+` en minstens vier hexcijfers. `A` is U+0041 (65, hetzelfde als in ASCII), `é` is U+00E9, `€` is U+20AC en 😀 is U+1F600. Codepunten lopen van U+0000 tot en met U+10FFFF: ruimte voor 1 114 112 codepunten.",
+        en: "The number of a character is its **code point**, written as `U+` and at least four hex digits. `A` is U+0041 (65, the same as in ASCII), `é` is U+00E9, `€` is U+20AC, and 😀 is U+1F600. Code points go from U+0000 to U+10FFFF: room for 1 114 112 code points [@unicodestd].",
+        nl: "Het nummer van een teken is zijn **codepunt**, geschreven als `U+` en minstens vier hexcijfers. `A` is U+0041 (65, hetzelfde als in ASCII), `é` is U+00E9, `€` is U+20AC en 😀 is U+1F600. Codepunten lopen van U+0000 tot en met U+10FFFF: ruimte voor 1 114 112 codepunten [@unicodestd].",
       },
     },
     {
       note: {
-        en: "Unicode only says *which number* belongs to a character. How that number is stored in bytes is a separate choice: the **encoding**. The three Unicode encodings are UTF-32, UTF-16 and UTF-8 (UTF = Unicode Transformation Format).",
-        nl: "Unicode zegt alleen *welk nummer* bij een teken hoort. Hoe dat nummer in bytes wordt opgeslagen is een aparte keuze: de **codering**. De drie Unicode-coderingen zijn UTF-32, UTF-16 en UTF-8 (UTF = Unicode Transformation Format).",
+        en: "Unicode only says *which number* belongs to a character. How that number is stored in bytes is a separate choice: the **encoding**. The three Unicode encodings are UTF-32, UTF-16 and UTF-8 (UTF = Unicode Transformation Format) [@unicodestd].",
+        nl: "Unicode zegt alleen *welk nummer* bij een teken hoort. Hoe dat nummer in bytes wordt opgeslagen is een aparte keuze: de **codering**. De drie Unicode-coderingen zijn UTF-32, UTF-16 en UTF-8 (UTF = Unicode Transformation Format) [@unicodestd].",
       },
     },
     {
@@ -30,7 +30,7 @@ NB.topics.push({
         head: [{ en: "Encoding", nl: "Codering" }, { en: "Bytes per character", nl: "Bytes per teken" }, { en: "Good", nl: "Voordeel" }, { en: "Bad", nl: "Nadeel" }],
         rows: [
           ["UTF-32", { en: "always 4", nl: "altijd 4" }, { en: "simple: every character the same size", nl: "simpel: elk teken even groot" }, { en: "wastes space: `A` takes 4 bytes", nl: "verspilt ruimte: `A` kost 4 bytes" }],
-          ["UTF-16", { en: "2 or 4", nl: "2 of 4" }, { en: "compact for most scripts; used inside Windows, Java and JavaScript", nl: "compact voor de meeste schriften; gebruikt in Windows, Java en JavaScript" }, { en: "not compatible with ASCII", nl: "niet compatibel met ASCII" }],
+          ["UTF-16", { en: "2 or 4", nl: "2 of 4" }, { en: "compact for most scripts; used inside Windows, Java and JavaScript [@javachar; @ecma262]", nl: "compact voor de meeste schriften; gebruikt in Windows, Java en JavaScript [@javachar; @ecma262]" }, { en: "not compatible with ASCII", nl: "niet compatibel met ASCII" }],
           ["UTF-8", { en: "1, 2, 3 or 4", nl: "1, 2, 3 of 4" }, { en: "ASCII text stays exactly the same; compact for English and code", nl: "ASCII-tekst blijft precies hetzelfde; compact voor Engels en code" }, { en: "characters have different sizes", nl: "tekens zijn verschillend groot" }],
         ],
       },
@@ -38,8 +38,8 @@ NB.topics.push({
     { h: { en: "How UTF-8 works", nl: "Hoe UTF-8 werkt" } },
     {
       p: {
-        en: "UTF-8 looks at how big the code point is and then uses 1, 2, 3 or 4 bytes. Each byte has a few fixed **prefix bits** that tell what kind of byte it is; the bits of the code point (the **payload**) are put in the free places, marked `x`:",
-        nl: "UTF-8 kijkt hoe groot het codepunt is en gebruikt dan 1, 2, 3 of 4 bytes. Elke byte heeft een paar vaste **voorvoegselbits** die vertellen wat voor byte het is; de bits van het codepunt (de **inhoud**) komen op de vrije plaatsen, aangegeven met `x`:",
+        en: "UTF-8 looks at how big the code point is and then uses 1, 2, 3 or 4 bytes [@rfc3629]. Each byte has a few fixed **prefix bits** that tell what kind of byte it is; the bits of the code point (the **payload**) are put in the free places, marked `x`:",
+        nl: "UTF-8 kijkt hoe groot het codepunt is en gebruikt dan 1, 2, 3 of 4 bytes [@rfc3629]. Elke byte heeft een paar vaste **voorvoegselbits** die vertellen wat voor byte het is; de bits van het codepunt (de **inhoud**) komen op de vrije plaatsen, aangegeven met `x`:",
       },
     },
     {
@@ -91,14 +91,14 @@ NB.topics.push({
     { h: { en: "UTF-16 and surrogate pairs", nl: "UTF-16 en surrogaatparen" } },
     {
       p: {
-        en: "UTF-16 stores code points up to U+FFFF in one 16-bit unit (2 bytes). Larger code points, such as most emoji, do not fit, so they are split into two units called a **surrogate pair**. 😀 U+1F600 becomes `D83D DE00`. That is why in JavaScript `\"😀\".length` is 2, not 1: JavaScript counts UTF-16 units, not characters.",
-        nl: "UTF-16 slaat codepunten tot en met U+FFFF op in één eenheid van 16 bits (2 bytes). Grotere codepunten, zoals de meeste emoji, passen niet, dus die worden opgesplitst in twee eenheden: een **surrogaatpaar**. 😀 U+1F600 wordt `D83D DE00`. Daarom is in JavaScript `\"😀\".length` gelijk aan 2 en niet 1: JavaScript telt UTF-16-eenheden, geen tekens.",
+        en: "UTF-16 stores code points up to U+FFFF in one 16-bit unit (2 bytes). Larger code points, such as most emoji, do not fit, so they are split into two units called a **surrogate pair** [@rfc2781]. 😀 U+1F600 becomes `D83D DE00`. That is why in JavaScript `\"😀\".length` is 2, not 1: JavaScript counts UTF-16 units, not characters [@ecma262].",
+        nl: "UTF-16 slaat codepunten tot en met U+FFFF op in één eenheid van 16 bits (2 bytes). Grotere codepunten, zoals de meeste emoji, passen niet, dus die worden opgesplitst in twee eenheden: een **surrogaatpaar** [@rfc2781]. 😀 U+1F600 wordt `D83D DE00`. Daarom is in JavaScript `\"😀\".length` gelijk aan 2 en niet 1: JavaScript telt UTF-16-eenheden, geen tekens [@ecma262].",
       },
     },
     {
       note: {
-        en: "What looks like one character can be several code points. 👍🏽 is a thumb (U+1F44D) plus a skin tone (U+1F3FD); 👩‍💻 is a woman, an invisible *zero width joiner* (U+200D) and a laptop. Even `é` can be stored in two ways: as U+00E9, or as `e` followed by a combining accent (U+0301). Programs that compare or count text have to deal with this.",
-        nl: "Wat eruitziet als één teken, kan uit meerdere codepunten bestaan. 👍🏽 is een duim (U+1F44D) plus een huidskleur (U+1F3FD); 👩‍💻 is een vrouw, een onzichtbare *zero width joiner* (U+200D) en een laptop. Zelfs `é` kan op twee manieren worden opgeslagen: als U+00E9, of als `e` gevolgd door een combinerend accent (U+0301). Programma's die tekst vergelijken of tellen moeten hiermee rekening houden.",
+        en: "What looks like one character can be several code points. 👍🏽 is a thumb (U+1F44D) plus a skin tone (U+1F3FD); 👩‍💻 is a woman, an invisible *zero width joiner* (U+200D) and a laptop [@uts51]. Even `é` can be stored in two ways: as U+00E9, or as `e` followed by a combining accent (U+0301) [@uax15]. Programs that compare or count text have to deal with this.",
+        nl: "Wat eruitziet als één teken, kan uit meerdere codepunten bestaan. 👍🏽 is een duim (U+1F44D) plus een huidskleur (U+1F3FD); 👩‍💻 is een vrouw, een onzichtbare *zero width joiner* (U+200D) en een laptop [@uts51]. Zelfs `é` kan op twee manieren worden opgeslagen: als U+00E9, of als `e` gevolgd door een combinerend accent (U+0301) [@uax15]. Programma's die tekst vergelijken of tellen moeten hiermee rekening houden.",
       },
       kind: "careful",
     },
@@ -120,8 +120,8 @@ NB.topics.push({
     },
     {
       note: {
-        en: "Mojibake is avoided by saying which encoding a file uses. A web page does this with `<meta charset=\"UTF-8\">`. If you see strange characters such as `Ã©` or `â‚¬` on a website or in an email, you now know what happened.",
-        nl: "Mojibake voorkom je door te vermelden welke codering een bestand gebruikt. Een webpagina doet dat met `<meta charset=\"UTF-8\">`. Zie je vreemde tekens zoals `Ã©` of `â‚¬` op een website of in een e-mail, dan weet je nu wat er is gebeurd.",
+        en: "Mojibake is avoided by saying which encoding a file uses. A web page does this with `<meta charset=\"UTF-8\">` [@htmlcharset]. If you see strange characters such as `Ã©` or `â‚¬` on a website or in an email, you now know what happened.",
+        nl: "Mojibake voorkom je door te vermelden welke codering een bestand gebruikt. Een webpagina doet dat met `<meta charset=\"UTF-8\">` [@htmlcharset]. Zie je vreemde tekens zoals `Ã©` of `â‚¬` op een website of in een e-mail, dan weet je nu wat er is gebeurd.",
       },
     },
     { exercises: { types: ["utf8"], count: 4, level: 3 }, title: { en: "UTF-8, harder", nl: "UTF-8, moeilijker" } },

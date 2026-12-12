@@ -15,8 +15,8 @@ NB.topics.push({
     { h: { en: "Three bytes", nl: "Drie bytes" } },
     {
       p: {
-        en: "Each **channel** (red, green, blue) is one byte: a number from 0 (off) to 255 (as bright as possible). Together that is 3 bytes = 24 bits, which gives 2^24 = 16 777 216 different colours. This is the RGB colour model.",
-        nl: "Elk **kanaal** (rood, groen, blauw) is één byte: een getal van 0 (uit) tot en met 255 (zo fel mogelijk). Samen is dat 3 bytes = 24 bits, en dat geeft 2^24 = 16 777 216 verschillende kleuren. Dit is het RGB-kleurmodel.",
+        en: "Each **channel** (red, green, blue) is one byte: a number from 0 (off) to 255 (as bright as possible). Together that is 3 bytes = 24 bits, which gives 2^24 = 16 777 216 different colours. This is the RGB colour model [@csscolor4].",
+        nl: "Elk **kanaal** (rood, groen, blauw) is één byte: een getal van 0 (uit) tot en met 255 (zo fel mogelijk). Samen is dat 3 bytes = 24 bits, en dat geeft 2^24 = 16 777 216 verschillende kleuren. Dit is het RGB-kleurmodel [@csscolor4].",
       },
     },
     {
@@ -67,14 +67,14 @@ NB.topics.push({
     { h: { en: "Short codes and transparency", nl: "Korte codes en transparantie" } },
     {
       p: {
-        en: "**Short codes:** `#F80` is short for `#FF8800`: every digit is written twice. This only works for colours whose pairs are two of the same digit, so only 16 × 16 × 16 = 4096 colours can be written this way.",
-        nl: "**Korte codes:** `#F80` is kort voor `#FF8800`: elk cijfer wordt twee keer geschreven. Dat kan alleen bij kleuren waarvan elk paar uit twee dezelfde cijfers bestaat, dus zo kun je maar 16 × 16 × 16 = 4096 kleuren schrijven.",
+        en: "**Short codes:** `#F80` is short for `#FF8800`: every digit is written twice [@csscolor4]. This only works for colours whose pairs are two of the same digit, so only 16 × 16 × 16 = 4096 colours can be written this way.",
+        nl: "**Korte codes:** `#F80` is kort voor `#FF8800`: elk cijfer wordt twee keer geschreven [@csscolor4]. Dat kan alleen bij kleuren waarvan elk paar uit twee dezelfde cijfers bestaat, dus zo kun je maar 16 × 16 × 16 = 4096 kleuren schrijven.",
       },
     },
     {
       p: {
-        en: "**Transparency:** a fourth byte, the *alpha* channel, says how see-through the colour is: 00 = invisible, FF = solid. `#FF880080` is orange at 80_16 / FF_16 = 128 / 255 ≈ 50% opacity. Colours with alpha take 4 bytes = 32 bits.",
-        nl: "**Transparantie:** een vierde byte, het *alfakanaal*, zegt hoe doorzichtig de kleur is: 00 = onzichtbaar, FF = helemaal dekkend. `#FF880080` is oranje met een dekking van 80_16 / FF_16 = 128 / 255 ≈ 50%. Kleuren met alfa nemen 4 bytes = 32 bits in beslag.",
+        en: "**Transparency:** a fourth byte, the *alpha* channel, says how see-through the colour is: 00 = invisible, FF = solid [@csscolor4]. `#FF880080` is orange at 80_16 / FF_16 = 128 / 255 ≈ 50% opacity. Colours with alpha take 4 bytes = 32 bits.",
+        nl: "**Transparantie:** een vierde byte, het *alfakanaal*, zegt hoe doorzichtig de kleur is: 00 = onzichtbaar, FF = helemaal dekkend [@csscolor4]. `#FF880080` is oranje met een dekking van 80_16 / FF_16 = 128 / 255 ≈ 50%. Kleuren met alfa nemen 4 bytes = 32 bits in beslag.",
       },
     },
     {

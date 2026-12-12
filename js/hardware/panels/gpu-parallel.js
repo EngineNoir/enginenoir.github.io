@@ -109,8 +109,8 @@
     const ws = workers();
     container.innerHTML = `
       <p>${L(
-        "To show a picture, every pixel needs its colour calculated, and the calculation is the same for each pixel: only the position differs. A CPU is like a few professors: brilliant, and able to handle any complicated task. A GPU is like a stadium full of pupils who can only do simple sums, but all at the same time. For painting pixels, the stadium wins.",
-        "Om een beeld te tonen moet voor elke pixel de kleur berekend worden, en die berekening is voor elke pixel hetzelfde: alleen de positie verschilt. Een CPU is als een paar professoren: briljant, en in staat elke ingewikkelde taak aan te pakken. Een GPU is als een stadion vol leerlingen die alleen simpele sommen kunnen, maar allemaal tegelijk. Voor pixels kleuren wint het stadion."
+        "To show a picture, every pixel needs its colour calculated, and the calculation is the same for each pixel: only the position differs. A CPU is like a few professors: brilliant, and able to handle any complicated task. A GPU is like a stadium full of pupils who can only do simple sums, but all at the same time [@cuda]. For painting pixels, the stadium wins.",
+        "Om een beeld te tonen moet voor elke pixel de kleur berekend worden, en die berekening is voor elke pixel hetzelfde: alleen de positie verschilt. Een CPU is als een paar professoren: briljant, en in staat elke ingewikkelde taak aan te pakken. Een GPU is als een stadion vol leerlingen die alleen simpele sommen kunnen, maar allemaal tegelijk [@cuda]. Voor pixels kleuren wint het stadion."
       )}</p>
       <div class="defrag-actions"><button type="button" class="btn-mini" data-gpu="go">${L(`Paint ${W} × ${H} pixels`, `Kleur ${W} × ${H} pixels`)}</button></div>
       <div class="search-lanes gpu-lanes">
@@ -123,8 +123,8 @@
       </div>
       <p class="defrag-result" aria-live="polite"></p>
       <p class="defrag-note dim">${L(
-        "The same idea makes GPUs good at AI: a neural network is millions of simple multiplications that can all happen at once. Work that has to happen step by step, where each step depends on the previous one (like game logic), stays on the CPU.",
-        "Hetzelfde idee maakt GPU's goed in AI: een neuraal netwerk is miljoenen simpele vermenigvuldigingen die allemaal tegelijk kunnen. Werk dat stap voor stap moet, waarbij elke stap van de vorige afhangt (zoals de logica van een game), blijft op de CPU."
+        "The same idea makes GPUs good at AI: a neural network is millions of simple multiplications that can all happen at once [@krizhevsky2017]. Work that has to happen step by step, where each step depends on the previous one (like game logic), stays on the CPU.",
+        "Hetzelfde idee maakt GPU's goed in AI: een neuraal netwerk is miljoenen simpele vermenigvuldigingen die allemaal tegelijk kunnen [@krizhevsky2017]. Werk dat stap voor stap moet, waarbij elke stap van de vorige afhangt (zoals de logica van een game), blijft op de CPU."
       )}</p>`;
     for (const c of container.querySelectorAll(".gpu-canvas")) {
       const ctx = c.getContext("2d");

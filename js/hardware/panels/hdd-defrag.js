@@ -369,8 +369,8 @@
 
     container.innerHTML = `
       <p>${L(
-        "A file is stored in blocks. When the disk gets full and files keep changing, a file ends up in many pieces all over the platter: it is <strong>fragmented</strong>. For every piece the read/write head has to move to another track (seek) and wait until the right sector spins past. <strong>Defragmenting</strong> moves the blocks so every file is in one row again.",
-        "Een bestand wordt in blokken opgeslagen. Als de schijf voller raakt en bestanden steeds veranderen, komt een bestand in veel stukken verspreid over de plaat te staan: het is <strong>gefragmenteerd</strong>. Voor elk stuk moet de lees-/schrijfkop naar een ander spoor (zoeken) en wachten tot de juiste sector voorbij draait. <strong>Defragmenteren</strong> verplaatst de blokken zodat elk bestand weer op één rij staat."
+        "A file is stored in blocks. When the disk gets full and files keep changing, a file ends up in many pieces all over the platter: it is <strong>fragmented</strong>. For every piece the read/write head has to move to another track (seek) and wait until the right sector spins past [@ostepdisks]. <strong>Defragmenting</strong> moves the blocks so every file is in one row again.",
+        "Een bestand wordt in blokken opgeslagen. Als de schijf voller raakt en bestanden steeds veranderen, komt een bestand in veel stukken verspreid over de plaat te staan: het is <strong>gefragmenteerd</strong>. Voor elk stuk moet de lees-/schrijfkop naar een ander spoor (zoeken) en wachten tot de juiste sector voorbij draait [@ostepdisks]. <strong>Defragmenteren</strong> verplaatst de blokken zodat elk bestand weer op één rij staat."
       )}</p>
       <p class="vram-source"><strong>${HW.escapeHtml(HW.L(hdd.name))}</strong>: ${L("seek", "zoektijd")} ${seekMs} ms + ${L("half a turn", "halve omwenteling")} ${HW.num(rotationMs, 1)} ms ${L("per piece", "per stuk")} · ${hdd.readMBs} MB/s. ${L(`Each square is one block of ${SETTINGS.blockKB} KB.`, `Elk vakje is één blok van ${SETTINGS.blockKB} KB.`)}</p>
 
@@ -398,8 +398,8 @@
       </div>
       ${readout}
       <p class="dim defrag-note">${L(
-        "Modern Windows, macOS and Linux keep hard drives tidy automatically. SSDs are never defragmented: it gives no speed and only wears out the flash cells. Windows runs TRIM on them instead, which tells the SSD which blocks are free.",
-        "Moderne versies van Windows, macOS en Linux houden harde schijven automatisch netjes. SSD's worden nooit gedefragmenteerd: het levert geen snelheid op en slijt alleen de flashcellen. Windows voert er in plaats daarvan TRIM op uit, wat de SSD vertelt welke blokken vrij zijn."
+        "Modern Windows, macOS and Linux keep hard drives tidy automatically. SSDs are never defragmented: it gives no speed and only wears out the flash cells [@ostepssd]. Windows runs TRIM on them instead, which tells the SSD which blocks are free [@msdefrag].",
+        "Moderne versies van Windows, macOS en Linux houden harde schijven automatisch netjes. SSD's worden nooit gedefragmenteerd: het levert geen snelheid op en slijt alleen de flashcellen [@ostepssd]. Windows voert er in plaats daarvan TRIM op uit, wat de SSD vertelt welke blokken vrij zijn [@msdefrag]."
       )}</p>`;
 
     startPlatter(container.querySelector(".defrag-platter canvas"));

@@ -42,8 +42,8 @@ AU.CHAPTERS.push({
     },
     {
       note: {
-        en: "This matters in real life. On 2 July 2019 a large part of the web went down for about half an hour because a single regular expression at Cloudflare needed exponentially many backtracking steps on some input. A real automaton (DFA) would have needed only *n* steps.",
-        nl: "Dit doet ertoe in het echt. Op 2 juli 2019 lag een groot deel van het web ongeveer een half uur plat omdat één reguliere expressie bij Cloudflare op sommige invoer exponentieel veel terugzoekstappen nodig had. Een echte automaat (DFA) had maar *n* stappen nodig gehad.",
+        en: "This matters in real life. On 2 July 2019 a large part of the web went down for about half an hour because a single regular expression at Cloudflare needed exponentially many backtracking steps on some input [@cloudflare2019]. A real automaton (DFA) would have needed only *n* steps.",
+        nl: "Dit doet ertoe in het echt. Op 2 juli 2019 lag een groot deel van het web ongeveer een half uur plat omdat één reguliere expressie bij Cloudflare op sommige invoer exponentieel veel terugzoekstappen nodig had [@cloudflare2019]. Een echte automaat (DFA) had maar *n* stappen nodig gehad.",
       },
       kind: "careful",
     },
@@ -64,13 +64,13 @@ AU.CHAPTERS.push({
       list: {
         en: [
           "Every problem in P is also in NP: if you can solve it fast, you can check it fast.",
-          "Some problems in NP are **NP-complete**: the hardest of all. If any one of them can be solved in polynomial time, then *every* NP problem can. Stephen Cook (1971) and Leonid Levin showed this for SAT (can a logic formula be made true?); Richard Karp (1972) added 21 more, and today thousands are known, from generalized sudoku to timetabling and the travelling salesman problem.",
-          "Is **P = NP**? Nobody knows. Most computer scientists think not. It is one of the seven Millennium Prize Problems of the Clay Mathematics Institute: a correct answer is worth one million dollars.",
+          "Some problems in NP are **NP-complete**: the hardest of all. If any one of them can be solved in polynomial time, then *every* NP problem can. Stephen Cook (1971) and Leonid Levin showed this for SAT (can a logic formula be made true?); Richard Karp (1972) added 21 more, and today thousands are known, from generalized sudoku to timetabling and the travelling salesman problem [@cook1971; @karp1972].",
+          "Is **P = NP**? Nobody knows. Most computer scientists think not. It is one of the seven Millennium Prize Problems of the Clay Mathematics Institute: a correct answer is worth one million dollars [@claypnp].",
         ],
         nl: [
           "Elk probleem in P zit ook in NP: als je het snel kunt oplossen, kun je het ook snel controleren.",
-          "Sommige problemen in NP zijn **NP-volledig**: de moeilijkste van allemaal. Als één ervan in polynomiale tijd opgelost kan worden, dan kan *elk* NP-probleem dat. Stephen Cook (1971) en Leonid Levin lieten dit zien voor SAT (kan een logische formule waar gemaakt worden?); Richard Karp (1972) voegde er 21 aan toe, en nu zijn er duizenden bekend, van gegeneraliseerde sudoku tot roosters maken en het handelsreizigersprobleem.",
-          "Is **P = NP**? Niemand weet het. De meeste informatici denken van niet. Het is een van de zeven Millennium Prize-problemen van het Clay Mathematics Institute: een correct antwoord is een miljoen dollar waard.",
+          "Sommige problemen in NP zijn **NP-volledig**: de moeilijkste van allemaal. Als één ervan in polynomiale tijd opgelost kan worden, dan kan *elk* NP-probleem dat. Stephen Cook (1971) en Leonid Levin lieten dit zien voor SAT (kan een logische formule waar gemaakt worden?); Richard Karp (1972) voegde er 21 aan toe, en nu zijn er duizenden bekend, van gegeneraliseerde sudoku tot roosters maken en het handelsreizigersprobleem [@cook1971; @karp1972].",
+          "Is **P = NP**? Niemand weet het. De meeste informatici denken van niet. Het is een van de zeven Millennium Prize-problemen van het Clay Mathematics Institute: een correct antwoord is een miljoen dollar waard [@claypnp].",
         ],
       },
     },

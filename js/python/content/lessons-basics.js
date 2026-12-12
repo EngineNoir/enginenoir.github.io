@@ -35,8 +35,8 @@ PY.lessons = PY.lessons || [];
       {
         t: "p",
         text: L(
-          "Between the brackets of `print` you put what you want to show. Text always goes between quotes. Press **Show output** to see what it prints, or run it in a notebook cell with Shift+Enter.",
-          "Tussen de haakjes van `print` zet je wat je wilt laten zien. Tekst staat altijd tussen aanhalingstekens. Druk op **Toon uitvoer** om te zien wat het print, of voer het uit in een notebookcel met Shift+Enter."
+          "Between the brackets of `print` you put what you want to show. Text always goes between quotes. Press **Show output** to see what it prints, or run it in a notebook cell with Shift+Enter [@jupyter].",
+          "Tussen de haakjes van `print` zet je wat je wilt laten zien. Tekst staat altijd tussen aanhalingstekens. Druk op **Toon uitvoer** om te zien wat het print, of voer het uit in een notebookcel met Shift+Enter [@jupyter]."
         ),
       },
       {
@@ -67,8 +67,8 @@ PY.lessons = PY.lessons || [];
         id: "pr1",
         code: `print("Hey", 5, 0xAF)`,
         explain: L(
-          "The comma puts a space between the values. `0xAF` is a number written in hexadecimal (base 16): A = 10 and F = 15, so 10 × 16 + 15 = 175. Python always prints numbers in the normal decimal way.",
-          "De komma zet een spatie tussen de waardes. `0xAF` is een getal in het hexadecimale stelsel (grondtal 16): A = 10 en F = 15, dus 10 × 16 + 15 = 175. Python print getallen altijd gewoon decimaal."
+          "The comma puts a space between the values. `0xAF` is a number written in hexadecimal (base 16): A = 10 and F = 15, so 10 × 16 + 15 = 175 [@pylex]. Python always prints numbers in the normal decimal way [@pyfunctions].",
+          "De komma zet een spatie tussen de waardes. `0xAF` is een getal in het hexadecimale stelsel (grondtal 16): A = 10 en F = 15, dus 10 × 16 + 15 = 175 [@pylex]. Python print getallen altijd gewoon decimaal [@pyfunctions]."
         ),
       },
       { t: "h", id: "quotes", text: L("Text or calculation?", "Tekst of berekening?") },
@@ -112,8 +112,8 @@ print("It's", 'a "quote"')`,
       {
         t: "p",
         text: L(
-          "Mistakes are normal: every programmer sees error messages all day. Python tells you the **line** and the **kind** of error. On this site you also get an explanation, and the line is marked in red.",
-          "Fouten zijn normaal: elke programmeur ziet de hele dag foutmeldingen. Python vertelt je de **regel** en de **soort** fout. Op deze site krijg je er ook uitleg bij, en de regel wordt rood gemarkeerd."
+          "Mistakes are normal: every programmer sees error messages all day. Python tells you the **line** and the **kind** of error [@pyerrors]. On this site you also get an explanation, and the line is marked in red.",
+          "Fouten zijn normaal: elke programmeur ziet de hele dag foutmeldingen. Python vertelt je de **regel** en de **soort** fout [@pyerrors]. Op deze site krijg je er ook uitleg bij, en de regel wordt rood gemarkeerd."
         ),
       },
       {
@@ -236,8 +236,8 @@ print("##########")`,
       {
         t: "p",
         text: L(
-          "`a = 5` means: *put the value 5 in the variable `a`*. Read `=` as **becomes**, not as \"is equal to\". Python works out the right side first, then stores the result under the name on the left.",
-          "`a = 5` betekent: *stop de waarde 5 in de variabele `a`*. Lees `=` als **wordt**, niet als \"is gelijk aan\". Python rekent eerst de rechterkant uit, en slaat het resultaat dan op onder de naam links."
+          "`a = 5` means: *put the value 5 in the variable `a`*. Read `=` as **becomes**, not as \"is equal to\". Python works out the right side first, then stores the result under the name on the left [@pyassign].",
+          "`a = 5` betekent: *stop de waarde 5 in de variabele `a`*. Lees `=` als **wordt**, niet als \"is gelijk aan\". Python rekent eerst de rechterkant uit, en slaat het resultaat dan op onder de naam links [@pyassign]."
         ),
       },
       {
@@ -288,8 +288,8 @@ print(x, y)`,
       {
         t: "p",
         text: L(
-          "Python is **case-sensitive**: `Score` and `score` are two different variables. Choose names that say what's inside (`price` tells more than `p`). You can also create several variables at once:",
-          "Python let op **hoofdletters**: `Score` en `score` zijn twee verschillende variabelen. Kies namen die zeggen wat erin zit (`prijs` zegt meer dan `p`). Je kunt ook meerdere variabelen tegelijk maken:"
+          "Python is **case-sensitive**: `Score` and `score` are two different variables [@pylex]. Choose names that say what's inside (`price` tells more than `p`). You can also create several variables at once:",
+          "Python let op **hoofdletters**: `Score` en `score` zijn twee verschillende variabelen [@pylex]. Kies namen die zeggen wat erin zit (`prijs` zegt meer dan `p`). Je kunt ook meerdere variabelen tegelijk maken:"
         ),
       },
       {
@@ -527,8 +527,8 @@ print(Name)`,
     title: L("Operators", "Operatoren"),
     summary: L("Calculate, compare and combine with and, or and not. Plus the tricky modulo.", "Rekenen, vergelijken en combineren met and, or en not. Plus de lastige modulo."),
     intro: L(
-      "Operators are the symbols that do something with values: add, multiply, compare. The result of a comparison is always a Boolean: `True` or `False`.",
-      "Operatoren zijn de symbolen die iets doen met waardes: optellen, vermenigvuldigen, vergelijken. De uitkomst van een vergelijking is altijd een Boolean: `True` of `False`."
+      "Operators are the symbols that do something with values: add, multiply, compare. The result of a comparison is always a Boolean: `True` or `False` [@pyexpr].",
+      "Operatoren zijn de symbolen die iets doen met waardes: optellen, vermenigvuldigen, vergelijken. De uitkomst van een vergelijking is altijd een Boolean: `True` of `False` [@pyexpr]."
     ),
     goals: [
       L("use `+ - * / // % **` and predict their result", "`+ - * / // % **` gebruiken en hun uitkomst voorspellen"),
@@ -584,8 +584,8 @@ print(7 // 2)
 print(7 % 2)`,
         tag: "int-division",
         explain: L(
-          "`/` is normal division and always gives a float: `3.5`. `//` keeps only the whole part: `3`. `%` gives what is left over: 7 = 3 × 2 + **1**.",
-          "`/` is gewoon delen en geeft altijd een float: `3.5`. `//` houdt alleen het gehele deel over: `3`. `%` geeft wat er overblijft: 7 = 3 × 2 + **1**."
+          "`/` is normal division and always gives a float: `3.5` [@pyintro; @pystdtypes]. `//` keeps only the whole part: `3`. `%` gives what is left over: 7 = 3 × 2 + **1**.",
+          "`/` is gewoon delen en geeft altijd een float: `3.5` [@pyintro; @pystdtypes]. `//` houdt alleen het gehele deel over: `3`. `%` geeft wat er overblijft: 7 = 3 × 2 + **1**."
         ),
       },
       { t: "h", id: "change", text: L("Changing a variable", "Een variabele aanpassen") },
@@ -660,8 +660,8 @@ print(x)`
       {
         t: "p",
         text: L(
-          "`and` is only `True` when **both** sides are `True`. `or` is `True` when **at least one** side is `True`. `not` turns a value around.",
-          "`and` is alleen `True` als **beide** kanten `True` zijn. `or` is `True` als **minstens één** kant `True` is. `not` draait een waarde om."
+          "`and` is only `True` when **both** sides are `True` [@pyexpr]. `or` is `True` when **at least one** side is `True`. `not` turns a value around.",
+          "`and` is alleen `True` als **beide** kanten `True` zijn [@pyexpr]. `or` is `True` als **minstens één** kant `True` is. `not` draait een waarde om."
         ),
       },
       {
@@ -951,8 +951,8 @@ print("Volgend jaar word je", leeftijd + 1)`
         t: "note",
         kind: "warn",
         text: L(
-          "Decimal numbers use a **point**: `float(\"2.5\")` works, `float(\"2,5\")` gives a `ValueError`. And `int(\"2.5\")` fails too: use `float` for decimals.",
-          "Kommagetallen gebruiken een **punt**: `float(\"2.5\")` werkt, `float(\"2,5\")` geeft een `ValueError`. En `int(\"2.5\")` mislukt ook: gebruik `float` voor kommagetallen."
+          "Decimal numbers use a **point**: `float(\"2.5\")` works, `float(\"2,5\")` gives a `ValueError` [@pyfunctions]. And `int(\"2.5\")` fails too: use `float` for decimals.",
+          "Kommagetallen gebruiken een **punt**: `float(\"2.5\")` werkt, `float(\"2,5\")` geeft een `ValueError` [@pyfunctions]. En `int(\"2.5\")` mislukt ook: gebruik `float` voor kommagetallen."
         ),
       },
       {
@@ -1089,8 +1089,8 @@ else:
       {
         t: "p",
         text: L(
-          "The **indentation** (4 spaces) shows which code belongs to which branch. The line with `if` or `else` always ends with a **colon** `:`. Exactly one of the two branches runs: never both, never neither.",
-          "De **inspringing** (4 spaties) laat zien welke code bij welke tak hoort. De regel met `if` of `else` eindigt altijd met een **dubbele punt** `:`. Precies één van de twee takken draait: nooit allebei, nooit geen van beide."
+          "The **indentation** (4 spaces) shows which code belongs to which branch [@pep8; @pycompound]. The line with `if` or `else` always ends with a **colon** `:`. Exactly one of the two branches runs: never both, never neither.",
+          "De **inspringing** (4 spaties) laat zien welke code bij welke tak hoort [@pep8; @pycompound]. De regel met `if` of `else` eindigt altijd met een **dubbele punt** `:`. Precies één van de twee takken draait: nooit allebei, nooit geen van beide."
         ),
       },
       { t: "h", id: "elif", text: L("More choices with elif", "Meer keuzes met elif") },
@@ -1147,8 +1147,8 @@ else:
     print("koud")`),
         tag: "elif-chain",
         explain: L(
-          "25 is more than 20, but Python checks from top to bottom and stops at the first condition that is `True`: `25 > 10`. The `elif` is never checked. To get \"warm\", put the strictest condition first.",
-          "25 is meer dan 20, maar Python controleert van boven naar beneden en stopt bij de eerste voorwaarde die `True` is: `25 > 10`. De `elif` wordt nooit gecontroleerd. Wil je \"warm\", zet dan de strengste voorwaarde bovenaan."
+          "25 is more than 20, but Python checks from top to bottom and stops at the first condition that is `True`: `25 > 10` [@pycompound]. The `elif` is never checked. To get \"warm\", put the strictest condition first.",
+          "25 is meer dan 20, maar Python controleert van boven naar beneden en stopt bij de eerste voorwaarde die `True` is: `25 > 10` [@pycompound]. De `elif` wordt nooit gecontroleerd. Wil je \"warm\", zet dan de strengste voorwaarde bovenaan."
         ),
       },
       {
@@ -1563,8 +1563,8 @@ while i < 10:
         t: "note",
         kind: "warn",
         text: L(
-          "Forget `i += 1` and the condition stays `True` forever: an **endless loop**. In Jupyter the cell keeps running (you see `[*]`): press the ■ (interrupt) button to stop it.",
-          "Vergeet je `i += 1`, dan blijft de voorwaarde voor altijd `True`: een **eindeloze loop**. In Jupyter blijft de cel dan draaien (je ziet `[*]`): druk op de ■-knop (interrupt) om hem te stoppen."
+          "Forget `i += 1` and the condition stays `True` forever: an **endless loop**. In Jupyter the cell keeps running (you see `[*]`): press the ■ (interrupt) button to stop it [@jupyter].",
+          "Vergeet je `i += 1`, dan blijft de voorwaarde voor altijd `True`: een **eindeloze loop**. In Jupyter blijft de cel dan draaien (je ziet `[*]`): druk op de ■-knop (interrupt) om hem te stoppen [@jupyter]."
         ),
       },
       {

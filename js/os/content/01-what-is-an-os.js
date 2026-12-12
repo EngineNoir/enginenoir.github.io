@@ -8,8 +8,8 @@ OS.topics.push({
   minutes: 15,
   summary: { en: "The layer between programs and hardware, and its three core tasks.", nl: "De laag tussen programma's en hardware, en zijn drie kerntaken." },
   intro: {
-    en: "A computer is a processor, memory, a disk and a few devices. Programs want to use all of them, often at the same time. The **operating system** is the software that shares the hardware fairly and safely between them.",
-    nl: "Een computer is een processor, geheugen, een schijf en wat apparaten. Programma's willen die allemaal gebruiken, vaak tegelijk. Het **besturingssysteem** is de software die de hardware eerlijk en veilig over ze verdeelt.",
+    en: "A computer is a processor, memory, a disk and a few devices. Programs want to use all of them, often at the same time. The **operating system** is the software that shares the hardware fairly and safely between them [@ostep; @tanenbaum2014].",
+    nl: "Een computer is een processor, geheugen, een schijf en wat apparaten. Programma's willen die allemaal gebruiken, vaak tegelijk. Het **besturingssysteem** is de software die de hardware eerlijk en veilig over ze verdeelt [@ostep; @tanenbaum2014].",
   },
   blocks: [
     { h: { en: "The layer in the middle", nl: "De laag in het midden" } },

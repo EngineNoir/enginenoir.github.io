@@ -66,7 +66,7 @@ fn main() {
     thread::spawn(move || println!("from a thread: {list3:?}"))
         .join()
         .unwrap();
-}`, after: "A closure captures each variable in the weakest way its body needs: a shared borrow, a mutable borrow, or by taking ownership. `move` forces taking ownership: needed when the closure may outlive the current function, as with a new thread (lesson 16). While `borrows_mutably` exists, nothing else may use `list2`." },
+}`, after: "A closure captures each variable in the weakest way its body needs: a shared borrow, a mutable borrow, or by taking ownership [@rb_closures]. `move` forces taking ownership: needed when the closure may outlive the current function, as with a new thread (lesson 16). While `borrows_mutably` exists, nothing else may use `list2`." },
       { t: "table", head: ["Trait", "The closure…", "Can be called"], rows: [
         ["`FnOnce`", "moves a captured value out of its body", "once"],
         ["`FnMut`", "changes a captured value", "many times, but not at the same time"],
@@ -192,7 +192,7 @@ fn main() {
     let sum: u32 = Countdown { n: 3 }.zip(Countdown { n: 10 }.skip(1)).map(|(a, b)| a * b).sum();
     println!("{sum}");
 }`, after: "Implement `next`, and every adapter and consumer of the standard library works on your type. `type Item = u32;` is an *associated type*: the type of the items (lesson 20)." },
-      { t: "note", kind: "deeper", title: "Zero-cost", text: "An iterator chain is compiled into the same machine code as a well-written loop, sometimes better (bounds checks disappear, loops get unrolled). The book compares the two versions of a search in minigrep: they run equally fast. So choose whichever reads better." },
+      { t: "note", kind: "deeper", title: "Zero-cost", text: "An iterator chain is compiled into the same machine code as a well-written loop, sometimes better (bounds checks disappear, loops get unrolled) [@rb_perf]. The book compares the two versions of a search in minigrep: they run equally fast. So choose whichever reads better." },
       { t: "code", id: "ex-minigrep-iter", title: "minigrep with iterators", code: C`fn search<'a>(query: &str, contents: &'a str) -> Vec<&'a str> {
     contents.lines().filter(|line| line.contains(query)).collect()
 }
@@ -369,7 +369,7 @@ opt-level = 3      # the default for release
 lto = true         # optimise across crates: slower to build, faster program
 codegen-units = 1
 panic = "abort"    # no unwinding: smaller program` },
-      { t: "p", text: "`cargo build` uses the `dev` profile (`opt-level = 0`: quick to compile), `cargo build --release` the `release` profile. You only write the settings you want to change. Remember that integer overflow checks are on in `dev` and off in `release`." },
+      { t: "p", text: "`cargo build` uses the `dev` profile (`opt-level = 0`: quick to compile), `cargo build --release` the `release` profile [@cargoprofiles]. You only write the settings you want to change. Remember that integer overflow checks are on in `dev` and off in `release`." },
 
       { t: "h", id: "docs", text: "Documentation comments" },
       { t: "code", id: "ex-doc", title: "src/lib.rs of a crate my_crate", run: false, code: C`//! # My Crate
@@ -389,7 +389,7 @@ pub fn add_one(x: i32) -> i32 {
     x + 1
 }` },
       { t: "p", text: "`///` documents the item after it, `//!` the item it is in (here the whole crate). The text is Markdown. `cargo doc --open` builds HTML documentation for your crate and all its dependencies. Common sections are **Examples**, **Panics**, **Errors** and **Safety** (for `unsafe` functions)." },
-      { t: "note", kind: "tip", title: "Doc tests", text: "`cargo test` also compiles and runs the code blocks in your documentation (*doc tests*). So the examples in your docs can't silently go out of date: when the API changes, the doc test fails." },
+      { t: "note", kind: "tip", title: "Doc tests", text: "`cargo test` also compiles and runs the code blocks in your documentation (*doc tests*) [@rustdoctests]. So the examples in your docs can't silently go out of date: when the API changes, the doc test fails." },
       { t: "code", id: "ex-reexport", title: "A convenient public API with pub use", code: C`pub mod kinds {
     #[derive(Debug)]
     pub enum PrimaryColor {
@@ -418,7 +418,7 @@ fn main() {
       { t: "olist", items: [
         "Make an account on crates.io (with GitHub) and run `cargo login` with your API token.",
         "Give the package a unique `name`, a `description` and a `license` (such as `\"MIT OR Apache-2.0\"`) in `Cargo.toml`.",
-        "Run `cargo publish`. Every version is **permanent**: it can never be deleted or overwritten, so that builds that depend on it keep working.",
+        "Run `cargo publish`. Every version is **permanent**: it can never be deleted or overwritten, so that builds that depend on it keep working [@cargopublish].",
         "For a new version, change `version` following [semantic versioning](https://semver.org) and publish again. `cargo yank --vers 1.0.1` stops new projects from choosing a broken version, without breaking projects that already use it.",
       ] },
       { t: "note", kind: "warn", text: "Never put secrets in a published crate: everything in the package folder that isn't excluded is uploaded and public forever. `cargo package --list` shows what would be included." },
@@ -437,7 +437,7 @@ edition = "2024"
 
 [dependencies]
 add_one = { path = "../add_one" }` },
-      { t: "p", text: "A **workspace** is a set of packages that share one `Cargo.lock` (so all use the same versions of dependencies) and one `target/` folder (so nothing is compiled twice). Run a member with `cargo run -p adder` and test one with `cargo test -p add_one`. Each member still lists its own dependencies." },
+      { t: "p", text: "A **workspace** is a set of packages that share one `Cargo.lock` (so all use the same versions of dependencies) and one `target/` folder (so nothing is compiled twice) [@cargoworkspaces]. Run a member with `cargo run -p adder` and test one with `cargo test -p add_one`. Each member still lists its own dependencies." },
 
       { t: "h", id: "install", text: "cargo install and extensions" },
       { t: "p", text: "`cargo install ripgrep` downloads, builds and installs a binary crate into `~/.cargo/bin` (it should be on your `PATH`). Any program called `cargo-something` on your `PATH` can be run as `cargo something`: that's how tools like `cargo-watch` or `wasm-pack` (see the last two lessons) plug into Cargo." },
@@ -508,7 +508,7 @@ pub use temperature::{c_to_f, f_to_c};`,
     book: "15",
     title: "Smart pointers: Box, Rc, RefCell and Weak",
     summary: "Heap allocation with `Box`, `Deref` and `Drop`, shared ownership with `Rc`, interior mutability with `RefCell`, and reference cycles.",
-    intro: "A **smart pointer** is a struct that acts like a reference but owns its data and adds a feature. `String` and `Vec` are smart pointers already. This lesson covers `Box<T>` (one owner, data on the heap), `Rc<T>` (several owners), `RefCell<T>` (borrow rules checked while running) and `Weak<T>` (a reference that doesn't keep its data alive).",
+    intro: "A **smart pointer** is a struct that acts like a reference but owns its data and adds a feature [@rb_smart]. `String` and `Vec` are smart pointers already. This lesson covers `Box<T>` (one owner, data on the heap), `Rc<T>` (several owners), `RefCell<T>` (borrow rules checked while running) and `Weak<T>` (a reference that doesn't keep its data alive).",
     goals: [
       "store data on the heap with `Box`, and make recursive types possible",
       "implement `Deref` and explain deref coercion",
@@ -704,7 +704,7 @@ fn main() {
 }`, after: "`Rc` gives several owners, `RefCell` lets any of them change the value. This combination is common in single-threaded code such as graphs and GUIs; the threaded version is `Arc<Mutex<T>>`." },
 
       { t: "h", id: "weak", text: "Reference cycles and Weak<T>" },
-      { t: "p", text: "Two `Rc`s that point at each other keep each other's count above 0 for ever: a **memory leak**. Rust's safety guarantees don't include *no leaks*. The fix is to make one direction **`Weak`**: a `Weak` doesn't own, and `upgrade()` gives an `Option<Rc<T>>` that is `None` once the data is gone." },
+      { t: "p", text: "Two `Rc`s that point at each other keep each other's count above 0 for ever: a **memory leak**. Rust's safety guarantees don't include *no leaks* [@rb_cycles; @refbehavior]. The fix is to make one direction **`Weak`**: a `Weak` doesn't own, and `upgrade()` gives an `Option<Rc<T>>` that is `None` once the data is gone." },
       { t: "code", id: "ex-weak", title: "A tree with parent links", code: C`use std::cell::RefCell;
 use std::rc::{Rc, Weak};
 

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: scripts only come from this site; nothing is loaded from other
+      sites except the fonts; no connections, no plugins. The demos run entirely in the browser.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI in depth · EngineNoir</title>
+    <meta name="description" content="An interactive course on advanced AI: agents and their harnesses, reasoning and search, prompt injection, scaling laws and the theory of generalisation, learning from preferences, alignment, oversight and control, interpretability, evaluation and governance. With sources." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/ai/ai.css" />
+    <link rel="stylesheet" href="../css/aideep/aideep.css" />
+    <link rel="stylesheet" href="../css/shared/progress.css" />
+  </head>
+
+  <!--
+    AI in depth: a personal project (English only), after "How AI learns" (ai/learn.html).
+    This page only holds the frame. It runs on the engine of "How AI learns" (js/ai/core.js,
+    js/ai/app.js, js/ai/feedback.js, js/ai/widgets/quiz.js); its own texts, sources, demos and
+    chapters are in js/aideep/. See README.md, "AI in depth".
+  -->
+  <body>
+    <a class="skip-link" href="#ai-view">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">EngineNoir</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../ai/learn.html">How AI learns</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="ai-app">
+      <aside class="ai-side" aria-label="Chapters">
+        <button class="ai-menu-toggle btn btn-outline" type="button" aria-expanded="false" aria-controls="ai-nav">Menu</button>
+        <nav id="ai-nav" class="ai-nav"></nav>
+      </aside>
+
+      <div id="ai-view" class="ai-view" tabindex="-1">
+        <noscript><p>This page needs JavaScript.</p></noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Everything runs in your browser: the demos compute and train on your own device. Nothing is sent anywhere.</p>
+        <p>Sources are listed under every chapter and on the <a href="#/sources">sources page</a>.</p>
+      </div>
+    </footer>
+
+    <script src="../js/shared/progress.js" defer></script>
+    <script src="../js/shared/review.js" defer></script>
+    <script src="../js/ai/core.js" defer></script>
+    <script src="../js/aideep/text.js" defer></script>
+    <script src="../js/aideep/sources.js" defer></script>
+    <script src="../js/aideep/chart.js" defer></script>
+    <script src="../js/ai/widgets/plot.js" defer></script>
+    <script src="../js/ai/widgets/quiz.js" defer></script>
+    <script src="../js/aideep/widgets/agentloop.js" defer></script>
+    <script src="../js/aideep/widgets/compound.js" defer></script>
+    <script src="../js/aideep/widgets/context.js" defer></script>
+    <script src="../js/aideep/widgets/permissions.js" defer></script>
+    <script src="../js/aideep/widgets/mcts.js" defer></script>
+    <script src="../js/aideep/widgets/bestofn.js" defer></script>
+    <script src="../js/aideep/widgets/injection.js" defer></script>
+    <script src="../js/aideep/widgets/scaling.js" defer></script>
+    <script src="../js/aideep/widgets/kl.js" defer></script>
+    <script src="../js/aideep/widgets/doubledescent.js" defer></script>
+    <script src="../js/aideep/widgets/bayesicl.js" defer></script>
+    <script src="../js/aideep/widgets/bradleyterry.js" defer></script>
+    <script src="../js/aideep/widgets/goodhart.js" defer></script>
+    <script src="../js/aideep/widgets/misgen.js" defer></script>
+    <script src="../js/aideep/widgets/offswitch.js" defer></script>
+    <script src="../js/aideep/widgets/debate.js" defer></script>
+    <script src="../js/aideep/widgets/control.js" defer></script>
+    <script src="../js/aideep/widgets/superposition.js" defer></script>
+    <script src="../js/aideep/widgets/probe.js" defer></script>
+    <script src="../js/aideep/widgets/evalstats.js" defer></script>
+    <script src="../js/aideep/widgets/horizon.js" defer></script>
+    <script src="../js/aideep/widgets/compute.js" defer></script>
+    <script src="../js/aideep/content/home.js" defer></script>
+    <script src="../js/aideep/content/01-agents.js" defer></script>
+    <script src="../js/aideep/content/02-harness.js" defer></script>
+    <script src="../js/aideep/content/03-reasoning.js" defer></script>
+    <script src="../js/aideep/content/04-security.js" defer></script>
+    <script src="../js/aideep/content/05-scaling.js" defer></script>
+    <script src="../js/aideep/content/06-generalisation.js" defer></script>
+    <script src="../js/aideep/content/07-preferences.js" defer></script>
+    <script src="../js/aideep/content/08-alignment.js" defer></script>
+    <script src="../js/aideep/content/09-oversight.js" defer></script>
+    <script src="../js/aideep/content/10-interpretability.js" defer></script>
+    <script src="../js/aideep/content/11-evaluation.js" defer></script>
+    <script src="../js/aideep/content/12-governance.js" defer></script>
+    <script src="../js/ai/feedback.js" defer></script>
+    <script src="../js/ai/app.js" defer></script>
+  </body>
+</html>

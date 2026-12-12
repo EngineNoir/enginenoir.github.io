@@ -85,13 +85,13 @@ SQ.PAGES.home = {
         en: [
           "Import the file as a **new table**.",
           "Give the table the **same name as the file**, without `.csv` (for example `people`). The steps and hints use these names.",
-          "Tell the tool that the **first row holds the column names** (the option is often called *header* or *column names in first line*). The separator is a comma.",
+          "Tell the tool that the **first row holds the column names** (the option is often called *header* or *column names in first line*) [@rfc4180]. The separator is a comma.",
           "Check that it worked: `SELECT * FROM people LIMIT 5;` should show five people with the right column names.",
         ],
         nl: [
           "Importeer het bestand als **nieuwe tabel**.",
           "Geef de tabel **dezelfde naam als het bestand**, zonder `.csv` (bijvoorbeeld `personen`). De stappen en hints gebruiken die namen.",
-          "Geef aan dat de **eerste rij de kolomnamen bevat** (de optie heet vaak *header* of *kolomnamen in eerste regel*). Het scheidingsteken is een komma.",
+          "Geef aan dat de **eerste rij de kolomnamen bevat** (de optie heet vaak *header* of *kolomnamen in eerste regel*) [@rfc4180]. Het scheidingsteken is een komma.",
           "Controleer of het gelukt is: `SELECT * FROM personen LIMIT 5;` moet vijf personen laten zien met de juiste kolomnamen.",
         ],
       },
@@ -101,11 +101,11 @@ SQ.PAGES.home = {
       note: {
         en: [
           "Many tools store every imported column as **text**, also the numbers. For these cases that is fine: all steps can be solved that way. But keep in mind that text is compared letter by letter, so `'9' > '10'`. If you ever want to compare numbers yourself, use `CAST(column AS INTEGER)`; see [Text and numbers](#/guide/types).",
-          "Dates and times are written as `2024-11-08` and `22:15` (or `2025-02-14 23:05`). Because of that order (year, month, day, hour, minute), sorting and comparing them as text works perfectly.",
+          "Dates and times are written as `2024-11-08` and `22:15` (or `2025-02-14 23:05`). Because of that order (year, month, day, hour, minute), sorting and comparing them as text works perfectly [@iso8601].",
         ],
         nl: [
           "Veel programma's slaan elke geïmporteerde kolom op als **tekst**, ook de getallen. Voor deze zaken is dat geen probleem: alle stappen zijn zo op te lossen. Maar onthoud dat tekst letter voor letter vergeleken wordt, dus `'9' > '10'`. Wil je zelf getallen vergelijken, gebruik dan `CAST(kolom AS INTEGER)`; zie [Tekst en getallen](#/guide/types).",
-          "Datums en tijden staan in de vorm `2024-11-08` en `22:15` (of `2025-02-14 23:05`). Door die volgorde (jaar, maand, dag, uur, minuut) werkt sorteren en vergelijken als tekst precies goed.",
+          "Datums en tijden staan in de vorm `2024-11-08` en `22:15` (of `2025-02-14 23:05`). Door die volgorde (jaar, maand, dag, uur, minuut) werkt sorteren en vergelijken als tekst precies goed [@iso8601].",
         ],
       },
       kind: "careful",
@@ -120,14 +120,14 @@ SQ.PAGES.home = {
     },
     {
       p: {
-        en: "Every table has a **primary key**: a column whose value is different in every row, such as `person_id` in `people`. With it you can point at exactly one row, even when two people have the same name.",
-        nl: "Elke tabel heeft een **primaire sleutel**: een kolom met in elke rij een andere waarde, zoals `persoon_id` in `personen`. Daarmee wijs je precies één rij aan, ook als twee mensen dezelfde naam hebben.",
+        en: "Every table has a **primary key**: a column whose value is different in every row, such as `person_id` in `people` [@silberschatz2019]. With it you can point at exactly one row, even when two people have the same name.",
+        nl: "Elke tabel heeft een **primaire sleutel**: een kolom met in elke rij een andere waarde, zoals `persoon_id` in `personen` [@silberschatz2019]. Daarmee wijs je precies één rij aan, ook als twee mensen dezelfde naam hebben.",
       },
     },
     {
       p: {
-        en: "Tables refer to each other with a **foreign key**: a column that holds the primary key of a row in *another* table. In the table of vehicles, `owner_id` holds the `person_id` of the owner. That is the *relation* in *relational database*: instead of copying the owner's name and address into every car, the car only stores a reference to the person.",
-        nl: "Tabellen verwijzen naar elkaar met een **vreemde sleutel**: een kolom met de primaire sleutel van een rij in een *andere* tabel. In de tabel met voertuigen staat in `eigenaar_id` de `persoon_id` van de eigenaar. Dat is de *relatie* in *relationele database*: in plaats van naam en adres van de eigenaar bij elke auto over te nemen, bewaart de auto alleen een verwijzing naar de persoon.",
+        en: "Tables refer to each other with a **foreign key**: a column that holds the primary key of a row in *another* table. In the table of vehicles, `owner_id` holds the `person_id` of the owner. That is the *relation* in *relational database*: instead of copying the owner's name and address into every car, the car only stores a reference to the person [@codd1970].",
+        nl: "Tabellen verwijzen naar elkaar met een **vreemde sleutel**: een kolom met de primaire sleutel van een rij in een *andere* tabel. In de tabel met voertuigen staat in `eigenaar_id` de `persoon_id` van de eigenaar. Dat is de *relatie* in *relationele database*: in plaats van naam en adres van de eigenaar bij elke auto over te nemen, bewaart de auto alleen een verwijzing naar de persoon [@codd1970].",
       },
     },
     {
@@ -147,8 +147,8 @@ SQ.PAGES.home = {
     },
     {
       p: {
-        en: "**SQL** (*Structured Query Language*) is the language to ask a database questions. Almost every app and website you use runs SQL queries behind the scenes. Ready? Start with [case 1](#/case1), and keep the [SQL guide](#/guide) open next to it.",
-        nl: "**SQL** (*Structured Query Language*) is de taal waarmee je een database vragen stelt. Bijna elke app en website die je gebruikt voert achter de schermen SQL-query's uit. Klaar? Begin met [zaak 1](#/case1) en houd de [SQL-uitleg](#/guide) ernaast open.",
+        en: "**SQL** (*Structured Query Language*) is the language to ask a database questions [@chamberlin1974]. Almost every app and website you use runs SQL queries behind the scenes [@sqlitedeployed]. Ready? Start with [case 1](#/case1), and keep the [SQL guide](#/guide) open next to it.",
+        nl: "**SQL** (*Structured Query Language*) is de taal waarmee je een database vragen stelt [@chamberlin1974]. Bijna elke app en website die je gebruikt voert achter de schermen SQL-query's uit [@sqlitedeployed]. Klaar? Begin met [zaak 1](#/case1) en houd de [SQL-uitleg](#/guide) ernaast open.",
       },
     },
   ],

@@ -8,8 +8,8 @@ NB.topics.push({
   title: { en: "Negative numbers: two's complement", nl: "Negatieve getallen: two's complement" },
   summary: { en: "How a minus sign is stored without a minus sign.", nl: "Hoe je een minteken opslaat zonder minteken." },
   intro: {
-    en: "Bits are only 0 and 1: there is no minus sign. Still, computers work with negative numbers all the time. Almost every computer today uses the same clever trick for this: **two's complement**.",
-    nl: "Bits zijn alleen 0 en 1: er is geen minteken. Toch werken computers de hele tijd met negatieve getallen. Bijna elke computer gebruikt daar nu dezelfde slimme truc voor: **two's complement** (de tweecomplementnotatie).",
+    en: "Bits are only 0 and 1: there is no minus sign. Still, computers work with negative numbers all the time. Almost every computer today uses the same clever trick for this: **two's complement** [@n2412].",
+    nl: "Bits zijn alleen 0 en 1: er is geen minteken. Toch werken computers de hele tijd met negatieve getallen. Bijna elke computer gebruikt daar nu dezelfde slimme truc voor: **two's complement** (de tweecomplementnotatie) [@n2412].",
   },
   blocks: [
     { h: { en: "A first idea: a sign bit", nl: "Een eerste idee: een tekenbit" } },
@@ -102,8 +102,8 @@ NB.topics.push({
     },
     {
       note: {
-        en: "Overflow looks different with signed numbers. In 8 bits, 127 + 1 = `10000000` = −128: two positive numbers give a negative answer. In 2014 the YouTube view counter of the video *Gangnam Style* came close to 2 147 483 647, the largest 32-bit signed number; YouTube switched to 64-bit counters before it overflowed.",
-        nl: "Overflow ziet er bij getallen met teken anders uit. In 8 bits is 127 + 1 = `10000000` = −128: twee positieve getallen geven een negatieve uitkomst. In 2014 kwam de weergaveteller van YouTube voor de video *Gangnam Style* dicht bij 2 147 483 647, het grootste 32-bits getal met teken; YouTube stapte over op 64-bitstellers voordat hij overliep.",
+        en: "Overflow looks different with signed numbers. In 8 bits, 127 + 1 = `10000000` = −128: two positive numbers give a negative answer. In 2014 the YouTube view counter of the video *Gangnam Style* came close to 2 147 483 647, the largest 32-bit signed number; YouTube switched to 64-bit counters before it overflowed [@npr2014].",
+        nl: "Overflow ziet er bij getallen met teken anders uit. In 8 bits is 127 + 1 = `10000000` = −128: twee positieve getallen geven een negatieve uitkomst. In 2014 kwam de weergaveteller van YouTube voor de video *Gangnam Style* dicht bij 2 147 483 647, het grootste 32-bits getal met teken; YouTube stapte over op 64-bitstellers voordat hij overliep [@npr2014].",
       },
       kind: "careful",
     },
