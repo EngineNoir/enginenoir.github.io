@@ -19,6 +19,7 @@ automata/learn(_nl).html   "Automata, grammars and Turing machines" course with 
 dutch/practice.html        personal project: practise de/het/die/dat/deze/dit (English interface), see below
 pydeep/learn.html          personal project: "Python in depth", Python beyond the basics (English), see below
 rust/learn.html            personal project: "Rust in depth", a complete Rust course plus WebAssembly (English), see below
+aideep/learn.html          personal project: "AI in depth", agents, alignment and AI safety (English), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
 css/site.css               look of the main site (home, videos, template)
@@ -190,7 +191,7 @@ Common changes:
 ## Progress and feedback in the courses
 
 Every course with exercises (Number systems, Operating systems, How AI learns, SQL murder mysteries,
-Automata, Dutch practice, Learn Python, Python in depth and Rust in depth) has a **feedback page**: what the student has done, what
+Automata, Dutch practice, Learn Python, Python in depth, Rust in depth and AI in depth) has a **feedback page**: what the student has done, what
 is going well, what needs more practice (and why: "only 1 of 4 right the first time", "you needed a
 hint for 3 of 5"), and what to do next, with links to the sections to read again and to practice of
 exactly that part. The hardware simulator, the web CTF and the escape room have none.
@@ -234,6 +235,7 @@ in its part of the same store and file; see below):
 | Learn Python | `#/progress` | per lesson: exercises, puzzles, predictions and quiz answers that went wrong |
 | Python in depth | `#/feedback` | one per lesson; also misconceptions, reading versus writing code, extra exercises and projects that fit |
 | Rust in depth | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
+| AI in depth | `#/feedback` | one per chapter (its quiz), as How AI learns (the same engine, `js/ai/`) |
 
 ## Learn Python
 
@@ -754,3 +756,41 @@ every bug fails to compile or panics and its fix works, that exactly one option 
 real result, that quiz answers and bug lines exist, that every lesson has a `practice` section, and
 that tags and projects point to existing lessons. It lists the problems and exits with code 1 if
 there are any.
+
+## AI in depth
+
+`aideep/learn.html` is a personal project (listed under "Personal projects" on the home page, English
+only): the advanced follow-up to "How AI learns", on agentic AI, AI safety, alignment and their
+foundations. 12 chapters in four parts:
+
+| Part | Chapters |
+| --- | --- |
+| Agents | from model to agent; the harness (context engineering, tools, permissions, sandboxes); reasoning, search and test-time compute; prompt injection and jailbreaks |
+| Foundations | scaling laws, loss as compression, forward and reverse KL; generalisation (double descent, grokking, in-context learning) |
+| Alignment | learning from human preferences (reward models, RLHF, DPO, Constitutional AI, Goodhart); the alignment problem (specification gaming, goal misgeneralisation, instrumental convergence, corrigibility) |
+| Safety in practice | oversight and control; interpretability; evaluations; governance |
+
+It runs on the engine of "How AI learns" (`js/ai/core.js`, `js/ai/app.js`, `js/ai/feedback.js`, the
+quiz and plot widgets), so the chapter format, the markup and the `[@source]` citations are the ones
+described there, except that texts are plain English strings instead of `{ en, nl }`. The course sets
+`AI.course = { id: "aideep", title }` before `js/ai/feedback.js`, which therefore keeps its progress
+under `aideep` in the shared store and file. Everything runs in the browser; nothing is sent anywhere.
+
+```
+aideep/learn.html                the page (frame and script order only)
+css/aideep/aideep.css            styles added to css/ai/ai.css (classes start with ad-)
+js/aideep/text.js                course id, title and interface texts
+js/aideep/sources.js             every source (AI.SOURCES); each is cited at least once
+js/aideep/chart.js               AI.chart (axes, linear or log scales, series, bands, points), AI.meter
+js/aideep/widgets/*.js           22 demos: compound errors, agent loop, context window, permissions,
+                                 tree search, best-of-N, prompt injection, scaling law, KL, double
+                                 descent, Bayesian in-context learning, Bradley-Terry reward model,
+                                 reward over-optimisation, goal misgeneralisation, off-switch game,
+                                 AI control, debate, superposition, truth probe, evaluation statistics,
+                                 time-horizon trend, training compute
+js/aideep/content/home.js        the start page
+js/aideep/content/NN-*.js        the chapters, in order (the order of the <script> tags in the page)
+```
+
+Each widget explains its model, and which of its numbers are made up for illustration, in the comment
+at the top of its file; the page says so too. A widget is `AI.widgets.<name>() → element`.

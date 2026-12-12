@@ -1,5 +1,6 @@
 /*
- * js/ai/feedback.js: progress and the feedback page of "How AI learns" (#/feedback).
+ * js/ai/feedback.js: progress and the feedback page of "How AI learns" (#/feedback), and of
+ * "AI in depth", which uses the same engine (it sets AI.course = { id, title } first).
  *
  * AI.progress is the record of this course (js/shared/progress.js): kept in this browser's
  * localStorage and in the student's progress file. widgets/quiz.js reports the answers: skill = the chapter id,
@@ -8,7 +9,9 @@
 window.AI = window.AI || {};
 
 (function () {
-  AI.progress = Progress.create({ course: "ai", title: { en: "How AI learns", nl: "Hoe AI leert" } });
+  // Another course on this engine ("AI in depth", js/aideep/) sets AI.course before this file.
+  const course = AI.course || { id: "ai", title: { en: "How AI learns", nl: "Hoe AI leert" } };
+  AI.progress = Progress.create({ course: course.id, title: course.title });
 
   AI.addText({
     navFeedback: { en: "Feedback and review", nl: "Feedback en herhaling" },

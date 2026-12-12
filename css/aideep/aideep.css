@@ -1,0 +1,161 @@
+/*
+ * aideep.css: what "AI in depth" adds to css/ai/ai.css (the look of "How AI learns").
+ * Classes start with ad-. Colours come from the --ai-* variables of ai.css and site.css.
+ */
+
+/* ---------------------------------------------------------------- demo layouts */
+/* a chart on top, its settings in a row of columns underneath */
+.ad-layout { display: grid; gap: 1rem; min-width: 0; }
+.ad-layout > * { margin: 0; min-width: 0; }
+.ad-layout .ai-canvas { max-width: 640px; }
+.ad-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 0.8rem 1.4rem;
+  align-items: end;
+}
+/* a square picture next to its settings */
+.ad-layout.ad-two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); align-items: start; }
+.ad-layout.ad-two .ai-canvas { max-width: 420px; }
+/* two charts side by side when there is room */
+.ad-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
+.ad-two-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem 1.4rem; align-items: start; }
+
+.ad-subtitle { margin: 0 0 0.4rem; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-dim); }
+.ad-good { color: var(--ai-good); }
+.ad-bad { color: var(--ai-bad); }
+
+.ad-fieldset { display: grid; gap: 0.55rem; margin: 0; padding: 0.7rem 0.9rem; border: 1px solid var(--line-strong); }
+.ad-fieldset legend { padding: 0 0.3rem; font-size: 0.85rem; color: var(--text-dim); }
+
+/* ---------------------------------------------------------------- meters (horizontal bars) */
+.ad-meters { display: grid; gap: 0.35rem; }
+.ad-meter { display: grid; grid-template-columns: minmax(7rem, 1.2fr) 2fr minmax(3.5rem, auto); gap: 0.6rem; align-items: center; font-size: 0.9rem; }
+.ad-meter-label { color: var(--text-dim); }
+.ad-meter-track { height: 12px; background: rgba(255, 255, 255, 0.05); }
+.ad-meter-bar { display: block; height: 100%; width: 0; background: var(--ai-c1); transition: width 0.2s; }
+.ad-meter-bar.is-c0 { background: var(--ai-c0); }
+.ad-meter-bar.is-c1 { background: var(--ai-c1); }
+.ad-meter-bar.is-c2 { background: var(--ai-c2); }
+.ad-meter-bar.is-k1 { background: var(--ai-k1); }
+.ad-meter-bar.is-k2 { background: var(--ai-k2); }
+.ad-meter-bar.is-k3 { background: var(--ai-k3); }
+.ad-meter-bar.is-k4 { background: var(--ai-k4); }
+.ad-meter-bar.is-k5 { background: var(--ai-k5); }
+.ad-meter-value { font-family: var(--ai-mono); font-weight: 600; text-align: right; color: var(--text); }
+@media (max-width: 560px) {
+  .ad-meter { grid-template-columns: minmax(0, 1fr) minmax(3.5rem, auto); }
+  .ad-meter-track { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* ---------------------------------------------------------------- lists with a verdict per line */
+.ad-checks { display: grid; gap: 0.35rem; margin: 0; padding: 0; list-style: none; }
+.ad-checks li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.2rem 1rem; padding: 0.35rem 0.6rem; border-left: 3px solid var(--line-strong); background: rgba(255, 255, 255, 0.02); }
+.ad-checks li.is-good { border-left-color: var(--ai-good); }
+.ad-checks li.is-good strong { color: var(--ai-good); }
+.ad-checks li.is-bad { border-left-color: var(--ai-bad); }
+.ad-checks li.is-bad strong { color: var(--ai-bad); }
+
+/* ---------------------------------------------------------------- compound: simulated runs */
+.ad-runs { display: grid; gap: 3px; margin: 0.4rem 0; }
+.ad-run { display: flex; gap: 2px; min-height: 8px; }
+.ad-cell { flex: 0 1 8px; height: 8px; background: var(--ai-c2); }
+.ad-cell.is-fixed { background: var(--ai-k4); }
+.ad-cell.is-fail { background: var(--ai-c0); }
+
+/* ---------------------------------------------------------------- agentloop: the transcript */
+.ad-phase { font-family: var(--ai-mono); font-size: 0.9rem; color: var(--accent); }
+.ad-trace-wrap { max-height: 26rem; overflow-y: auto; border: 1px solid var(--line); background: var(--bg); }
+.ad-trace { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.ad-trace-item { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 0.6rem; padding: 0.45rem 0.7rem; border-bottom: 1px solid var(--line); }
+.ad-trace-role { font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-dim); }
+.ad-trace-text { margin: 0; font-family: var(--ai-mono); font-size: 0.85rem; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--text); }
+.ad-trace-item.is-system .ad-trace-text { font-family: inherit; color: var(--text-dim); }
+.ad-trace-item.is-user { border-left: 3px solid var(--accent); }
+.ad-trace-item.is-model { border-left: 3px solid var(--ai-c1); }
+.ad-trace-item.is-call { border-left: 3px solid var(--ai-c2); }
+.ad-trace-item.is-result { border-left: 3px solid var(--line-strong); }
+.ad-trace-item.is-result .ad-trace-text { color: var(--text-dim); }
+@media (max-width: 560px) { .ad-trace-item { grid-template-columns: minmax(0, 1fr); gap: 0.15rem; } }
+
+/* ---------------------------------------------------------------- context: what fills the window */
+.ad-stackbar-wrap { display: grid; gap: 0.4rem; }
+.ad-stackbar { display: flex; height: 16px; background: rgba(255, 255, 255, 0.05); overflow: hidden; }
+.ad-seg { display: block; height: 100%; }
+.ad-legend { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; margin: 0; padding: 0; list-style: none; font-size: 0.82rem; color: var(--text-dim); }
+.ad-swatch { display: inline-block; width: 0.75rem; height: 0.75rem; margin-right: 0.35rem; vertical-align: -1px; }
+.is-system.ad-seg, .is-system.ad-swatch { background: var(--line-strong); }
+.is-summary.ad-seg, .is-summary.ad-swatch { background: var(--ai-k4); }
+.is-user.ad-seg, .is-user.ad-swatch { background: var(--accent); }
+.is-model.ad-seg, .is-model.ad-swatch { background: var(--ai-c1); }
+.is-result.ad-seg, .is-result.ad-swatch { background: var(--ai-c2); }
+.is-stub.ad-seg, .is-stub.ad-swatch { background: var(--ai-k5); }
+.is-notes.ad-seg, .is-notes.ad-swatch { background: var(--ai-c0); }
+
+/* ---------------------------------------------------------------- permissions */
+.ad-rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.6rem 1.2rem; }
+.ad-tag { display: inline-block; margin-left: 0.5rem; padding: 0 0.35rem; font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; border: 1px solid currentColor; }
+.ad-tag.is-bad { color: var(--ai-bad); }
+.ad-actions-table tr.is-bad td { color: var(--ai-bad); }
+.ad-actions-table tr.is-half td { color: var(--ai-k4); }
+.ad-actions-table tr.is-contained td { color: var(--ai-good); }
+.ad-actions-table th code { white-space: normal; overflow-wrap: anywhere; }
+
+/* ---------------------------------------------------------------- mcts: noughts and crosses */
+.ad-ttt { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; width: min(100%, 330px); aspect-ratio: 1; }
+.ad-ttt-cell {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 0.2rem;
+  padding: 0.3rem;
+  color: var(--text);
+  background: var(--ai-plot-bg);
+  border: 1px solid var(--line-strong);
+  cursor: pointer;
+}
+.ad-ttt-cell:hover:not(:disabled) { border-color: var(--accent); }
+.ad-ttt-cell:disabled { cursor: default; }
+.ad-ttt-cell.is-last { border-color: var(--ai-c0); }
+.ad-ttt-mark { font: 700 2.2rem var(--font-display); line-height: 1; }
+.ad-ttt-stat { font-family: var(--ai-mono); font-size: 0.7rem; white-space: pre-line; text-align: center; color: var(--text-dim); }
+
+/* ---------------------------------------------------------------- injection */
+.ad-email { margin: 0; padding: 0.7rem 0.9rem; font-family: var(--ai-mono); font-size: 0.84rem; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--bg); border: 1px solid var(--line); }
+.ad-trifecta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.8rem; }
+.ad-leg.is-on { color: var(--ai-bad); }
+.ad-leg.is-off { color: var(--text-dim); text-decoration: line-through; }
+.ad-dots { display: grid; grid-template-columns: repeat(20, minmax(0, 14px)); gap: 3px; }
+.ad-dot { aspect-ratio: 1; background: var(--ai-mid); }
+.ad-dot.is-leak { background: var(--ai-c0); }
+
+/* ---------------------------------------------------------------- bayesicl and debate */
+.ad-prompt { display: flex; flex-wrap: wrap; gap: 0.4rem; min-height: 1.8rem; }
+.ad-numbers { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.ad-numbers code { opacity: 0.45; }
+.ad-numbers code.is-in { opacity: 1; border-color: var(--accent); }
+.ad-claims { display: grid; gap: 0.3rem; }
+.ad-claims p { margin: 0; }
+.ad-claim { display: inline-block; padding: 0.1rem 0.45rem; font-family: var(--ai-mono); font-size: 0.88rem; border: 1px solid var(--line-strong); }
+.ad-claim.is-disagree { border-color: var(--ai-c0); color: var(--text); }
+.ad-claim.is-agree { color: var(--text-dim); }
+
+/* ---------------------------------------------------------------- evalstats: confidence intervals */
+.ad-intervals { display: grid; gap: 0.6rem; }
+.ad-ci { display: grid; gap: 0.25rem; font-size: 0.9rem; }
+.ad-ci-track { position: relative; height: 14px; background: rgba(255, 255, 255, 0.05); }
+.ad-ci-band { position: absolute; top: 0; bottom: 0; opacity: 0.55; }
+.ad-ci-band.is-c0 { background: var(--ai-c0); }
+.ad-ci-band.is-c1 { background: var(--ai-c1); }
+.ad-ci-dot { position: absolute; top: -2px; width: 4px; height: 18px; margin-left: -2px; background: var(--text); }
+
+/* ---------------------------------------------------------------- compute: a log scale */
+.ad-logscale { position: relative; height: 22px; background: linear-gradient(90deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.09)); border: 1px solid var(--line); }
+.ad-logmark { position: absolute; top: -4px; bottom: -4px; width: 3px; margin-left: -1px; }
+.ad-logmark.is-eu { background: var(--ai-k4); }
+.ad-logmark.is-us { background: var(--ai-k5); }
+.ad-logmark.is-run { width: 8px; margin-left: -4px; background: var(--ai-c1); }
+
+/* Course tables: keep the first column's single words whole (the engine lets cells break anywhere,
+   which splits words like "Regressional" when the column is narrow). */
+.ai-table td:first-child { overflow-wrap: normal; min-width: 7.5em; }
