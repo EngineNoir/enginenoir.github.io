@@ -17,7 +17,8 @@ window.Course = window.Course || {};
   const barSlot = document.getElementById("course-bar");
   const toggle = document.querySelector(".py-menu-toggle");
   const DOT = { new: "level-0", practise: "level-1", almost: "level-2", strong: "level-3" };
-  const STATUS_TEXT = { new: "not started", practise: "needs practice", almost: "almost", strong: "going well" };
+  const T = Course.T;
+  const STATUS_TEXT = { new: T("not started", "nog niet begonnen"), practise: T("needs practice", "nog oefenen"), almost: T("almost", "bijna"), strong: T("going well", "gaat goed") };
 
   function buildNav() {
     const route = location.hash || "#/";
@@ -25,10 +26,10 @@ window.Course = window.Course || {};
     const link = (href, content) => Course.el("a", { href, class: "py-nav-link", "aria-current": route === href || (href !== "#/" && route.startsWith(href + "/")) ? "page" : null }, content);
     Course.fill(nav,
       Course.el("ul", { class: "py-nav-main" },
-        Course.el("li", null, link("#/", "Home")),
-        Course.el("li", null, link("#/review", "Mixed practice")),
-        Course.el("li", null, link("#/projects", "Projects")),
-        Course.el("li", null, link("#/feedback", "Feedback and review"))),
+        Course.el("li", null, link("#/", T("Home", "Start"))),
+        Course.el("li", null, link("#/review", T("Mixed practice", "Gemengd oefenen"))),
+        Course.el("li", null, link("#/projects", T("Projects", "Projecten"))),
+        Course.el("li", null, link("#/feedback", T("Feedback and review", "Feedback en herhaling")))),
       Course.parts.map((part) => Course.el("div", { class: "py-nav-group" },
         Course.el("p", { class: "py-nav-title", text: part.title }),
         Course.el("ol", null, Course.lessons.filter((l) => l.part === part.id).map((l) => Course.el("li", null,
@@ -54,6 +55,8 @@ window.Course = window.Course || {};
       default: Course.views.notFound(view);
     }
     buildNav();
+    // the link to the other language opens the same page there
+    document.querySelectorAll("a[data-keep-hash]").forEach((a) => (a.href = a.getAttribute("href").split("#")[0] + hash));
     nav.classList.remove("is-open");
     toggle.setAttribute("aria-expanded", "false");
     const target = page === "lesson" && part && document.getElementById("s-" + part);

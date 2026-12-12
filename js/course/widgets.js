@@ -15,7 +15,7 @@
 window.Course = window.Course || {};
 
 (function () {
-  const { el } = Course;
+  const { el, T } = Course;
 
   const head = (badge, badgeClass, title, key) =>
     el("div", { class: "py-block-head" },
@@ -24,7 +24,7 @@ window.Course = window.Course || {};
 
   function doneMark(key) {
     const s = Course.state(key);
-    const text = { right: "✓ right the first time", solved: "✓ solved", tried: "tried before" }[s];
+    const text = { right: T("✓ right the first time", "✓ in één keer goed"), solved: T("✓ solved", "✓ opgelost"), tried: T("tried before", "eerder geprobeerd") }[s];
     return text ? el("span", { class: "py-done-mark" + (s === "tried" ? " is-tried" : ""), text }) : null;
   }
 
@@ -36,12 +36,12 @@ window.Course = window.Course || {};
     const pre = el("pre", { class: "py-console-out cr-out" });
     if (rec.out) pre.append(Course.normalize(rec.out) + (rec.err ? "\n" : ""));
     if (rec.err) pre.append(el("span", { class: "py-out-err", text: rec.err }));
-    if (!rec.out && !rec.err) pre.append(el("span", { class: "py-out-prompt", text: "(nothing is printed)" }));
+    if (!rec.out && !rec.err) pre.append(el("span", { class: "py-out-prompt", text: T("(nothing is printed)", "(er wordt niets geprint)") }));
     return pre;
   }
 
   const copyButton = (text, label) => {
-    const b = el("button", { type: "button", class: "btn btn-outline py-small", text: label || "Copy" });
+    const b = el("button", { type: "button", class: "btn btn-outline py-small", text: label || T("Copy", "Kopieer") });
     b.addEventListener("click", () => Course.copy(text, b));
     return b;
   };
@@ -55,9 +55,9 @@ window.Course = window.Course || {};
   /* how the program is started, when that matters: arguments, typed input, the JavaScript that loads it */
   const runInfo = (b) => [
     b.host ? [el("p", { class: "cr-out-label", text: b.hostLabel || "JavaScript" }), Course.code(b.host, null, "js")] : null,
-    b.args ? el("p", { class: "cr-run" }, Course.rich(`Run with \`${Course.t("runArgs")}${b.args.map((a) => (/[\s"]/.test(a) ? JSON.stringify(a) : a)).join(" ")}\``)) : null,
-    b.files ? Object.entries(b.files).map(([name, text]) => [el("p", { class: "cr-out-label", text: `The file ${name}` }), el("pre", { class: "py-console-out cr-out cr-file", text })]) : null,
-    b.stdin ? [el("p", { class: "cr-out-label", text: "Typed in" }), el("pre", { class: "py-console-out cr-out cr-typed", text: b.stdin.replace(/\n$/, "") })] : null,
+    b.args ? el("p", { class: "cr-run" }, Course.rich(`${T("Run with", "Start met")} \`${Course.t("runArgs")}${b.args.map((a) => (/[\s"]/.test(a) ? JSON.stringify(a) : a)).join(" ")}\``)) : null,
+    b.files ? Object.entries(b.files).map(([name, text]) => [el("p", { class: "cr-out-label", text: `${T("The file", "Het bestand")} ${name}` }), el("pre", { class: "py-console-out cr-out cr-file", text })]) : null,
+    b.stdin ? [el("p", { class: "cr-out-label", text: T("Typed in", "Ingetypt") }), el("pre", { class: "py-console-out cr-out cr-typed", text: b.stdin.replace(/\n$/, "") })] : null,
   ];
 
   /* ------------------------------------------------------------ example */
@@ -65,16 +65,16 @@ window.Course = window.Course || {};
     const rec = b.run === false ? null : Course.recording(b);
     return el("div", { class: "py-block cr-example" },
       el("div", { class: "py-block-head" },
-        el("p", { class: "py-block-title" }, Course.rich(b.title || "Example")),
+        el("p", { class: "py-block-title" }, Course.rich(b.title || T("Example", "Voorbeeld"))),
         el("div", { class: "py-actions" }, b.run === false && !b.play ? null : playLink(b.code, b), copyButton(b.code))),
       Course.code(b.code, null, b.lang),
       runInfo(b),
       b.output
-        ? [el("p", { class: "cr-out-label", text: b.varies || "Output (yours may differ)" }), outputBox({ out: b.output })]
+        ? [el("p", { class: "cr-out-label", text: b.varies || T("Output (yours may differ)", "Uitvoer (die van jou kan anders zijn)") }), outputBox({ out: b.output })]
         : rec
           ? [
               rec.warnings ? [el("p", { class: "cr-out-label", text: Course.t("warned") }), el("pre", { class: "py-console-out cr-out cr-warn", text: rec.warnings })] : null,
-              el("p", { class: "cr-out-label", text: rec.kind === "compile" ? Course.t("compiled") : "Output" }), outputBox(rec),
+              el("p", { class: "cr-out-label", text: rec.kind === "compile" ? Course.t("compiled") : T("Output", "Uitvoer") }), outputBox(rec),
             ]
           : null,
       b.after ? el("p", { class: "cr-after" }, Course.rich(b.after)) : null);
@@ -93,18 +93,18 @@ window.Course = window.Course || {};
 
     if (b.options) {
       const name = "cr-" + key.replace(/\W/g, "-");
-      answer = el("div", { class: "py-options", role: "radiogroup", "aria-label": "Your prediction" },
+      answer = el("div", { class: "py-options", role: "radiogroup", "aria-label": T("Your prediction", "Je voorspelling") },
         b.options.map((opt, i) => el("label", { class: "py-option" },
           el("input", { type: "radio", name, value: String(i), on: { change: () => { choice = i; check.disabled = false; } } }),
           el("pre", { class: "py-option-code", text: opt }))));
     } else {
-      field = el("textarea", { class: "py-predict-field", rows: String(Math.max(2, real.split("\n").length)), spellcheck: "false", "aria-label": "What will it print?", placeholder: "Write what it prints, line by line" });
+      field = el("textarea", { class: "py-predict-field", rows: String(Math.max(2, real.split("\n").length)), spellcheck: "false", "aria-label": T("What will it print?", "Wat print het?"), placeholder: T("Write what it prints, line by line", "Schrijf op wat het print, regel voor regel") });
       field.addEventListener("input", () => (check.disabled = !field.value.trim()));
       answer = field;
     }
 
-    const check = el("button", { type: "button", class: "btn", text: "Check", disabled: true });
-    const again = el("button", { type: "button", class: "btn btn-outline", text: "Try again", hidden: true });
+    const check = el("button", { type: "button", class: "btn", text: T("Check", "Controleer"), disabled: true });
+    const again = el("button", { type: "button", class: "btn btn-outline", text: T("Try again", "Probeer opnieuw"), hidden: true });
 
     check.addEventListener("click", () => {
       const given = b.options ? Course.normalize(b.options[choice]) : Course.normalize(field.value);
@@ -121,9 +121,9 @@ window.Course = window.Course || {};
       });
       box.classList.toggle("is-done", ok);
       Course.fill(result,
-        el("p", { class: ok ? "py-good" : "py-bad", text: ok ? "Right!" : `Not quite. Compare your prediction with what ${printed(rec).replace(/^The /, "the ")}:` }),
+        el("p", { class: ok ? "py-good" : "py-bad", text: ok ? T("Right!", "Goed!") : T(`Not quite. Compare your prediction with what ${printed(rec).replace(/^The /, "the ")}:`, `Niet helemaal. Vergelijk je voorspelling met wat ${printed(rec).replace(/^(De|Het) /, (m) => m.toLowerCase())}:`) }),
         !ok && field ? el("div", { class: "py-compare" },
-          el("div", null, el("p", { class: "cr-out-label", text: "You predicted" }), el("pre", { class: "py-console-out cr-out", text: field.value })),
+          el("div", null, el("p", { class: "cr-out-label", text: T("You predicted", "Jouw voorspelling") }), el("pre", { class: "py-console-out cr-out", text: field.value })),
           el("div", null, el("p", { class: "cr-out-label", text: printed(rec) }), outputBox(rec))) : null,
         ok || !field ? [el("p", { class: "cr-out-label", text: printed(rec) }), outputBox(rec)] : null,
         b.explain ? el("div", { class: "py-explain" }, Course.rich(b.explain)) : null);
@@ -147,10 +147,10 @@ window.Course = window.Course || {};
     });
 
     return Course.append(box, [
-      head("Predict", "", b.title || "What does this print?", key),
+      head(T("Predict", "Voorspel"), "", b.title || T("What does this print?", "Wat print dit?"), key),
       Course.code(b.code, null, b.lang),
       runInfo(b),
-      rec ? null : el("p", { class: "py-bad", text: `(This prediction has not been recorded yet: run ${Course.t("tool")}.)` }),
+      rec ? null : el("p", { class: "py-bad", text: T(`(This prediction has not been recorded yet: run ${Course.t("tool")}.)`, `(Deze voorspelling is nog niet opgenomen: draai ${Course.t("tool")}.)`) }),
       b.task ? el("p", null, Course.rich(b.task)) : null,
       answer,
       el("div", { class: "py-actions" }, check, again),
@@ -167,7 +167,7 @@ window.Course = window.Course || {};
       const feedback = el("div", { class: "py-quiz-feedback", "aria-live": "polite" });
       let done = false;
       let answered = false;
-      const show = el("button", { type: "button", class: "btn btn-outline py-small", text: "Show the answer" });
+      const show = el("button", { type: "button", class: "btn btn-outline py-small", text: T("Show the answer", "Toon het antwoord") });
       const options = el("div", { class: "py-options", role: "radiogroup", "aria-label": Course.plain(q.q) },
         q.options.map((opt, i) => {
           const input = el("input", { type: "radio", name, value: String(i) });
@@ -179,7 +179,7 @@ window.Course = window.Course || {};
             answered = true;
             label.classList.add(ok ? "is-right" : "is-wrong");
             if (ok) finish(true);
-            else Course.fill(feedback, el("p", { class: "py-bad", text: "Not this one. Try another option." }), (q.why && q.why[i]) ? el("p", null, Course.rich(q.why[i])) : null);
+            else Course.fill(feedback, el("p", { class: "py-bad", text: T("Not this one. Try another option.", "Deze niet. Probeer een ander antwoord.") }), (q.why && q.why[i]) ? el("p", null, Course.rich(q.why[i])) : null);
           });
           return label;
         }));
@@ -188,7 +188,7 @@ window.Course = window.Course || {};
         show.hidden = true;
         options.querySelectorAll("input").forEach((inp) => (inp.disabled = true));
         options.children[q.answer].classList.add("is-right");
-        Course.fill(feedback, el("p", { class: right ? "py-good" : "py-muted", text: right ? "Right!" : "The answer:" }), q.explain ? el("p", null, Course.rich(q.explain)) : null);
+        Course.fill(feedback, el("p", { class: right ? "py-good" : "py-muted", text: right ? T("Right!", "Goed!") : T("The answer:", "Het antwoord:") }), q.explain ? el("p", null, Course.rich(q.explain)) : null);
       }
       show.addEventListener("click", () => {
         Course.help(lesson, qkey);
@@ -197,14 +197,14 @@ window.Course = window.Course || {};
         finish(false);
       });
       return el("div", { class: "py-quiz-item py-question" },
-        el("p", { class: "py-quiz-number" }, `Question ${qi + 1} of ${b.questions.length} `, doneMark(qkey)),
+        el("p", { class: "py-quiz-number" }, T(`Question ${qi + 1} of ${b.questions.length} `, `Vraag ${qi + 1} van ${b.questions.length} `), doneMark(qkey)),
         el("p", { class: "py-question-text" }, Course.rich(q.q)),
         q.code ? Course.code(q.code, null, q.lang) : null,
         options,
         el("div", { class: "py-actions" }, show),
         feedback);
     });
-    return el("div", { class: "py-block py-quiz" }, head("Quiz", "", b.title || "Check your understanding"), items);
+    return el("div", { class: "py-block py-quiz" }, head("Quiz", "", b.title || T("Check your understanding", "Test je begrip")), items);
   };
 
   /* ------------------------------------------------------------ find the bug */
@@ -216,11 +216,11 @@ window.Course = window.Course || {};
     let answered = false;
     let wrong = 0;
     let done = false;
-    const show = el("button", { type: "button", class: "btn btn-outline py-small", text: "Show the bug" });
+    const show = el("button", { type: "button", class: "btn btn-outline py-small", text: T("Show the bug", "Toon de fout") });
     const list = el("ol", { class: "cr-lines" }, lines.map((line, i) => {
       const code = el("code");
       code.append(Course.hl(line || " ", b.lang));
-      const btn = el("button", { type: "button", class: "cr-line", "aria-label": `Line ${i + 1}: ${line.trim() || "(empty)"}` }, el("span", { class: "cr-line-n", text: String(i + 1) }), el("pre", { class: "cr-line-code" }, code));
+      const btn = el("button", { type: "button", class: "cr-line", "aria-label": `${T("Line", "Regel")} ${i + 1}: ${line.trim() || T("(empty)", "(leeg)")}` }, el("span", { class: "cr-line-n", text: String(i + 1) }), el("pre", { class: "cr-line-code" }, code));
       btn.addEventListener("click", () => {
         if (done) return;
         const ok = right.includes(i + 1);
@@ -229,7 +229,7 @@ window.Course = window.Course || {};
         if (ok) return finish(true);
         btn.classList.add("is-wrong");
         wrong++;
-        Course.fill(feedback, el("p", { class: "py-bad", text: wrong > 1 ? "Not that line either. Read the explanation of the lesson again, or show the bug." : "Not that line. Look again." }));
+        Course.fill(feedback, el("p", { class: "py-bad", text: wrong > 1 ? T("Not that line either. Read the explanation of the lesson again, or show the bug.", "Die regel ook niet. Lees de uitleg van de les nog eens, of toon de fout.") : T("Not that line. Look again.", "Niet die regel. Kijk nog eens.") }));
       });
       return el("li", null, btn);
     }));
@@ -241,9 +241,9 @@ window.Course = window.Course || {};
         if (right.includes(i + 1)) btn.classList.add("is-right");
       });
       Course.fill(feedback,
-        el("p", { class: ok ? "py-good" : "py-muted", text: ok ? "Found it!" : `The bug is on line ${right.join(" and ")}.` }),
+        el("p", { class: ok ? "py-good" : "py-muted", text: ok ? T("Found it!", "Gevonden!") : T(`The bug is on line ${right.join(" and ")}.`, `De fout zit op regel ${right.join(" en ")}.`) }),
         b.explain ? el("p", null, Course.rich(b.explain)) : null,
-        b.fixed ? [el("p", { class: "cr-out-label", text: "Fixed" }), Course.code(b.fixed, null, b.lang)] : null);
+        b.fixed ? [el("p", { class: "cr-out-label", text: T("Fixed", "Verbeterd") }), Course.code(b.fixed, null, b.lang)] : null);
     }
     show.addEventListener("click", () => {
       Course.help(lesson, key);
@@ -252,7 +252,7 @@ window.Course = window.Course || {};
       finish(false);
     });
     return el("div", { class: "py-block py-quiz cr-bug" },
-      head("Find the bug", "is-fix", b.title || "Which line is wrong?", key),
+      head(T("Find the bug", "Zoek de fout"), "is-fix", b.title || T("Which line is wrong?", "Welke regel is fout?"), key),
       b.task ? el("p", null, Course.rich(b.task)) : null,
       list,
       el("div", { class: "py-actions" }, show),
@@ -282,8 +282,8 @@ window.Course = window.Course || {};
       Course.fill(list, order.map((o, i) => {
         const code = el("code");
         code.append(Course.hl(o.text, b.lang));
-        const up = el("button", { type: "button", class: "py-parsons-tool", "aria-label": `Move up: ${o.text.trim()}`, text: "↑", disabled: i === 0, on: { click: () => move(i, -1) } });
-        const down = el("button", { type: "button", class: "py-parsons-tool", "aria-label": `Move down: ${o.text.trim()}`, text: "↓", disabled: i === order.length - 1, on: { click: () => move(i, 1) } });
+        const up = el("button", { type: "button", class: "py-parsons-tool", "aria-label": `${T("Move up", "Omhoog")}: ${o.text.trim()}`, text: "↑", disabled: i === 0, on: { click: () => move(i, -1) } });
+        const down = el("button", { type: "button", class: "py-parsons-tool", "aria-label": `${T("Move down", "Omlaag")}: ${o.text.trim()}`, text: "↓", disabled: i === order.length - 1, on: { click: () => move(i, 1) } });
         return el("li", { class: "py-parsons-line" }, el("pre", { class: "py-parsons-code" }, code), el("span", { class: "py-parsons-tools" }, up, down));
       }));
       if (focusIndex != null) {
@@ -294,8 +294,8 @@ window.Course = window.Course || {};
     }
     draw();
 
-    const check = el("button", { type: "button", class: "btn", text: "Check" });
-    const show = el("button", { type: "button", class: "btn btn-outline", text: "Show the solution" });
+    const check = el("button", { type: "button", class: "btn", text: T("Check", "Controleer") });
+    const show = el("button", { type: "button", class: "btn btn-outline", text: T("Show the solution", "Toon de oplossing") });
     check.addEventListener("click", () => {
       const now = order.map((o) => o.text);
       const best = solutions.find((s) => s.join("\n") === now.join("\n"));
@@ -303,7 +303,7 @@ window.Course = window.Course || {};
       if (!answered) Course.answer(lesson, key, ok, ok ? null : b.tag);
       answered = true;
       [...list.children].forEach((li, i) => li.classList.toggle("is-wrong", !ok && now[i] !== solutions[0][i]));
-      Course.fill(feedback, el("p", { class: ok ? "py-good" : "py-bad", text: ok ? "Right: this program works." : "Not yet: the lines marked in red are not in the right place." }), ok && b.explain ? el("p", null, Course.rich(b.explain)) : null);
+      Course.fill(feedback, el("p", { class: ok ? "py-good" : "py-bad", text: ok ? T("Right: this program works.", "Goed: dit programma werkt.") : T("Not yet: the lines marked in red are not in the right place.", "Nog niet: de rood gemarkeerde regels staan niet op de goede plek.") }), ok && b.explain ? el("p", null, Course.rich(b.explain)) : null);
       if (ok) {
         check.disabled = show.disabled = true;
         list.querySelectorAll("button").forEach((x) => (x.disabled = true));
@@ -317,12 +317,12 @@ window.Course = window.Course || {};
       draw();
       list.querySelectorAll("button").forEach((x) => (x.disabled = true));
       check.disabled = show.disabled = true;
-      Course.fill(feedback, el("p", { class: "py-muted", text: "This is the right order." }), b.explain ? el("p", null, Course.rich(b.explain)) : null);
+      Course.fill(feedback, el("p", { class: "py-muted", text: T("This is the right order.", "Dit is de goede volgorde.") }), b.explain ? el("p", null, Course.rich(b.explain)) : null);
     });
     return el("div", { class: "py-block py-parsons" },
-      head("Put in order", "", b.title || "Put the lines in the right order", key),
+      head(T("Put in order", "Zet op volgorde"), "", b.title || T("Put the lines in the right order", "Zet de regels in de goede volgorde"), key),
       b.task ? el("p", null, Course.rich(b.task)) : null,
-      el("p", { class: "py-muted", text: "Move the lines with the arrow buttons. The indentation is already right." }),
+      el("p", { class: "py-muted", text: T("Move the lines with the arrow buttons. The indentation is already right.", "Verplaats de regels met de pijlknoppen. Het inspringen klopt al.") }),
       list,
       el("div", { class: "py-actions" }, check, show),
       feedback);
@@ -330,9 +330,9 @@ window.Course = window.Course || {};
 
   /* ------------------------------------------------------------ exercise (in your own notebook or editor) */
   const VERDICTS = [
-    ["own", "Solved it on my own"],
-    ["help", "Solved it with hints or the solution"],
-    ["notyet", "Not yet"],
+    ["own", T("Solved it on my own", "Zelf opgelost")],
+    ["help", T("Solved it with hints or the solution", "Opgelost met hints of de uitwerking")],
+    ["notyet", T("Not yet", "Nog niet")],
   ];
 
   Course.widgets.exercise = function (b, ctx) {
@@ -348,18 +348,18 @@ window.Course = window.Course || {};
       Course.help(lesson, key);
       hintsBox.append(el("p", { class: "py-hint" }, el("strong", { text: `Hint ${shown + 1}: ` }), Course.rich(hints[shown])));
       shown++;
-      hintBtn.textContent = shown < hints.length ? `Next hint (${hints.length - shown} left)` : "No more hints";
+      hintBtn.textContent = shown < hints.length ? T(`Next hint (${hints.length - shown} left)`, `Volgende hint (nog ${hints.length - shown})`) : T("No more hints", "Geen hints meer");
       hintBtn.disabled = shown >= hints.length;
     });
-    const solBtn = el("button", { type: "button", class: "btn btn-outline", text: "Model solution" });
+    const solBtn = el("button", { type: "button", class: "btn btn-outline", text: T("Model solution", "Uitwerking") });
     solBtn.addEventListener("click", () => {
-      if (!window.confirm("Show the model solution? Try the hints first: you learn much more from finding it yourself.")) return;
+      if (!window.confirm(T("Show the model solution? Try the hints first: you learn much more from finding it yourself.", "De uitwerking tonen? Probeer eerst de hints: je leert veel meer als je het zelf vindt."))) return;
       Course.help(lesson, key);
       solBtn.disabled = true;
-      Course.fill(solutionBox, el("p", { class: "cr-out-label", text: "One possible solution" }), Course.code(b.solution), b.explainSolution ? el("p", null, Course.rich(b.explainSolution)) : null);
+      Course.fill(solutionBox, el("p", { class: "cr-out-label", text: T("One possible solution", "Een mogelijke oplossing") }), Course.code(b.solution), b.explainSolution ? el("p", null, Course.rich(b.explainSolution)) : null);
     });
 
-    const chips = el("div", { class: "py-chips", role: "group", "aria-label": "How did it go?" });
+    const chips = el("div", { class: "py-chips", role: "group", "aria-label": T("How did it go?", "Hoe ging het?") });
     const drawChips = () => {
       const current = P.marked("v:" + key);
       Course.fill(chips, VERDICTS.map(([id, label]) => el("button", {
@@ -380,7 +380,7 @@ window.Course = window.Course || {};
       head(Course.t("where"), "is-write", b.title, key),
       el("div", { class: "py-task" }, [].concat(b.task).map((p) => el("p", null, Course.rich(p)))),
       b.starter ? el("div", { class: "py-starter" },
-        el("div", { class: "py-block-head" }, el("p", { class: "cr-out-label", text: "Start from this" }), el("div", { class: "py-actions" }, b.tests ? playLink(`${b.starter}\n\n${b.tests}\n`, b) : null, copyButton(b.starter))),
+        el("div", { class: "py-block-head" }, el("p", { class: "cr-out-label", text: T("Start from this", "Begin hiermee") }), el("div", { class: "py-actions" }, b.tests ? playLink(`${b.starter}\n\n${b.tests}\n`, b) : null, copyButton(b.starter))),
         Course.code(b.starter)) : null,
       b.tests ? el("div", { class: "py-checks" },
         el("div", { class: "py-block-head" }, el("p", { class: "cr-out-label", text: Course.t("testLabel") }), copyButton(b.tests, Course.t("testCopy"))),
@@ -389,8 +389,8 @@ window.Course = window.Course || {};
       el("div", { class: "py-actions" }, hintBtn, solBtn),
       hintsBox,
       solutionBox,
-      b.ideas && b.ideas.length ? el("div", { class: "py-try" }, el("p", { class: "py-try-title", text: "Take it further" }), el("ul", null, b.ideas.map((x) => el("li", null, Course.rich(x))))) : null,
-      el("div", { class: "py-verdict" }, el("p", { class: "cr-out-label", text: "How did it go? (for your feedback page)" }), chips),
+      b.ideas && b.ideas.length ? el("div", { class: "py-try" }, el("p", { class: "py-try-title", text: T("Take it further", "Ga verder") }), el("ul", null, b.ideas.map((x) => el("li", null, Course.rich(x))))) : null,
+      el("div", { class: "py-verdict" }, el("p", { class: "cr-out-label", text: T("How did it go? (for your feedback page)", "Hoe ging het? (voor je feedbackpagina)") }), chips),
     ]);
   };
 })();
