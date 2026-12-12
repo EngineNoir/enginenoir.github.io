@@ -18,6 +18,7 @@ sql/mystery(_nl).html      "SQL murder mysteries": two cases with downloadable C
 automata/learn(_nl).html   "Automata, grammars and Turing machines" course with question generator (English / Dutch), see below
 dutch/practice.html        personal project: practise de/het/die/dat/deze/dit (English interface), see below
 pydeep/learn.html          personal project: "Python in depth", Python beyond the basics (English), see below
+rust/learn.html            personal project: "Rust in depth", the Rust book chapter by chapter plus WebAssembly (English), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
 css/site.css               look of the main site (home, videos, template)
@@ -46,6 +47,7 @@ images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
                            (after changing favicon.svg, raise ?v=2 in the icon links so browsers reload it)
 tools/hash-flags.js        generates verifiers for new flags
 tools/pydeep-record.js     records the outputs of "Python in depth" with real Python, and checks its content
+tools/rust-record.js       records the outputs and compiler messages of "Rust in depth" with real Rust, and checks its content
 ```
 
 ## How flags are checked and saved
@@ -188,7 +190,7 @@ Common changes:
 ## Progress and feedback in the courses
 
 Every course with exercises (Number systems, Operating systems, How AI learns, SQL murder mysteries,
-Automata, Dutch practice, Learn Python and Python in depth) has a **feedback page**: what the student has done, what
+Automata, Dutch practice, Learn Python, Python in depth and Rust in depth) has a **feedback page**: what the student has done, what
 is going well, what needs more practice (and why: "only 1 of 4 right the first time", "you needed a
 hint for 3 of 5"), and what to do next, with links to the sections to read again and to practice of
 exactly that part. The hardware simulator, the web CTF and the escape room have none.
@@ -231,6 +233,7 @@ in its part of the same store and file; see below):
 | Dutch practice | tab `#feedback` | flash cards per kind of word, fill-in sentences per type |
 | Learn Python | `#/progress` | per lesson: exercises, puzzles, predictions and quiz answers that went wrong |
 | Python in depth | `#/feedback` | one per lesson; also misconceptions, reading versus writing code, extra exercises and projects that fit |
+| Rust in depth | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
 
 ## Learn Python
 
@@ -654,14 +657,19 @@ predictions, bugs, quizzes, puzzles and exercises go, with advice), *extra exerc
 the lessons that need practice most), *projects that fit* (projects whose lessons are going well) and
 a checklist of all notebook exercises. Progress is kept under `pydeep` in the shared store and file.
 
+The page is drawn by the **shared course engine** in `js/course/`, which "Rust in depth" uses as well
+(see below). A small config file per course (`js/<course>/course.js`, loaded first) gives its id,
+title, code highlighter and the words that differ between courses.
+
 ```
 pydeep/learn.html                 the page (frame only)
-css/pydeep/pydeep.css             what this course adds to css/python/python.css (same look as Learn Python)
-js/pydeep/core.js                 helpers, recordings, the progress record (DP.answer, DP.help)
-js/pydeep/widgets.js              example, predict, quiz, bug, order and exercise blocks
-js/pydeep/views.js                home, lesson, mixed practice and projects pages
-js/pydeep/feedback.js             skills and the feedback page
-js/pydeep/app.js                  menu and routing (#/, #/lesson/<id>[/<section>], #/review, #/projects, #/feedback)
+css/course/course.css             what the course engine adds to css/python/python.css (same look as Learn Python)
+js/course/core.js                 helpers, recordings, the progress record (Course.answer, Course.help)
+js/course/widgets.js              example, predict, quiz, bug, order and exercise blocks
+js/course/views.js                home, lesson, mixed practice and projects pages
+js/course/feedback.js             skills and the feedback page
+js/course/app.js                  menu and routing (#/, #/lesson/<id>[/<section>], #/review, #/projects, #/feedback)
+js/pydeep/course.js               the config of this course (Course.config)
 js/pydeep/content/parts.js        the parts, and the misconceptions (tags) wrong answers point to
 js/pydeep/content/part1–5.js      the lessons (the format is explained at the top of part1.js)
 js/pydeep/content/projects.js     the project ideas
@@ -684,3 +692,65 @@ a prediction is the real output, that quiz answers and bug lines exist, that eve
 exits with code 1 if there are any. Programs whose output differs per run (addresses, timings) give
 their output in the block itself (`output`, `varies`).
 
+## Rust in depth
+
+`rust/learn.html` is a personal project (listed under "Personal projects" on the home page, English
+only): a complete Rust course that follows the chapters of *The Rust Programming Language* (3rd
+edition, Rust 2024), plus two lessons on Rust for WebAssembly. 23 lessons in 8 parts:
+
+| Part | Lessons (book chapter) |
+| --- | --- |
+| First steps | getting started (1), the guessing game (2), common concepts (3) |
+| Ownership and data | ownership and borrowing (4), structs (5), enums and `match` (6) |
+| Organising code and handling errors | modules (7), collections (8), errors (9) |
+| Abstraction, tests and a first real program | generics, traits and lifetimes (10), tests (11), minigrep (12) |
+| Functional features and smart pointers | closures and iterators (13), Cargo and crates.io (14), smart pointers (15) |
+| Concurrency, async and objects | threads (16), async (17), trait objects (18) |
+| Patterns, advanced features and a web server | patterns (19), advanced features (20), the web server (21) |
+| Rust for WebAssembly | raw WebAssembly (no tools, `wasm32-unknown-unknown`), wasm-bindgen and wasm-pack |
+
+It uses the same engine, widgets, feedback page and progress handling as "Python in depth" (above);
+progress is kept under `rust` in the shared store and file. What is different:
+
+- Exercises are done in the student's editor: a *test program* (a `fn main` with `assert!`s) goes
+  under their code and prints `All tests passed.`. Examples and exercises that run on
+  play.rust-lang.org get an *Open in the Playground* link (no input, arguments, files, WebAssembly or
+  crates other than `rand`). The site itself runs no code.
+- A prediction can be *It does not compile* (the page then shows the real compiler message) or
+  *… then it panics*. Examples can show compiler errors and warnings, command-line arguments, input
+  files, typed input, `cargo test` output, and for WebAssembly the JavaScript that loads the module.
+
+```
+rust/learn.html                   the page (frame only)
+js/rust/course.js                 the config of this course (Course.config, the Playground link)
+js/rust/highlight.js              highlighter for Rust, JavaScript, TOML and shell (RS.highlight)
+js/rust/content/parts.js          the parts, and the misconceptions (tags) wrong answers point to
+js/rust/content/part1–8.js        the lessons (the format is explained at the top of part1.js)
+js/rust/content/projects.js       the project ideas
+js/rust/content/recorded.js       made by tools/rust-record.js: outputs and compiler messages
+tools/rust-record.js              compiles and runs every example, prediction, bug and model solution
+```
+
+**Changing a lesson.** Edit the lesson in `js/rust/content/`, then run
+
+```
+node tools/rust-record.js
+```
+
+It needs Node.js and a Rust toolchain (recorded with Rust 1.97), with the WebAssembly target and
+`wasm-bindgen-cli` (the same version as in the tool, now 0.2.130) for part 8:
+
+```
+rustup target add wasm32-unknown-unknown
+cargo install wasm-bindgen-cli --version 0.2.130
+```
+
+Plain programs are compiled with `rustc --edition 2024`; examples with crates (`rand`, `trpl`) or
+tests use a Cargo project in `tools/.rust-cache/` (not committed, like the cache of results, so a
+second run only redoes what changed). Every program runs twice in a fresh folder; output that differs
+is reported, and such programs give their output in the block itself (`output`, `varies`). The tool
+also checks that every model solution passes its test program and the starting code does not, that
+every bug fails to compile or panics and its fix works, that exactly one option of a prediction is the
+real result, that quiz answers and bug lines exist, that every lesson has a `practice` section, and
+that tags and projects point to existing lessons. It lists the problems and exits with code 1 if
+there are any.

@@ -104,6 +104,9 @@ window.Course = window.Course || {};
   };
 
   /* ------------------------------------------------------------ lesson */
+  /* a course that follows a book gives each lesson its chapter: book: "4", or "extra" for a lesson beyond it */
+  const bookLabel = (lesson) => (!lesson.book ? "" : lesson.book === "extra" ? " · beyond the book" : ` · book chapter ${lesson.book}`);
+
   Course.views.lesson = function (view, id) {
     const lesson = Course.lesson(id);
     if (!lesson) return Course.views.notFound(view);
@@ -118,7 +121,7 @@ window.Course = window.Course || {};
 
     Course.fill(view,
       el("header", { class: "py-lesson-head" },
-        el("p", { class: "label", text: `Lesson ${i + 1}${part ? " · " + part.title : ""}` }),
+        el("p", { class: "label", text: `Lesson ${i + 1}${part ? " · " + part.title : ""}${bookLabel(lesson)}` }),
         el("h1", { tabindex: "-1" }, Course.rich(lesson.title)),
         el("p", { class: "py-lead" }, Course.rich(lesson.intro)),
         el("div", { class: "py-goals" }, el("p", { class: "py-panel-title", text: "After this lesson you can" }), el("ul", null, lesson.goals.map((g) => el("li", null, Course.rich(g))))),

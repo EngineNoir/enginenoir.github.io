@@ -86,3 +86,10 @@
 
 /* links to documentation */
 .cr-links .py-video-icon { font-size: 0.9rem; }
+
+/* long inline code (paths, method chains) may break anywhere on small screens */
+#course-view code.py-inline { overflow-wrap: anywhere; }
+
+/* how a program is started: arguments, files, typed input, compiler warnings */
+.cr-run { margin: 0.4rem 0 0; font-size: 0.92rem; }
+.cr-warn { color: var(--tok-num); }

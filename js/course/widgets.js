@@ -46,18 +46,36 @@ window.Course = window.Course || {};
     return b;
   };
 
+  /* a link that opens code in an online playground of the language (Course.config.playground), if the course has one */
+  const playLink = (code, b) => {
+    const href = Course.config.playground && Course.config.playground(code, b || {});
+    return href ? el("a", { class: "btn btn-outline py-small", href, target: "_blank", rel: "noopener", text: Course.t("playground") }) : null;
+  };
+
+  /* how the program is started, when that matters: arguments, typed input, the JavaScript that loads it */
+  const runInfo = (b) => [
+    b.host ? [el("p", { class: "cr-out-label", text: b.hostLabel || "JavaScript" }), Course.code(b.host, null, "js")] : null,
+    b.args ? el("p", { class: "cr-run" }, Course.rich(`Run with \`${Course.t("runArgs")}${b.args.map((a) => (/[\s"]/.test(a) ? JSON.stringify(a) : a)).join(" ")}\``)) : null,
+    b.files ? Object.entries(b.files).map(([name, text]) => [el("p", { class: "cr-out-label", text: `The file ${name}` }), el("pre", { class: "py-console-out cr-out cr-file", text })]) : null,
+    b.stdin ? [el("p", { class: "cr-out-label", text: "Typed in" }), el("pre", { class: "py-console-out cr-out cr-typed", text: b.stdin.replace(/\n$/, "") })] : null,
+  ];
+
   /* ------------------------------------------------------------ example */
   Course.widgets.example = function (b) {
-    const rec = b.run === false ? null : Course.recording(b.code);
+    const rec = b.run === false ? null : Course.recording(b);
     return el("div", { class: "py-block cr-example" },
       el("div", { class: "py-block-head" },
         el("p", { class: "py-block-title" }, Course.rich(b.title || "Example")),
-        el("div", { class: "py-actions" }, copyButton(b.code))),
-      Course.code(b.code),
+        el("div", { class: "py-actions" }, b.run === false && !b.play ? null : playLink(b.code, b), copyButton(b.code))),
+      Course.code(b.code, null, b.lang),
+      runInfo(b),
       b.output
         ? [el("p", { class: "cr-out-label", text: b.varies || "Output (yours may differ)" }), outputBox({ out: b.output })]
         : rec
-          ? [el("p", { class: "cr-out-label", text: rec.kind === "compile" ? Course.t("compiled") : "Output" }), outputBox(rec)]
+          ? [
+              rec.warnings ? [el("p", { class: "cr-out-label", text: Course.t("warned") }), el("pre", { class: "py-console-out cr-out cr-warn", text: rec.warnings })] : null,
+              el("p", { class: "cr-out-label", text: rec.kind === "compile" ? Course.t("compiled") : "Output" }), outputBox(rec),
+            ]
           : null,
       b.after ? el("p", { class: "cr-after" }, Course.rich(b.after)) : null);
   };
@@ -65,8 +83,8 @@ window.Course = window.Course || {};
   /* ------------------------------------------------------------ predict */
   Course.widgets.predict = function (b, ctx) {
     const { lesson, key } = ctx;
-    const rec = Course.recording(b.code);
-    const real = Course.fullOutput(rec);
+    const rec = Course.recording(b);
+    const real = Course.expected(rec);
     const box = el("div", { class: "py-block py-predict" });
     const result = el("div", { class: "py-quiz-feedback", "aria-live": "polite" });
     let choice = null;
@@ -130,7 +148,8 @@ window.Course = window.Course || {};
 
     return Course.append(box, [
       head("Predict", "", b.title || "What does this print?", key),
-      Course.code(b.code),
+      Course.code(b.code, null, b.lang),
+      runInfo(b),
       rec ? null : el("p", { class: "py-bad", text: `(This prediction has not been recorded yet: run ${Course.t("tool")}.)` }),
       b.task ? el("p", null, Course.rich(b.task)) : null,
       answer,
@@ -180,7 +199,7 @@ window.Course = window.Course || {};
       return el("div", { class: "py-quiz-item py-question" },
         el("p", { class: "py-quiz-number" }, `Question ${qi + 1} of ${b.questions.length} `, doneMark(qkey)),
         el("p", { class: "py-question-text" }, Course.rich(q.q)),
-        q.code ? Course.code(q.code) : null,
+        q.code ? Course.code(q.code, null, q.lang) : null,
         options,
         el("div", { class: "py-actions" }, show),
         feedback);
@@ -200,7 +219,7 @@ window.Course = window.Course || {};
     const show = el("button", { type: "button", class: "btn btn-outline py-small", text: "Show the bug" });
     const list = el("ol", { class: "cr-lines" }, lines.map((line, i) => {
       const code = el("code");
-      code.append(Course.hl(line || " "));
+      code.append(Course.hl(line || " ", b.lang));
       const btn = el("button", { type: "button", class: "cr-line", "aria-label": `Line ${i + 1}: ${line.trim() || "(empty)"}` }, el("span", { class: "cr-line-n", text: String(i + 1) }), el("pre", { class: "cr-line-code" }, code));
       btn.addEventListener("click", () => {
         if (done) return;
@@ -224,7 +243,7 @@ window.Course = window.Course || {};
       Course.fill(feedback,
         el("p", { class: ok ? "py-good" : "py-muted", text: ok ? "Found it!" : `The bug is on line ${right.join(" and ")}.` }),
         b.explain ? el("p", null, Course.rich(b.explain)) : null,
-        b.fixed ? [el("p", { class: "cr-out-label", text: "Fixed" }), Course.code(b.fixed)] : null);
+        b.fixed ? [el("p", { class: "cr-out-label", text: "Fixed" }), Course.code(b.fixed, null, b.lang)] : null);
     }
     show.addEventListener("click", () => {
       Course.help(lesson, key);
@@ -262,7 +281,7 @@ window.Course = window.Course || {};
     function draw(focusIndex, d) {
       Course.fill(list, order.map((o, i) => {
         const code = el("code");
-        code.append(Course.hl(o.text));
+        code.append(Course.hl(o.text, b.lang));
         const up = el("button", { type: "button", class: "py-parsons-tool", "aria-label": `Move up: ${o.text.trim()}`, text: "↑", disabled: i === 0, on: { click: () => move(i, -1) } });
         const down = el("button", { type: "button", class: "py-parsons-tool", "aria-label": `Move down: ${o.text.trim()}`, text: "↓", disabled: i === order.length - 1, on: { click: () => move(i, 1) } });
         return el("li", { class: "py-parsons-line" }, el("pre", { class: "py-parsons-code" }, code), el("span", { class: "py-parsons-tools" }, up, down));
@@ -361,7 +380,7 @@ window.Course = window.Course || {};
       head(Course.t("where"), "is-write", b.title, key),
       el("div", { class: "py-task" }, [].concat(b.task).map((p) => el("p", null, Course.rich(p)))),
       b.starter ? el("div", { class: "py-starter" },
-        el("div", { class: "py-block-head" }, el("p", { class: "cr-out-label", text: "Start from this" }), copyButton(b.starter)),
+        el("div", { class: "py-block-head" }, el("p", { class: "cr-out-label", text: "Start from this" }), el("div", { class: "py-actions" }, b.tests ? playLink(`${b.starter}\n\n${b.tests}\n`, b) : null, copyButton(b.starter))),
         Course.code(b.starter)) : null,
       b.tests ? el("div", { class: "py-checks" },
         el("div", { class: "py-block-head" }, el("p", { class: "cr-out-label", text: Course.t("testLabel") }), copyButton(b.tests, Course.t("testCopy"))),

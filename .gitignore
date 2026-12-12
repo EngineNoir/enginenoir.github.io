@@ -1,1 +1,3 @@
-js/unobfuscated_js.txt__pycache__/
+js/unobfuscated_js.txt
+__pycache__/
+tools/.rust-cache/

@@ -11,12 +11,14 @@
  *   Course.el(tag, props, ...children)   make an element (text is always added as text, never as HTML)
  *   Course.fill(node, ...children)       replace the children of a node
  *   Course.rich(text)       text with a tiny markup: `code`, **bold**, *italic*, [label](https://…, #/… or ../…)
- *   Course.code(text)       a highlighted, read-only code block (Course.config.highlight)
+ *   Course.code(text, cls, lang)  a highlighted, read-only code block (Course.config.highlight)
  *   Course.copy(text, btn)  copy to the clipboard, the button says "Copied" for a moment
  *   Course.shuffle(list)    a shuffled copy
- *   Course.recording(code)  what the program printed (content/recorded.js, made by the course's
- *                       recording tool in tools/): { out, err, kind } or null; kind "compile" means
- *                       the compiler refused the program and err holds its message
+ *   Course.recording(b)     what the program of block b printed (content/recorded.js, made by the
+ *                       course's recording tool in tools/): { out, err, kind?, cmp? } or null.
+ *                       kind "compile": the compiler refused the program, err holds its message;
+ *                       kind "panic": the program stopped with an error. cmp is what a prediction is
+ *                       compared with when that is not simply the whole output.
  *   Course.lessons, Course.parts, Course.tags, Course.projects   filled by the files in content/
  *
  * Progress (js/shared/progress.js): one skill per lesson, one kept item per question.
@@ -39,8 +41,8 @@ window.Course = window.Course || {};
   /* a course text: Course.t("printed"); a missing one shows its key, so it is easy to spot */
   Course.t = (key) => (cfg.text && cfg.text[key] != null ? cfg.text[key] : key);
 
-  /* highlighted nodes (or plain text) for a piece of code */
-  Course.hl = (text) => (cfg.highlight ? cfg.highlight(String(text)) : String(text));
+  /* highlighted nodes (or plain text) for a piece of code; lang is for courses that show more than one language */
+  Course.hl = (text, lang) => (cfg.highlight ? cfg.highlight(String(text), lang) : String(text));
 
   Course.el = function (tag, props, ...children) {
     const node = document.createElement(tag);
@@ -94,9 +96,9 @@ window.Course = window.Course || {};
   /* plain text of a rich text (for titles and labels) */
   Course.plain = (text) => String(text ?? "").replace(/[`*]/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1");
 
-  Course.code = function (text, extraClass) {
+  Course.code = function (text, extraClass, lang) {
     const code = Course.el("code");
-    code.append(Course.hl(text));
+    code.append(Course.hl(text, lang));
     return Course.el("pre", { class: "py-code" + (extraClass ? " " + extraClass : "") }, code);
   };
 
@@ -145,7 +147,12 @@ window.Course = window.Course || {};
     }
     return hash.toString(36) + "-" + text.length.toString(36);
   };
-  Course.recording = (code) => (Course.recorded && Course.recorded[Course.recordKey(code)]) || null;
+  /* what a recording is made from: the code, plus the input, arguments and JavaScript host of a block if it has them */
+  Course.recordSource = (b) =>
+    typeof b === "string" ? b : [b.code, b.host, b.stdin, b.args && b.args.join("\u0001"), b.files && JSON.stringify(b.files)].map((x) => x ?? "").join("\u0000").replace(/\u0000+$/, "");
+  Course.recording = (b) => (Course.recorded && Course.recorded[Course.recordKey(Course.recordSource(b))]) || null;
+  /* what a prediction must match */
+  Course.expected = (rec) => (rec && rec.cmp != null ? Course.normalize(rec.cmp) : Course.fullOutput(rec));
   /* everything the program wrote, the error's last line included */
   Course.fullOutput = (rec) => (rec ? Course.normalize([rec.out, rec.err].filter(Boolean).join("\n")) : "");
 
