@@ -6,8 +6,8 @@
  * School computers often wipe the browser, so students also save ONE progress file with all
  * courses in it ("Save progress", in any course) and load it next time ("Load progress").
  *
- * Used by numbers, os, ai, sql, automata, dutch and pydeep through Progress.create; Learn Python keeps its
- * own data (js/python/store.js) in the same storage and the same file, through Progress.storage.
+ * Used by numbers, os, ai, sql, automata, dutch, pydeep and rust through Progress.create; Learn Python
+ * keeps its own data (js/python/store.js) in the same storage and the same file, through Progress.storage.
  *
  *   const P = Progress.create({ course: "numbers", title: { en, nl }, summary?, mergeExtra?, migrate? })
  *     summary(P) → text      one line about what was done (default: exercises answered, right first time)

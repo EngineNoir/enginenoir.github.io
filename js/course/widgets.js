@@ -1,37 +1,40 @@
 /*
- * widgets.js: the interactive blocks of "Python in depth". Nothing runs in the browser: outputs were
- * recorded with real Python by tools/pydeep-record.js (content/recorded.js).
+ * widgets.js: the interactive blocks of the in-depth courses. Nothing runs in the browser: outputs
+ * were recorded with the real language by the course's tool in tools/ (content/recorded.js).
  *
- *   DP.widgets.example(block)           code with its recorded output and a Copy button
- *   DP.widgets.predict(block, ctx)      predict the output: type it, or pick one of the options
- *   DP.widgets.quiz(block, ctx)         multiple-choice questions
- *   DP.widgets.bug(block, ctx)          click the line with the bug
- *   DP.widgets.order(block, ctx)        put the lines of a program in the right order
- *   DP.widgets.exercise(block, ctx)     a task for the notebook: test cell, hints, solution, verdict
+ *   Course.widgets.example(block)           code with its recorded output and a Copy button
+ *   Course.widgets.predict(block, ctx)      predict the output: type it, or pick one of the options
+ *   Course.widgets.quiz(block, ctx)         multiple-choice questions
+ *   Course.widgets.bug(block, ctx)          click the line with the bug
+ *   Course.widgets.order(block, ctx)        put the lines of a program in the right order
+ *   Course.widgets.exercise(block, ctx)     a task to do yourself: tests, hints, solution, verdict
  *
  * ctx = { lesson, key }: key identifies the question in the progress record ("<lesson>/<block id>").
  * Block formats: see the top of content/part1.js.
  */
-window.DP = window.DP || {};
+window.Course = window.Course || {};
 
 (function () {
-  const { el } = DP;
+  const { el } = Course;
 
   const head = (badge, badgeClass, title, key) =>
     el("div", { class: "py-block-head" },
-      el("p", { class: "py-block-title" }, el("span", { class: "py-badge" + (badgeClass ? " " + badgeClass : ""), text: badge }), " ", title ? DP.rich(title) : null),
+      el("p", { class: "py-block-title" }, el("span", { class: "py-badge" + (badgeClass ? " " + badgeClass : ""), text: badge }), " ", title ? Course.rich(title) : null),
       key ? doneMark(key) : null);
 
   function doneMark(key) {
-    const s = DP.state(key);
+    const s = Course.state(key);
     const text = { right: "✓ right the first time", solved: "✓ solved", tried: "tried before" }[s];
     return text ? el("span", { class: "py-done-mark" + (s === "tried" ? " is-tried" : ""), text }) : null;
   }
 
-  /* output of a recording: normal lines, then the error's last line in red */
+  /* what the label above a recording says: a refused program has no output, only the compiler's message */
+  const printed = (rec) => (rec && rec.kind === "compile" ? Course.t("compiled") : Course.t("printed"));
+
+  /* output of a recording: normal lines, then the error in red */
   function outputBox(rec) {
-    const pre = el("pre", { class: "py-console-out dp-out" });
-    if (rec.out) pre.append(DP.normalize(rec.out) + (rec.err ? "\n" : ""));
+    const pre = el("pre", { class: "py-console-out cr-out" });
+    if (rec.out) pre.append(Course.normalize(rec.out) + (rec.err ? "\n" : ""));
     if (rec.err) pre.append(el("span", { class: "py-out-err", text: rec.err }));
     if (!rec.out && !rec.err) pre.append(el("span", { class: "py-out-prompt", text: "(nothing is printed)" }));
     return pre;
@@ -39,31 +42,49 @@ window.DP = window.DP || {};
 
   const copyButton = (text, label) => {
     const b = el("button", { type: "button", class: "btn btn-outline py-small", text: label || "Copy" });
-    b.addEventListener("click", () => DP.copy(text, b));
+    b.addEventListener("click", () => Course.copy(text, b));
     return b;
   };
 
+  /* a link that opens code in an online playground of the language (Course.config.playground), if the course has one */
+  const playLink = (code, b) => {
+    const href = Course.config.playground && Course.config.playground(code, b || {});
+    return href ? el("a", { class: "btn btn-outline py-small", href, target: "_blank", rel: "noopener", text: Course.t("playground") }) : null;
+  };
+
+  /* how the program is started, when that matters: arguments, typed input, the JavaScript that loads it */
+  const runInfo = (b) => [
+    b.host ? [el("p", { class: "cr-out-label", text: b.hostLabel || "JavaScript" }), Course.code(b.host, null, "js")] : null,
+    b.args ? el("p", { class: "cr-run" }, Course.rich(`Run with \`${Course.t("runArgs")}${b.args.map((a) => (/[\s"]/.test(a) ? JSON.stringify(a) : a)).join(" ")}\``)) : null,
+    b.files ? Object.entries(b.files).map(([name, text]) => [el("p", { class: "cr-out-label", text: `The file ${name}` }), el("pre", { class: "py-console-out cr-out cr-file", text })]) : null,
+    b.stdin ? [el("p", { class: "cr-out-label", text: "Typed in" }), el("pre", { class: "py-console-out cr-out cr-typed", text: b.stdin.replace(/\n$/, "") })] : null,
+  ];
+
   /* ------------------------------------------------------------ example */
-  DP.widgets.example = function (b) {
-    const rec = b.run === false ? null : DP.recording(b.code);
-    return el("div", { class: "py-block dp-example" },
+  Course.widgets.example = function (b) {
+    const rec = b.run === false ? null : Course.recording(b);
+    return el("div", { class: "py-block cr-example" },
       el("div", { class: "py-block-head" },
-        el("p", { class: "py-block-title" }, DP.rich(b.title || "Example")),
-        el("div", { class: "py-actions" }, copyButton(b.code))),
-      DP.code(b.code),
+        el("p", { class: "py-block-title" }, Course.rich(b.title || "Example")),
+        el("div", { class: "py-actions" }, b.run === false && !b.play ? null : playLink(b.code, b), copyButton(b.code))),
+      Course.code(b.code, null, b.lang),
+      runInfo(b),
       b.output
-        ? [el("p", { class: "dp-out-label", text: b.varies || "Output (yours may differ)" }), outputBox({ out: b.output })]
+        ? [el("p", { class: "cr-out-label", text: b.varies || "Output (yours may differ)" }), outputBox({ out: b.output })]
         : rec
-          ? [el("p", { class: "dp-out-label", text: "Output" }), outputBox(rec)]
+          ? [
+              rec.warnings ? [el("p", { class: "cr-out-label", text: Course.t("warned") }), el("pre", { class: "py-console-out cr-out cr-warn", text: rec.warnings })] : null,
+              el("p", { class: "cr-out-label", text: rec.kind === "compile" ? Course.t("compiled") : "Output" }), outputBox(rec),
+            ]
           : null,
-      b.after ? el("p", { class: "dp-after" }, DP.rich(b.after)) : null);
+      b.after ? el("p", { class: "cr-after" }, Course.rich(b.after)) : null);
   };
 
   /* ------------------------------------------------------------ predict */
-  DP.widgets.predict = function (b, ctx) {
+  Course.widgets.predict = function (b, ctx) {
     const { lesson, key } = ctx;
-    const rec = DP.recording(b.code);
-    const real = DP.fullOutput(rec);
+    const rec = Course.recording(b);
+    const real = Course.expected(rec);
     const box = el("div", { class: "py-block py-predict" });
     const result = el("div", { class: "py-quiz-feedback", "aria-live": "polite" });
     let choice = null;
@@ -71,7 +92,7 @@ window.DP = window.DP || {};
     let answer;
 
     if (b.options) {
-      const name = "dp-" + key.replace(/\W/g, "-");
+      const name = "cr-" + key.replace(/\W/g, "-");
       answer = el("div", { class: "py-options", role: "radiogroup", "aria-label": "Your prediction" },
         b.options.map((opt, i) => el("label", { class: "py-option" },
           el("input", { type: "radio", name, value: String(i), on: { change: () => { choice = i; check.disabled = false; } } }),
@@ -86,26 +107,26 @@ window.DP = window.DP || {};
     const again = el("button", { type: "button", class: "btn btn-outline", text: "Try again", hidden: true });
 
     check.addEventListener("click", () => {
-      const given = b.options ? DP.normalize(b.options[choice]) : DP.normalize(field.value);
+      const given = b.options ? Course.normalize(b.options[choice]) : Course.normalize(field.value);
       const ok = given === real;
-      DP.answer(lesson, key, ok, b.tag);
+      Course.answer(lesson, key, ok, b.tag);
       check.disabled = true;
       again.hidden = false;
       if (field) field.readOnly = true;
       answer.querySelectorAll("input").forEach((input) => {
         input.disabled = true;
         const label = input.closest(".py-option");
-        if (DP.normalize(b.options[+input.value]) === real) label.classList.add("is-right");
+        if (Course.normalize(b.options[+input.value]) === real) label.classList.add("is-right");
         else if (+input.value === choice) label.classList.add("is-wrong");
       });
       box.classList.toggle("is-done", ok);
-      DP.fill(result,
-        el("p", { class: ok ? "py-good" : "py-bad", text: ok ? "Right!" : "Not quite. Compare your prediction with what Python printed:" }),
+      Course.fill(result,
+        el("p", { class: ok ? "py-good" : "py-bad", text: ok ? "Right!" : `Not quite. Compare your prediction with what ${printed(rec).replace(/^The /, "the ")}:` }),
         !ok && field ? el("div", { class: "py-compare" },
-          el("div", null, el("p", { class: "dp-out-label", text: "You predicted" }), el("pre", { class: "py-console-out dp-out", text: field.value })),
-          el("div", null, el("p", { class: "dp-out-label", text: "Python printed" }), outputBox(rec))) : null,
-        ok || !field ? [el("p", { class: "dp-out-label", text: "Python printed" }), outputBox(rec)] : null,
-        b.explain ? el("div", { class: "py-explain" }, DP.rich(b.explain)) : null);
+          el("div", null, el("p", { class: "cr-out-label", text: "You predicted" }), el("pre", { class: "py-console-out cr-out", text: field.value })),
+          el("div", null, el("p", { class: "cr-out-label", text: printed(rec) }), outputBox(rec))) : null,
+        ok || !field ? [el("p", { class: "cr-out-label", text: printed(rec) }), outputBox(rec)] : null,
+        b.explain ? el("div", { class: "py-explain" }, Course.rich(b.explain)) : null);
     });
 
     again.addEventListener("click", () => {
@@ -122,14 +143,15 @@ window.DP = window.DP || {};
         input.checked = false;
         input.closest(".py-option").classList.remove("is-right", "is-wrong");
       });
-      DP.fill(result);
+      Course.fill(result);
     });
 
-    return DP.append(box, [
+    return Course.append(box, [
       head("Predict", "", b.title || "What does this print?", key),
-      DP.code(b.code),
-      rec ? null : el("p", { class: "py-bad", text: "(This prediction has not been recorded yet: run tools/pydeep-record.js.)" }),
-      b.task ? el("p", null, DP.rich(b.task)) : null,
+      Course.code(b.code, null, b.lang),
+      runInfo(b),
+      rec ? null : el("p", { class: "py-bad", text: `(This prediction has not been recorded yet: run ${Course.t("tool")}.)` }),
+      b.task ? el("p", null, Course.rich(b.task)) : null,
       answer,
       el("div", { class: "py-actions" }, check, again),
       result,
@@ -137,27 +159,27 @@ window.DP = window.DP || {};
   };
 
   /* ------------------------------------------------------------ quiz */
-  DP.widgets.quiz = function (b, ctx) {
+  Course.widgets.quiz = function (b, ctx) {
     const { lesson, key } = ctx;
     const items = b.questions.map((q, qi) => {
       const qkey = `${key}/${qi}`;
-      const name = "dp-" + qkey.replace(/\W/g, "-");
+      const name = "cr-" + qkey.replace(/\W/g, "-");
       const feedback = el("div", { class: "py-quiz-feedback", "aria-live": "polite" });
       let done = false;
       let answered = false;
       const show = el("button", { type: "button", class: "btn btn-outline py-small", text: "Show the answer" });
-      const options = el("div", { class: "py-options", role: "radiogroup", "aria-label": DP.plain(q.q) },
+      const options = el("div", { class: "py-options", role: "radiogroup", "aria-label": Course.plain(q.q) },
         q.options.map((opt, i) => {
           const input = el("input", { type: "radio", name, value: String(i) });
-          const label = el("label", { class: "py-option" }, input, el("span", { class: "py-option-letter", text: "ABCDEFG"[i] }), el("span", null, DP.rich(opt)));
+          const label = el("label", { class: "py-option" }, input, el("span", { class: "py-option-letter", text: "ABCDEFG"[i] }), el("span", null, Course.rich(opt)));
           input.addEventListener("change", () => {
             if (done) return;
             const ok = i === q.answer;
-            if (!answered) DP.answer(lesson, qkey, ok, ok ? null : q.tag);
+            if (!answered) Course.answer(lesson, qkey, ok, ok ? null : q.tag);
             answered = true;
             label.classList.add(ok ? "is-right" : "is-wrong");
             if (ok) finish(true);
-            else DP.fill(feedback, el("p", { class: "py-bad", text: "Not this one. Try another option." }), (q.why && q.why[i]) ? el("p", null, DP.rich(q.why[i])) : null);
+            else Course.fill(feedback, el("p", { class: "py-bad", text: "Not this one. Try another option." }), (q.why && q.why[i]) ? el("p", null, Course.rich(q.why[i])) : null);
           });
           return label;
         }));
@@ -166,18 +188,18 @@ window.DP = window.DP || {};
         show.hidden = true;
         options.querySelectorAll("input").forEach((inp) => (inp.disabled = true));
         options.children[q.answer].classList.add("is-right");
-        DP.fill(feedback, el("p", { class: right ? "py-good" : "py-muted", text: right ? "Right!" : "The answer:" }), q.explain ? el("p", null, DP.rich(q.explain)) : null);
+        Course.fill(feedback, el("p", { class: right ? "py-good" : "py-muted", text: right ? "Right!" : "The answer:" }), q.explain ? el("p", null, Course.rich(q.explain)) : null);
       }
       show.addEventListener("click", () => {
-        DP.help(lesson, qkey);
-        if (!answered) DP.answer(lesson, qkey, false, q.tag);
+        Course.help(lesson, qkey);
+        if (!answered) Course.answer(lesson, qkey, false, q.tag);
         answered = true;
         finish(false);
       });
       return el("div", { class: "py-quiz-item py-question" },
         el("p", { class: "py-quiz-number" }, `Question ${qi + 1} of ${b.questions.length} `, doneMark(qkey)),
-        el("p", { class: "py-question-text" }, DP.rich(q.q)),
-        q.code ? DP.code(q.code) : null,
+        el("p", { class: "py-question-text" }, Course.rich(q.q)),
+        q.code ? Course.code(q.code, null, q.lang) : null,
         options,
         el("div", { class: "py-actions" }, show),
         feedback);
@@ -186,7 +208,7 @@ window.DP = window.DP || {};
   };
 
   /* ------------------------------------------------------------ find the bug */
-  DP.widgets.bug = function (b, ctx) {
+  Course.widgets.bug = function (b, ctx) {
     const { lesson, key } = ctx;
     const lines = b.code.split("\n");
     const right = [].concat(b.line);
@@ -195,58 +217,58 @@ window.DP = window.DP || {};
     let wrong = 0;
     let done = false;
     const show = el("button", { type: "button", class: "btn btn-outline py-small", text: "Show the bug" });
-    const list = el("ol", { class: "dp-lines" }, lines.map((line, i) => {
+    const list = el("ol", { class: "cr-lines" }, lines.map((line, i) => {
       const code = el("code");
-      code.append(window.PY && PY.highlight ? PY.highlight(line || " ") : line);
-      const btn = el("button", { type: "button", class: "dp-line", "aria-label": `Line ${i + 1}: ${line.trim() || "(empty)"}` }, el("span", { class: "dp-line-n", text: String(i + 1) }), el("pre", { class: "dp-line-code" }, code));
+      code.append(Course.hl(line || " ", b.lang));
+      const btn = el("button", { type: "button", class: "cr-line", "aria-label": `Line ${i + 1}: ${line.trim() || "(empty)"}` }, el("span", { class: "cr-line-n", text: String(i + 1) }), el("pre", { class: "cr-line-code" }, code));
       btn.addEventListener("click", () => {
         if (done) return;
         const ok = right.includes(i + 1);
-        if (!answered) DP.answer(lesson, key, ok, ok ? null : b.tag);
+        if (!answered) Course.answer(lesson, key, ok, ok ? null : b.tag);
         answered = true;
         if (ok) return finish(true);
         btn.classList.add("is-wrong");
         wrong++;
-        DP.fill(feedback, el("p", { class: "py-bad", text: wrong > 1 ? "Not that line either. Read the explanation of the lesson again, or show the bug." : "Not that line. Look again." }));
+        Course.fill(feedback, el("p", { class: "py-bad", text: wrong > 1 ? "Not that line either. Read the explanation of the lesson again, or show the bug." : "Not that line. Look again." }));
       });
       return el("li", null, btn);
     }));
     function finish(ok) {
       done = true;
       show.hidden = true;
-      list.querySelectorAll(".dp-line").forEach((btn, i) => {
+      list.querySelectorAll(".cr-line").forEach((btn, i) => {
         btn.disabled = true;
         if (right.includes(i + 1)) btn.classList.add("is-right");
       });
-      DP.fill(feedback,
+      Course.fill(feedback,
         el("p", { class: ok ? "py-good" : "py-muted", text: ok ? "Found it!" : `The bug is on line ${right.join(" and ")}.` }),
-        b.explain ? el("p", null, DP.rich(b.explain)) : null,
-        b.fixed ? [el("p", { class: "dp-out-label", text: "Fixed" }), DP.code(b.fixed)] : null);
+        b.explain ? el("p", null, Course.rich(b.explain)) : null,
+        b.fixed ? [el("p", { class: "cr-out-label", text: "Fixed" }), Course.code(b.fixed, null, b.lang)] : null);
     }
     show.addEventListener("click", () => {
-      DP.help(lesson, key);
-      if (!answered) DP.answer(lesson, key, false, b.tag);
+      Course.help(lesson, key);
+      if (!answered) Course.answer(lesson, key, false, b.tag);
       answered = true;
       finish(false);
     });
-    return el("div", { class: "py-block py-quiz dp-bug" },
+    return el("div", { class: "py-block py-quiz cr-bug" },
       head("Find the bug", "is-fix", b.title || "Which line is wrong?", key),
-      b.task ? el("p", null, DP.rich(b.task)) : null,
+      b.task ? el("p", null, Course.rich(b.task)) : null,
       list,
       el("div", { class: "py-actions" }, show),
       feedback);
   };
 
   /* ------------------------------------------------------------ put in order */
-  DP.widgets.order = function (b, ctx) {
+  Course.widgets.order = function (b, ctx) {
     const { lesson, key } = ctx;
     const parse = (code) => code.split("\n").filter((l) => l.trim());
     const solutions = [parse(b.code)].concat((b.also || []).map(parse));
     const lines = solutions[0];
     let order = lines.map((text, i) => ({ text, id: i }));
-    for (let n = 0; n < 20 && solutions.some((s) => s.join("\n") === order.map((o) => o.text).join("\n")); n++) order = DP.shuffle(order);
+    for (let n = 0; n < 20 && solutions.some((s) => s.join("\n") === order.map((o) => o.text).join("\n")); n++) order = Course.shuffle(order);
     const feedback = el("div", { class: "py-quiz-feedback", "aria-live": "polite" });
-    const list = el("ol", { class: "py-parsons-list py-parsons-program dp-order" });
+    const list = el("ol", { class: "py-parsons-list py-parsons-program cr-order" });
     let answered = false;
 
     const move = (i, d) => {
@@ -254,12 +276,12 @@ window.DP = window.DP || {};
       if (j < 0 || j >= order.length) return;
       [order[i], order[j]] = [order[j], order[i]];
       draw(j, d);
-      DP.fill(feedback);
+      Course.fill(feedback);
     };
     function draw(focusIndex, d) {
-      DP.fill(list, order.map((o, i) => {
+      Course.fill(list, order.map((o, i) => {
         const code = el("code");
-        code.append(window.PY && PY.highlight ? PY.highlight(o.text) : o.text);
+        code.append(Course.hl(o.text, b.lang));
         const up = el("button", { type: "button", class: "py-parsons-tool", "aria-label": `Move up: ${o.text.trim()}`, text: "↑", disabled: i === 0, on: { click: () => move(i, -1) } });
         const down = el("button", { type: "button", class: "py-parsons-tool", "aria-label": `Move down: ${o.text.trim()}`, text: "↓", disabled: i === order.length - 1, on: { click: () => move(i, 1) } });
         return el("li", { class: "py-parsons-line" }, el("pre", { class: "py-parsons-code" }, code), el("span", { class: "py-parsons-tools" }, up, down));
@@ -278,44 +300,44 @@ window.DP = window.DP || {};
       const now = order.map((o) => o.text);
       const best = solutions.find((s) => s.join("\n") === now.join("\n"));
       const ok = !!best;
-      if (!answered) DP.answer(lesson, key, ok, ok ? null : b.tag);
+      if (!answered) Course.answer(lesson, key, ok, ok ? null : b.tag);
       answered = true;
       [...list.children].forEach((li, i) => li.classList.toggle("is-wrong", !ok && now[i] !== solutions[0][i]));
-      DP.fill(feedback, el("p", { class: ok ? "py-good" : "py-bad", text: ok ? "Right: this program works." : "Not yet: the lines marked in red are not in the right place." }), ok && b.explain ? el("p", null, DP.rich(b.explain)) : null);
+      Course.fill(feedback, el("p", { class: ok ? "py-good" : "py-bad", text: ok ? "Right: this program works." : "Not yet: the lines marked in red are not in the right place." }), ok && b.explain ? el("p", null, Course.rich(b.explain)) : null);
       if (ok) {
         check.disabled = show.disabled = true;
         list.querySelectorAll("button").forEach((x) => (x.disabled = true));
       }
     });
     show.addEventListener("click", () => {
-      DP.help(lesson, key);
-      if (!answered) DP.answer(lesson, key, false, b.tag);
+      Course.help(lesson, key);
+      if (!answered) Course.answer(lesson, key, false, b.tag);
       answered = true;
       order = lines.map((text, i) => ({ text, id: i }));
       draw();
       list.querySelectorAll("button").forEach((x) => (x.disabled = true));
       check.disabled = show.disabled = true;
-      DP.fill(feedback, el("p", { class: "py-muted", text: "This is the right order." }), b.explain ? el("p", null, DP.rich(b.explain)) : null);
+      Course.fill(feedback, el("p", { class: "py-muted", text: "This is the right order." }), b.explain ? el("p", null, Course.rich(b.explain)) : null);
     });
     return el("div", { class: "py-block py-parsons" },
       head("Put in order", "", b.title || "Put the lines in the right order", key),
-      b.task ? el("p", null, DP.rich(b.task)) : null,
+      b.task ? el("p", null, Course.rich(b.task)) : null,
       el("p", { class: "py-muted", text: "Move the lines with the arrow buttons. The indentation is already right." }),
       list,
       el("div", { class: "py-actions" }, check, show),
       feedback);
   };
 
-  /* ------------------------------------------------------------ exercise (in the notebook) */
+  /* ------------------------------------------------------------ exercise (in your own notebook or editor) */
   const VERDICTS = [
     ["own", "Solved it on my own"],
     ["help", "Solved it with hints or the solution"],
     ["notyet", "Not yet"],
   ];
 
-  DP.widgets.exercise = function (b, ctx) {
+  Course.widgets.exercise = function (b, ctx) {
     const { lesson, key } = ctx;
-    const P = DP.progress;
+    const P = Course.progress;
     const box = el("div", { class: "py-block py-exercise", id: "ex-" + b.id });
     const hintsBox = el("div", { class: "py-hints" });
     const solutionBox = el("div", { class: "py-solution" });
@@ -323,8 +345,8 @@ window.DP = window.DP || {};
     let shown = 0;
     const hintBtn = el("button", { type: "button", class: "btn btn-outline", text: hints.length ? `Hint (${hints.length})` : "Hint", hidden: !hints.length });
     hintBtn.addEventListener("click", () => {
-      DP.help(lesson, key);
-      hintsBox.append(el("p", { class: "py-hint" }, el("strong", { text: `Hint ${shown + 1}: ` }), DP.rich(hints[shown])));
+      Course.help(lesson, key);
+      hintsBox.append(el("p", { class: "py-hint" }, el("strong", { text: `Hint ${shown + 1}: ` }), Course.rich(hints[shown])));
       shown++;
       hintBtn.textContent = shown < hints.length ? `Next hint (${hints.length - shown} left)` : "No more hints";
       hintBtn.disabled = shown >= hints.length;
@@ -332,19 +354,19 @@ window.DP = window.DP || {};
     const solBtn = el("button", { type: "button", class: "btn btn-outline", text: "Model solution" });
     solBtn.addEventListener("click", () => {
       if (!window.confirm("Show the model solution? Try the hints first: you learn much more from finding it yourself.")) return;
-      DP.help(lesson, key);
+      Course.help(lesson, key);
       solBtn.disabled = true;
-      DP.fill(solutionBox, el("p", { class: "dp-out-label", text: "One possible solution" }), DP.code(b.solution), b.explainSolution ? el("p", null, DP.rich(b.explainSolution)) : null);
+      Course.fill(solutionBox, el("p", { class: "cr-out-label", text: "One possible solution" }), Course.code(b.solution), b.explainSolution ? el("p", null, Course.rich(b.explainSolution)) : null);
     });
 
     const chips = el("div", { class: "py-chips", role: "group", "aria-label": "How did it go?" });
     const drawChips = () => {
       const current = P.marked("v:" + key);
-      DP.fill(chips, VERDICTS.map(([id, label]) => el("button", {
+      Course.fill(chips, VERDICTS.map(([id, label]) => el("button", {
         type: "button", class: "py-chip", "aria-pressed": String(current === id), text: label,
         on: { click: () => {
-          if (id === "help") DP.help(lesson, key);
-          DP.answer(lesson, key, id !== "notyet");
+          if (id === "help") Course.help(lesson, key);
+          Course.answer(lesson, key, id !== "notyet");
           P.mark("v:" + key, id);
           box.classList.toggle("is-done", id !== "notyet");
           drawChips();
@@ -354,21 +376,21 @@ window.DP = window.DP || {};
     drawChips();
     box.classList.toggle("is-done", ["own", "help"].includes(P.marked("v:" + key)));
 
-    return DP.append(box, [
-      head("In your notebook", "is-write", b.title, key),
-      el("div", { class: "py-task" }, [].concat(b.task).map((p) => el("p", null, DP.rich(p)))),
+    return Course.append(box, [
+      head(Course.t("where"), "is-write", b.title, key),
+      el("div", { class: "py-task" }, [].concat(b.task).map((p) => el("p", null, Course.rich(p)))),
       b.starter ? el("div", { class: "py-starter" },
-        el("div", { class: "py-block-head" }, el("p", { class: "dp-out-label", text: "Start from this" }), copyButton(b.starter)),
-        DP.code(b.starter)) : null,
+        el("div", { class: "py-block-head" }, el("p", { class: "cr-out-label", text: "Start from this" }), el("div", { class: "py-actions" }, b.tests ? playLink(`${b.starter}\n\n${b.tests}\n`, b) : null, copyButton(b.starter))),
+        Course.code(b.starter)) : null,
       b.tests ? el("div", { class: "py-checks" },
-        el("div", { class: "py-block-head" }, el("p", { class: "dp-out-label", text: "Test cell" }), copyButton(b.tests, "Copy the test cell")),
-        el("p", { class: "py-muted" }, DP.rich("Run your code, then this cell under it. It prints `All tests passed.` when your code does what the task asks; otherwise an `AssertionError` shows which check failed.")),
-        DP.code(b.tests)) : null,
+        el("div", { class: "py-block-head" }, el("p", { class: "cr-out-label", text: Course.t("testLabel") }), copyButton(b.tests, Course.t("testCopy"))),
+        el("p", { class: "py-muted" }, Course.rich(Course.t("testHelp"))),
+        Course.code(b.tests)) : null,
       el("div", { class: "py-actions" }, hintBtn, solBtn),
       hintsBox,
       solutionBox,
-      b.ideas && b.ideas.length ? el("div", { class: "py-try" }, el("p", { class: "py-try-title", text: "Take it further" }), el("ul", null, b.ideas.map((x) => el("li", null, DP.rich(x))))) : null,
-      el("div", { class: "py-verdict" }, el("p", { class: "dp-out-label", text: "How did it go? (for your feedback page)" }), chips),
+      b.ideas && b.ideas.length ? el("div", { class: "py-try" }, el("p", { class: "py-try-title", text: "Take it further" }), el("ul", null, b.ideas.map((x) => el("li", null, Course.rich(x))))) : null,
+      el("div", { class: "py-verdict" }, el("p", { class: "cr-out-label", text: "How did it go? (for your feedback page)" }), chips),
     ]);
   };
 })();

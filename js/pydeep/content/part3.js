@@ -2,14 +2,14 @@
  * part3.js: lessons 7–9 of "Python in depth": decorators, exceptions in depth, context managers.
  * The format is explained at the top of part1.js.
  */
-window.DP = window.DP || {};
-DP.lessons = DP.lessons || [];
+window.Course = window.Course || {};
+Course.lessons = Course.lessons || [];
 
 (function () {
   const C = String.raw;
 
   /* ================================================================ 7. decorators */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "decorators",
     part: "func",
     title: "Decorators",
@@ -340,7 +340,7 @@ def memoize(func):
   });
 
   /* ================================================================ 8. exceptions */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "exceptions",
     part: "res",
     title: "Exceptions in depth",
@@ -633,7 +633,7 @@ print("All tests passed.")`,
   });
 
   /* ================================================================ 9. context managers */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "context",
     part: "res",
     title: "Context managers",

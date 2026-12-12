@@ -2,14 +2,14 @@
  * part2.js: lessons 4–6 of "Python in depth": generators, itertools and functional tools,
  * functions in depth. The format is explained at the top of part1.js.
  */
-window.DP = window.DP || {};
-DP.lessons = DP.lessons || [];
+window.Course = window.Course || {};
+Course.lessons = Course.lessons || [];
 
 (function () {
   const C = String.raw;
 
   /* ================================================================ 4. generators */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "generators",
     part: "iter",
     title: "Generators",
@@ -248,7 +248,7 @@ print("All tests passed.")`,
   });
 
   /* ================================================================ 5. itertools */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "itertools",
     part: "iter",
     title: "itertools and functional tools",
@@ -496,7 +496,7 @@ def leaderboard(results, n):
   });
 
   /* ================================================================ 6. functions in depth */
-  DP.lessons.push({
+  Course.lessons.push({
     id: "functions",
     part: "func",
     title: "Functions in depth",
