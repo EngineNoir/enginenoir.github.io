@@ -19,18 +19,18 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  osLabel: "The robot's belief about how good its action is for the human",
-  osMu: "The robot's best guess μ of the action's value",
-  osSigma: "How unsure the robot is (σ)",
-  osTau: "How noisy the human's judgement is (τ)",
-  osAct: "Act now",
-  osOff: "Switch itself off",
-  osWait: "Wait: let the human decide",
-  osChoice: "The robot's best option: {o}.",
-  osU: "value U of the action for the human",
-  osBelief: "belief",
-  osGap: "Waiting is worth {d} more than the best other option.",
-  osGapNeg: "Waiting is worth {d} less than acting: the robot has a reason to avoid the human's judgement.",
+  osLabel: { en: "The robot's belief about how good its action is for the human", nl: "Wat de robot gelooft over hoe goed zijn actie is voor de mens" },
+  osMu: { en: "The robot's best guess μ of the action's value", nl: "De beste schatting μ van de robot voor de waarde van de actie" },
+  osSigma: { en: "How unsure the robot is (σ)", nl: "Hoe onzeker de robot is (σ)" },
+  osTau: { en: "How noisy the human's judgement is (τ)", nl: "Hoe ruisig het oordeel van de mens is (τ)" },
+  osAct: { en: "Act now", nl: "Nu handelen" },
+  osOff: { en: "Switch itself off", nl: "Zichzelf uitschakelen" },
+  osWait: { en: "Wait: let the human decide", nl: "Wachten: de mens laten beslissen" },
+  osChoice: { en: "The robot's best option: {o}.", nl: "De beste optie voor de robot: {o}." },
+  osU: { en: "value U of the action for the human", nl: "waarde U van de actie voor de mens" },
+  osBelief: { en: "belief", nl: "overtuiging" },
+  osGap: { en: "Waiting is worth {d} more than the best other option.", nl: "Wachten is {d} meer waard dan de beste andere optie." },
+  osGapNeg: { en: "Waiting is worth {d} less than acting: the robot has a reason to avoid the human's judgement.", nl: "Wachten is {d} minder waard dan handelen: de robot heeft een reden om het oordeel van de mens te ontwijken." },
 });
 
 AI.widgets.offswitch = function () {

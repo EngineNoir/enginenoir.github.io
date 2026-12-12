@@ -19,24 +19,24 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  prLabel: "Activations of statements: blue = true, orange = false; the probe's boundary and direction",
-  prConfound: "Training data confounded (most true statements are about geography)",
-  prTrain: "Train the probe",
-  prTrainAcc: "Accuracy on training statements",
-  prTestAcc: "Accuracy on balanced test statements",
-  prAngle: "Angle between the probe and the real truth direction: {a}°",
-  prPick: "Click a dot to select a statement.",
-  prSteer: "Steer the selected activation along the probe direction (α)",
-  prSays: "\"{s}\" is {t}. The probe reads it as true with probability {p}.",
-  prTrue: "true",
-  prFalse: "false",
-  prTruth: "truth →",
-  prTopic: "topic: geography ↑",
+  prLabel: { en: "Activations of statements: blue = true, orange = false; the probe's boundary and direction", nl: "Activaties van beweringen: blauw = waar, oranje = onwaar; de grens en de richting van de probe" },
+  prConfound: { en: "Training data confounded (most true statements are about geography)", nl: "Trainingsdata met een verstorende factor (de meeste ware beweringen gaan over aardrijkskunde)" },
+  prTrain: { en: "Train the probe", nl: "Train de probe" },
+  prTrainAcc: { en: "Accuracy on training statements", nl: "Nauwkeurigheid op trainingsbeweringen" },
+  prTestAcc: { en: "Accuracy on balanced test statements", nl: "Nauwkeurigheid op gebalanceerde testbeweringen" },
+  prAngle: { en: "Angle between the probe and the real truth direction: {a}°", nl: "Hoek tussen de probe en de echte richting van waarheid: {a}°" },
+  prPick: { en: "Click a dot to select a statement.", nl: "Klik op een punt om een bewering te kiezen." },
+  prSteer: { en: "Steer the selected activation along the probe direction (α)", nl: "Stuur de gekozen activatie langs de richting van de probe (α)" },
+  prSays: { en: "\"{s}\" is {t}. The probe reads it as true with probability {p}.", nl: "\"{s}\" is {t}. De probe leest het als waar met kans {p}." },
+  prTrue: { en: "true", nl: "waar" },
+  prFalse: { en: "false", nl: "onwaar" },
+  prTruth: { en: "truth →", nl: "waarheid →" },
+  prTopic: { en: "topic: geography ↑", nl: "onderwerp: aardrijkskunde ↑" },
 });
 
 AI.widgets.probe = function () {
   const GEO = [
-    ["Paris is in France", 1], ["Lima is in Peru", 1], ["The Nile is in Africa", 1], ["Oslo is in Norway", 1], ["Rome is in Spain", 0], ["Cairo is in Chile", 0], ["Tokyo is in Kenya", 0], ["Bern is in Canada", 0],
+    [{ en: "Paris is in France", nl: "Parijs ligt in Frankrijk" }, 1], [{ en: "Lima is in Peru", nl: "Lima ligt in Peru" }, 1], [{ en: "The Nile is in Africa", nl: "De Nijl ligt in Afrika" }, 1], [{ en: "Oslo is in Norway", nl: "Oslo ligt in Noorwegen" }, 1], [{ en: "Rome is in Spain", nl: "Rome ligt in Spanje" }, 0], [{ en: "Cairo is in Chile", nl: "Caïro ligt in Chili" }, 0], [{ en: "Tokyo is in Kenya", nl: "Tokio ligt in Kenia" }, 0], [{ en: "Bern is in Canada", nl: "Bern ligt in Canada" }, 0],
   ];
   const MATH = [
     ["2 + 2 = 4", 1], ["7 × 6 = 42", 1], ["9 − 3 = 6", 1], ["10 / 2 = 5", 1], ["3 + 5 = 9", 0], ["6 × 7 = 48", 0], ["8 − 1 = 6", 0], ["12 / 4 = 2", 0],
@@ -132,7 +132,7 @@ AI.widgets.probe = function () {
       AI.fill(meters, AI.meter(AI.t("prTrainAcc"), acc(train), AI.percent(acc(train)), "is-c1"), AI.meter(AI.t("prTestAcc"), acc(test), AI.percent(acc(test)), "is-c2"));
       angle.textContent = AI.t("prAngle", { a: Math.round((Math.abs(Math.atan2(s.w[1], s.w[0])) * 180) / Math.PI) });
     } else AI.fill(meters);
-    if (s.sel) says.textContent = AI.t("prSays", { s: s.sel.text, t: AI.t(s.sel.label ? "prTrue" : "prFalse"), p: AI.percent(prob(steered(s.sel))) });
+    if (s.sel) says.textContent = AI.t("prSays", { s: AI.L(s.sel.text), t: AI.t(s.sel.label ? "prTrue" : "prFalse"), p: AI.percent(prob(steered(s.sel))) });
   }
 
   canvas.node.addEventListener("click", (event) => {

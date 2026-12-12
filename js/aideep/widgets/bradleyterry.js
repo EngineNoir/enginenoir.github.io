@@ -17,16 +17,16 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  btLabel: "Answers by length (across) and helpfulness (up), coloured by the learned reward",
-  btBias: "How much raters like long answers (b)",
-  btPairs: "Comparisons collected",
-  btLength: "length →",
-  btHelp: "helpfulness →",
-  btWeights: "What the reward model learned",
-  btWh: "weight on helpfulness",
-  btWl: "weight on length",
-  btTop: "The reward model's favourite answer has helpfulness {h} and length {l}. The most helpful answer has helpfulness {hb} and length {lb}.",
-  btAgree: "On {n} held-out comparisons, the reward model agrees with the raters {r} of the time.",
+  btLabel: { en: "Answers by length (across) and helpfulness (up), coloured by the learned reward", nl: "Antwoorden naar lengte (horizontaal) en behulpzaamheid (verticaal), gekleurd naar de geleerde beloning" },
+  btBias: { en: "How much raters like long answers (b)", nl: "Hoeveel beoordelaars van lange antwoorden houden (b)" },
+  btPairs: { en: "Comparisons collected", nl: "Verzamelde vergelijkingen" },
+  btLength: { en: "length →", nl: "lengte →" },
+  btHelp: { en: "helpfulness →", nl: "behulpzaamheid →" },
+  btWeights: { en: "What the reward model learned", nl: "Wat het beloningsmodel leerde" },
+  btWh: { en: "weight on helpfulness", nl: "gewicht op behulpzaamheid" },
+  btWl: { en: "weight on length", nl: "gewicht op lengte" },
+  btTop: { en: "The reward model's favourite answer has helpfulness {h} and length {l}. The most helpful answer has helpfulness {hb} and length {lb}.", nl: "Het favoriete antwoord van het beloningsmodel heeft behulpzaamheid {h} en lengte {l}. Het behulpzaamste antwoord heeft behulpzaamheid {hb} en lengte {lb}." },
+  btAgree: { en: "On {n} held-out comparisons, the reward model agrees with the raters {r} of the time.", nl: "Op {n} achtergehouden vergelijkingen is het beloningsmodel het in {r} van de gevallen eens met de beoordelaars." },
 });
 
 AI.widgets.bradleyterry = function () {

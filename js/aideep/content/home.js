@@ -1,5 +1,6 @@
 /*
- * content/home.js: the start page of "AI in depth". English only, so texts are plain strings.
+ * content/home.js: the start page of "AI in depth". Texts are plain strings: the Dutch version is
+ * content/nl/home.js.
  * See js/ai/app.js for the block types and js/ai/core.js (AI.rich) for the markup.
  */
 window.AI = window.AI || {};

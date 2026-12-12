@@ -15,17 +15,17 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  scLabel: "Loss against model size for a fixed compute budget",
-  scLabel2: "The lowest loss reachable for each compute budget, with three real models",
-  scC: "Compute budget C (FLOP)",
-  scN: "parameters N",
-  scLoss: "predicted loss",
-  scCompute: "training compute C (FLOP)",
-  scBest: "best size",
-  scFrontier: "compute-optimal",
-  scOpt: "Best for this budget: {n} parameters trained on {d} tokens ({r} tokens per parameter), loss {l}.",
-  scTry: "Point at the left chart to try another size for the same budget.",
-  scHere: "{n} parameters on {d} tokens: loss {l} (best possible {best}).",
+  scLabel: { en: "Loss against model size for a fixed compute budget", nl: "Loss tegen modelgrootte bij een vast computebudget" },
+  scLabel2: { en: "The lowest loss reachable for each compute budget, with three real models", nl: "De laagste bereikbare loss voor elk computebudget, met drie echte modellen" },
+  scC: { en: "Compute budget C (FLOP)", nl: "Computebudget C (FLOP)" },
+  scN: { en: "parameters N", nl: "parameters N" },
+  scLoss: { en: "predicted loss", nl: "voorspelde loss" },
+  scCompute: { en: "training compute C (FLOP)", nl: "trainingscompute C (FLOP)" },
+  scBest: { en: "best size", nl: "beste grootte" },
+  scFrontier: { en: "compute-optimal", nl: "compute-optimaal" },
+  scOpt: { en: "Best for this budget: {n} parameters trained on {d} tokens ({r} tokens per parameter), loss {l}.", nl: "Het best voor dit budget: {n} parameters getraind op {d} tokens ({r} tokens per parameter), loss {l}." },
+  scTry: { en: "Point at the left chart to try another size for the same budget.", nl: "Wijs in de linkergrafiek een andere grootte aan voor hetzelfde budget." },
+  scHere: { en: "{n} parameters on {d} tokens: loss {l} (best possible {best}).", nl: "{n} parameters op {d} tokens: loss {l} (best mogelijk {best})." },
 });
 
 AI.widgets.scaling = function () {

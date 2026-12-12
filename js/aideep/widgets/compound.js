@@ -16,22 +16,22 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  cpLabel: "Chance that a whole task succeeds, against the number of steps",
-  cpP: "Each step goes right",
-  cpN: "Steps in the task",
-  cpV: "A wrong step is noticed",
-  cpR: "Tries to fix a noticed mistake",
-  cpSteps: "steps in the task",
-  cpChance: "task succeeds",
-  cpPlain: "no checking",
-  cpChecked: "with checking",
-  cpTask: "This task ({n} steps)",
-  cpPlainShort: "Without checking",
-  cpCheckedShort: "With checking",
-  cpHalf: "Half of all tasks fail from about {n} steps",
-  cpRuns: "24 simulated runs of this task: green = right, yellow = a mistake that was noticed and fixed, orange = the mistake that ended the run.",
-  cpRerun: "Simulate again",
-  cpRunsResult: "{ok} of 24 runs succeeded.",
+  cpLabel: { en: "Chance that a whole task succeeds, against the number of steps", nl: "Kans dat een hele taak slaagt, tegen het aantal stappen" },
+  cpP: { en: "Each step goes right", nl: "Elke stap gaat goed" },
+  cpN: { en: "Steps in the task", nl: "Stappen in de taak" },
+  cpV: { en: "A wrong step is noticed", nl: "Een foute stap wordt opgemerkt" },
+  cpR: { en: "Tries to fix a noticed mistake", nl: "Probeert een opgemerkte fout te herstellen" },
+  cpSteps: { en: "steps in the task", nl: "stappen in de taak" },
+  cpChance: { en: "task succeeds", nl: "taak slaagt" },
+  cpPlain: { en: "no checking", nl: "zonder controle" },
+  cpChecked: { en: "with checking", nl: "met controle" },
+  cpTask: { en: "This task ({n} steps)", nl: "Deze taak ({n} stappen)" },
+  cpPlainShort: { en: "Without checking", nl: "Zonder controle" },
+  cpCheckedShort: { en: "With checking", nl: "Met controle" },
+  cpHalf: { en: "Half of all tasks fail from about {n} steps", nl: "De helft van alle taken mislukt vanaf ongeveer {n} stappen" },
+  cpRuns: { en: "24 simulated runs of this task: green = right, yellow = a mistake that was noticed and fixed, orange = the mistake that ended the run.", nl: "24 gesimuleerde runs van deze taak: groen = goed, geel = een fout die werd opgemerkt en hersteld, oranje = de fout die de run beëindigde." },
+  cpRerun: { en: "Simulate again", nl: "Opnieuw simuleren" },
+  cpRunsResult: { en: "{ok} of 24 runs succeeded.", nl: "{ok} van de 24 runs slaagden." },
 });
 
 AI.widgets.compound = function () {

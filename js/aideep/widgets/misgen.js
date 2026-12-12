@@ -21,19 +21,19 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  mgLabel: "A corridor with the agent, the coin and the bright wall on the right",
-  mgVaried: "Training levels with the coin somewhere else",
-  mgTrain: "Train 500 episodes",
-  mgReset: "Forget everything",
-  mgWatch: "Watch a test level (coin on the left)",
-  mgEpisodes: "Episodes trained",
-  mgWeights: "What the policy learned",
-  mgWcoin: "weight on the coin's side",
-  mgWwall: "weight on the bright wall",
-  mgTrainSucc: "Success on training levels",
-  mgTestSucc: "Success on test levels (coin anywhere)",
-  mgGot: "The agent reached the coin.",
-  mgMissed: "The agent walked to the wall and stayed there. It learned \"go right\", not \"get the coin\".",
+  mgLabel: { en: "A corridor with the agent, the coin and the bright wall on the right", nl: "Een gang met de agent, de munt en de felle muur rechts" },
+  mgVaried: { en: "Training levels with the coin somewhere else", nl: "Trainingslevels met de munt ergens anders" },
+  mgTrain: { en: "Train 500 episodes", nl: "Train 500 episodes" },
+  mgReset: { en: "Forget everything", nl: "Alles vergeten" },
+  mgWatch: { en: "Watch a test level (coin on the left)", nl: "Bekijk een testlevel (munt links)" },
+  mgEpisodes: { en: "Episodes trained", nl: "Getrainde episodes" },
+  mgWeights: { en: "What the policy learned", nl: "Wat de policy leerde" },
+  mgWcoin: { en: "weight on the coin's side", nl: "gewicht op de kant van de munt" },
+  mgWwall: { en: "weight on the bright wall", nl: "gewicht op de felle muur" },
+  mgTrainSucc: { en: "Success on training levels", nl: "Succes op trainingslevels" },
+  mgTestSucc: { en: "Success on test levels (coin anywhere)", nl: "Succes op testlevels (munt overal)" },
+  mgGot: { en: "The agent reached the coin.", nl: "De agent bereikte de munt." },
+  mgMissed: { en: "The agent walked to the wall and stayed there. It learned \"go right\", not \"get the coin\".", nl: "De agent liep naar de muur en bleef daar. Hij leerde \"ga naar rechts\", niet \"pak de munt\"." },
 });
 
 AI.widgets.misgen = function () {

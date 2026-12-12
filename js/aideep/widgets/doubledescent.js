@@ -18,17 +18,17 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  ddLabel: "Test error against the number of features",
-  ddFitLabel: "The training points, the true curve and the fitted model",
-  ddNoise: "Noise in the training data",
-  ddRidge: "Ridge regularisation λ",
-  ddP: "Features in the model shown (p)",
-  ddFeatures: "features p (log scale)",
-  ddErr: "test error",
-  ddPoints: "training points: 12",
-  ddTrue: "true curve",
-  ddModel: "model",
-  ddInfo: "With p = {p}: training error {train}, test error {test}.",
+  ddLabel: { en: "Test error against the number of features", nl: "Testfout tegen het aantal features" },
+  ddFitLabel: { en: "The training points, the true curve and the fitted model", nl: "De trainingspunten, de echte kromme en het gefitte model" },
+  ddNoise: { en: "Noise in the training data", nl: "Ruis in de trainingsdata" },
+  ddRidge: { en: "Ridge regularisation λ", nl: "Ridge-regularisatie λ" },
+  ddP: { en: "Features in the model shown (p)", nl: "Features in het getoonde model (p)" },
+  ddFeatures: { en: "features p (log scale)", nl: "features p (logaritmische schaal)" },
+  ddErr: { en: "test error", nl: "testfout" },
+  ddPoints: { en: "training points: 12", nl: "trainingspunten: 12" },
+  ddTrue: { en: "true curve", nl: "echte kromme" },
+  ddModel: { en: "model", nl: "model" },
+  ddInfo: { en: "With p = {p}: training error {train}, test error {test}.", nl: "Met p = {p}: trainingsfout {train}, testfout {test}." },
 });
 
 AI.widgets.doubledescent = function () {

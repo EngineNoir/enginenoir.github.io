@@ -15,16 +15,16 @@ window.AI = window.AI || {};
 AI.widgets = AI.widgets || {};
 
 AI.addText({
-  cmN: "Parameters N",
-  cmD: "Training tokens D",
-  cmOptimal: "Set D to 20 tokens per parameter (compute-optimal, chapter 5)",
-  cmC: "Training compute C ≈ 6·N·D = {c} FLOP",
-  cmGpu: "About {h} GPU-hours (≈ {y} GPU-years), roughly ${cost} of compute.",
-  cmEU: "EU AI Act: presumed systemic risk above 10²⁵ FLOP",
-  cmUS: "US reporting threshold 10²⁶ FLOP (2023 executive order, revoked in 2025)",
-  cmAbove: "above",
-  cmBelow: "below ({x}× under)",
-  cmScale: "Where this run sits on a log scale from 10¹⁸ to 10²⁸ FLOP: the wide blue mark is this run, the thin marks are the thresholds 10²⁵ and 10²⁶.",
+  cmN: { en: "Parameters N", nl: "Parameters N" },
+  cmD: { en: "Training tokens D", nl: "Trainingstokens D" },
+  cmOptimal: { en: "Set D to 20 tokens per parameter (compute-optimal, chapter 5)", nl: "Zet D op 20 tokens per parameter (compute-optimaal, hoofdstuk 5)" },
+  cmC: { en: "Training compute C ≈ 6·N·D = {c} FLOP", nl: "Trainingscompute C ≈ 6·N·D = {c} FLOP" },
+  cmGpu: { en: "About {h} GPU-hours (≈ {y} GPU-years), roughly ${cost} of compute.", nl: "Ongeveer {h} GPU-uur (≈ {y} GPU-jaar), grofweg ${cost} aan compute." },
+  cmEU: { en: "EU AI Act: presumed systemic risk above 10²⁵ FLOP", nl: "EU AI Act: vermoed systeemrisico boven 10²⁵ FLOP" },
+  cmUS: { en: "US reporting threshold 10²⁶ FLOP (2023 executive order, revoked in 2025)", nl: "Amerikaanse meldingsgrens 10²⁶ FLOP (presidentieel decreet uit 2023, ingetrokken in 2025)" },
+  cmAbove: { en: "above", nl: "erboven" },
+  cmBelow: { en: "below ({x}× under)", nl: "eronder ({x}× lager)" },
+  cmScale: { en: "Where this run sits on a log scale from 10¹⁸ to 10²⁸ FLOP: the wide blue mark is this run, the thin marks are the thresholds 10²⁵ and 10²⁶.", nl: "Waar deze run zit op een logaritmische schaal van 10¹⁸ tot 10²⁸ FLOP: de brede blauwe markering is deze run, de dunne markeringen zijn de grenzen 10²⁵ en 10²⁶." },
 });
 
 AI.widgets.compute = function () {
