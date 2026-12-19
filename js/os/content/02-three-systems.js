@@ -58,6 +58,8 @@ OS.topics.push({
         { en: "Do the missions on Linux, then switch to Windows and macOS and do them again. Where are the buttons?", nl: "Doe de opdrachten op Linux, wissel dan naar Windows en macOS en doe ze opnieuw. Waar zitten de knoppen?" },
         { en: "Close a window on macOS. Look where the close button is.", nl: "Sluit een venster op macOS. Kijk waar de sluitknop zit." },
         { en: "Drag a window by its title bar, and double-click the title bar.", nl: "Sleep een venster aan de titelbalk, en dubbelklik op de titelbalk." },
+        { en: "Linux comes in *distributions*: choose another *Distro* above the screen. Fedora has the same GNOME desktop without the dock; Arch is a minimal install with only a text console. Type `neofetch` on each of them.", nl: "Linux bestaat in *distributies*: kies boven het scherm een andere *Distributie*. Fedora heeft dezelfde GNOME-desktop zonder dock; Arch is een minimale installatie met alleen een tekstconsole. Typ `neofetch` op elk ervan." },
+        { en: "Open two programs and put one on a second workspace: *Activities* on Linux, *Mission Control* in the Dock on macOS, *Task View* in the taskbar on Windows.", nl: "Open twee programma's en zet er één op een tweede werkblad: *Activiteiten* op Linux, *Mission Control* in het Dock op macOS, *Taakweergave* in de taakbalk op Windows." },
       ],
     },
 

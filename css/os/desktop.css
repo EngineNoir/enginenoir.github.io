@@ -481,3 +481,169 @@
   .os-screen * { transition: none !important; animation: none !important; }
 }
 .os-missions code { overflow-wrap: anywhere; }
+
+/* ===================== 11. Linux distros ===================== */
+/* Fedora: plain GNOME, a blue wallpaper and no dock on the desktop. */
+.is-fedora .os-wallpaper { background: radial-gradient(110% 90% at 20% 100%, #51a2da 0%, #294172 50%, #0d1b33 100%); }
+.os-screen.is-nodock .os-area { left: 0; }
+.is-fedora .os-launch.is-running::after { color: #51a2da; }
+
+/* Arch: no desktop. The whole screen is a text console. */
+.os-screen.is-tty { background: #000; }
+.os-screen.is-tty .os-wallpaper { background: #000; }
+.os-screen.is-tty .os-area { inset: 0; }
+.os-win.is-console { inset: 0; border: 0; border-radius: 0; box-shadow: none; background: #000; }
+.os-term.is-tty { padding: 0.6em 0.8em; font-size: 1em; color: #c8c8c8; background: #000; }
+.os-term.is-tty .os-t-row .is-dir { color: #5f87ff; }
+.os-term.is-tty .os-t-prompt,
+.os-term.is-tty .os-t-row.is-cmd { color: #c8c8c8; }
+.os-term.is-tty .os-t-input { caret-color: #c8c8c8; }
+.os-term.is-fedora { color: #f0f0f0; background: #1d1d20; }
+.os-term.is-fedora .os-t-prompt { color: #f0f0f0; }
+.os-term.is-fedora .os-t-row.is-cmd { color: #f0f0f0; }
+
+/* neofetch and fastfetch: the logo and the names in the colour of the distro. */
+.os-t-row .is-nf-logo,
+.os-t-row .is-nf-key { font-weight: 700; }
+.is-ubuntu .os-t-row .is-nf-logo,
+.is-ubuntu .os-t-row .is-nf-key { color: #e95420; }
+.is-fedora .os-t-row .is-nf-logo,
+.is-fedora .os-t-row .is-nf-key { color: #51a2da; }
+.is-arch .os-t-row .is-nf-logo,
+.is-arch .os-t-row .is-nf-key { color: #1793d1; }
+.is-nf-c0 { color: #2e3436; }
+.is-nf-c1 { color: #cc0000; }
+.is-nf-c2 { color: #4e9a06; }
+.is-nf-c3 { color: #c4a000; }
+.is-nf-c4 { color: #3465a4; }
+.is-nf-c5 { color: #75507b; }
+.is-nf-c6 { color: #06989a; }
+.is-nf-c7 { color: #d3d7cf; }
+
+/* ===================== 12. Workspaces and the overview ===================== */
+/* GNOME's Activities button: one dot per workspace, the current one is a long pill. */
+.os-activities { display: flex; align-items: center; gap: 0.3em; min-height: 1.4em; }
+.os-act-dot { width: 0.45em; height: 0.45em; border-radius: 1em; background: rgba(255, 255, 255, 0.55); transition: width 0.2s; }
+.os-act-dot.is-current { width: 1.7em; background: #fff; }
+.os-status { padding: 0.1em 0.6em; background: transparent; border: 0; border-radius: 1em; cursor: pointer; }
+.os-status:hover,
+.os-status[aria-expanded="true"] { background: rgba(255, 255, 255, 0.18); opacity: 1; }
+.os-menu.is-status { top: 2.1em; right: 0.5em; }
+
+/* Switching workspace slides the windows in from the side. */
+.os-area.is-slide-left { animation: os-slide-left 0.25s ease-out; }
+.os-area.is-slide-right { animation: os-slide-right 0.25s ease-out; }
+@keyframes os-slide-left { from { transform: translateX(8%); opacity: 0.3; } }
+@keyframes os-slide-right { from { transform: translateX(-8%); opacity: 0.3; } }
+
+.os-ws-osd { position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%); z-index: 6500; display: grid; justify-items: center; gap: 0.4em; padding: 0.7em 1.2em; color: #fff; background: rgba(20, 20, 20, 0.85); border-radius: 0.8em; pointer-events: none; }
+.os-osd-dots { display: flex; gap: 0.35em; }
+.os-osd-dot { width: 1.6em; height: 1em; border: 1px solid rgba(255, 255, 255, 0.6); border-radius: 0.25em; }
+.os-osd-dot.is-current { background: #fff; }
+.os-osd-name { font-size: 0.9em; }
+
+.os-overview { position: absolute; inset: 0; z-index: 4500; display: flex; flex-direction: column; gap: 0.8em; padding: 0.8em 1.2em; overflow: auto; color: #fff; background: rgba(15, 15, 20, 0.72); backdrop-filter: blur(6px); }
+.os-overview.is-linux { top: 1.9em; }
+.os-screen:not(.is-nodock) .os-overview.is-linux { left: 4.2em; }
+.os-overview.is-macos { top: 1.8em; bottom: 4.6em; }
+.os-overview.is-windows { bottom: 3.2em; }
+.os-ov-spaces { display: flex; justify-content: center; align-items: flex-start; gap: 0.8em; flex-wrap: wrap; }
+.os-ov-space { position: relative; }
+.os-ov-thumb { display: grid; justify-items: center; gap: 0.25em; padding: 0.25em; background: transparent; border: 2px solid transparent; border-radius: 0.6em; cursor: pointer; }
+.os-ov-thumb[aria-current="true"] { border-color: #fff; }
+.os-ov-thumb:hover,
+.os-ov-thumb.is-drop { background: rgba(255, 255, 255, 0.14); }
+.os-ov-minis { position: relative; display: block; width: 9em; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 0.35em; background: rgba(255, 255, 255, 0.18); }
+.is-linux .os-ov-minis { background: radial-gradient(120% 90% at 80% 100%, #e95420 0%, #77216f 45%, #2c001e 100%); }
+.is-fedora .os-ov-minis { background: radial-gradient(110% 90% at 20% 100%, #51a2da 0%, #294172 50%, #0d1b33 100%); }
+.is-macos .os-ov-minis { background: linear-gradient(160deg, #1b2f5e 0%, #5b3f8c 45%, #d9785b 100%); }
+.is-windows .os-ov-minis { background: radial-gradient(60% 70% at 50% 60%, #5aa6f0 0%, #1f5fbf 40%, #0b2a63 100%); }
+.os-ov-mini { position: absolute; display: grid; place-items: center; background: #f4f4f4; border: 1px solid rgba(0, 0, 0, 0.35); border-radius: 0.15em; }
+.os-ov-mini .os-ico { width: 1.1em; height: 1.1em; }
+.os-ov-name { font-size: 0.85em; }
+.os-ov-remove { position: absolute; top: -0.4em; left: -0.4em; width: 1.4em; height: 1.4em; padding: 0; line-height: 1; color: #1d1d1f; background: #e8e8e8; border: 0; border-radius: 50%; cursor: pointer; opacity: 0; }
+.os-ov-space:hover .os-ov-remove,
+.os-ov-remove:focus-visible { opacity: 1; }
+.os-ov-add { align-self: center; min-width: 2.4em; height: 2.4em; padding: 0 0.8em; font-size: 1.1em; color: #fff; background: rgba(255, 255, 255, 0.16); border: 1px dashed rgba(255, 255, 255, 0.6); border-radius: 0.5em; cursor: pointer; }
+.os-ov-add:hover { background: rgba(255, 255, 255, 0.26); }
+
+.os-ov-windows { flex: 1; display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 1.2em; min-height: 8em; }
+.os-ov-card { position: relative; width: 14em; }
+.os-ov-card.is-min { opacity: 0.6; }
+.os-ov-pick { display: grid; gap: 0.35em; width: 100%; padding: 0; text-align: center; color: #fff; background: transparent; border: 0; cursor: pointer; }
+.os-ov-preview { display: grid; place-items: center; aspect-ratio: 16 / 10; background: #f4f4f4; border: 2px solid transparent; border-radius: 0.5em; box-shadow: 0 0.4em 1.2em rgba(0, 0, 0, 0.5); }
+.os-ov-preview.is-terminal { background: #300a24; }
+.is-fedora .os-ov-preview.is-terminal { background: #1d1d20; }
+.is-windows .os-ov-preview.is-terminal { background: #012456; }
+.os-ov-preview .os-ico { width: 3.5em; height: 3.5em; }
+.os-ov-preview.is-terminal .os-ico { color: #e6e6e6; }
+.os-ov-pick:hover .os-ov-preview,
+.os-ov-pick:focus-visible .os-ov-preview { border-color: #fff; }
+.os-ov-title { display: flex; align-items: center; justify-content: center; gap: 0.35em; overflow: hidden; font-size: 0.9em; white-space: nowrap; }
+.os-ov-title span { overflow: hidden; text-overflow: ellipsis; }
+.os-ov-title .os-ico { width: 1.2em; height: 1.2em; }
+.os-ov-close,
+.os-ov-move { position: absolute; top: -0.5em; width: 1.6em; height: 1.6em; padding: 0; line-height: 1; color: #fff; background: #3a3a3a; border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 50%; cursor: pointer; opacity: 0; }
+.os-ov-close { right: -0.5em; }
+.os-ov-move { right: 1.4em; }
+.os-ov-card:hover :is(.os-ov-close, .os-ov-move),
+.os-ov-card :is(.os-ov-close, .os-ov-move):focus-visible { opacity: 1; }
+.os-ov-empty { max-width: 26em; margin: auto; text-align: center; opacity: 0.85; }
+.os-ov-tip { margin: 0; font-size: 0.8em; text-align: center; opacity: 0.75; }
+.os-ov-dash { align-self: center; display: flex; align-items: center; gap: 0.3em; padding: 0.35em 0.5em; background: rgba(255, 255, 255, 0.12); border-radius: 1em; }
+.os-ov-dash .os-launch.is-running::after { left: 50%; top: auto; bottom: 0; transform: translateX(-50%); }
+
+/* Mission Control and Task View: buttons in the Dock and the taskbar. */
+.os-ico.is-overview,
+.os-ico.is-taskview { color: #6b7280; }
+.is-windows .os-ico.is-taskview { color: #e6e6e6; }
+.is-windows .os-launch.is-search { cursor: pointer; }
+.is-macos .os-launch .os-ico.is-finder { padding: 0; background: none; }
+
+/* ===================== 13. Search and lock screen ===================== */
+.os-search { display: grid; gap: 0.4em; }
+.os-sr-field { display: flex; align-items: center; gap: 0.4em; padding: 0.35em 0.7em; background: #fff; border-radius: 2em; color: #1d1d1f; }
+.os-sr-field .os-ico { color: #666; width: 1.3em; height: 1.3em; }
+.os-sr-input { flex: 1; min-width: 0; padding: 0.1em 0; font: inherit; color: inherit; background: transparent; border: 0; outline: none; }
+.os-sr-results { display: grid; gap: 0.1em; }
+.os-sr-head { margin: 0.4em 0 0.1em; font-size: 0.8em; font-weight: 700; opacity: 0.7; }
+.os-sr-item { display: flex; align-items: center; gap: 0.6em; padding: 0.35em 0.6em; text-align: left; background: transparent; border: 0; border-radius: 0.4em; cursor: pointer; }
+.os-sr-item:hover,
+.os-sr-item:focus-visible { background: rgba(127, 127, 127, 0.2); }
+.os-sr-item:first-of-type { background: rgba(127, 127, 127, 0.14); }
+.os-sr-item .os-ico { width: 1.6em; height: 1.6em; }
+.os-sr-sub { margin-left: auto; overflow: hidden; font-size: 0.8em; white-space: nowrap; text-overflow: ellipsis; opacity: 0.65; }
+.os-sr-none { margin: 0.4em 0; opacity: 0.8; }
+.os-search.is-overview { align-self: center; width: min(26em, 90%); }
+.os-search.is-overview .os-sr-results { padding: 0.3em; background: rgba(30, 30, 30, 0.9); border-radius: 0.7em; }
+.os-search.is-overview:not(.has-query) .os-sr-results { display: none; }
+.os-search.is-macos,
+.os-search.is-windows { position: absolute; z-index: 6000; width: min(30em, 80%); padding: 0.5em; color: #1d1d1f; background: rgba(246, 246, 248, 0.97); border-radius: 0.9em; box-shadow: 0 1em 3em rgba(0, 0, 0, 0.45); }
+.os-search.is-macos { top: 22%; left: 50%; transform: translateX(-50%); }
+.os-search.is-windows { bottom: 3.7em; left: 50%; transform: translateX(-50%); }
+.os-search.is-macos .os-sr-field,
+.os-search.is-windows .os-sr-field { font-size: 1.15em; background: transparent; }
+.os-search.is-macos:not(.has-query) .os-sr-results,
+.os-search.is-windows:not(.has-query) .os-sr-results { display: none; }
+.os-spot-btn { display: grid; place-items: center; width: 1.6em; height: 1.4em; padding: 0; background: transparent; border: 0; border-radius: 0.3em; cursor: pointer; }
+.os-spot-btn .os-ico { width: 1.1em; height: 1.1em; color: #fff; }
+.os-spot-btn:hover { background: rgba(255, 255, 255, 0.2); }
+
+.os-lock { position: absolute; inset: 0; z-index: 7500; display: grid; justify-items: center; align-content: center; gap: 0.3em; padding: 1em; color: #fff; text-align: center; background: rgba(10, 10, 20, 0.55); backdrop-filter: blur(18px); outline: none; }
+.os-lock.is-linux { background: rgba(20, 10, 25, 0.7); }
+.os-lock.is-windows { justify-items: start; align-content: end; text-align: left; padding: 2em 2.5em; }
+.os-lk-time { margin: 0; font-size: 4.5em; font-weight: 300; line-height: 1; }
+.os-lk-date { margin: 0 0 1.2em; font-size: 1.2em; }
+.os-lk-user { display: grid; justify-items: center; gap: 0.5em; }
+.os-lock.is-windows .os-lk-user { justify-items: start; }
+.os-lk-btn { padding: 0.4em 1.4em; font-weight: 600; color: #1d1d1f; background: rgba(255, 255, 255, 0.9); border: 0; border-radius: 2em; cursor: pointer; }
+.os-lk-note { max-width: 30em; margin: 1.2em 0 0; font-size: 0.85em; opacity: 0.8; }
+.os-m-note { margin: 0 0 0.6rem; font-size: 0.88rem; color: var(--text-dim); }
+.os-ws-distro { display: flex; align-items: center; gap: 0.5rem; }
+.os-ws-distro[hidden] { display: none; }
+.os-ws-distro select { width: auto; }
+.os-screen.is-overview-open .os-area { visibility: hidden; }
+.os-screen .os-sr-input:focus-visible { outline: none; }
+.os-sr-field:focus-within { box-shadow: 0 0 0 2px #3584e4; }
+.is-macos .os-ov-preview.is-terminal { background: #fff; }
+.is-macos .os-ov-preview.is-terminal .os-ico { color: #2b2b2b; }

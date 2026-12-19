@@ -112,7 +112,7 @@ OS.topics.push({
       title: { en: "All the missions", nl: "Alle opdrachten" },
       missions: true,
       tryThis: [
-        { en: "Do all nine missions on one system, then press *Start again*, switch, and do them on the next.", nl: "Doe alle negen opdrachten op één systeem, druk dan op *Opnieuw beginnen*, wissel, en doe ze op het volgende." },
+        { en: "Do all ten missions on one system, then press *Start again*, switch, and do them on the next.", nl: "Doe alle tien opdrachten op één systeem, druk dan op *Opnieuw beginnen*, wissel, en doe ze op het volgende." },
       ],
     },
 

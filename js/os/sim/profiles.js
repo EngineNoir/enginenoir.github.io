@@ -1,5 +1,8 @@
 /*
- * sim/profiles.js: what makes each simulated system different. Pure data, no code.
+ * sim/profiles.js: what makes each simulated system different. Mostly data; the Linux profile is
+ * built by a small function, because the three Linux distros share most of it.
+ *
+ *   OS.sim.profile(system, variant)   the profile; variant is a Linux distro: ubuntu | fedora | arch
  *
  * Every profile has:
  *   id, name, family           "linux" | "windows" | "macos"
@@ -22,66 +25,147 @@ OS.sim = OS.sim || {};
 (function () {
   const exe = (what) => `(program: ${what})`;
 
-  OS.sim.profiles = {
-    /* ================================================================ Linux */
-    linux: {
-      id: "linux",
-      name: "Linux",
+  /*
+   * Linux comes in distributions ("distros"): the same kernel with different programs around it.
+   * The simulation has three. They share almost everything; DISTROS holds what differs.
+   *   ubuntu   GNOME desktop with the Ubuntu dock on the left, apt and .deb packages
+   *   fedora   plain GNOME desktop (no dock: the dash is in the Activities overview), dnf and .rpm
+   *   arch     a minimal install: no desktop at all, only a text console (tty), pacman
+   */
+  const DISTROS = {
+    ubuntu: {
       distro: "Ubuntu 24.04 LTS",
       host: "linux-pc",
-      kernel: { name: "Linux", version: "6.8.0-45-generic", type: { en: "monolithic, with loadable modules", nl: "monolithisch, met laadbare modules" } },
+      kernel: "6.8.0-45-generic",
+      build: "#45-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug 30 12:02:04 UTC 2024",
+      osRelease: 'PRETTY_NAME="Ubuntu 24.04 LTS"\nNAME="Ubuntu"\nVERSION_ID="24.04"\nVERSION="24.04 LTS (Noble Numbat)"\nID=ubuntu\nID_LIKE=debian\nHOME_URL="https://www.ubuntu.com/"\n',
+      format: "ext4",
+      pkg: { tool: "apt", format: ".deb", count: "1843 (dpkg), 11 (snap)" },
+      download: ["installer.deb", "(a software package for Debian and Ubuntu)"],
+      desktop: "GNOME 46",
+      dock: true,
+      bashVersion: "5.2.21",
+    },
+    fedora: {
+      distro: "Fedora Linux 40 (Workstation Edition)",
+      host: "fedora",
+      kernel: "6.10.6-200.fc40.x86_64",
+      build: "#1 SMP PREEMPT_DYNAMIC Mon Aug 19 14:09:30 UTC 2024",
+      osRelease: 'NAME="Fedora Linux"\nVERSION="40 (Workstation Edition)"\nID=fedora\nVERSION_ID=40\nPRETTY_NAME="Fedora Linux 40 (Workstation Edition)"\nVARIANT="Workstation Edition"\nVARIANT_ID=workstation\nHOME_URL="https://fedoraproject.org/"\n',
+      format: "btrfs",
+      pkg: { tool: "dnf", format: ".rpm", count: "2051 (rpm), 9 (flatpak)" },
+      download: ["installer.rpm", "(a software package for Fedora and Red Hat)"],
+      desktop: "GNOME 46",
+      dock: false,
+      prompt: "brackets",
+      bashVersion: "5.2.26",
+    },
+    arch: {
+      distro: "Arch Linux",
+      host: "archlinux",
+      kernel: "6.10.10-arch1-1",
+      build: "#1 SMP PREEMPT_DYNAMIC Thu, 12 Sep 2024 17:21:02 +0000",
+      osRelease: 'NAME="Arch Linux"\nPRETTY_NAME="Arch Linux"\nID=arch\nBUILD_ID=rolling\nANSI_COLOR="38;2;23;147;209"\nHOME_URL="https://archlinux.org/"\n',
+      format: "ext4",
+      pkg: { tool: "pacman", format: ".pkg.tar.zst", count: "143 (pacman)" },
+      download: null,
+      desktop: null,
+      tty: true,
+      prompt: "brackets",
+      bashVersion: "5.2.32",
+    },
+  };
+
+  function linuxProfile(id) {
+    const d = DISTROS[id];
+    const k = d.kernel;
+    const gui = !d.tty;
+    const home = {
+      Documents: { "notes.txt": "Notes for the lesson about operating systems.\nLinux uses / between folder names.\n", "plan.txt": "1. Try the terminal\n2. Compare with Windows\n" },
+      Downloads: d.download ? { [d.download[0]]: d.download[1] } : {},
+      ".bashrc": "# Settings for bash, read every time a terminal starts.\nalias ll='ls -l'\n",
+      ".local": { share: { Trash: { files: {} } } },
+    };
+    if (gui) Object.assign(home, { Desktop: {}, Music: {}, Pictures: { "holiday.png": "(a picture)" }, ".profile": "# Read when you log in.\n" });
+    else home[".bash_profile"] = "# Read when you log in on the console.\n[[ -f ~/.bashrc ]] && . ~/.bashrc\n";
+
+    const etc = {
+      hostname: d.host + "\n",
+      "os-release": d.osRelease,
+      passwd: "root:x:0:0:root:/root:/bin/bash\nstudent:x:1000:1000:Student:/home/student:/bin/bash\n",
+      hosts: `127.0.0.1 localhost\n127.0.1.1 ${d.host}\n`,
+      fstab:
+        d.format === "btrfs"
+          ? "# <file system>  <mount point>  <type>  <options>\nUUID=3f1c…  /      btrfs  subvol=root,compress=zstd:1  0 0\nUUID=3f1c…  /home  btrfs  subvol=home,compress=zstd:1  0 0\nUUID=9A2B…  /boot/efi  vfat  umask=0077  0 2\n"
+          : "# <file system>  <mount point>  <type>  <options>\n/dev/nvme0n1p2  /              ext4    defaults  0 1\n/dev/nvme0n1p1  /boot/efi      vfat    umask=0077 0 1\n",
+    };
+    if (id === "arch") etc["pacman.conf"] = "# The settings of pacman, the package manager of Arch Linux.\n[options]\nArchitecture = auto\n\n[core]\nInclude = /etc/pacman.d/mirrorlist\n\n[extra]\nInclude = /etc/pacman.d/mirrorlist\n";
+    if (id === "fedora") etc["dnf"] = { "dnf.conf": "# The settings of dnf, the package manager of Fedora.\n[main]\ngpgcheck=True\ninstallonly_limit=3\n" };
+    if (id === "ubuntu") etc["apt"] = { "sources.list": "# Where apt downloads packages. Ubuntu 24.04 keeps the real list in sources.list.d/ubuntu.sources\n" };
+
+    const bootFiles = id === "ubuntu" ? { [`vmlinuz-${k}`]: "(the Linux kernel itself: the file that is loaded when the computer starts)", [`initrd.img-${k}`]: "(a small start-up file system with the drivers needed to find the disk)" } : id === "fedora" ? { [`vmlinuz-${k}`]: "(the Linux kernel itself: the file that is loaded when the computer starts)", [`initramfs-${k}.img`]: "(a small start-up file system with the drivers needed to find the disk)" } : { "vmlinuz-linux": "(the Linux kernel itself: Arch always calls it vmlinuz-linux)", "initramfs-linux.img": "(a small start-up file system with the drivers needed to find the disk)" };
+
+    const processes = [
+      { pid: 1, name: "systemd", user: "root", mem: 12, critical: "init" },
+      { pid: 2, name: "kthreadd", user: "root", mem: 0, kernel: true },
+      { pid: 15, name: "kworker/0:1", user: "root", mem: 0, kernel: true },
+      { pid: 312, name: "systemd-journald", user: "root", mem: 24 },
+      { pid: 330, name: "systemd-udevd", user: "root", mem: 9 },
+      { pid: 401, name: "systemd-logind", user: "root", mem: 7 },
+    ].concat(
+      gui
+        ? [
+            { pid: 640, name: "NetworkManager", user: "root", mem: 18 },
+            { pid: 702, name: id === "fedora" ? "firewalld" : "cupsd", user: "root", mem: 9 },
+            { pid: 1180, name: "gnome-shell", user: "student", mem: 310, critical: "session" },
+            { pid: 1215, name: "Xwayland", user: "student", mem: 60 },
+            { pid: 1244, name: "pipewire", user: "student", mem: 14 },
+          ]
+        : [
+            { pid: 410, name: "systemd-networkd", user: "systemd-network", mem: 8 },
+            { pid: 412, name: "systemd-resolved", user: "systemd-resolve", mem: 11 },
+            { pid: 498, name: "login", user: "root", mem: 4, restart: true },
+          ]
+    );
+
+    return {
+      id: "linux",
+      variant: id,
+      name: "Linux",
+      distro: d.distro,
+      distroInfo: d,
+      host: d.host,
+      tty: Boolean(d.tty),
+      kernel: { name: "Linux", version: k, build: d.build, type: { en: "monolithic, with loadable modules", nl: "monolithisch, met laadbare modules" } },
       shell: "bash",
-      fs: { sep: "/", root: "/", caseSensitive: true, home: "/home/student", trash: "/home/student/.local/share/Trash/files", format: "ext4", exec: "ELF" },
+      fs: { sep: "/", root: "/", caseSensitive: true, home: "/home/student", trash: "/home/student/.local/share/Trash/files", format: d.format, exec: "ELF" },
       apps: {
         files: { name: { en: "Files", nl: "Bestanden" }, process: "nautilus", user: "student" },
-        terminal: { name: { en: "Terminal", nl: "Terminal" }, process: "gnome-terminal-server", child: "bash", user: "student" },
+        // On Arch there is no terminal program: the console itself is the terminal, and login starts bash.
+        terminal: gui ? { name: { en: "Terminal", nl: "Terminal" }, process: "gnome-terminal-server", child: "bash", user: "student" } : { name: { en: "Console (tty1)", nl: "Console (tty1)" }, process: "bash", user: "student" },
         taskmgr: { name: { en: "System Monitor", nl: "Systeemmonitor" }, process: "gnome-system-monitor", user: "student" },
         editor: { name: { en: "Text Editor", nl: "Teksteditor" }, process: "gnome-text-editor", user: "student" },
         settings: { name: { en: "Settings", nl: "Instellingen" }, process: "gnome-control-center", user: "student" },
       },
-      pidStart: 2400,
+      pidStart: gui ? 2400 : 610,
       pidStep: 1,
-      processes: [
-        { pid: 1, name: "systemd", user: "root", mem: 12, critical: "init" },
-        { pid: 2, name: "kthreadd", user: "root", mem: 0, kernel: true },
-        { pid: 15, name: "kworker/0:1", user: "root", mem: 0, kernel: true },
-        { pid: 312, name: "systemd-journald", user: "root", mem: 24 },
-        { pid: 640, name: "NetworkManager", user: "root", mem: 18 },
-        { pid: 702, name: "cupsd", user: "root", mem: 9 },
-        { pid: 1180, name: "gnome-shell", user: "student", mem: 310, critical: "session" },
-        { pid: 1215, name: "Xwayland", user: "student", mem: 60 },
-        { pid: 1244, name: "pipewire", user: "student", mem: 14 },
-      ],
+      processes,
       readOnly: ["/bin", "/boot", "/dev", "/etc", "/proc", "/root", "/usr", "/var", "/sbin", "/lib"],
       noRead: ["/root"],
       tree: {
         bin: { bash: exe("ELF executable"), ls: exe("ELF executable"), cat: exe("ELF executable"), ps: exe("ELF executable"), mkdir: exe("ELF executable") },
-        boot: { "vmlinuz-6.8.0-45-generic": "(the Linux kernel itself: the file that is loaded when the computer starts)", "initrd.img-6.8.0-45-generic": "(a small start-up file system with the drivers needed to find the disk)" },
+        boot: bootFiles,
         dev: { nvme0n1: "(device file: the whole SSD)", nvme0n1p1: "(device file: partition 1 of the SSD)", sda: "(device file: a USB stick, if one is plugged in)", null: "(device file: everything written here disappears)", tty1: "(device file: text console 1)", input: { event0: "(device file: the keyboard)", event1: "(device file: the mouse)" } },
-        etc: {
-          hostname: "linux-pc\n",
-          "os-release": 'PRETTY_NAME="Ubuntu 24.04 LTS"\nNAME="Ubuntu"\nVERSION_ID="24.04"\nID=ubuntu\nID_LIKE=debian\n',
-          passwd: "root:x:0:0:root:/root:/bin/bash\nstudent:x:1000:1000:Student:/home/student:/bin/bash\n",
-          hosts: "127.0.0.1 localhost\n127.0.1.1 linux-pc\n",
-          fstab: "# <file system>  <mount point>  <type>  <options>\n/dev/nvme0n1p2  /              ext4    defaults  0 1\n/dev/nvme0n1p1  /boot/efi      vfat    umask=0077 0 1\n",
-        },
-        home: {
-          student: {
-            Desktop: {},
-            Documents: { "notes.txt": "Notes for the lesson about operating systems.\nLinux uses / between folder names.\n", "plan.txt": "1. Try the terminal\n2. Compare with Windows\n" },
-            Downloads: { "installer.deb": "(a software package for Debian and Ubuntu)" },
-            Music: {},
-            Pictures: { "holiday.png": "(a picture)" },
-            ".bashrc": "# Settings for bash, read every time a terminal starts.\nalias ll='ls -l'\n",
-            ".profile": "# Read when you log in.\n",
-            ".local": { share: { Trash: { files: {} } } },
-          },
-        },
-        proc: { cpuinfo: "processor : 0\nmodel name : Simulated CPU @ 3.0GHz\ncpu cores : 4\n", meminfo: "MemTotal:       16314284 kB\nMemFree:         9120448 kB\n", version: "Linux version 6.8.0-45-generic (simulated)\n" },
+        etc,
+        home: { student: home },
+        proc: { cpuinfo: "processor : 0\nmodel name : Simulated CPU @ 3.0GHz\ncpu cores : 4\n", meminfo: "MemTotal:       16314284 kB\nMemFree:         9120448 kB\n", version: `Linux version ${k} (simulated)\n` },
         root: {},
         tmp: {},
-        usr: { bin: { python3: exe("ELF executable"), "gnome-text-editor": exe("ELF executable") }, lib: { modules: { "6.8.0-45-generic": { "e1000e.ko": "(kernel module: network card driver)", "snd-hda-intel.ko": "(kernel module: sound driver)", "usb-storage.ko": "(kernel module: USB stick driver)" } } }, share: {} },
-        var: { log: { syslog: "Dec 10 09:00:01 linux-pc systemd[1]: Started the simulated session.\nDec 10 09:00:03 linux-pc kernel: usb 1-1: new high-speed USB device\n" } },
+        usr: { bin: Object.assign({ python3: exe("ELF executable"), nano: exe("ELF executable") }, gui ? { "gnome-text-editor": exe("ELF executable") } : { vim: exe("ELF executable") }), lib: { modules: { [k]: { "e1000e.ko": "(kernel module: network card driver)", "snd-hda-intel.ko": "(kernel module: sound driver)", "usb-storage.ko": "(kernel module: USB stick driver)" } } }, share: {} },
+        var: {
+          log: id === "ubuntu" ? { syslog: "Dec 10 09:00:01 linux-pc systemd[1]: Started the simulated session.\nDec 10 09:00:03 linux-pc kernel: usb 1-1: new high-speed USB device\n" } : { README: "This system keeps its logs in the systemd journal, not in text files here.\nRead them with: journalctl\n" },
+          lib: id === "arch" ? { pacman: {} } : id === "fedora" ? { dnf: {} } : { dpkg: {} },
+        },
       },
       devices: [
         { kind: "disk", name: { en: "NVMe SSD, 512 GB", nl: "NVMe-SSD, 512 GB" }, driver: "nvme", file: "/dev/nvme0n1" },
@@ -101,7 +185,12 @@ OS.sim = OS.sim || {};
         end: { en: "End Process", nl: "Proces beëindigen" },
       },
       shortcuts: { terminal: "Ctrl+Alt+T", taskmgr: { en: "search for System Monitor", nl: "zoek Systeemmonitor" }, hidden: "Ctrl+H", copy: "Ctrl+C", search: "Super" },
-    },
+    };
+  }
+
+  OS.sim.profiles = {
+    /* ================================================================ Linux (Ubuntu; see DISTROS above) */
+    linux: linuxProfile("ubuntu"),
 
     /* ================================================================ Windows */
     windows: {
@@ -277,5 +366,13 @@ OS.sim = OS.sim || {};
       },
       shortcuts: { terminal: { en: "Cmd+Space, type Terminal", nl: "Cmd+Spatie, typ Terminal" }, taskmgr: { en: "Cmd+Space, type Activity Monitor", nl: "Cmd+Spatie, typ Activiteitenweergave" }, hidden: "Cmd+Shift+.", copy: "Cmd+C", search: "Cmd+Space" },
     },
+  };
+
+  /* The profile of one system; for Linux, variant names the distro (default: Ubuntu). */
+  OS.sim.DISTROS = Object.keys(DISTROS);
+  const cache = {};
+  OS.sim.profile = function (system, variant) {
+    if (system !== "linux" || !variant || variant === "ubuntu" || !DISTROS[variant]) return OS.sim.profiles[system];
+    return cache[variant] || (cache[variant] = linuxProfile(variant));
   };
 })();

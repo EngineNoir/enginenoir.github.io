@@ -13,7 +13,13 @@
  *   macOS:                a menu bar at the top with the active program's name; a Dock at the bottom;
  *                         the three round window buttons on the left (close, minimise, zoom)
  *
- * The programs themselves are in sim/apps.js.
+ * Linux comes in three distros (sim/profiles.js): Ubuntu has its dock on the left; Fedora has plain
+ * GNOME, with the dash only in the Activities overview; Arch is a minimal install without a desktop,
+ * so its screen is one text console (tty1) where you log in and type.
+ *
+ * All three desktops have several workspaces (virtual desktops) and an overview of the windows:
+ * Activities (Linux), Mission Control (macOS) and Task View (Windows). Those, the search and the lock
+ * screen are in sim/overview.js. The programs themselves are in sim/apps.js.
  */
 window.OS = window.OS || {};
 OS.sim = OS.sim || {};
@@ -36,6 +42,8 @@ OS.addText({
   dScreen: { en: "Simulated {name} desktop", nl: "Nagebootste {name}-desktop" },
   dRecycle: { en: "Recycle Bin", nl: "Prullenbak" },
   dQuickMenu: { en: "Quick menu", nl: "Snelmenu" },
+  dSystemMenu: { en: "System menu", nl: "Systeemmenu" },
+  dTtyLogout: { en: "logout", nl: "logout" },
   // Crash and log-out screens
   panicLinuxTitle: { en: "Kernel panic - not syncing: Attempted to kill init! exitcode=0x00000009", nl: "Kernel panic - not syncing: Attempted to kill init! exitcode=0x00000009" },
   panicMacTitle: { en: "panic(cpu 0 caller 0xfffffe0012345678): initproc exited -- exit reason namespace 2 subcode 0x9", nl: "panic(cpu 0 caller 0xfffffe0012345678): initproc exited -- exit reason namespace 2 subcode 0x9" },
@@ -73,6 +81,84 @@ OS.addText({
     const wins = [];
     let z = 10;
     let counter = 0;
+    const tty = Boolean(p.tty); // Arch: only a text console, no desktop
+    const dock = sys !== "linux" || (p.distroInfo && p.distroInfo.dock);
+    const icon = (app) => OS.sim.icon(OS.sim.appIcon(machine, app));
+
+    /* Workspaces. Every window has w.ws, the number of its workspace; only the current one is shown. */
+    let ws = 0;
+    let wsCount = sys === "linux" ? 2 : 1;
+    const used = (i) => wins.some((w) => w.ws === i);
+    /* GNOME: empty workspaces disappear, except the current one, and there is always one empty at the end. */
+    function tidySpaces() {
+      if (sys !== "linux") return;
+      for (let i = 0; i < wsCount - 1; ) {
+        if (!used(i) && i !== ws) {
+          wins.forEach((w) => w.ws > i && w.ws--);
+          if (ws > i) ws--;
+          wsCount--;
+        } else i++;
+      }
+      if (used(wsCount - 1)) wsCount++;
+    }
+    function switchTo(i, quiet) {
+      if (i < 0 || i >= wsCount || i === ws) return;
+      const dir = i > ws ? "is-slide-left" : "is-slide-right";
+      ws = i;
+      area.classList.remove("is-slide-left", "is-slide-right");
+      void area.offsetWidth; // start the animation again
+      area.classList.add(dir);
+      layout();
+      const top = wins.filter((w) => w.ws === ws && !w.min).sort((a, b) => Number(b.el.style.zIndex) - Number(a.el.style.zIndex))[0];
+      if (top) focus(top);
+      else focusNone();
+      if (!quiet) osd();
+      machine.action("workspace", { index: ws, system: sys });
+      if (overview && overview.isOpen()) overview.render();
+    }
+    function moveWin(w, i) {
+      if (!w || i < 0) return;
+      if (i >= wsCount) wsCount = i + 1;
+      w.ws = i;
+      machine.action("move-workspace", { app: w.app, index: i, system: sys });
+      layout();
+    }
+    const spaces = {
+      current: () => ws,
+      count: () => wsCount,
+      name: (i) => OS.t(sys === "linux" ? "wsLinux" : "wsDesktop", { n: i + 1 }),
+      next: () => (sys === "linux" ? ws + 1 : (ws + 1) % wsCount),
+      editable: sys !== "linux",
+      switchTo: (i) => switchTo(i, true),
+      move: moveWin,
+      add() {
+        if (wsCount < 6) wsCount++;
+      },
+      /* Removing a desktop on macOS or Windows moves its windows to the desktop before it. */
+      remove(i) {
+        if (wsCount < 2) return;
+        const to = i === 0 ? 0 : i - 1;
+        wins.forEach((w) => {
+          if (w.ws === i) w.ws = to;
+          else if (w.ws > i) w.ws--;
+        });
+        wsCount--;
+        if (ws >= i && ws > 0) ws--;
+        layout();
+      },
+    };
+
+    /* A short sign that shows which workspace you are on, after switching. */
+    const osdEl = OS.el("div", { class: "os-ws-osd", hidden: true, attrs: { "aria-live": "polite" } });
+    let osdTimer = null;
+    function osd() {
+      const dots = [];
+      for (let i = 0; i < wsCount; i++) dots.push(OS.el("span", { class: "os-osd-dot" + (i === ws ? " is-current" : "") }));
+      OS.fill(osdEl, OS.el("span", { class: "os-osd-dots" }, dots), OS.el("span", { class: "os-osd-name", text: spaces.name(ws) }));
+      osdEl.hidden = false;
+      clearTimeout(osdTimer);
+      osdTimer = setTimeout(() => (osdEl.hidden = true), 1100);
+    }
 
     const area = OS.el("div", { class: "os-area" });
     const clockEls = [];
@@ -82,19 +168,20 @@ OS.addText({
       return el;
     };
     const overlay = OS.el("div", { class: "os-overlay", hidden: true, attrs: { tabindex: "-1", role: "alert" } });
-    const screen = OS.el("div", { class: `os-screen is-${sys}`, attrs: { role: "region", "aria-label": OS.t("dScreen", { name: p.name }) } });
+    const screen = OS.el("div", { class: `os-screen is-${sys} is-${machine.variant}` + (tty ? " is-tty" : "") + (dock ? "" : " is-nodock"), attrs: { role: "region", "aria-label": OS.t("dScreen", { name: p.name }) } });
     const chrome = OS.el("div", { class: "os-chrome" });
     const appButtons = {};
 
     /* ------------------------------------------------------------ the bars */
     const launcher = (app, cls) => {
-      const b = OS.el("button", { type: "button", class: "os-launch " + (cls || ""), attrs: { "aria-label": OS.sim.appName(machine, app), title: OS.sim.appName(machine, app) }, on: { click: () => launch(app) } }, OS.sim.icon(app));
+      const b = OS.el("button", { type: "button", class: "os-launch " + (cls || ""), attrs: { "aria-label": OS.sim.appName(machine, app), title: OS.sim.appName(machine, app) }, on: { click: () => launch(app) } }, icon(app));
       appButtons[app] = (appButtons[app] || []).concat(b);
       return b;
     };
 
     function launch(app) {
       closeMenus();
+      if (overview) overview.hide();
       const mine = wins.filter((w) => w.app === app);
       if (mine.length && (SINGLE[app] || mine.every((w) => w.min))) {
         mine.forEach((w) => (w.min = false));
@@ -108,6 +195,7 @@ OS.addText({
     const menus = [];
     function closeMenus() {
       menus.forEach((m) => (m.hidden = true));
+      if (spotlight) spotlight.el.hidden = true;
       screen.querySelectorAll("[aria-expanded='true']").forEach((b) => b.setAttribute("aria-expanded", "false"));
     }
     function menu(button, items, cls) {
@@ -130,7 +218,7 @@ OS.addText({
                     },
                   },
                 },
-                it.icon ? OS.sim.icon(it.icon) : null,
+                it.icon ? icon(it.icon) : null,
                 OS.el("span", { text: it.label })
               )
         )
@@ -152,27 +240,62 @@ OS.addText({
 
     const appItems = () => APPS.map((app) => ({ label: OS.sim.appName(machine, app), icon: app, run: () => launch(app) }));
 
-    if (sys === "linux") {
-      const act = OS.el("button", { type: "button", class: "os-activities", text: OS.t("dActivities") });
-      const grid = menu(act, appItems(), "is-overview");
-      act.addEventListener("click", grid.toggle);
+    /* What sim/overview.js may use of this desktop. */
+    let overview = null;
+    let spotlight = null;
+    let lockScreen = null;
+    const ctx = {
+      machine,
+      sys,
+      screen,
+      wins,
+      apps: APPS,
+      spaces,
+      appIcon: icon,
+      launch,
+      open: (app, arg) => open(app, arg),
+      focus: (w) => focus(w),
+      close: (w) => closeWin(w),
+      layout: () => layout(),
+      closeMenus: () => closeMenus(),
+    };
+    const overviewButton = (label, kind) => OS.el("button", { type: "button", class: "os-launch is-" + kind, attrs: { "aria-label": label, title: label }, on: { click: () => overview.toggle() } }, OS.sim.icon(kind));
+
+    if (tty) {
+      // Arch: no bars at all. The whole screen is the console (see open()).
+    } else if (sys === "linux") {
+      // GNOME 45 and later: the Activities button shows one dot per workspace, the current one long.
+      const act = OS.el("button", { type: "button", class: "os-activities", attrs: { "aria-label": OS.t("dActivities"), title: OS.t("dActivities") }, on: { click: () => overview.toggle() } });
+      ctx.activities = act;
       const showApps = OS.el("button", { type: "button", class: "os-launch is-grid", attrs: { "aria-label": OS.t("dAllApps"), title: OS.t("dAllApps") } }, OS.sim.icon("grid"));
-      const grid2 = menu(showApps, appItems(), "is-overview");
-      showApps.addEventListener("click", grid2.toggle);
+      const grid = menu(showApps, appItems(), "is-overview");
+      showApps.addEventListener("click", grid.toggle);
+      const status = OS.el("button", { type: "button", class: "os-status", text: "⏻", attrs: { "aria-label": OS.t("dSystemMenu"), title: OS.t("dSystemMenu") } });
+      const statusMenu = menu(status, [{ label: OS.t("lkLock"), run: () => lockScreen.lock() }, "-", { label: OS.t("dPower") + "…", run: () => machine.reboot(true) }], "is-status");
+      status.addEventListener("click", statusMenu.toggle);
+      // Fedora: the same launchers, but only inside the overview.
+      if (!dock) {
+        const showApps2 = OS.el("button", { type: "button", class: "os-launch is-grid", attrs: { "aria-label": OS.t("dAllApps"), title: OS.t("dAllApps") } }, OS.sim.icon("grid"));
+        const grid2 = menu(showApps2, appItems(), "is-overview");
+        showApps2.addEventListener("click", grid2.toggle);
+        ctx.overviewDash = () => OS.el("nav", { class: "os-ov-dash", attrs: { "aria-label": "Dash" } }, APPS.map((a) => launcher(a)), OS.el("span", { class: "os-dock-sep" }), showApps2);
+        chrome.append(grid2.box);
+      }
       OS.append(
         chrome,
-        OS.el("div", { class: "os-topbar" }, act, clock("os-clock is-center"), OS.el("span", { class: "os-status", text: "⏻" })),
-        OS.el("nav", { class: "os-dash", attrs: { "aria-label": "Dock" } }, ["files", "terminal", "editor", "taskmgr", "settings"].map((a) => launcher(a)), OS.el("span", { class: "os-dash-gap" }), showApps),
+        OS.el("div", { class: "os-topbar" }, act, clock("os-clock is-center"), status),
+        dock ? OS.el("nav", { class: "os-dash", attrs: { "aria-label": "Dock" } }, APPS.map((a) => launcher(a)), OS.el("span", { class: "os-dash-gap" }), showApps) : null,
         grid.box,
-        grid2.box
+        statusMenu.box
       );
     } else if (sys === "windows") {
       const start = OS.el("button", { type: "button", class: "os-launch is-start", attrs: { "aria-label": OS.t("dStart"), title: OS.t("dStart") } }, OS.sim.icon("start"));
-      const startMenu = menu(start, appItems().concat("-", { label: OS.t("dPower"), run: () => machine.reboot(true) }), "is-start");
+      const startMenu = menu(start, appItems().concat("-", { label: OS.t("lkLock"), run: () => lockScreen.lock() }, { label: OS.t("dPower"), run: () => machine.reboot(true) }), "is-start");
       start.addEventListener("click", startMenu.toggle);
       // Right-click on Start (or Win+X) gives the quick menu with Terminal and Task Manager.
       const quick = menu(OS.el("span"), [{ label: OS.sim.appName(machine, "taskmgr"), run: () => launch("taskmgr") }, { label: OS.sim.appName(machine, "settings"), run: () => launch("settings") }, { label: OS.sim.appName(machine, "files"), run: () => launch("files") }, "-", { label: OS.sim.appName(machine, "terminal"), run: () => launch("terminal") }], "is-quick");
       start.addEventListener("contextmenu", quick.toggle);
+      const searchBtn = OS.el("button", { type: "button", class: "os-launch is-search", attrs: { "aria-label": OS.t("dSearch"), title: OS.t("dSearch") }, on: { click: (e) => toggleSpotlight(e) } }, OS.sim.icon("search"));
       const recycle = OS.el(
         "button",
         { type: "button", class: "os-desk-icon", on: { dblclick: () => open("files", machine.fs.parse(p.fs.trash, [])), keydown: (e) => e.key === "Enter" && open("files", machine.fs.parse(p.fs.trash, [])) } },
@@ -185,7 +308,7 @@ OS.addText({
         OS.el(
           "nav",
           { class: "os-taskbar", attrs: { "aria-label": "Taskbar" } },
-          OS.el("div", { class: "os-taskbar-apps" }, start, OS.el("span", { class: "os-launch is-search", attrs: { title: OS.t("dSearch") } }, OS.sim.icon("search")), ["files", "editor", "terminal", "settings", "taskmgr"].map((a) => launcher(a))),
+          OS.el("div", { class: "os-taskbar-apps" }, start, searchBtn, overviewButton(OS.t("ovWindows"), "taskview"), ["files", "editor", "terminal", "settings", "taskmgr"].map((a) => launcher(a))),
           clock("os-clock is-tray")
         ),
         startMenu.box,
@@ -193,22 +316,83 @@ OS.addText({
       );
     } else {
       const logo = OS.el("button", { type: "button", class: "os-logo", attrs: { "aria-label": "Menu" } }, OS.el("span", { class: "os-logo-dot" }));
-      const logoMenu = menu(logo, [{ label: OS.t("dAboutMac"), run: () => open("settings") }, { label: OS.sim.appName(machine, "settings") + "…", run: () => launch("settings") }, "-", { label: OS.t("dForceQuit"), run: forceQuit }, "-", { label: OS.t("dPower") + "…", run: () => machine.reboot(true) }], "is-apple");
+      const logoMenu = menu(logo, [{ label: OS.t("dAboutMac"), run: () => open("settings") }, { label: OS.sim.appName(machine, "settings") + "…", run: () => launch("settings") }, "-", { label: OS.t("dForceQuit"), run: forceQuit }, "-", { label: OS.t("dPower") + "…", run: () => machine.reboot(true) }, { label: OS.t("lkLockMac"), run: () => lockScreen.lock() }], "is-apple");
       logo.addEventListener("click", logoMenu.toggle);
       const trash = OS.el("button", { type: "button", class: "os-launch", attrs: { "aria-label": OS.L(p.words.trash), title: OS.L(p.words.trash) }, on: { click: () => open("files", machine.fs.parse(p.fs.trash, [])) } }, OS.sim.icon("trash"));
+      const spot = OS.el("button", { type: "button", class: "os-spot-btn", attrs: { "aria-label": OS.t("srMac"), title: OS.t("srMac") }, on: { click: (e) => toggleSpotlight(e) } }, OS.sim.icon("search"));
       OS.append(
         chrome,
-        OS.el("div", { class: "os-menubar" }, logo, OS.el("strong", { class: "os-active-app" }), OS.el("span", { class: "os-menubar-items", text: OS.t("dMacMenus") }), clock("os-clock is-right")),
-        OS.el("nav", { class: "os-dock", attrs: { "aria-label": "Dock" } }, ["files", "terminal", "editor", "taskmgr", "settings"].map((a) => launcher(a)), OS.el("span", { class: "os-dock-sep" }), trash),
+        OS.el("div", { class: "os-menubar" }, logo, OS.el("strong", { class: "os-active-app" }), OS.el("span", { class: "os-menubar-items", text: OS.t("dMacMenus") }), spot, clock("os-clock is-right")),
+        OS.el("nav", { class: "os-dock", attrs: { "aria-label": "Dock" } }, APPS.map((a) => launcher(a)), overviewButton(OS.t("ovMac"), "overview"), OS.el("span", { class: "os-dock-sep" }), trash),
         logoMenu.box
       );
     }
 
+    if (!tty) {
+      overview = OS.sim.overview(ctx);
+      lockScreen = OS.sim.lockScreen(ctx);
+      if (sys !== "linux") spotlight = OS.sim.search(ctx, { cls: "is-" + sys, onPick: () => (spotlight.el.hidden = true) });
+      if (spotlight) spotlight.el.hidden = true;
+    }
+
+    /* Spotlight (macOS) and the search box (Windows) float above the windows. */
+    function toggleSpotlight(e) {
+      if (e) e.stopPropagation();
+      const show = spotlight.el.hidden;
+      closeMenus();
+      if (overview) overview.hide();
+      spotlight.el.hidden = !show;
+      if (show) {
+        spotlight.clear();
+        spotlight.focus();
+      }
+    }
+
     screen.addEventListener("click", (e) => {
       if (!e.target.closest(".os-menu") && !e.target.closest("[aria-haspopup]")) closeMenus();
+      if (spotlight && !spotlight.el.hidden && !e.target.closest(".os-search") && !e.target.closest(".is-search, .os-spot-btn")) spotlight.el.hidden = true;
     });
+
+    /* Keyboard shortcuts of the real systems, as far as a browser lets a page see them. */
     screen.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeMenus();
+      if (e.key === "Escape") {
+        closeMenus();
+        if (overview) overview.hide();
+        return;
+      }
+      if (tty || machine.state !== "running" || (lockScreen && lockScreen.locked())) return;
+      const arrow = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+      const active = wins.find((w) => w.el.classList.contains("is-active") && w.ws === ws);
+      let handled = false;
+      if (sys === "linux" && e.ctrlKey && e.altKey && arrow) {
+        if (e.shiftKey && active) moveWin(active, Math.max(0, ws + arrow));
+        switchTo(Math.max(0, Math.min(wsCount - 1, ws + arrow)));
+        if (e.shiftKey && active) focus(active);
+        handled = true;
+      } else if (sys === "macos" && e.ctrlKey && !e.altKey && arrow) {
+        switchTo(ws + arrow);
+        handled = true;
+      } else if (sys === "macos" && ((e.ctrlKey && e.key === "ArrowUp") || e.key === "F3")) {
+        overview.toggle();
+        handled = true;
+      } else if (sys === "windows" && e.ctrlKey && e.metaKey && arrow) {
+        switchTo(ws + arrow);
+        handled = true;
+      } else if (sys === "windows" && e.metaKey && e.key === "Tab") {
+        overview.toggle();
+        handled = true;
+      }
+      if (handled) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+    });
+    // Linux: pressing and releasing Super (the Windows key) alone opens the overview.
+    let superAlone = false;
+    screen.addEventListener("keydown", (e) => (superAlone = e.key === "Meta" && !e.repeat), true);
+    screen.addEventListener("keyup", (e) => {
+      if (sys === "linux" && !tty && e.key === "Meta" && superAlone) overview.toggle();
+      superAlone = false;
     });
 
     /* macOS: the Force Quit window lists the programs that have a window. */
@@ -220,7 +404,7 @@ OS.addText({
         "div",
         { class: "os-fq-list", attrs: { role: "listbox", "aria-label": OS.t("dForceQuitTitle") } },
         list.map((a, i) => {
-          const row = OS.el("button", { type: "button", class: "os-fq-row", attrs: { role: "option", "aria-selected": String(i === 0) } }, OS.sim.icon(a), OS.el("span", { text: OS.sim.appName(machine, a) }));
+          const row = OS.el("button", { type: "button", class: "os-fq-row", attrs: { role: "option", "aria-selected": String(i === 0) } }, icon(a), OS.el("span", { text: OS.sim.appName(machine, a) }));
           row.addEventListener("click", () => {
             chosen = a;
             rows.querySelectorAll(".os-fq-row").forEach((r) => r.setAttribute("aria-selected", String(r === row)));
@@ -264,6 +448,7 @@ OS.addText({
     /* ------------------------------------------------------------ windows */
     function focus(w) {
       if (!w) return;
+      if (w.ws !== ws) switchTo(w.ws); // a window on another workspace: go there, as GNOME and macOS do
       w.el.style.zIndex = String(++z);
       wins.forEach((x) => x.el.classList.toggle("is-active", x === w));
       const name = screen.querySelector(".os-active-app");
@@ -271,9 +456,24 @@ OS.addText({
       if (w.content.focus) w.content.focus();
     }
 
+    /* No window is active (an empty workspace): macOS shows "Finder" in the menu bar. */
+    function focusNone() {
+      wins.forEach((x) => x.el.classList.remove("is-active"));
+      const name = screen.querySelector(".os-active-app");
+      if (name) name.textContent = OS.sim.appName(machine, "files");
+    }
+    /* The top window of the current workspace. */
+    const topWin = () => wins.filter((w) => w.ws === ws && !w.min).sort((a, b) => Number(b.el.style.zIndex) - Number(a.el.style.zIndex))[0];
+
     function layout() {
+      tidySpaces();
+      if (ctx.activities) {
+        const dots = [];
+        for (let i = 0; i < wsCount; i++) dots.push(OS.el("span", { class: "os-act-dot" + (i === ws ? " is-current" : "") }));
+        OS.fill(ctx.activities, dots);
+      }
       for (const w of wins) {
-        w.el.hidden = w.min;
+        w.el.hidden = w.min || w.ws !== ws;
         w.el.classList.toggle("is-max", w.max);
         const [x, y, width, height] = w.max ? [0, 0, 100, 100] : w.box;
         w.el.style.left = x + "%";
@@ -342,20 +542,29 @@ OS.addText({
           return existing;
         }
       }
+      if (tty && app !== "terminal") return null; // no desktop programs on the console
+      if (overview) overview.hide();
       const def = p.apps[app];
       // explorer.exe and Finder are always running: a new window does not start a new process.
       let proc = def.shared ? machine.processes.find((x) => x.name === def.process) : null;
-      if (!proc) proc = machine.spawn(def.process, { app, user: def.user });
-      const w = { id: ++counter, app, pid: proc.pid, min: false, max: false };
-      const offset = (wins.length % 5) * 3;
+      // On the console, login starts the shell.
+      const login = tty ? machine.processes.find((x) => x.name === "login") : null;
+      if (!proc) proc = machine.spawn(def.process, { app, user: def.user, parent: login ? login.pid : null, mem: tty ? 6 : undefined });
+      const w = { id: ++counter, app, pid: proc.pid, min: false, max: tty, ws };
+      const offset = (wins.filter((x) => x.ws === ws).length % 5) * 3;
       const [x, y, width, height] = PLACE[app];
       w.box = [x + offset, y + offset, width, height];
       w.content = OS.sim.apps[app]({ machine, desktop: api, win: w, arg, screen });
       w.title = OS.el("span", { class: "os-wtitle" });
-      const bar = OS.el("div", { class: "os-wbar" }, OS.el("span", { class: "os-wbtns" }, titleButtons(w)), w.title);
-      w.el = OS.el("section", { class: `os-win is-${app}`, attrs: { "aria-label": OS.sim.appName(machine, app) } }, bar, OS.el("div", { class: "os-wbody" }, w.content.el));
+      if (tty) {
+        // The console has no window frame: it fills the whole screen.
+        w.el = OS.el("section", { class: "os-win is-terminal is-console", attrs: { "aria-label": OS.sim.appName(machine, app) } }, OS.el("div", { class: "os-wbody" }, w.content.el));
+      } else {
+        const bar = OS.el("div", { class: "os-wbar" }, OS.el("span", { class: "os-wbtns" }, titleButtons(w)), w.title);
+        w.el = OS.el("section", { class: `os-win is-${app}`, attrs: { "aria-label": OS.sim.appName(machine, app) } }, bar, OS.el("div", { class: "os-wbody" }, w.content.el));
+        drag(w, bar);
+      }
       w.el.addEventListener("pointerdown", () => focus(w));
-      drag(w, bar);
       wins.push(w);
       area.append(w.el);
       layout();
@@ -373,8 +582,20 @@ OS.addText({
       const def = p.apps[w.app];
       if (!fromProcessEnd && !def.shared) machine.end(w.pid, "close");
       machine.action("close", { app: w.app });
-      focus(wins[wins.length - 1]);
+      const next = topWin();
+      if (next) focus(next);
+      else focusNone();
       layout();
+      if (tty) relogin();
+    }
+
+    /* The console: after logging out (exit, or the shell was ended) you can log in again. */
+    let reloginTimer = null;
+    function relogin() {
+      clearTimeout(reloginTimer);
+      reloginTimer = setTimeout(() => {
+        if (machine.state === "running" && !wins.length && screen.isConnected) open("terminal");
+      }, 900);
     }
 
     /* ------------------------------------------------------------ machine events */
@@ -387,6 +608,7 @@ OS.addText({
       screen.classList.remove("is-shell-gone");
     }
     function onState(state) {
+      if (overview) overview.hide();
       if (state === "running") {
         overlay.hidden = true;
         return;
@@ -398,7 +620,11 @@ OS.addText({
       for (const w of wins.slice()) closeWin(w, true);
       screen.classList.remove("is-shell-gone");
       overlay.hidden = true;
+      ws = 0;
+      wsCount = sys === "linux" ? 2 : 1;
+      if (lockScreen) lockScreen.unlock();
       layout();
+      if (tty) open("terminal");
     }
     function onTick() {
       const now = new Date();
@@ -408,6 +634,7 @@ OS.addText({
         if (w.content.refresh) w.content.refresh();
         w.title.textContent = w.content.title();
       }
+      if (lockScreen && lockScreen.locked()) lockScreen.tick();
     }
 
     function showStopped(state) {
@@ -425,7 +652,7 @@ OS.addText({
       overlay.focus({ preventScroll: true });
     }
 
-    OS.append(screen, OS.el("div", { class: "os-wallpaper" }), chrome, area, overlay);
+    OS.append(screen, OS.el("div", { class: "os-wallpaper" }), chrome, area, overview ? overview.el : null, spotlight ? spotlight.el : null, osdEl, lockScreen ? lockScreen.el : null, overlay);
 
     const api = { el: screen, open, launch, close: (w) => closeWin(w), machine, windows: wins };
     machine.events.on("proc:end", onEnd);
@@ -435,6 +662,9 @@ OS.addText({
     document.addEventListener("os-sim-tick", onTick);
     onTick();
     if (machine.state !== "running") showStopped(machine.state);
+    else if (tty) open("terminal");
+    layout();
+    if (!wins.length) focusNone();
 
     /* Stop listening when the screen is removed from the page. */
     api.destroy = () => {
@@ -444,6 +674,8 @@ OS.addText({
       machine.events.off("reboot", onReboot);
       document.removeEventListener("os-sim-tick", onTick);
       for (const w of wins.slice()) closeWin(w, false);
+      clearTimeout(reloginTimer);
+      clearTimeout(osdTimer);
     };
     return api;
   };

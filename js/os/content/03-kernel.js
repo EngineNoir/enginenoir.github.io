@@ -104,6 +104,7 @@ OS.topics.push({
         { en: "Windows: open Task Manager, choose `csrss.exe` and end it.", nl: "Windows: open Taakbeheer, kies `csrss.exe` en beëindig het." },
         { en: "macOS: in the Terminal type `sudo killall WindowServer`. Is that a crash of the kernel?", nl: "macOS: typ in de Terminal `sudo killall WindowServer`. Is dat een crash van de kernel?" },
         { en: "Try to end `kthreadd` (Linux) or `kernel_task` (macOS). Why does that not work at all?", nl: "Probeer `kthreadd` (Linux) of `kernel_task` (macOS) te beëindigen. Waarom lukt dat helemaal niet?" },
+        { en: "Type `uname -r` on Ubuntu, Fedora and Arch (choose the *Distro* above the screen). All three run the Linux kernel, but each distro builds its own version of it.", nl: "Typ `uname -r` op Ubuntu, Fedora en Arch (kies de *Distributie* boven het scherm). Alle drie draaien de Linux-kernel, maar elke distributie bouwt er een eigen versie van." },
       ],
     },
 

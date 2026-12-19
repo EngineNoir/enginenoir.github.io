@@ -1,7 +1,7 @@
 /*
  * sim/machine.js: one simulated computer: its file system, its processes and its state.
  *
- *   const m = new OS.sim.Machine("linux")
+ *   const m = new OS.sim.Machine("linux")          or new OS.sim.Machine("linux", "fedora"): a distro
  *   m.fs                         the file system (sim/fs.js)
  *   m.processes                  [{ pid, name, user, cpu, mem, kernel, critical, app, parent }]
  *   m.spawn(name, opts)          start a process; returns it
@@ -17,9 +17,10 @@ OS.sim = OS.sim || {};
 
 (function () {
   class Machine {
-    constructor(system) {
-      this.profile = OS.sim.profiles[system];
+    constructor(system, variant) {
+      this.profile = OS.sim.profile(system, variant);
       this.system = system;
+      this.variant = this.profile.variant || system; // "ubuntu" | "fedora" | "arch" | "windows" | "macos"
       this.events = OS.emitter();
       this.missions = new Set(); // ids of the missions done on this machine (sim/missions.js)
       this.boot();
@@ -135,9 +136,10 @@ OS.sim = OS.sim || {};
 
   /* One machine per place on the site, kept while you move between pages. */
   const machines = {};
-  OS.sim.machine = function (key, system) {
-    const id = `${key}:${system}`;
-    if (!machines[id]) machines[id] = new Machine(system);
+  OS.sim.machine = function (key, system, variant) {
+    const v = system === "linux" && variant && variant !== "ubuntu" ? variant : "";
+    const id = `${key}:${system}${v ? ":" + v : ""}`;
+    if (!machines[id]) machines[id] = new Machine(system, v || undefined);
     return machines[id];
   };
 
