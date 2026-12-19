@@ -306,9 +306,10 @@ OS.addText({
     const out = OS.el("div", { class: "os-t-out", attrs: { "aria-live": "polite" } });
     const promptEl = OS.el("span", { class: "os-t-prompt" });
     const input = OS.el("input", { type: "text", class: "os-t-input", attrs: { "aria-label": OS.t("tInput"), spellcheck: "false", autocomplete: "off", autocapitalize: "off" } });
-    const body = OS.el("div", { class: `os-term is-${p.id}` }, out, OS.el("div", { class: "os-t-line" }, promptEl, input));
+    const body = OS.el("div", { class: `os-term is-${p.id} is-${machine.variant}` + (p.tty ? " is-tty" : "") }, out, OS.el("div", { class: "os-t-line" }, promptEl, input));
     const def = p.apps.terminal;
-    const child = machine.spawn(def.child, { app: "terminal", parent: win.pid, mem: 8 });
+    // A terminal program starts a shell as its child. On the Arch console the window's process is the shell itself.
+    const child = def.child ? machine.spawn(def.child, { app: "terminal", parent: win.pid, mem: 8 }) : machine.find(win.pid);
     const sh = OS.sim.shell(machine, {
       open: (app, path) => desktop.open(app, path),
     });
@@ -317,14 +318,19 @@ OS.addText({
 
     function print(item) {
       const row = OS.el("div", { class: "os-t-row " + (item.cls ? "is-" + item.cls : "") });
-      if (item.parts) item.parts.forEach((part, i) => row.append(i ? "  " : "", OS.el("span", { class: part.cls ? "is-" + part.cls : "", text: part.text })));
+      const sep = item.join != null ? item.join : "  ";
+      if (item.parts) item.parts.forEach((part, i) => row.append(i ? sep : "", OS.el("span", { class: part.cls ? "is-" + part.cls : "", text: part.text })));
       else row.textContent = item.text;
       out.append(row);
       while (out.childElementCount > 400) out.firstChild.remove();
     }
 
+    const tty = () => {
+      const when = new Date().toString().slice(0, 24);
+      return [{ text: "" }, { text: `Arch Linux ${p.kernel.version} (tty1)` }, { text: "" }, { text: `${p.host} login: student` }, { text: "Password: " }, { text: `Last login: ${when} on tty1` }];
+    };
     const banner = {
-      linux: [],
+      linux: p.tty ? tty() : [],
       windows: [{ text: "Windows PowerShell" }, { text: "Copyright (C) Microsoft Corporation. All rights reserved." }, { text: "" }],
       macos: [{ text: `Last login: ${new Date().toDateString().slice(0, 10)} 09:00:00 on ttys000` }],
     }[p.id];
@@ -347,7 +353,7 @@ OS.addText({
         (result.out || []).forEach(print);
         if (result.exit) return desktop.close(win);
         update();
-      } else if (e.key === "ArrowUp" || e.key === "ArrowDown") {
+      } else if ((e.key === "ArrowUp" || e.key === "ArrowDown") && !e.ctrlKey && !e.altKey && !e.metaKey) {
         e.preventDefault();
         const h = sh.history;
         if (!h.length) return;

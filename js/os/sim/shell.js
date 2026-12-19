@@ -88,11 +88,22 @@ OS.sim = OS.sim || {};
     ["lsblk / lsusb / lsmod", "disks / USB devices / loaded kernel modules (drivers)"],
     ["xdg-open . / nautilus / gnome-text-editor file", "open a program"],
   ]);
+  /* The help for one Linux distro: its package manager, and no desktop programs on Arch. */
+  function linuxHelp(p) {
+    const tool = (p.distroInfo && p.distroInfo.pkg.tool) || "apt";
+    const install = { apt: "sudo apt install name", dnf: "sudo dnf install name", pacman: "sudo pacman -S name" }[tool];
+    return LINUX_HELP.filter(([c]) => !(p.tty && c.startsWith("xdg-open"))).concat([
+      [install, "install software with the package manager (" + tool + ")"],
+      ["neofetch / fastfetch", "a summary of this system, with the logo of the distro"],
+      ["uptime / ip a / systemctl", "time since start-up / network addresses / services"],
+    ]);
+  }
   const MAC_HELP = UNIX_HELP.concat([
     ["sw_vers", "the macOS version"],
     ["vm_stat", "memory use"],
     ["diskutil list / kextstat", "disks / loaded kernel extensions (drivers)"],
     ["open . / open -a TextEdit file", "open a program"],
+    ["uptime / ifconfig", "time since start-up / network addresses"],
   ]);
 
   const UNIX_MSG = { ENOENT: "No such file or directory", EEXIST: "File exists", ENOTDIR: "Not a directory", EISDIR: "Is a directory", EACCES: "Permission denied", ENOTEMPTY: "Directory not empty", EINVAL: "Invalid argument", EROFS: "Read-only file system", EPERM: "Operation not permitted" };
@@ -109,9 +120,11 @@ OS.sim = OS.sim || {};
       return full === home ? "~" : full.startsWith(home + "/") ? "~" + full.slice(home.length) : full;
     };
 
-    sh.prompt = () => (mac ? `student@${p.host} ${path1(sh.cwd)} % ` : `student@${p.host}:${show(sh.cwd)}$ `);
+    // Ubuntu: student@linux-pc:~/Documents$   Fedora and Arch: [student@fedora Documents]$   macOS: student@Students-Mac Documents %
+    const brackets = Boolean(p.distroInfo && p.distroInfo.prompt === "brackets");
+    sh.prompt = () => (mac ? `student@${p.host} ${path1(sh.cwd)} % ` : brackets ? `[student@${p.host} ${path1(sh.cwd)}]$ ` : `student@${p.host}:${show(sh.cwd)}$ `);
     const path1 = (path) => (fs.format(path) === fs.format(fs.home) ? "~" : path.length ? path[path.length - 1] : "/");
-    sh.title = () => (mac ? `student — ${p.shell} — 80×24` : `student@${p.host}: ${show(sh.cwd)}`);
+    sh.title = () => (mac ? `student — ${p.shell} — 80×24` : p.tty ? "tty1" : `student@${p.host}: ${show(sh.cwd)}`);
 
     const notFound = (cmd) => line(mac ? `zsh: command not found: ${cmd}` : `${cmd}: command not found`, "err");
 
@@ -211,7 +224,7 @@ OS.sim = OS.sim || {};
     }
 
     const COMMANDS = {
-      help: () => (mac ? MAC_HELP : LINUX_HELP).map(([c, d]) => ({ parts: [{ text: c.padEnd(34), cls: "dir" }, { text: d, cls: "" }] })),
+      help: () => (mac ? MAC_HELP : linuxHelp(p)).map(([c, d]) => ({ parts: [{ text: c.padEnd(34), cls: "dir" }, { text: d, cls: "" }] })),
       ls: (a, admin) => ls(a, admin),
       dir: mac ? null : (a, admin) => ls(a, admin),
       ll: (a, admin) => ls(["-l"].concat(a), admin),
@@ -338,7 +351,7 @@ OS.sim = OS.sim || {};
         m.action("kernel", { via: "terminal" });
         const all = a.includes("-a");
         if (mac) return [line(all ? `Darwin ${p.host} ${p.kernel.version} Darwin Kernel Version ${p.kernel.version}: (simulated) arm64` : a.includes("-r") ? p.kernel.version : "Darwin")];
-        return [line(all ? `Linux ${p.host} ${p.kernel.version} #45-Ubuntu SMP PREEMPT_DYNAMIC x86_64 GNU/Linux` : a.includes("-r") ? p.kernel.version : "Linux")];
+        return [line(all ? `Linux ${p.host} ${p.kernel.version} ${p.kernel.build || "#1 SMP"} x86_64 GNU/Linux` : a.includes("-r") ? p.kernel.version : "Linux")];
       },
       ps: (a) => psList(a.some((x) => /a|e/.test(x))),
       top: () => top(),
@@ -393,9 +406,9 @@ OS.sim = OS.sim || {};
         : null,
       history: () => sh.history.map((h, i) => line(`${String(i + 1).padStart(5)}  ${h}`)),
       date: () => [line(new Date().toString().replace(/ GMT.*/, ""))],
-      which: (a) => a.map((x) => (COMMANDS[x] ? line(mac ? `/bin/${x}` : `/usr/bin/${x}`) : line(mac ? `${x} not found` : "", mac ? "err" : ""))).filter((o) => o.text),
+      which: (a) => a.map((x) => (COMMANDS[x] && !tools.missing(x) ? line(mac ? `/bin/${x}` : `/usr/bin/${x}`) : line(mac ? `${x} not found` : "", mac ? "err" : ""))).filter((o) => o.text),
       man: (a) => {
-        const entry = (mac ? MAC_HELP : LINUX_HELP).find(([c]) => c.split(/[ /]/)[0] === a[0]);
+        const entry = (mac ? MAC_HELP : linuxHelp(p)).find(([c]) => c.split(/[ /]/)[0] === a[0]);
         return entry ? [line(`${a[0]}: ${entry[1]}`), line("(the real man page is much longer; press q to close it)", "dim")] : [line(`No manual entry for ${a[0] || ""}`, "err")];
       },
       exit: () => ({ exit: true }),
@@ -408,17 +421,25 @@ OS.sim = OS.sim || {};
             return openPath(a[0] || ".");
           }
         : null,
-      nautilus: mac ? null : (a) => openPath(a[0] || "."),
-      "gnome-text-editor": mac ? null : (a) => openFile(a[0]),
-      "gnome-system-monitor": mac ? null : () => (hooks.open("taskmgr"), []),
-      "gnome-control-center": mac ? null : () => (hooks.open("settings"), []),
-      nano: (a) => [line("nano is a text editor inside the terminal. In this simulation the file opens in the text editor instead.", "dim")].concat(openFile(a[0])),
+      nautilus: mac || p.tty ? null : (a) => openPath(a[0] || "."),
+      "gnome-text-editor": mac || p.tty ? null : (a) => openFile(a[0]),
+      "gnome-system-monitor": mac || p.tty ? null : () => (hooks.open("taskmgr"), []),
+      "gnome-control-center": mac || p.tty ? null : () => (hooks.open("settings"), []),
+      nano: (a) => (p.tty ? openFile(a[0], "nano") : [line("nano is a text editor inside the terminal. In this simulation the file opens in the text editor instead.", "dim")].concat(openFile(a[0]))),
       python3: () => [line("Python 3.12.3 (simulated)"), line("Python cannot run in this simulation. Try the Python course on this site!", "dim")],
-      apt: mac ? null : (a) => (a[0] === "install" ? [line("E: Could not open lock file /var/lib/dpkg/lock-frontend - open (13: Permission denied)", "err"), line("E: Unable to acquire the dpkg frontend lock, are you root?", "err"), line("(installing software changes the system: it needs sudo)", "dim")] : [line("apt 2.7.14 (amd64). Usage: apt install <package>")]),
       brew: mac ? () => [line("zsh: command not found: brew", "err"), line("(Homebrew is not part of macOS: you install it yourself)", "dim")] : null,
     };
 
+    /* On a console without a desktop (Arch) there is no screen to draw a window on. */
+    const noDisplay = (prog) => [line(prog === "xdg-open" ? "xdg-open: no method available for opening this file" : `Gtk-WARNING **: cannot open display: `, "err"), line("(this is a minimal install without a desktop: everything happens in the console)", "dim")];
+
+    // neofetch, the package managers and a few more commands: sim/unixtools.js
+    const tools = OS.sim.unixTools ? OS.sim.unixTools(m, { line, columns, sh }) : { commands: {}, notFound: () => [], missing: () => false };
+    Object.assign(COMMANDS, tools.commands);
+    const unknown = (cmd) => [notFound(cmd)].concat(tools.notFound(cmd));
+
     function openPath(text) {
+      if (p.tty) return noDisplay("xdg-open");
       const path = resolve(text);
       const node = fs.node(path);
       if (!node) return [line(mac ? `The file ${fs.format(path)} does not exist.` : `gio: file://${fs.format(path)}: Error when getting information for file “${fs.format(path)}”: No such file or directory`, "err")];
@@ -428,7 +449,8 @@ OS.sim = OS.sim || {};
       return [];
     }
 
-    function openFile(text) {
+    function openFile(text, prog) {
+      if (p.tty) return prog === "nano" ? [line(`nano is a text editor inside the console. In this simulation you write files with: echo text > ${text || "file"}`, "dim")] : noDisplay(prog);
       if (!text) return hooks.open("editor"), [];
       const path = resolve(text);
       if (fs.node(path) && fs.node(path).type === "dir") return [line(`${text}: is a directory`, "err")];
@@ -464,15 +486,16 @@ OS.sim = OS.sim || {};
         return runOne(args.join(" ") + (redirect ? ` ${redirect.append ? ">>" : ">"} ${redirect.file}` : ""), true);
       }
       const fn = COMMANDS[cmd];
-      if (!fn) return { out: [notFound(cmd)] };
+      if (!fn) return { out: unknown(cmd) };
       m.action("cmd", { name: cmd, args, line: text });
       const result = fn(args, admin);
+      if (result === null) return { out: unknown(cmd) }; // a program that is not installed (yet)
       if (result && !Array.isArray(result)) return result;
       let out = result || [];
       if (redirect) {
         const content = out
           .filter((o) => o.cls !== "err")
-          .map((o) => (o.parts ? o.parts.map((x) => x.text).join("  ") : o.text))
+          .map((o) => (o.parts ? o.parts.map((x) => x.text).join(o.join != null ? o.join : "  ") : o.text))
           .join("\n");
         try {
           fs.write(resolve(redirect.file), content + (content ? "\n" : ""), { append: redirect.append, admin });
@@ -932,7 +955,7 @@ OS.sim = OS.sim || {};
       if (redirect) {
         const content = out
           .filter((o) => o.cls !== "err")
-          .map((o) => (o.parts ? o.parts.map((x) => x.text).join("  ") : o.text))
+          .map((o) => (o.parts ? o.parts.map((x) => x.text).join(o.join != null ? o.join : "  ") : o.text))
           .join("\r\n");
         try {
           fs.write(resolve(redirect.file), content + (content ? "\r\n" : ""), { append: redirect.append, admin: sh.admin });

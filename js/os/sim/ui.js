@@ -6,6 +6,7 @@
  *   OS.sim.dialog(screen, options)     a message box inside the simulated screen; returns a Promise
  *                                      with the label of the button that was pressed
  *   OS.sim.appName(machine, app)       "File Explorer", "Finder", "Files", … in the page language
+ *   OS.sim.appIcon(machine, app)       the kind of icon a program has on this system (Finder has its own)
  *
  * The icons are our own simple drawings, not the logos or icons of the real systems.
  */
@@ -45,6 +46,17 @@ OS.sim = OS.sim || {};
     search: [["circle", { cx: "10.5", cy: "10.5", r: "6", fill: "none", stroke: "currentColor", "stroke-width": "2" }], ["path", { d: "M15 15l5 5", stroke: "currentColor", "stroke-width": "2", "stroke-linecap": "round" }]],
     home: [["path", { d: "M4 11l8-7 8 7v9H4z", fill: "currentColor" }]],
     computer: [["rect", { x: "3", y: "4", width: "18", height: "12", rx: "1.5", fill: "currentColor" }], ["path", { d: "M8 20h8M12 16v4", stroke: "currentColor", "stroke-width": "2" }]],
+    // Finder: a two-tone face (our own drawing). The light half is the face seen from the front, the
+    // dark half the same face in profile; the eyes and the smile cross the line between them.
+    finder: [
+      ["rect", { x: "2.5", y: "2.5", width: "19", height: "19", rx: "4.5", fill: "#1e6fd9" }],
+      ["path", { d: "M7 2.5h6.2c-1.6 3.4-2.4 6.6-2.4 9.6h2.6c-.2 3.2.2 6.3 1.1 9.4H7a4.5 4.5 0 0 1-4.5-4.5V7A4.5 4.5 0 0 1 7 2.5z", fill: "#8fd3ff" }],
+      ["path", { d: "M8 8.2v2.4M16.2 8.2v2.4", stroke: "#0b2545", "stroke-width": "1.5", "stroke-linecap": "round" }],
+      ["path", { d: "M6.6 15.4c3.2 2.4 7.6 2.4 10.8 0", fill: "none", stroke: "#0b2545", "stroke-width": "1.4", "stroke-linecap": "round" }],
+    ],
+    // Mission Control and Task View: windows side by side.
+    overview: [["rect", { x: "2.5", y: "4", width: "8.5", height: "7", rx: "1.2", fill: "currentColor" }], ["rect", { x: "13", y: "4", width: "8.5", height: "7", rx: "1.2", fill: "currentColor", opacity: ".8" }], ["rect", { x: "2.5", y: "13", width: "8.5", height: "7", rx: "1.2", fill: "currentColor", opacity: ".8" }], ["rect", { x: "13", y: "13", width: "8.5", height: "7", rx: "1.2", fill: "currentColor", opacity: ".6" }]],
+    taskview: [["rect", { x: "3", y: "6", width: "11", height: "12", rx: "1.5", fill: "none", stroke: "currentColor", "stroke-width": "1.8" }], ["path", { d: "M17 8v8M20.5 9.5v5", stroke: "currentColor", "stroke-width": "1.8", "stroke-linecap": "round" }]],
     picture: [["rect", { x: "3", y: "5", width: "18", height: "14", rx: "1.5", fill: "currentColor" }], ["path", { d: "M5 17l5-6 4 4 2-2 3 4z", fill: "rgba(255,255,255,.75)" }]],
   };
 
@@ -63,6 +75,7 @@ OS.sim = OS.sim || {};
   };
 
   OS.sim.appName = (machine, app) => OS.L(machine.profile.apps[app].name);
+  OS.sim.appIcon = (machine, app) => (app === "files" && machine.profile.id === "macos" ? "finder" : app);
 
   OS.addText({
     dlgOk: { en: "OK", nl: "OK" },

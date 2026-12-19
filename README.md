@@ -482,6 +482,30 @@ anywhere. The pages load nothing from other sites except the fonts. Routes: `#/`
 `#/compare/<left>/<right>` (two computers side by side), `#/feedback` (see "Progress and feedback"
 above); `#/topic/<id>/<id of a section, quiz-N or commands-N>` opens a topic at that part.
 
+What the simulated computers can do, besides the file manager, terminal, task manager, text editor
+and settings of each system:
+
+- **Three Linux distros.** A *Distro* menu above a Linux screen switches between Ubuntu (GNOME with
+  the dock on the left, `apt`), Fedora (plain GNOME without a dock, `dnf`, btrfs) and Arch (a
+  minimal install without a desktop: one full-screen text console where you are logged in on
+  `tty1`, `pacman`). Each distro is its own computer with its own files, kernel version,
+  `/etc/os-release`, prompt and package manager. On Arch the missions that need a desktop program
+  are left out.
+- **More commands** (`js/os/sim/unixtools.js`): `neofetch` and `fastfetch` with a logo per distro
+  (our own drawings), the package manager of the distro (`sudo apt install tree`, `sudo dnf
+  install htop`, `sudo pacman -S cowsay`; without sudo you get the real error), the programs you
+  can install that way (`tree`, `htop`, `cowsay`), and `uptime`, `id`, `ip a`, `systemctl`,
+  `journalctl`, `hostnamectl`, `lscpu`, `lsb_release` (Ubuntu), `ifconfig` (macOS). Ubuntu and
+  Fedora suggest the package for a missing command, as the real ones do.
+- **Workspaces and an overview** (`js/os/sim/overview.js`): Activities on Linux (the button with
+  one dot per workspace; GNOME's dynamic workspaces, always one empty at the end), Mission Control
+  on macOS (in the Dock, or Ctrl+↑; add desktops with +) and Task View on Windows (in the taskbar;
+  "New desktop"). Drag a window onto another workspace, or use ⇥ on it. Shortcuts: Ctrl+Alt+←/→
+  (Linux, with Shift to take the window along), Ctrl+←/→ (macOS), Ctrl+Win+←/→ (Windows).
+- **Search and lock screen.** The Linux overview, Spotlight (the magnifier in the macOS menu bar)
+  and the Windows search button find programs and files in the home folder. Lock from the system
+  menu (⏻, Linux), the menu at the top left (macOS) or Start (Windows).
+
 ```
 os/learn(_nl).html          the pages (only the language texts and lang="…" differ)
 css/os/os.css               course frame: menu, notes, tables, quizzes, command exercises
@@ -491,12 +515,16 @@ js/os/core.js               helpers: language ({ en, nl }), DOM building, mini-m
                             the step player (OS.stepper) and OS.onLeave for timers
 js/os/text.js               interface texts (other files keep their own texts with OS.addText)
 js/os/sim/profiles.js       one profile per system: names, kernel, shell, paths, processes,
-                            devices, starting files. Most differences between the systems live here
+                            devices, starting files. Most differences between the systems live here;
+                            DISTROS holds what differs between Ubuntu, Fedora and Arch
 js/os/sim/fs.js             an in-memory file system (paths per system, case rules, rights, hidden)
 js/os/sim/machine.js        a simulated computer: process table, kill rules (panic, blue screen,
                             log out, restart of explorer.exe / Finder), events for the missions
 js/os/sim/shell.js          bash/zsh and PowerShell: commands, aliases, real error messages
-js/os/sim/desktop.js        the screen per system: top bar/taskbar/Dock, menus, windows, crashes
+js/os/sim/unixtools.js      extra Unix commands: neofetch, apt/dnf/pacman, installable programs
+js/os/sim/desktop.js        the screen per system: top bar/taskbar/Dock, menus, windows, workspaces,
+                            crashes; the Arch console
+js/os/sim/overview.js       Activities / Mission Control / Task View, search, the lock screen
 js/os/sim/apps.js           file manager, terminal, task manager, text editor, settings
 js/os/sim/missions.js       small tasks that tick themselves off from machine events
 js/os/sim/workspace.js      puts one or two computers (and the missions) on a page
@@ -515,9 +543,11 @@ them; the ids are in `js/os/sim/missions.js`). `{ commands: [{ task, linux: [...
 macos: [...] }] }` is a "type the command on each system" exercise: the first answer is shown as
 the model answer, all are accepted; on Windows capitals do not matter.
 
-**Adding a command to a simulated shell.** Unix commands are in `unixShell` and PowerShell cmdlets
-in `PS_CMDLETS` (with aliases and parameters) in `js/os/sim/shell.js`. Change the files, processes
-or devices of a system in `js/os/sim/profiles.js`.
+**Adding a command to a simulated shell.** Unix commands are in `unixShell` (`js/os/sim/shell.js`)
+or, for the extras, in `js/os/sim/unixtools.js`; PowerShell cmdlets are in `PS_CMDLETS` (with
+aliases and parameters) in `js/os/sim/shell.js`. Change the files, processes or devices of a system
+in `js/os/sim/profiles.js`; a new Linux distro is one more entry in `DISTROS` there (plus a logo in
+`unixtools.js` and a name in the *Distro* menu in `workspace.js`).
 
 ## SQL murder mysteries
 
