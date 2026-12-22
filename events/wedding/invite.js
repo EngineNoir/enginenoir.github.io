@@ -25,6 +25,7 @@ document.documentElement.classList.add("js");
       title: "Aimée & Matt · 22 juli 2027",
       open: "Open de uitnodiging",
       qr: "QR-code naar het RSVP-formulier",
+      photo: "Aimée en Matt op het strand, lachend, met de verlovingsring",
       days: (n) => `nog ${n} dagen`,
       tomorrow: "Morgen is het zover!",
       today: "Vandaag is het zover",
@@ -34,6 +35,7 @@ document.documentElement.classList.add("js");
       title: "Aimée & Matt · 22 July 2027",
       open: "Open the invitation",
       qr: "QR code that opens the RSVP form",
+      photo: "Aimée and Matt on the beach, laughing, showing the engagement ring",
       days: (n) => `${n} days to go`,
       tomorrow: "Tomorrow!",
       today: "Today is the day",
@@ -58,6 +60,8 @@ document.documentElement.classList.add("js");
     if (orb) orb.setAttribute("aria-label", t.open);
     const qr = document.querySelector(".qr");
     if (qr) qr.alt = t.qr;
+    const photo = document.querySelector(".photo-img");
+    if (photo) photo.alt = t.photo;
     updateCountdown();
     // Keep the choice in the address, so a shared link opens in the same language.
     const url = new URL(location.href);
