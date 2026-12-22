@@ -1,0 +1,550 @@
+/*
+ * invite.css: the wedding invitation (wedding_invite.html).
+ *
+ * Colours: a palette after the forests of Princess Mononoke: deep forest and moss greens, the
+ * bone white of a mask, warm clay, and the red of war paint used sparingly as the accent.
+ * Change a colour here once and the whole page follows.
+ *
+ * Sections: 1. colours and base  2. the sealed envelope  3. the card  4. schedule  5. RSVP
+ *           6. footer  7. motion
+ */
+
+/* ===================== 1. Colours and base ===================== */
+:root {
+  --forest: #1f2b20; /* deep forest at night: text, dark surfaces */
+  --moss: #3e5a3a; /* moss: secondary text, lines */
+  --fern: #7d9160; /* light fern: soft details */
+  --bone: #f4eedf; /* bone white: the paper */
+  --parchment: #e7dcc2; /* parchment: panels, borders */
+  --clay: #8c5a3c; /* warm clay: small accents */
+  --paint: #a8322d; /* red war paint: the one strong accent */
+  --mist: rgba(125, 145, 96, 0.16);
+
+  --serif: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
+  --sans: "Jost", "Futura", "Avenir Next", system-ui, sans-serif;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  background: var(--bone);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font: 300 1.05rem/1.6 var(--sans);
+  color: var(--forest);
+  background:
+    radial-gradient(60rem 40rem at 0% 0%, var(--mist), transparent 60%),
+    radial-gradient(50rem 36rem at 100% 30%, rgba(140, 90, 60, 0.08), transparent 60%),
+    var(--bone);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--paint);
+  outline-offset: 3px;
+}
+
+/* ===================== 2. The sealed envelope ===================== */
+/* Only with JavaScript (invite.js marks <html class="js">); otherwise the invitation is open. */
+.seal-screen {
+  display: none;
+}
+
+.js .seal-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(125, 145, 96, 0.22), transparent 55%),
+    radial-gradient(circle at 50% 120%, #2c3d2b, transparent 60%),
+    var(--forest);
+  transition: opacity 0.7s var(--ease) 0.2s, transform 0.9s var(--ease);
+}
+
+.js .seal-screen[hidden] {
+  display: none;
+}
+
+.seal {
+  display: grid;
+  justify-items: center;
+  gap: 1.4rem;
+  padding: 1.5rem;
+  color: var(--bone);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.seal-wax {
+  display: grid;
+  place-items: center;
+  width: 8.5rem;
+  height: 8.5rem;
+  /* a slightly uneven circle, like pressed wax */
+  border-radius: 52% 48% 50% 50% / 49% 52% 48% 51%;
+  background: radial-gradient(circle at 35% 30%, #c2443b, var(--paint) 55%, #7d2420);
+  box-shadow:
+    inset 0 0 0 0.45rem rgba(0, 0, 0, 0.12),
+    inset 0 0 0 0.55rem rgba(255, 255, 255, 0.08),
+    0 1.2rem 2.5rem rgba(0, 0, 0, 0.45);
+  transition: transform 0.6s var(--ease), opacity 0.6s var(--ease);
+}
+
+.seal:hover .seal-wax,
+.seal:focus-visible .seal-wax {
+  transform: scale(1.05) rotate(-3deg);
+}
+
+/* The focus ring follows the round seal instead of the square button. */
+.seal:focus-visible {
+  outline: none;
+}
+
+.seal:focus-visible .seal-wax {
+  outline: 1px solid rgba(244, 238, 223, 0.6);
+  outline-offset: 0.6rem;
+}
+
+.seal-monogram {
+  font: italic 500 2.6rem/1 var(--serif);
+  letter-spacing: 0.02em;
+  color: var(--bone);
+}
+
+.seal-monogram .amp {
+  margin: 0 0.08em;
+  font-size: 0.7em;
+  opacity: 0.85;
+}
+
+.seal-hint {
+  font: 400 0.75rem/1 var(--sans);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+/* Opening: the seal lifts away and the dark screen fades. */
+.is-open .seal-screen {
+  opacity: 0;
+  transform: scale(1.04);
+  pointer-events: none;
+}
+
+.is-open .seal-wax {
+  transform: scale(1.35) rotate(8deg);
+  opacity: 0;
+}
+
+/* ===================== 3. The card ===================== */
+.invite {
+  display: grid;
+  gap: 1.75rem;
+  width: min(36rem, 100%);
+  margin: 0 auto;
+  padding: max(3rem, env(safe-area-inset-top)) 1.25rem 0;
+  outline: none;
+}
+
+.js .invite > * {
+  opacity: 0;
+  transform: translateY(1rem);
+}
+
+.js.is-open .invite > * {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+}
+
+.js.is-open .invite > :nth-child(2) {
+  transition-delay: 0.15s;
+}
+
+.js.is-open .invite > :nth-child(3) {
+  transition-delay: 0.3s;
+}
+
+.js.is-open .invite > :nth-child(4) {
+  transition-delay: 0.45s;
+}
+
+.card {
+  padding: 2.75rem 1.5rem 2.25rem;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.35);
+  border: 1px solid var(--parchment);
+  border-radius: 1.25rem;
+  box-shadow: 0 1.5rem 3rem -1.5rem rgba(31, 43, 32, 0.25);
+}
+
+.eyebrow,
+.facts dt,
+.summary-note {
+  font: 400 0.72rem/1.4 var(--sans);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--moss);
+}
+
+.eyebrow {
+  margin: 0 0 1.25rem;
+}
+
+.names {
+  display: grid;
+  justify-items: center;
+  margin: 0;
+  font: italic 400 clamp(3.2rem, 15vw, 5.25rem) / 0.95 var(--serif);
+  letter-spacing: -0.01em;
+  color: var(--forest);
+}
+
+.names-amp {
+  font-size: 0.55em;
+  line-height: 1.2;
+  color: var(--paint);
+}
+
+.lede {
+  margin: 1.1rem 0 0;
+  font: italic 400 1.35rem/1.4 var(--serif);
+  color: var(--moss);
+}
+
+.sprig {
+  display: block;
+  width: 10rem;
+  height: 1.5rem;
+  margin: 1.75rem auto;
+  color: var(--fern);
+}
+
+.sprig-berry {
+  fill: var(--paint);
+}
+
+.facts {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+}
+
+.fact dt {
+  margin-bottom: 0.3rem;
+}
+
+.fact dd {
+  margin: 0;
+  font: 500 1.5rem/1.3 var(--serif);
+}
+
+.place {
+  display: block;
+  font-size: 0.8em;
+  color: var(--moss);
+}
+
+.small-link {
+  display: block;
+  margin-top: 0.25rem;
+  font: 400 0.85rem/1.4 var(--sans);
+  color: var(--clay);
+  text-underline-offset: 0.25em;
+}
+
+.countdown {
+  margin: 1.5rem 0 0;
+  font: italic 400 1.15rem/1.4 var(--serif);
+  color: var(--clay);
+}
+
+.countdown:empty {
+  display: none;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem; /* a comfortable target for a thumb */
+  min-width: 9.5rem;
+  padding: 0 1.6rem;
+  font: 400 0.8rem/1 var(--sans);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 99px;
+  transition: background 0.25s, color 0.25s, transform 0.25s var(--ease);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  color: var(--bone);
+  background: var(--forest);
+  border: 1px solid var(--forest);
+}
+
+.btn-primary:hover {
+  background: var(--moss);
+  border-color: var(--moss);
+}
+
+.btn-ghost {
+  color: var(--forest);
+  background: transparent;
+  border: 1px solid var(--moss);
+}
+
+.btn-ghost:hover {
+  background: var(--mist);
+}
+
+/* ===================== 4. Schedule ===================== */
+.panel {
+  padding: 0 0.25rem;
+}
+
+.schedule {
+  border-top: 1px solid var(--parchment);
+  border-bottom: 1px solid var(--parchment);
+}
+
+.schedule summary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.1rem 1rem;
+  min-height: 4.5rem;
+  padding: 0.9rem 0.25rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.schedule summary::-webkit-details-marker {
+  display: none;
+}
+
+#schedule-title {
+  font: italic 500 1.6rem/1.2 var(--serif);
+}
+
+.summary-note {
+  grid-row: 2;
+  letter-spacing: 0.2em;
+}
+
+.chevron {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--moss);
+  transition: transform 0.35s var(--ease);
+}
+
+.schedule[open] .chevron {
+  transform: rotate(180deg);
+}
+
+.schedule-list {
+  margin: 0;
+  padding: 0.25rem 0 1.5rem;
+  overflow: hidden;
+  list-style: none;
+}
+
+/* A thin line with a dot for every moment of the day. */
+.schedule-list li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 4.5rem 1fr;
+  column-gap: 1rem;
+  padding: 0.65rem 0 0.65rem 1.25rem;
+}
+
+.schedule-list li::before {
+  content: "";
+  position: absolute;
+  left: 0.3rem;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--parchment);
+}
+
+.schedule-list li::after {
+  content: "";
+  position: absolute;
+  left: calc(0.3rem - 3.5px);
+  top: 1.2rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--bone);
+  border: 1px solid var(--moss);
+}
+
+.schedule-list li:first-child::before {
+  top: 1.2rem;
+}
+
+.schedule-list li:last-child::before {
+  bottom: calc(100% - 1.2rem);
+}
+
+.schedule-list time {
+  grid-row: 1 / span 2;
+  font: 500 1.25rem/1.6 var(--serif);
+  color: var(--clay);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.item-title {
+  font: 400 1rem/1.6 var(--sans);
+}
+
+.item-note {
+  font-size: 0.88rem;
+  color: var(--moss);
+}
+
+/* ===================== 5. RSVP ===================== */
+.rsvp {
+  display: grid;
+  justify-items: center;
+  gap: 0.9rem;
+  padding: 1rem 0.25rem;
+  text-align: center;
+}
+
+.panel-title {
+  margin: 0;
+  font: italic 500 2rem/1.2 var(--serif);
+}
+
+.panel-text {
+  max-width: 24rem;
+  margin: 0;
+  color: var(--moss);
+}
+
+.qr {
+  width: min(11.25rem, 60vw);
+  height: auto;
+  padding: 0.75rem;
+  background: var(--bone);
+  border: 1px solid var(--parchment);
+  border-radius: 0.9rem;
+  box-shadow: 0 1rem 2rem -1.25rem rgba(31, 43, 32, 0.35);
+}
+
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1rem;
+}
+
+.form-link {
+  font-size: 0.95rem;
+  color: var(--forest);
+  text-underline-offset: 0.25em;
+  overflow-wrap: anywhere;
+}
+
+.copy {
+  min-height: 2.5rem;
+  padding: 0 1rem;
+  font: 400 0.72rem/1 var(--sans);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--moss);
+  background: none;
+  border: 1px solid var(--parchment);
+  border-radius: 99px;
+  cursor: pointer;
+}
+
+.copy:hover {
+  border-color: var(--moss);
+}
+
+/* ===================== 6. Footer ===================== */
+.foot {
+  position: relative;
+  margin: 2rem -1.25rem 0;
+  padding: 3.5rem 1.25rem max(1.75rem, env(safe-area-inset-bottom));
+  text-align: center;
+  color: var(--bone);
+  background: var(--forest);
+}
+
+.forest {
+  position: absolute;
+  left: 0;
+  bottom: 100%;
+  width: 100%;
+  height: 3rem;
+  fill: var(--forest);
+}
+
+.foot p {
+  margin: 0;
+  font: italic 400 1.2rem/1.4 var(--serif);
+  opacity: 0.9;
+}
+
+/* ===================== 7. Wider screens and motion ===================== */
+@media (min-width: 40rem) {
+  .invite {
+    padding-top: 5rem;
+    gap: 2.25rem;
+  }
+
+  .card {
+    padding: 3.5rem 3rem 3rem;
+  }
+
+  .facts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

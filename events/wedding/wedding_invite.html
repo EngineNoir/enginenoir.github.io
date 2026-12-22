@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: scripts and styles only from this site (plus the fonts); no
+      connections, no plugins. The QR code is a plain SVG file next to this page.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#1f2b20" />
+    <title>Aimée &amp; Matt · 22 Juli 2027</title>
+    <link rel="icon" href="../../favicon.svg?v=2" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" />
+    <link rel="stylesheet" href="invite.css" />
+    <!-- Loaded without defer on purpose: it marks the page as "JavaScript on" before it is drawn,
+         so the sealed envelope shows without a flash. Everything else waits for the page. -->
+    <script src="invite.js"></script>
+  </head>
+
+  <!--
+    Wedding invitation. Not linked from the rest of the site.
+    Files: wedding_invite.html (this page), invite.css, invite.js, rsvp-qr.svg, wedding.ics
+    Edit the schedule in the <ol class="schedule-list"> below.
+  -->
+  <body>
+    <!-- The envelope: a tap (or Enter) opens the invitation. Without JavaScript it is not shown. -->
+    <div class="seal-screen" id="seal-screen">
+      <button type="button" class="seal" id="seal" aria-controls="invite" aria-expanded="false">
+        <span class="seal-wax" aria-hidden="true"><span class="seal-monogram">A<span class="amp">&amp;</span>M</span></span>
+        <span class="seal-hint">Tap to open</span>
+      </button>
+    </div>
+
+    <main class="invite" id="invite" tabindex="-1">
+      <section class="card" aria-labelledby="names">
+        <p class="eyebrow">Together with their families</p>
+        <h1 class="names" id="names">
+          <span class="name">Aimée</span>
+          <span class="names-amp" aria-label="and">&amp;</span>
+          <span class="name">Matt</span>
+        </h1>
+        <p class="lede">invite you to celebrate their wedding</p>
+
+        <svg class="sprig" viewBox="0 0 160 24" aria-hidden="true" focusable="false">
+          <path d="M8 12h144" stroke="currentColor" stroke-width="0.8" />
+          <path d="M80 12c-6-7-14-8-20-6 5 4 12 6 20 6zM80 12c6-7 14-8 20-6-5 4-12 6-20 6z" fill="currentColor" />
+          <path d="M80 12c-5 5-12 7-17 6 4-4 10-6 17-6zM80 12c5 5 12 7 17 6-4-4-10-6-17-6z" fill="currentColor" opacity="0.55" />
+          <circle cx="80" cy="12" r="2.2" class="sprig-berry" />
+        </svg>
+
+        <dl class="facts">
+          <div class="fact">
+            <dt>When</dt>
+            <dd><time datetime="2027-07-22">22 Juli 2027</time></dd>
+          </div>
+          <div class="fact">
+            <dt>Where</dt>
+            <dd>
+              Paviljoen Puur<span class="place">Diemen</span>
+              <a class="small-link" href="https://www.google.com/maps/search/?api=1&amp;query=Paviljoen+Puur+Diemen" target="_blank" rel="noopener noreferrer">Show on map</a>
+            </dd>
+          </div>
+        </dl>
+
+        <p class="countdown" id="countdown" aria-live="polite"></p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="https://forms.gle/NXCTZgVbX3kcKiNe6" target="_blank" rel="noopener noreferrer">RSVP</a>
+          <a class="btn btn-ghost" href="wedding.ics" download="aimee-and-matt-wedding.ics">Add to calendar</a>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="schedule-title">
+        <details class="schedule" id="schedule">
+          <summary>
+            <span id="schedule-title">The day</span>
+            <span class="summary-note">Schedule, times to be confirmed</span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </summary>
+          <!--
+            The schedule. Copy one <li> to add an item; the order on the page is the order here.
+            <li>
+              <time>14:00</time>
+              <span class="item-title">What happens</span>
+              <span class="item-note">An optional line of detail</span>
+            </li>
+          -->
+          <ol class="schedule-list">
+            <li>
+              <time>14:00</time>
+              <span class="item-title">Arrival</span>
+              <span class="item-note">Welcome drinks in the garden</span>
+            </li>
+            <li>
+              <time>14:30</time>
+              <span class="item-title">Ceremony</span>
+              <span class="item-note">Placeholder: details to follow</span>
+            </li>
+            <li>
+              <time>15:30</time>
+              <span class="item-title">Toast &amp; cake</span>
+              <span class="item-note">Placeholder: details to follow</span>
+            </li>
+            <li>
+              <time>17:30</time>
+              <span class="item-title">Dinner</span>
+              <span class="item-note">Placeholder: details to follow</span>
+            </li>
+            <li>
+              <time>20:30</time>
+              <span class="item-title">Party</span>
+              <span class="item-note">Placeholder: details to follow</span>
+            </li>
+            <li>
+              <time>00:30</time>
+              <span class="item-title">Farewell</span>
+              <span class="item-note">Placeholder: details to follow</span>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <section class="panel rsvp" aria-labelledby="rsvp-title">
+        <h2 class="panel-title" id="rsvp-title">Will you be there?</h2>
+        <p class="panel-text">Let us know through the form: scan the code, or use the link.</p>
+        <img class="qr" src="rsvp-qr.svg" width="180" height="180" alt="QR code that opens the RSVP form" />
+        <div class="link-row">
+          <a class="form-link" href="https://forms.gle/NXCTZgVbX3kcKiNe6" target="_blank" rel="noopener noreferrer">forms.gle/NXCTZgVbX3kcKiNe6</a>
+          <button type="button" class="copy" id="copy-link" data-link="https://forms.gle/NXCTZgVbX3kcKiNe6" hidden>Copy link</button>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <svg class="forest" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M0 60V44L15 18L31 46L41 16L59 37L74 32L84 44L97 15L108 42L124 16L137 37L155 27L165 45L176 21L196 46L215 15L234 45L250 15L263 36L281 18L295 42L307 31L318 45L332 31L352 38L363 32L382 46L395 25L400 44V60z" />
+        </svg>
+        <p>With love, Aimée &amp; Matt</p>
+      </footer>
+    </main>
+  </body>
+</html>
