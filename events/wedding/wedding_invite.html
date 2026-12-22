@@ -21,15 +21,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" />
-    <link rel="stylesheet" href="invite.css" />
+    <link rel="stylesheet" href="invite.css?v=3" />
     <!-- Loaded without defer on purpose: it marks the page as "JavaScript on" before it is drawn,
          so the opening screen shows without a flash. Everything else waits for the page. -->
-    <script src="invite.js"></script>
+    <script src="invite.js?v=3"></script>
   </head>
 
   <!--
     Wedding invitation. Not linked from the rest of the site.
     Files: wedding_invite.html (this page), invite.css, invite.js, rsvp-qr.svg, wedding.ics
+    After changing invite.css, invite.js or rsvp-qr.svg, raise the ?v=… number where this page
+    loads it: browsers keep the old file for a while and would combine it with the new page.
 
     Two languages: every text is written twice, side by side, and only the chosen one is shown:
         <span lang="nl">Ceremonie</span><span lang="en">Ceremony</span>
@@ -166,7 +168,7 @@
           <span lang="nl">Laat het ons weten via het formulier: scan de code, of gebruik de link.</span>
           <span lang="en">Let us know through the form: scan the code, or use the link.</span>
         </p>
-        <img class="qr" src="rsvp-qr.svg" width="180" height="180" alt="QR-code naar het RSVP-formulier" />
+        <img class="qr" src="rsvp-qr.svg?v=3" width="180" height="180" alt="QR-code naar het RSVP-formulier" />
         <div class="link-row">
           <a class="form-link" href="https://forms.gle/NXCTZgVbX3kcKiNe6" target="_blank" rel="noopener noreferrer">forms.gle/NXCTZgVbX3kcKiNe6</a>
           <button type="button" class="copy" id="copy-link" data-link="https://forms.gle/NXCTZgVbX3kcKiNe6" hidden>
