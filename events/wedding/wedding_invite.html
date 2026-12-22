@@ -21,10 +21,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" />
-    <link rel="stylesheet" href="invite.css?v=3" />
+    <link rel="stylesheet" href="invite.css?v=4" />
     <!-- Loaded without defer on purpose: it marks the page as "JavaScript on" before it is drawn,
          so the opening screen shows without a flash. Everything else waits for the page. -->
-    <script src="invite.js?v=3"></script>
+    <script src="invite.js?v=4"></script>
   </head>
 
   <!--
@@ -74,12 +74,12 @@
         <svg class="divider" viewBox="0 0 200 20" aria-hidden="true" focusable="false">
           <defs>
             <linearGradient id="divider-line" gradientUnits="userSpaceOnUse" x1="4" y1="10" x2="196" y2="10">
-              <stop offset="0" stop-color="#A9B4E8" stop-opacity="0" />
-              <stop offset="0.5" stop-color="#B9A6DA" />
+              <stop offset="0" stop-color="#D7909B" stop-opacity="0" />
+              <stop offset="0.5" stop-color="#C9707F" />
               <stop offset="1" stop-color="#F2B89B" stop-opacity="0" />
             </linearGradient>
             <linearGradient id="divider-star" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#8E9BDB" />
+              <stop offset="0" stop-color="#7A1E30" />
               <stop offset="1" stop-color="#E9A586" />
             </linearGradient>
           </defs>
@@ -115,6 +115,22 @@
           </a>
         </div>
       </section>
+
+      <!-- The photo. engagement.jpg is a smaller copy of engagement_pic.jpg, so it loads fast on a phone. -->
+      <figure class="photo">
+        <div class="photo-frame">
+          <img
+            class="photo-img"
+            src="engagement.jpg?v=4"
+            width="1400"
+            height="1050"
+            loading="lazy"
+            decoding="async"
+            alt="Aimée en Matt op het strand, lachend, met de verlovingsring"
+          />
+        </div>
+        <figcaption><span lang="nl">Verloofd!</span><span lang="en">Engaged!</span></figcaption>
+      </figure>
 
       <section class="panel" aria-labelledby="schedule-title">
         <details class="schedule" id="schedule">
@@ -168,7 +184,7 @@
           <span lang="nl">Laat het ons weten via het formulier: scan de code, of gebruik de link.</span>
           <span lang="en">Let us know through the form: scan the code, or use the link.</span>
         </p>
-        <img class="qr" src="rsvp-qr.svg?v=3" width="180" height="180" alt="QR-code naar het RSVP-formulier" />
+        <img class="qr" src="rsvp-qr.svg?v=4" width="180" height="180" alt="QR-code naar het RSVP-formulier" />
         <div class="link-row">
           <a class="form-link" href="https://forms.gle/NXCTZgVbX3kcKiNe6" target="_blank" rel="noopener noreferrer">forms.gle/NXCTZgVbX3kcKiNe6</a>
           <button type="button" class="copy" id="copy-link" data-link="https://forms.gle/NXCTZgVbX3kcKiNe6" hidden>
