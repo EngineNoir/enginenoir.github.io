@@ -1,24 +1,31 @@
 /*
  * invite.css: the wedding invitation (wedding_invite.html).
  *
- * Colours: a palette after the forests of Princess Mononoke: deep forest and moss greens, the
- * bone white of a mask, warm clay, and the red of war paint used sparingly as the accent.
+ * Colours: a warm off-white paper (#FFFBE9) with its complement, soft periwinkle blue, and the
+ * colours around them: lilac, and apricot from the warm side. All are pale and of about the same
+ * softness, so they blend into gentle gradients; a deep blue ink gives the contrast for text.
  * Change a colour here once and the whole page follows.
  *
- * Sections: 1. colours and base  2. the sealed envelope  3. the card  4. schedule  5. RSVP
- *           6. footer  7. motion
+ * Sections: 1. colours and base  2. language  3. opening screen  4. card and buttons
+ *           5. schedule  6. RSVP  7. footer  8. wider screens and motion
  */
 
 /* ===================== 1. Colours and base ===================== */
 :root {
-  --forest: #1f2b20; /* deep forest at night: text, dark surfaces */
-  --moss: #3e5a3a; /* moss: secondary text, lines */
-  --fern: #7d9160; /* light fern: soft details */
-  --bone: #f4eedf; /* bone white: the paper */
-  --parchment: #e7dcc2; /* parchment: panels, borders */
-  --clay: #8c5a3c; /* warm clay: small accents */
-  --paint: #a8322d; /* red war paint: the one strong accent */
-  --mist: rgba(125, 145, 96, 0.16);
+  --paper: #fffbe9; /* the off-white of the page */
+  --paper-hi: #fffdf5; /* a little lighter: cards */
+  --ink: #2e3047; /* deep blue ink: text, the main button */
+  --dusk: #565a85; /* muted indigo: secondary text */
+  --plum: #765a8c; /* soft plum: small accents in text */
+  --iris: #8e9bdb; /* periwinkle, stronger: gradients */
+  --periwinkle: #a9b4e8; /* the complement of the paper */
+  --lilac: #cdbfe6; /* between blue and warm */
+  --apricot: #f2b89b; /* the warm side */
+  --peach: #e9a586; /* apricot, stronger: gradients */
+  --line: rgba(46, 48, 71, 0.12);
+
+  --glow: linear-gradient(120deg, var(--iris), var(--lilac) 45%, var(--apricot));
+  --ring: conic-gradient(from 0deg, var(--iris), var(--lilac), var(--apricot), var(--periwinkle), var(--iris));
 
   --serif: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
   --sans: "Jost", "Futura", "Avenir Next", system-ui, sans-serif;
@@ -33,18 +40,19 @@
 
 html {
   -webkit-text-size-adjust: 100%;
-  background: var(--bone);
+  background: var(--paper);
 }
 
 body {
   margin: 0;
   min-height: 100vh;
   font: 300 1.05rem/1.6 var(--sans);
-  color: var(--forest);
+  color: var(--ink);
   background:
-    radial-gradient(60rem 40rem at 0% 0%, var(--mist), transparent 60%),
-    radial-gradient(50rem 36rem at 100% 30%, rgba(140, 90, 60, 0.08), transparent 60%),
-    var(--bone);
+    radial-gradient(42rem 30rem at 8% -6%, rgba(169, 180, 232, 0.28), transparent 65%),
+    radial-gradient(38rem 28rem at 105% 22%, rgba(242, 184, 155, 0.22), transparent 65%),
+    radial-gradient(40rem 30rem at 40% 108%, rgba(205, 191, 230, 0.3), transparent 65%),
+    var(--paper);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -53,113 +61,269 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--paint);
+  outline: 2px solid var(--iris);
   outline-offset: 3px;
 }
 
-/* ===================== 2. The sealed envelope ===================== */
-/* Only with JavaScript (invite.js marks <html class="js">); otherwise the invitation is open. */
-.seal-screen {
+/* ===================== 2. Language ===================== */
+/* Every text is in the page twice; only the chosen language is shown. */
+html[data-lang="nl"] body [lang="en"],
+html[data-lang="en"] body [lang="nl"] {
+  display: none !important;
+}
+
+/* Sits at the top of the page and scrolls away with it, so it never covers the card. */
+.lang-toggle {
+  position: absolute;
+  top: max(0.9rem, env(safe-area-inset-top));
+  right: max(0.9rem, env(safe-area-inset-right));
+  z-index: 30;
+  display: flex;
+  gap: 0.15rem;
+  padding: 0.2rem;
+  background: rgba(255, 253, 245, 0.7);
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  box-shadow: 0 0.5rem 1.5rem -0.75rem rgba(46, 48, 71, 0.35);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.lang-toggle[hidden] {
   display: none;
 }
 
-.js .seal-screen {
+.lang-btn {
+  min-width: 2.75rem;
+  min-height: 2.25rem;
+  padding: 0 0.7rem;
+  font: 500 0.72rem/1 var(--sans);
+  letter-spacing: 0.18em;
+  color: var(--dusk);
+  background: transparent;
+  border: 0;
+  border-radius: 99px;
+  cursor: pointer;
+  transition: background 0.3s var(--ease), color 0.3s var(--ease);
+}
+
+.lang-btn[aria-pressed="true"] {
+  color: var(--paper);
+  background: var(--ink);
+}
+
+/* ===================== 3. Opening screen ===================== */
+/* Only with JavaScript (invite.js marks <html class="js">); otherwise the invitation is open. */
+.intro {
+  display: none;
+}
+
+.js .intro {
   position: fixed;
   inset: 0;
-  z-index: 10;
+  z-index: 20;
   display: grid;
-  place-items: center;
-  background:
-    radial-gradient(circle at 50% 45%, rgba(125, 145, 96, 0.22), transparent 55%),
-    radial-gradient(circle at 50% 120%, #2c3d2b, transparent 60%),
-    var(--forest);
-  transition: opacity 0.7s var(--ease) 0.2s, transform 0.9s var(--ease);
+  place-content: center;
+  justify-items: center;
+  gap: 2.25rem;
+  overflow: hidden;
+  background: var(--paper);
+  transition: opacity 0.7s var(--ease) 0.2s;
 }
 
-.js .seal-screen[hidden] {
+.js .intro[hidden] {
   display: none;
 }
 
-.seal {
-  display: grid;
-  justify-items: center;
-  gap: 1.4rem;
-  padding: 1.5rem;
-  color: var(--bone);
-  background: none;
-  border: 0;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-}
-
-.seal-wax {
-  display: grid;
-  place-items: center;
-  width: 8.5rem;
-  height: 8.5rem;
-  /* a slightly uneven circle, like pressed wax */
-  border-radius: 52% 48% 50% 50% / 49% 52% 48% 51%;
-  background: radial-gradient(circle at 35% 30%, #c2443b, var(--paint) 55%, #7d2420);
-  box-shadow:
-    inset 0 0 0 0.45rem rgba(0, 0, 0, 0.12),
-    inset 0 0 0 0.55rem rgba(255, 255, 255, 0.08),
-    0 1.2rem 2.5rem rgba(0, 0, 0, 0.45);
-  transition: transform 0.6s var(--ease), opacity 0.6s var(--ease);
-}
-
-.seal:hover .seal-wax,
-.seal:focus-visible .seal-wax {
-  transform: scale(1.05) rotate(-3deg);
-}
-
-/* The focus ring follows the round seal instead of the square button. */
-.seal:focus-visible {
-  outline: none;
-}
-
-.seal:focus-visible .seal-wax {
-  outline: 1px solid rgba(244, 238, 223, 0.6);
-  outline-offset: 0.6rem;
-}
-
-.seal-monogram {
-  font: italic 500 2.6rem/1 var(--serif);
-  letter-spacing: 0.02em;
-  color: var(--bone);
-}
-
-.seal-monogram .amp {
-  margin: 0 0.08em;
-  font-size: 0.7em;
-  opacity: 0.85;
-}
-
-.seal-hint {
-  font: 400 0.75rem/1 var(--sans);
-  letter-spacing: 0.32em;
-  text-transform: uppercase;
-  opacity: 0.75;
-}
-
-/* Opening: the seal lifts away and the dark screen fades. */
-.is-open .seal-screen {
-  opacity: 0;
-  transform: scale(1.04);
+/* Two soft lights that drift slowly behind the button. */
+.intro::before,
+.intro::after {
+  content: "";
+  position: absolute;
+  width: 70vmax;
+  height: 70vmax;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.55;
   pointer-events: none;
 }
 
-.is-open .seal-wax {
-  transform: scale(1.35) rotate(8deg);
+.intro::before {
+  top: -35vmax;
+  left: -25vmax;
+  background: radial-gradient(circle, var(--periwinkle), transparent 65%);
+  animation: drift 18s ease-in-out infinite alternate;
+}
+
+.intro::after {
+  bottom: -38vmax;
+  right: -28vmax;
+  background: radial-gradient(circle, var(--apricot), transparent 65%);
+  animation: drift 22s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes drift {
+  to {
+    transform: translate(8vmax, 6vmax) scale(1.1);
+  }
+}
+
+/* The button: a glass orb with a thin gradient ring that turns slowly. */
+.orb {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 11.5rem;
+  height: 11.5rem;
+  padding: 0;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.6s var(--ease), opacity 0.6s var(--ease);
+}
+
+/* the soft glow around it */
+.orb::before {
+  content: "";
+  position: absolute;
+  inset: -14%;
+  border-radius: 50%;
+  background: var(--ring);
+  filter: blur(26px);
+  opacity: 0.45;
+  animation: spin 14s linear infinite reverse;
+  transition: opacity 0.4s var(--ease);
+}
+
+.orb-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--ring);
+  /* keep only a thin circle of the gradient */
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 1.5px), #000 calc(100% - 1px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 1.5px), #000 calc(100% - 1px));
+  animation: spin 9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+.orb-core {
+  position: relative;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.35rem;
+  width: calc(100% - 0.9rem);
+  height: calc(100% - 0.9rem);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 32% 24%, rgba(255, 255, 255, 0.95), rgba(255, 253, 245, 0.55) 55%, rgba(255, 251, 233, 0.35)),
+    rgba(255, 251, 233, 0.4);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -1.2rem 2.5rem rgba(169, 180, 232, 0.22),
+    0 1.5rem 3rem -1.5rem rgba(46, 48, 71, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.orb-monogram {
+  font: italic 400 2.7rem/1 var(--serif);
+  letter-spacing: 0.02em;
+}
+
+.amp,
+.names-amp {
+  background: linear-gradient(120deg, var(--iris), var(--plum) 50%, var(--peach));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.orb-monogram .amp {
+  margin: 0 0.1em;
+  font-size: 0.75em;
+}
+
+.orb-date {
+  font: 400 0.66rem/1 var(--sans);
+  letter-spacing: 0.32em;
+  margin-right: -0.32em; /* letter-spacing adds space after the last letter too */
+  color: var(--dusk);
+}
+
+.orb:hover,
+.orb:focus-visible {
+  transform: scale(1.04);
+}
+
+.orb:hover::before,
+.orb:focus-visible::before {
+  opacity: 0.7;
+}
+
+/* The focus ring follows the round button instead of a square. */
+.orb:focus-visible {
+  outline: none;
+}
+
+.orb:focus-visible .orb-core {
+  outline: 1px solid var(--iris);
+  outline-offset: 0.9rem;
+}
+
+/* "Tik om te openen" and "Tap to open" in the same place, one fading into the other. */
+.intro-hint {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  margin: 0;
+  font: 400 0.74rem/1 var(--sans);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--dusk);
+}
+
+.hint-word {
+  grid-area: 1 / 1;
+  justify-self: center;
+  opacity: 0;
+  transform: translateY(0.4rem);
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}
+
+.hint-word.is-shown {
+  opacity: 1;
+  transform: none;
+}
+
+/* Opening: the orb grows and fades, then the screen fades. */
+.is-open .intro {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.is-open .orb {
+  transform: scale(1.6);
   opacity: 0;
 }
 
-/* ===================== 3. The card ===================== */
+/* ===================== 4. Card and buttons ===================== */
 .invite {
   display: grid;
   gap: 1.75rem;
   width: min(36rem, 100%);
   margin: 0 auto;
-  padding: max(3rem, env(safe-area-inset-top)) 1.25rem 0;
+  padding: max(4.5rem, env(safe-area-inset-top)) 1.25rem 0;
   outline: none;
 }
 
@@ -186,13 +350,16 @@ a {
   transition-delay: 0.45s;
 }
 
+/* A card with a hairline of gradient around it. */
 .card {
   padding: 2.75rem 1.5rem 2.25rem;
   text-align: center;
-  background: rgba(255, 255, 255, 0.35);
-  border: 1px solid var(--parchment);
-  border-radius: 1.25rem;
-  box-shadow: 0 1.5rem 3rem -1.5rem rgba(31, 43, 32, 0.25);
+  background:
+    linear-gradient(var(--paper-hi), var(--paper-hi)) padding-box,
+    linear-gradient(140deg, rgba(169, 180, 232, 0.75), rgba(205, 191, 230, 0.5) 50%, rgba(242, 184, 155, 0.75)) border-box;
+  border: 1px solid transparent;
+  border-radius: 1.5rem;
+  box-shadow: 0 2rem 4rem -2.5rem rgba(86, 90, 133, 0.45);
 }
 
 .eyebrow,
@@ -201,7 +368,7 @@ a {
   font: 400 0.72rem/1.4 var(--sans);
   letter-spacing: 0.3em;
   text-transform: uppercase;
-  color: var(--moss);
+  color: var(--dusk);
 }
 
 .eyebrow {
@@ -214,31 +381,24 @@ a {
   margin: 0;
   font: italic 400 clamp(3.2rem, 15vw, 5.25rem) / 0.95 var(--serif);
   letter-spacing: -0.01em;
-  color: var(--forest);
 }
 
 .names-amp {
   font-size: 0.55em;
-  line-height: 1.2;
-  color: var(--paint);
+  line-height: 1.25;
 }
 
 .lede {
   margin: 1.1rem 0 0;
   font: italic 400 1.35rem/1.4 var(--serif);
-  color: var(--moss);
+  color: var(--dusk);
 }
 
-.sprig {
+.divider {
   display: block;
-  width: 10rem;
-  height: 1.5rem;
+  width: 12rem;
+  height: 1.25rem;
   margin: 1.75rem auto;
-  color: var(--fern);
-}
-
-.sprig-berry {
-  fill: var(--paint);
 }
 
 .facts {
@@ -259,21 +419,22 @@ a {
 .place {
   display: block;
   font-size: 0.8em;
-  color: var(--moss);
+  color: var(--dusk);
 }
 
 .small-link {
-  display: block;
-  margin-top: 0.25rem;
+  display: inline-block;
+  margin-top: 0.35rem;
   font: 400 0.85rem/1.4 var(--sans);
-  color: var(--clay);
-  text-underline-offset: 0.25em;
+  color: var(--plum);
+  text-decoration-color: rgba(118, 90, 140, 0.4);
+  text-underline-offset: 0.3em;
 }
 
 .countdown {
   margin: 1.5rem 0 0;
   font: italic 400 1.15rem/1.4 var(--serif);
-  color: var(--clay);
+  color: var(--plum);
 }
 
 .countdown:empty {
@@ -289,53 +450,86 @@ a {
 }
 
 .btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 3rem; /* a comfortable target for a thumb */
-  min-width: 9.5rem;
+  gap: 0.6rem;
+  min-height: 3.1rem; /* a comfortable target for a thumb */
+  min-width: 10rem;
   padding: 0 1.6rem;
-  font: 400 0.8rem/1 var(--sans);
+  overflow: hidden;
+  font: 400 0.78rem/1 var(--sans);
   letter-spacing: 0.22em;
   text-transform: uppercase;
   text-decoration: none;
   border-radius: 99px;
-  transition: background 0.25s, color 0.25s, transform 0.25s var(--ease);
+  transition: transform 0.3s var(--ease), box-shadow 0.4s var(--ease);
 }
 
 .btn:active {
   transform: scale(0.97);
 }
 
+/* Main button: ink with a soft coloured glow, and a sheen that passes over on hover. */
 .btn-primary {
-  color: var(--bone);
-  background: var(--forest);
-  border: 1px solid var(--forest);
+  color: var(--paper);
+  background: linear-gradient(180deg, #3a3d5a, var(--ink));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 0.9rem 2rem -0.9rem rgba(142, 155, 219, 0.9);
+}
+
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.22) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 0.8s var(--ease);
 }
 
 .btn-primary:hover {
-  background: var(--moss);
-  border-color: var(--moss);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 1.1rem 2.4rem -0.9rem rgba(233, 165, 134, 0.85);
 }
 
+.btn-primary:hover::after {
+  transform: translateX(120%);
+}
+
+.btn-arrow {
+  width: 1rem;
+  height: 1rem;
+  transition: transform 0.35s var(--ease);
+}
+
+.btn:hover .btn-arrow {
+  transform: translateX(0.25rem);
+}
+
+/* Second button: glass with a gradient hairline. */
 .btn-ghost {
-  color: var(--forest);
-  background: transparent;
-  border: 1px solid var(--moss);
+  color: var(--ink);
+  background:
+    linear-gradient(var(--paper-hi), var(--paper-hi)) padding-box,
+    var(--glow) border-box;
+  border: 1px solid transparent;
 }
 
 .btn-ghost:hover {
-  background: var(--mist);
+  box-shadow: 0 0.8rem 1.8rem -1rem rgba(142, 155, 219, 0.8);
 }
 
-/* ===================== 4. Schedule ===================== */
+/* ===================== 5. Schedule ===================== */
 .panel {
   padding: 0 0.25rem;
 }
 
 .schedule {
-  border-top: 1px solid var(--parchment);
-  border-bottom: 1px solid var(--parchment);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
 }
 
 .schedule summary {
@@ -365,10 +559,17 @@ a {
 .chevron {
   grid-row: 1 / span 2;
   grid-column: 2;
-  width: 1.5rem;
-  height: 1.5rem;
-  color: var(--moss);
-  transition: transform 0.35s var(--ease);
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0.4rem;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  transition: transform 0.35s var(--ease), background 0.3s;
+}
+
+.schedule summary:hover .chevron {
+  background: rgba(169, 180, 232, 0.18);
 }
 
 .schedule[open] .chevron {
@@ -382,13 +583,13 @@ a {
   list-style: none;
 }
 
-/* A thin line with a dot for every moment of the day. */
+/* A thin gradient line with a dot for every moment of the day. */
 .schedule-list li {
   position: relative;
   display: grid;
   grid-template-columns: 4.5rem 1fr;
   column-gap: 1rem;
-  padding: 0.65rem 0 0.65rem 1.25rem;
+  padding: 0.65rem 0 0.65rem 1.35rem;
 }
 
 .schedule-list li::before {
@@ -398,19 +599,20 @@ a {
   top: 0;
   bottom: 0;
   width: 1px;
-  background: var(--parchment);
+  background: linear-gradient(var(--periwinkle), var(--apricot));
+  opacity: 0.7;
 }
 
 .schedule-list li::after {
   content: "";
   position: absolute;
-  left: calc(0.3rem - 3.5px);
-  top: 1.2rem;
-  width: 8px;
-  height: 8px;
+  left: calc(0.3rem - 4px);
+  top: 1.15rem;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
-  background: var(--bone);
-  border: 1px solid var(--moss);
+  background: var(--glow);
+  box-shadow: 0 0 0 3px var(--paper);
 }
 
 .schedule-list li:first-child::before {
@@ -423,8 +625,8 @@ a {
 
 .schedule-list time {
   grid-row: 1 / span 2;
-  font: 500 1.25rem/1.6 var(--serif);
-  color: var(--clay);
+  font: 500 1.2rem/1.6 var(--serif);
+  color: var(--plum);
   font-variant-numeric: lining-nums tabular-nums;
 }
 
@@ -434,10 +636,10 @@ a {
 
 .item-note {
   font-size: 0.88rem;
-  color: var(--moss);
+  color: var(--dusk);
 }
 
-/* ===================== 5. RSVP ===================== */
+/* ===================== 6. RSVP ===================== */
 .rsvp {
   display: grid;
   justify-items: center;
@@ -454,17 +656,19 @@ a {
 .panel-text {
   max-width: 24rem;
   margin: 0;
-  color: var(--moss);
+  color: var(--dusk);
 }
 
 .qr {
   width: min(11.25rem, 60vw);
   height: auto;
   padding: 0.75rem;
-  background: var(--bone);
-  border: 1px solid var(--parchment);
-  border-radius: 0.9rem;
-  box-shadow: 0 1rem 2rem -1.25rem rgba(31, 43, 32, 0.35);
+  background:
+    linear-gradient(var(--paper), var(--paper)) padding-box,
+    var(--glow) border-box;
+  border: 1px solid transparent;
+  border-radius: 1rem;
+  box-shadow: 0 1.25rem 2.5rem -1.5rem rgba(86, 90, 133, 0.5);
 }
 
 .link-row {
@@ -477,8 +681,8 @@ a {
 
 .form-link {
   font-size: 0.95rem;
-  color: var(--forest);
-  text-underline-offset: 0.25em;
+  text-decoration-color: rgba(46, 48, 71, 0.3);
+  text-underline-offset: 0.3em;
   overflow-wrap: anywhere;
 }
 
@@ -488,46 +692,41 @@ a {
   font: 400 0.72rem/1 var(--sans);
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--moss);
-  background: none;
-  border: 1px solid var(--parchment);
+  color: var(--dusk);
+  background: transparent;
+  border: 1px solid var(--line);
   border-radius: 99px;
   cursor: pointer;
+  transition: border-color 0.3s, background 0.3s;
 }
 
 .copy:hover {
-  border-color: var(--moss);
+  border-color: var(--iris);
+  background: rgba(169, 180, 232, 0.12);
 }
 
-/* ===================== 6. Footer ===================== */
+.copy [hidden] {
+  display: none;
+}
+
+/* ===================== 7. Footer ===================== */
 .foot {
-  position: relative;
-  margin: 2rem -1.25rem 0;
-  padding: 3.5rem 1.25rem max(1.75rem, env(safe-area-inset-bottom));
+  margin: 1.5rem -1.25rem 0;
+  padding: 3rem 1.25rem max(2rem, env(safe-area-inset-bottom));
   text-align: center;
-  color: var(--bone);
-  background: var(--forest);
-}
-
-.forest {
-  position: absolute;
-  left: 0;
-  bottom: 100%;
-  width: 100%;
-  height: 3rem;
-  fill: var(--forest);
+  background: linear-gradient(180deg, transparent, rgba(205, 191, 230, 0.35) 60%, rgba(169, 180, 232, 0.35));
 }
 
 .foot p {
   margin: 0;
   font: italic 400 1.2rem/1.4 var(--serif);
-  opacity: 0.9;
+  color: var(--dusk);
 }
 
-/* ===================== 7. Wider screens and motion ===================== */
+/* ===================== 8. Wider screens and motion ===================== */
 @media (min-width: 40rem) {
   .invite {
-    padding-top: 5rem;
+    padding-top: 6rem;
     gap: 2.25rem;
   }
 
@@ -546,5 +745,16 @@ a {
   *::after {
     transition: none !important;
     animation: none !important;
+  }
+
+  /* Both hints at once instead of one after the other. */
+  .intro-hint {
+    display: flex;
+    gap: 1.2em;
+  }
+
+  .hint-word {
+    opacity: 1;
+    transform: none;
   }
 }
