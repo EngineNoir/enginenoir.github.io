@@ -27,7 +27,7 @@ Course.lessons.push({
     { t: "p", text: "Dezelfde twee onderdelen vormen een **laagdoorlaatfilter**: signalen die veel sneller zijn dan τ worden verzwakt, langzamere gaan erdoor. De grens ligt bij f = 1 / (2π × R × C)." },
     { t: "h", id: "types", text: "Welke condensator?" },
     { t: "table", head: ["", "Keramisch (MLCC)", "Elektrolytisch (elco)"], rows: [["Waarden", "1 pF tot ongeveer 100 µF", "1 µF tot vele duizenden µF"], ["Richting", "geen", "**heeft een plus en een min**; de streep geeft de min aan"], ["Snelle veranderingen", "uitstekend", "slecht"], ["Gebruik je voor", "100 nF naast elke chip, filters, kristallen", "een grotere reserve voor motoren en voedingen"], ["Valkuil", "verliest capaciteit als er spanning op staat", "barst open als hij verkeerd om zit of te veel spanning krijgt"]] },
-    { t: "p", text: "Kies een maximale spanning van ongeveer twee keer wat je gebruikt: onderdelen van 10 V of 16 V op een lijn van 5 V. Dat telt het meest bij keramische types zoals X5R en X7R, die dicht bij hun maximale spanning meer dan de helft van hun capaciteit kunnen verliezen [@mt101]." },
+    { t: "p", text: "Kies een maximale spanning van ongeveer twee keer wat je gebruikt: onderdelen van 10 V of 16 V op een lijn van 5 V. Dat telt het meest bij keramische types zoals X5R en X7R, die dicht bij hun maximale spanning meer dan de helft van hun capaciteit kunnen verliezen [@dcbias]." },
     { t: "p", text: "Het getal op een kleine keramische condensator is in picofarad: twee cijfers en een aantal nullen. `104` is 10 met vier nullen: 100 000 pF = 100 nF." },
     { t: "h", id: "inductors", text: "Spoelen" },
     { t: "p", text: "Een spoel bewaart energie in een magnetisch veld. Hij is het spiegelbeeld van een condensator: zijn **stroom** kan niet springen. De spanning erover is V = L × (verandering van de stroom per seconde) [@osxinductor]. Je komt spoelen tegen in schakelende regelaars, en zonder er een te bestellen ook in elke motor, elk relais en elk magneetventiel." },
@@ -49,11 +49,12 @@ Course.lessons.push({
 }
 
 void loop() {}`, options: ["50.0\n100.0\n150.0", "50.0\n75.0\n87.5", "50.0\n100.0\n100.0"], tag: "tau", explain: "Elke stap overbrugt de helft van het gat dat er **nog** is. Precies zo laadt een condensator op: eerst snel, dan steeds langzamer, en in theorie wordt hij nooit helemaal vol. (Het tweede argument van `println` is het aantal decimalen.)" },
-    { t: "exercise", id: "ex-fade", lang: "text", title: "Een lampje dat uitdooft", task: ["Bouw dit: 5 V → knop → knooppunt. Van het knooppunt naar GND een elektrolytische condensator van 1000 µF (min aan GND), en ernaast een weerstand van 1 kΩ in serie met een led. Druk op de knop en laat los.", "Voorspel eerst: hoelang zal de led ongeveer gloeien? Probeer daarna 470 µF, en een tweede condensator parallel."], hints: ["Als je loslaat, ontlaadt de condensator zich via de 1 kΩ en de led.", "Bereken τ. De led heeft ongeveer 2 V nodig, dus hij gaat uit voordat de condensator leeg is."], solution: `τ = 1 kΩ × 1000 µF = 1 s
+    { t: "exercise", id: "ex-fade", lang: "text", title: "Een lampje dat uitdooft", task: ["Bouw dit: 5 V → knop → 100 Ω → knooppunt. Van het knooppunt naar GND een elektrolytische condensator van 1000 µF (min aan GND), en ernaast een weerstand van 1 kΩ in serie met een led. Houd de knop een halve seconde ingedrukt en laat los. De 100 Ω is belangrijk: een lege condensator is bijna een kortsluiting, en zonder die weerstand krijgen de knop en de USB-poort een grote stroompiek.", "Voorspel eerst: hoelang zal de led ongeveer gloeien? Probeer daarna 470 µF, en een tweede condensator parallel."], hints: ["Als je loslaat, ontlaadt de condensator zich via de 1 kΩ en de led.", "Bereken τ. De led heeft ongeveer 2 V nodig, dus hij gaat uit voordat de condensator leeg is."], solution: `τ = 1 kΩ × 1000 µF = 1 s
 
-Het deel boven de 2 V van de led neemt af: 3 V aan het begin.
-  na 1 s: 3 × 0,37 = 1,1 V → 1,1 mA    duidelijk zichtbaar
-  na 3 s: 3 × 0,05 = 0,15 V → 0,15 mA  een zwakke gloed
+Het deel boven de 2 V van de led neemt af: 2,7 V aan het begin
+(over de 100 Ω valt 0,3 V zolang je de knop indrukt).
+  na 1 s: 2,7 × 0,37 = 1,0 V → 1,0 mA    duidelijk zichtbaar
+  na 3 s: 2,7 × 0,05 = 0,13 V → 0,13 mA  een zwakke gloed
 
 Hij dooft dus uit in ongeveer 3 tot 5 seconden.
 470 µF: ongeveer half zo lang.
@@ -155,7 +156,7 @@ Extra     1000 µF, 6,3 V of hoger, over de voeding van de strip
           een zekering van 5 A in de plusdraad
 
 Software: begrens de helderheid. Bij 30% neemt de strip ongeveer 1,1 A,
-          en je ogen merken het verschil nauwelijks.`, explainSolution: "De grote condensator en de weerstand in de datalijn zijn het standaardadvies voor deze strips [@neopixel]. Een grens in de software helpt, maar kies de voeding en de zekering alsof de software faalt." },
+          en voor je ogen lijkt hij nog meer dan half zo helder.`, explainSolution: "De grote condensator en de weerstand in de datalijn zijn het standaardadvies voor deze strips [@neopixel]. Een grens in de software helpt, maar kies de voeding en de zekering alsof de software faalt." },
   ],
 });
 

@@ -27,7 +27,7 @@ Course.lessons.push({
     { t: "p", text: "The same two parts make a **low-pass filter**: signals much faster than τ are weakened, slower ones pass. The boundary lies at f = 1 / (2π × R × C)." },
     { t: "h", id: "types", text: "Which capacitor?" },
     { t: "table", head: ["", "Ceramic (MLCC)", "Electrolytic"], rows: [["Values", "1 pF to about 100 µF", "1 µF to many thousands of µF"], ["Direction", "none", "**has a plus and a minus**; the stripe marks minus"], ["Fast changes", "excellent", "poor"], ["Used for", "100 nF next to every chip, filters, crystals", "a bigger reserve for motors and power supplies"], ["Trap", "loses capacitance when there is voltage on it", "bursts when it is reversed or gets too much voltage"]] },
-    { t: "p", text: "Choose a voltage rating of about twice what you use: 10 V or 16 V parts on a 5 V rail. This matters most for ceramic types such as X5R and X7R, which can lose more than half of their capacitance near their rated voltage [@mt101]." },
+    { t: "p", text: "Choose a voltage rating of about twice what you use: 10 V or 16 V parts on a 5 V rail. This matters most for ceramic types such as X5R and X7R, which can lose more than half of their capacitance near their rated voltage [@dcbias]." },
     { t: "p", text: "The number on a small ceramic capacitor is in picofarads: two digits and a number of zeros. `104` is 10 with four zeros: 100 000 pF = 100 nF." },
     { t: "h", id: "inductors", text: "Inductors" },
     { t: "p", text: "A coil stores energy in a magnetic field. It is the mirror image of a capacitor: its **current** can't jump. The voltage across it is V = L × (change of current per second) [@osxinductor]. You meet inductors in switching regulators, and, without ordering any, in every motor, relay and solenoid." },
@@ -49,11 +49,12 @@ Course.lessons.push({
 }
 
 void loop() {}`, options: ["50.0\n100.0\n150.0", "50.0\n75.0\n87.5", "50.0\n100.0\n100.0"], tag: "tau", explain: "Every step closes half of the gap that is **left**. That is exactly how a capacitor charges: fast at first, then ever slower, and in theory never completely full. (The second argument of `println` is the number of decimals.)" },
-    { t: "exercise", id: "ex-fade", lang: "text", title: "A light that fades out", task: ["Build this: 5 V → button → node. From the node to GND a 1000 µF electrolytic capacitor (minus to GND), and next to it a 1 kΩ resistor in series with an LED. Press the button and let go.", "First predict: about how long will the LED glow? Then try 470 µF, and a second capacitor in parallel."], hints: ["When you let go, the capacitor discharges through the 1 kΩ and the LED.", "Calculate τ. The LED needs about 2 V, so it goes dark before the capacitor is empty."], solution: `τ = 1 kΩ × 1000 µF = 1 s
+    { t: "exercise", id: "ex-fade", lang: "text", title: "A light that fades out", task: ["Build this: 5 V → button → 100 Ω → node. From the node to GND a 1000 µF electrolytic capacitor (minus to GND), and next to it a 1 kΩ resistor in series with an LED. Hold the button for half a second and let go. The 100 Ω matters: an empty capacitor is nearly a short circuit, and without it the button and the USB port get a large current peak.", "First predict: about how long will the LED glow? Then try 470 µF, and a second capacitor in parallel."], hints: ["When you let go, the capacitor discharges through the 1 kΩ and the LED.", "Calculate τ. The LED needs about 2 V, so it goes dark before the capacitor is empty."], solution: `τ = 1 kΩ × 1000 µF = 1 s
 
-The part above the LED's 2 V decays: from 3 V at the start.
-  after 1 s: 3 × 0.37 = 1.1 V → 1.1 mA    clearly visible
-  after 3 s: 3 × 0.05 = 0.15 V → 0.15 mA  a faint glow
+The part above the LED's 2 V decays: from 2.7 V at the start
+(the 100 Ω takes 0.3 V while you hold the button).
+  after 1 s: 2.7 × 0.37 = 1.0 V → 1.0 mA    clearly visible
+  after 3 s: 2.7 × 0.05 = 0.13 V → 0.13 mA  a faint glow
 
 So it fades over about 3 to 5 seconds.
 470 µF: about half as long.
@@ -155,7 +156,7 @@ Extra    1000 µF, 6.3 V or higher, across the strip's supply
          a fuse of 5 A in the plus wire
 
 Software: limit the brightness. At 30% the strip takes about 1.1 A,
-          and your eyes hardly notice the difference.`, explainSolution: "The large capacitor and the resistor in the data line are the standard advice for these strips [@neopixel]. A limit in software helps, but choose the supply and the fuse as if the software fails." },
+          and to your eyes it still looks more than half as bright.`, explainSolution: "The large capacitor and the resistor in the data line are the standard advice for these strips [@neopixel]. A limit in software helps, but choose the supply and the fuse as if the software fails." },
   ],
 });
 
