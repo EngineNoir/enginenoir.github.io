@@ -364,7 +364,7 @@ window.Course = window.Course || {};
       if (!window.confirm(T("Show the model solution? Try the hints first: you learn much more from finding it yourself.", "De uitwerking tonen? Probeer eerst de hints: je leert veel meer als je het zelf vindt."))) return;
       Course.help(lesson, key);
       solBtn.disabled = true;
-      Course.fill(solutionBox, el("p", { class: "cr-out-label", text: T("One possible solution", "Een mogelijke oplossing") }), Course.code(b.solution), b.explainSolution ? el("p", null, Course.rich(b.explainSolution)) : null);
+      Course.fill(solutionBox, el("p", { class: "cr-out-label", text: T("One possible solution", "Een mogelijke oplossing") }), Course.code(b.solution, null, b.lang), b.explainSolution ? el("p", null, Course.rich(b.explainSolution)) : null);
     });
 
     const chips = el("div", { class: "py-chips", role: "group", "aria-label": T("How did it go?", "Hoe ging het?") });
@@ -389,7 +389,7 @@ window.Course = window.Course || {};
       el("div", { class: "py-task" }, [].concat(b.task).map((p) => el("p", null, Course.rich(p)))),
       b.starter ? el("div", { class: "py-starter" },
         el("div", { class: "py-block-head" }, el("p", { class: "cr-out-label", text: T("Start from this", "Begin hiermee") }), el("div", { class: "py-actions" }, b.tests ? playLink(`${b.starter}\n\n${b.tests}\n`, b) : null, copyButton(b.starter))),
-        Course.code(b.starter)) : null,
+        Course.code(b.starter, null, b.lang)) : null,
       b.tests ? el("div", { class: "py-checks" },
         el("div", { class: "py-block-head" }, el("p", { class: "cr-out-label", text: Course.t("testLabel") }), copyButton(b.tests, Course.t("testCopy"))),
         el("p", { class: "py-muted" }, Course.rich(Course.t("testHelp"))),

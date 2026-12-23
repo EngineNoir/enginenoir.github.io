@@ -8,13 +8,16 @@
  *
  * Lesson blocks (see the top of content/part1.js for every field):
  *   p, h (section, has an id), h3, list, olist, note (kind: tip | warn | deeper | notebook), table,
- *   code (example with recorded output), predict, quiz, bug, order, exercise, links
+ *   code (example with recorded output), predict, quiz, bug, order, exercise, links,
+ *   figure and lab (only in courses that define Course.widgets.figure and .lab: js/electronics/)
  */
 window.Course = window.Course || {};
 
 (function () {
   const { el, T } = Course;
   const NOTE_TITLES = { tip: "Tip", warn: T("Watch out", "Let op"), deeper: T("Going deeper", "Verder graven"), notebook: Course.t("noteNotebook") };
+  /* a text a course may replace: null when its config does not have it */
+  const own = (key) => (Course.t(key) === key ? null : Course.t(key));
   const SITE = () => `${Course.config.title} · EngineNoir`;
 
   /* the status of every lesson, from the feedback rules (js/shared/review.js) */
@@ -45,6 +48,8 @@ window.Course = window.Course || {};
     bug: (b, ctx) => Course.widgets.bug(b, ctx),
     order: (b, ctx) => Course.widgets.order(b, ctx),
     exercise: (b, ctx) => Course.widgets.exercise(b, ctx),
+    figure: (b) => Course.widgets.figure(b), // drawings and interactive labs, for courses that define them
+    lab: (b) => Course.widgets.lab(b),
     links: (b) => el("ul", { class: "py-videos cr-links" }, b.items.map(([label, href, note]) =>
       el("li", null, el("a", { class: "py-video", href, target: "_blank", rel: "noopener" },
         el("span", { class: "py-video-icon", "aria-hidden": "true", text: "↗" }),
@@ -80,7 +85,7 @@ window.Course = window.Course || {};
       el("section", { class: "py-how" },
         el("h2", { text: T("How each lesson works", "Hoe elke les werkt") }),
         el("ol", { class: "py-steps" }, [
-          [T("Read", "Lees"), T("Short explanations with examples and what they print.", "Korte uitleg met voorbeelden en wat ze printen.")],
+          [T("Read", "Lees"), own("stepRead") || T("Short explanations with examples and what they print.", "Korte uitleg met voorbeelden en wat ze printen.")],
           [T("Predict", "Voorspel"), Course.t("stepPredict")],
           [T("Check", "Controleer"), T("Quizzes, find-the-bug and put-in-order puzzles, answered on the page.", "Quizzen, zoek-de-fout- en zet-op-volgorde-puzzels, die je op de pagina beantwoordt.")],
           [T("Write", "Schrijf"), Course.t("stepWrite")],
@@ -99,7 +104,7 @@ window.Course = window.Course || {};
         el("h2", { text: T("More", "Meer") }),
         el("ul", { class: "py-list" },
           el("li", null, Course.rich(T("[Mixed practice](#/review): questions from every lesson, the topics you find hardest first.", "[Gemengd oefenen](#/review): vragen uit alle lessen, de onderwerpen die je het moeilijkst vindt eerst."))),
-          el("li", null, Course.rich(T("[Projects](#/projects): bigger programs that combine the lessons.", "[Projecten](#/projects): grotere programma's die de lessen combineren."))),
+          el("li", null, Course.rich(own("moreProjects") || T("[Projects](#/projects): bigger programs that combine the lessons.", "[Projecten](#/projects): grotere programma's die de lessen combineren."))),
           el("li", null, Course.rich(T("[Feedback and review](#/feedback): your overview, and where you save your progress file.", "[Feedback en herhaling](#/feedback): je overzicht, en de plek waar je je voortgangsbestand opslaat."))))));
   };
 

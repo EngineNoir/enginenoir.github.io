@@ -20,6 +20,7 @@ dutch/practice.html        personal project: practise de/het/die/dat/deze/dit (E
 pydeep/learn.html          personal project: "Python in depth", Python beyond the basics (English), see below
 rust/learn.html            personal project: "Rust in depth", a complete Rust course plus WebAssembly (English), see below
 aideep/learn.html          personal project: "AI in depth", agents, alignment and AI safety (English), see below
+electronics/learn.html     personal project: "Electronics in depth", circuits, microcontrollers and embedded design (English; learn_nl.html: Dutch), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
 css/site.css               look of the main site (home, videos, template)
@@ -46,13 +47,14 @@ css/shared/progress.css    their look (classes start with pg-)
 js/shared/cite.js          numbered citations ([@id] in a text) and the list of sources under a page
 css/shared/cite.css        their look (classes start with ct-)
 js/*/sources.js            the sources of one course (numbers, os, automata, sql, dutch, python,
-                           pydeep, rust, hardware), with the hook that turns [@id] into citations
+                           pydeep, rust, hardware, electronics), with the hook that turns [@id] into citations
 
 images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
                            (after changing favicon.svg, raise ?v=2 in the icon links so browsers reload it)
 tools/hash-flags.js        generates verifiers for new flags
 tools/pydeep-record.js     records the outputs of "Python in depth" with real Python, and checks its content
 tools/rust-record.js       records the outputs and compiler messages of "Rust in depth" with real Rust, and checks its content
+tools/electronics-record.js  compiles the sketches of "Electronics in depth", records what they print, and checks its content
 tools/nl-check.js          checks that the Dutch lessons of the personal projects match the English ones
 ```
 
@@ -240,6 +242,7 @@ in its part of the same store and file; see below):
 | Learn Python | `#/progress` | per lesson: exercises, puzzles, predictions and quiz answers that went wrong |
 | Python in depth | `#/feedback` | one per lesson; also misconceptions, reading versus writing code, extra exercises and projects that fit |
 | Rust in depth | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
+| Electronics in depth | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
 | AI in depth | `#/feedback` | one per chapter (its quiz), as How AI learns (the same engine, `js/ai/`) |
 
 ## Sources and citations
@@ -862,9 +865,57 @@ js/aideep/content/nl/*.js        the Dutch start page and chapters
 Each widget explains its model, and which of its numbers are made up for illustration, in the comment
 at the top of its file; the page says so too. A widget is `AI.widgets.<name>() → element`.
 
+## Electronics in depth
+
+`electronics/learn.html` is a personal project (listed under "Personal projects" on the home page;
+Dutch version `electronics/learn_nl.html`, see "Dutch versions of the personal projects" below): building circuits with Arduino, ESP32, Pico and other boards, and the theory
+behind them. 18 lessons in 5 parts:
+
+| Part | Lessons |
+| --- | --- |
+| Electricity and circuits | voltage, current, resistance and power; Kirchhoff, series, parallel and dividers; safety, tools and the workbench |
+| Components and power | resistors, capacitors and inductors; diodes, LEDs and transistors; supplies, regulators and batteries; schematics and datasheets |
+| Microcontrollers | choosing a board; digital pins and buttons; analog input and PWM; UART, I2C and SPI; sensors, motors, servos and LEDs |
+| Embedded design | `millis`, state machines and interrupts; memory, overflow and watchdogs; ESP32, Wi-Fi, FreeRTOS and security; low power |
+| From fault to finished | finding faults; soldering and PCB design |
+
+It uses the course engine of "Python in depth" (`js/course/`) with two extra kinds of blocks,
+`figure` (a schematic) and `lab` (sliders, read-outs and a drawing); progress is kept under
+`electronics`. Exercises are done on the learner's own workbench, so they have no test program. The
+site stays on low voltage on purpose: don't add projects that switch mains.
+
+```
+electronics/learn.html, learn_nl.html  the pages (frame only)
+css/electronics/electronics.css     schematics and labs (classes start with el-)
+js/electronics/course.js            the config of this course (Course.config)
+js/electronics/highlight.js         highlighter for Arduino C++ (EL.highlight)
+js/electronics/sources.js           the sources
+js/electronics/figures.js           the drawing kit (Course.schematic) and all schematics
+js/electronics/labs.js              the 10 labs: Ohm's law, divider, colour code, RC, LED resistor,
+                                    regulator heat, ADC, PWM, UART, battery life
+js/electronics/content/parts.js     the parts, and the misconceptions (tags) wrong answers point to
+js/electronics/content/part1–5.js   the lessons (what differs from other courses is at the top of part1.js)
+js/electronics/content/projects.js  the project ideas
+js/electronics/content/recorded.js  made by tools/electronics-record.js: what the sketches print
+js/electronics/content/nl/          the Dutch lessons, parts and projects
+```
+
+**Changing a lesson.** Edit it, then run
+
+```
+node tools/electronics-record.js
+```
+
+(needs Node.js and `g++`). It compiles every sketch against a small imitation of the Arduino core,
+records what examples and predictions print, and checks answers, tags, links, figures, labs and
+citations. It can't check wiring or timing on a real chip: try new sketches on a board too.
+
+The words in the schematics and labs are written as `T(en, nl)` in `figures.js` and `labs.js`; on the
+Dutch page their numbers get a decimal comma by themselves (`Course.schematic.local`).
+
 ## Dutch versions of the personal projects
 
-"Python in depth", "Rust in depth" and "AI in depth" each have a Dutch page next to the English one
+"Python in depth", "Rust in depth", "AI in depth" and "Electronics in depth" each have a Dutch page next to the English one
 (`<course>/learn_nl.html`, linked both ways in the menu and from the home page). The Dutch page loads
 the same engine and widgets, and its lessons or chapters from `js/<course>/content/nl/`. Each file
 there is a copy of the English file with only the prose translated: ids, code, answers, outputs,
@@ -887,5 +938,6 @@ node tools/nl-check.js
 
 It loads every file in `js/*/content/nl/` and its English original, and checks that they have the
 same structure, the same ids, code and answers (only links from `learn.html` to `learn_nl.html` may
-differ), and the same code spans, links and citations inside every text. It also lists English
+differ), and the same code spans, links and citations inside every text. A `solution` with
+`lang: "text"` (a calculation in words) is prose and is translated. It also lists English
 content files that have no Dutch version. It exits with code 1 if there are problems.
