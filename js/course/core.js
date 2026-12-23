@@ -1,6 +1,6 @@
 /*
  * core.js: shared helpers of the in-depth courses (personal projects, in English and Dutch):
- * "Python in depth" and "Rust in depth" use the same engine (js/course/) with their own content.
+ * "Python in depth", "Rust in depth" and "Electronics in depth" use the same engine (js/course/) with their own content.
  * The Dutch page (learn_nl.html, <html lang="nl">) loads the Dutch content files (content/nl/).
  *
  * The page loads the course's config first (js/<course>/course.js), which sets Course.config:

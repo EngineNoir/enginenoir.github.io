@@ -1,0 +1,58 @@
+/*
+ * electronics.css: schematics (js/electronics/figures.js) and labs (js/electronics/labs.js) of
+ * "Electronics in depth". Everything else comes from css/python/python.css and css/course/course.css.
+ * Classes start with "el-".
+ */
+
+/* ---------- drawings ---------- */
+.el-figure { margin: 1.5rem 0; padding: 1rem; background: var(--surface); border: 1px solid var(--line); }
+.el-figure figcaption { margin-top: 0.75rem; font-size: 0.95rem; color: var(--text-dim); }
+.el-scroll { overflow-x: auto; }
+.el-svg { display: block; max-width: 100%; min-width: 20rem; height: auto; margin: 0 auto; }
+.el-line { fill: none; stroke: var(--text); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.el-line.el-thick { stroke-width: 5; stroke-linecap: butt; }
+.el-dot { fill: var(--text); stroke: none; }
+.el-box { fill: var(--bg); stroke: var(--line-strong); stroke-width: 1.5; }
+.el-label { fill: var(--text); font: 600 14px var(--font-body); }
+.el-value { fill: var(--text-dim); font: 13px var(--font-body); }
+.el-faded { opacity: 0.6; }
+.el-axis { fill: none; stroke: var(--line-strong); stroke-width: 1.5; }
+.el-grid { fill: none; stroke: var(--line); stroke-width: 1; }
+.el-signal { fill: none; stroke: var(--py-info); stroke-width: 2; stroke-linejoin: round; }
+.el-cross { fill: none; stroke: var(--text-dim); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.el-marker { fill: var(--py-info); stroke: var(--surface); stroke-width: 2; }
+.el-hole { fill: var(--text-dim); }
+.el-link { fill: none; stroke: var(--accent); stroke-width: 3; opacity: 0.8; }
+.el-link.is-plus { stroke: var(--py-bad); }
+.el-link.is-gnd { stroke: var(--py-info); }
+
+/* the resistor of the colour code lab: these are the real band colours */
+.el-resistor { fill: #d9c7a0; }
+.el-band-black { fill: #111; }
+.el-band-brown { fill: #7a4419; }
+.el-band-red { fill: #cc1f1f; }
+.el-band-orange { fill: #f07d14; }
+.el-band-yellow { fill: #f2d21b; }
+.el-band-green { fill: #2d8a3e; }
+.el-band-blue { fill: #1f55c4; }
+.el-band-violet { fill: #8438a8; }
+.el-band-grey { fill: #808080; }
+.el-band-white { fill: #fafafa; }
+.el-band-gold { fill: #a8801c; }
+.el-band-silver { fill: #b4b8be; }
+
+/* ---------- labs ---------- */
+.el-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 0.9rem 1.5rem; margin: 1rem 0; }
+.el-control { display: grid; grid-template-columns: 1fr auto; gap: 0.3rem 0.75rem; align-content: start; font-size: 0.95rem; }
+.el-control input, .el-control select { grid-column: 1 / -1; width: 100%; }
+.el-control input { accent-color: var(--accent); }
+.el-control select { padding: 0.45rem 0.5rem; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); }
+.el-output { font: 600 0.9rem var(--py-mono); }
+.el-outs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: 0.6rem; margin: 1rem 0 0.75rem; }
+.el-outs > div { padding: 0.6rem 0.75rem; background: var(--bg); border-left: 3px solid var(--line-strong); }
+.el-outs > .is-good { border-left-color: var(--py-good); }
+.el-outs > .is-bad { border-left-color: var(--py-bad); }
+.el-outs dt { font-size: 0.85rem; color: var(--text-dim); }
+.el-outs dd { margin: 0.15rem 0 0; font: 600 1rem var(--py-mono); overflow-wrap: anywhere; }
+.el-advice { min-height: 3em; margin: 0 0 0.75rem; }
+.el-advice.is-bad { color: var(--py-bad); }

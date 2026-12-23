@@ -71,7 +71,9 @@ function compare(en, nl, where, prose, problems) {
   // A block's own id names it in the messages, so problems are easy to find.
   for (const key of Object.keys(en)) {
     const name = en.id ? `${where}{${en.id}}.${key}` : `${where}.${key}`;
-    compare(en[key], nl[key], name, prose || PROSE.has(key), problems);
+    // a solution in plain text (a calculation in words, not code) is translated too
+    const words = key === "solution" && en.lang === "text";
+    compare(en[key], nl[key], name, prose || words || PROSE.has(key), problems);
   }
 }
 
