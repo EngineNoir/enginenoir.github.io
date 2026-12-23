@@ -21,11 +21,11 @@ Course.lessons.push({
       ["ESP32 (classic)", "2 × Xtensa, 240 MHz", "3.3 V", "520 KB", "Wi-Fi, Bluetooth classic and LE", "connected projects of all kinds [@esp32ds]"],
       ["ESP32-S3", "2 × Xtensa, 240 MHz", "3.3 V", "512 KB", "Wi-Fi, BLE", "displays, cameras, USB devices"],
       ["ESP32-C3 / C6", "RISC-V, 160 MHz", "3.3 V", "400 / 512 KB", "Wi-Fi, BLE; C6 also Zigbee and Thread", "small, cheap, battery nodes"],
-      ["Raspberry Pi Pico 2 (W)", "RP2350, 2 cores, 150 MHz", "3.3 V", "520 KB", "W: Wi-Fi, BLE", "exact timing (PIO), MicroPython [@pico2]"],
+      ["Raspberry Pi Pico 2 (W)", "RP2350, 2 cores, 150 MHz", "3.3 V", "520 KB", "W: Wi-Fi, Bluetooth classic and LE", "exact timing (PIO), MicroPython [@pico2]"],
       ["STM32 Nucleo", "Arm Cortex-M, many types", "3.3 V", "varies", "–", "learning professional tools, built-in debugger"],
       ["BBC micro:bit V2", "nRF52833, 64 MHz", "3.3 V", "128 KB", "BLE", "classrooms; sensors on board [@microbit]"],
     ] },
-    { t: "p", text: "Espressif has many more ESP32 types, and the differences matter: the ESP32-S2 has no Bluetooth, the H2 no Wi-Fi, and only the classic ESP32 of this table has Bluetooth *classic*, which you need for audio [@espproducts]. Check the exact type before you order." },
+    { t: "p", text: "Espressif has many more ESP32 types, and the differences matter: the ESP32-S2 has no Bluetooth, the H2 no Wi-Fi, and of the Espressif chips in this table only the classic ESP32 has Bluetooth *classic*, which you need for ordinary Bluetooth audio [@espproducts]. The radio of the Pico W boards has it too [@picobt]. Check the exact type before you order." },
     { t: "note", kind: "tip", title: "Which one should I buy?", text: "To learn the basics: an **Arduino UNO** or a **Pico**. As soon as you want Wi-Fi: an **ESP32** board with USB-C from a known brand. Buy two: when something fails, swapping boards tells you quickly whether it's the board or your circuit." },
     { t: "h", id: "limits", text: "What a pin can take" },
     { t: "table", head: ["", "UNO R3", "UNO R4", "ESP32", "Pico"], rows: [["Logic level", "5 V", "5 V", "3.3 V", "3.3 V"], ["Sensible current per pin", "up to 20 mA", "**up to 8 mA**", "up to about 20 mA", "4 mA by default, 12 mA at most"], ["Remember", "200 mA for the whole chip", "far less than an R3", "5 V on a pin can destroy it", "5 V on a pin can destroy it (Pico 1)"]] },
@@ -242,7 +242,7 @@ Course.lessons.push({
   ideas: ["Read a potentiometer and draw the value as a bar of `#` characters in the serial monitor.", "Make a night light: the darker it is, the brighter the LED. Which readings are *dark* and *light* in your room?", "Compare your ADC with a multimeter at ten voltages and put the errors in a table."],
   blocks: [
     { t: "h", id: "adc", text: "From voltage to number" },
-    { t: "p", text: "An ADC with n bits divides the range from 0 V to its **reference voltage** into 2ⁿ steps. The UNO R3 has 10 bits, so 1024 steps of 5 V / 1024 = 4.9 mV. The ESP32 and the Pico have 12 bits [@analogread]." },
+    { t: "p", text: "An ADC with n bits divides the range from 0 V to its **reference voltage** into 2ⁿ steps. The UNO R3 has 10 bits, so 1024 steps of 5 V / 1024 = 4.9 mV. The ADCs of the ESP32 and the Pico have 12 bits. But look at what `analogRead` returns: an ESP32 gives 12 bits [@esp32adc], while an UNO R4 and a Pico start at 10 bits, to stay compatible, until you call `analogReadResolution(12)` [@analogread]." },
     { t: "lab", id: "lab-adc", lab: "adc", title: "An analog input", tryThis: ["Put 1.65 V on a 5 V input and on a 3.3 V input. Why do the readings differ?", "Go above the reference voltage."] },
     { t: "code", id: "ex-read", title: "Reading a potentiometer in volts", run: false, code: `const uint8_t POT = A0;
 const float VREF = 5.0;         // measure your real supply voltage
@@ -455,7 +455,7 @@ Course.lessons.push({
     { t: "p", text: "Every motor takes the most current when it stands still: the **stall current**, often five to ten times the normal current. Choose the supply and the driver for that." },
     { t: "h", id: "hbridge", text: "Forwards and backwards" },
     { t: "figure", fig: "hbridge", caption: "S1 and S4 closed: the current goes through the motor from left to right. S2 and S3 closed: the other way. S1 and S3 together: a short circuit." },
-    { t: "p", text: "Don't build an H-bridge from loose transistors. A driver chip prevents the short circuit and has the flyback diodes built in. Good ones are the TB6612 and DRV8833. The well-known L298N is old and loses about 2 V, so a 6 V motor only gets 4 V, and the chip gets hot." },
+    { t: "p", text: "Don't build an H-bridge from loose transistors. A modern driver chip prevents the short circuit and has the flyback diodes built in. Good ones are the TB6612 and DRV8833. Both have a standby pin (STBY or SLEEP) that must be HIGH, or the motor never moves. The well-known L298N is old, needs external diodes (most modules have them) and loses about 2 V, so a 6 V motor only gets 4 V, and the chip gets hot." },
     { t: "code", id: "ex-motor", title: "One motor on a TB6612 or similar driver", run: false, code: `const uint8_t IN1 = 7, IN2 = 8, PWM_PIN = 9;
 
 /* speed from -255 (full reverse) to 255 (full forward) */
@@ -479,7 +479,7 @@ void loop() {
   motor(0);    delay(500);
 }` },
     { t: "h", id: "servo", text: "Servos and relays" },
-    { t: "p", text: "A servo gets a pulse 50 times per second. The width sets the angle: about 1 ms for one end and 2 ms for the other. The library does this for you. Feed a servo from the 5 V **supply**, with 470 µF next to it, and never from the 3.3 V pin." },
+    { t: "p", text: "A servo gets a pulse 50 times per second. The width sets the angle: about 1 ms for one end and 2 ms for the other, though many servos need a wider range for their full angle. The library does this for you. Feed a servo from the 5 V **supply**, with 470 µF next to it, and never from the 3.3 V pin." },
     { t: "p", text: "A relay is a switch moved by a coil: electrically separated from your circuit, but slow, audible and power-hungry. For low-voltage DC a MOSFET is nearly always better. For mains, see [the rules in lesson 3](#/lesson/safety/danger)." },
     { t: "h", id: "neopixel", text: "Addressable LEDs" },
     { t: "p", text: "In a WS2812B strip (*NeoPixel*) each LED has its own chip. One data wire controls hundreds of them. Four rules prevent most trouble [@neopixel]:" },
@@ -488,7 +488,7 @@ void loop() {
     { t: "quiz", id: "q-actuators", questions: [
       { q: "Your robot restarts whenever the motors start. What helps?", options: ["A longer `delay` in `setup`", "A separate supply (or regulator) for the logic, large capacitors, and a shared ground", "Faster PWM"], answer: 1, tag: "brownout", explain: "The starting current makes the shared supply dip. Separate the two, but keep the grounds connected." },
       { q: "You need a curtain to stop at exactly the same place every day. Which motor is the simplest choice?", options: ["DC motor with a fixed time", "Stepper with an end switch", "Hobby servo"], answer: 1, tag: "motor-choice", explain: "A stepper counts steps and the end switch gives it a zero point after switching on. The speed of a DC motor depends on load and voltage." },
-      { q: "A driver drops 2 V, and the motor takes 1 A from 6 V. How much heat is in the driver?", options: ["2 W", "4 W", "6 W"], answer: 0, tag: "power", explain: "P = 2 V × 1 A = 2 W: a third of the energy. A MOSFET driver loses a tenth of that." },
+      { q: "A driver drops 2 V, and the motor takes 1 A from 6 V. How much heat is in the driver?", options: ["2 W", "4 W", "6 W"], answer: 0, tag: "power", explain: "P = 2 V × 1 A = 2 W: a third of the energy. A TB6612 has about 0.5 Ω of resistance, so it loses 0.5 W: a quarter of that." },
       { q: "A sensor shows 21.37 °C and has an accuracy of ±0.5 °C. What do you know?", options: ["It is 21.37 °C", "It is somewhere between about 20.9 and 21.9 °C", "Nothing"], answer: 1, tag: "accuracy", explain: "The decimals are resolution, not accuracy. They are useful for seeing small **changes**." },
     ] },
     { t: "exercise", id: "ex-fan", title: "A fan that knows the temperature", task: ["Design and build a fan (5 or 12 V, DC) that starts at 26 °C, runs at full speed at 32 °C and is proportional in between. It should stop only under 25 °C. Use a temperature sensor and a MOSFET.", "Write the function that turns a temperature into a PWM value first, and test it with made-up temperatures in the serial monitor."], starter: `/* temperature in °C → PWM value from 0 to 255 */

@@ -21,11 +21,11 @@ Course.lessons.push({
       ["ESP32 (klassiek)", "2 × Xtensa, 240 MHz", "3,3 V", "520 KB", "wifi, Bluetooth Classic en LE", "verbonden projecten in alle soorten [@esp32ds]"],
       ["ESP32-S3", "2 × Xtensa, 240 MHz", "3,3 V", "512 KB", "wifi, BLE", "schermen, camera's, USB-apparaten"],
       ["ESP32-C3 / C6", "RISC-V, 160 MHz", "3,3 V", "400 / 512 KB", "wifi, BLE; C6 ook Zigbee en Thread", "klein, goedkoop, sensoren op batterijen"],
-      ["Raspberry Pi Pico 2 (W)", "RP2350, 2 kernen, 150 MHz", "3,3 V", "520 KB", "W: wifi, BLE", "exacte timing (PIO), MicroPython [@pico2]"],
+      ["Raspberry Pi Pico 2 (W)", "RP2350, 2 kernen, 150 MHz", "3,3 V", "520 KB", "W: wifi, Bluetooth Classic en LE", "exacte timing (PIO), MicroPython [@pico2]"],
       ["STM32 Nucleo", "Arm Cortex-M, veel types", "3,3 V", "verschilt", "–", "professioneel gereedschap leren, ingebouwde debugger"],
       ["BBC micro:bit V2", "nRF52833, 64 MHz", "3,3 V", "128 KB", "BLE", "in de klas; sensoren op het bord [@microbit]"],
     ] },
-    { t: "p", text: "Espressif heeft nog veel meer ESP32-types, en de verschillen doen ertoe: de ESP32-S2 heeft geen Bluetooth, de H2 geen wifi, en van deze tabel heeft alleen de klassieke ESP32 Bluetooth *Classic*, dat je nodig hebt voor audio [@espproducts]. Controleer het precieze type voordat je bestelt." },
+    { t: "p", text: "Espressif heeft nog veel meer ESP32-types, en de verschillen doen ertoe: de ESP32-S2 heeft geen Bluetooth, de H2 geen wifi, en van de Espressif-chips in deze tabel heeft alleen de klassieke ESP32 Bluetooth *Classic*, dat je nodig hebt voor gewone Bluetooth-audio [@espproducts]. De radio van de Pico W-borden heeft het ook [@picobt]. Controleer het precieze type voordat je bestelt." },
     { t: "note", kind: "tip", title: "Welke moet ik kopen?", text: "Om de basis te leren: een **Arduino UNO** of een **Pico**. Zodra je wifi wilt: een **ESP32**-bord met USB-C van een bekend merk. Koop er twee: als iets niet werkt, weet je door van bord te wisselen snel of het aan het bord ligt of aan je schakeling." },
     { t: "h", id: "limits", text: "Wat een pin aankan" },
     { t: "table", head: ["", "UNO R3", "UNO R4", "ESP32", "Pico"], rows: [["Logisch niveau", "5 V", "5 V", "3,3 V", "3,3 V"], ["Verstandige stroom per pin", "tot 20 mA", "**tot 8 mA**", "tot ongeveer 20 mA", "standaard 4 mA, hoogstens 12 mA"], ["Onthoud", "200 mA voor de hele chip", "veel minder dan een R3", "5 V op een pin kan hem kapotmaken", "5 V op een pin kan hem kapotmaken (Pico 1)"]] },
@@ -242,7 +242,7 @@ Course.lessons.push({
   ideas: ["Lees een potmeter uit en teken de waarde als een balk van `#`-tekens in de seriële monitor.", "Maak een nachtlampje: hoe donkerder het is, hoe feller de led. Welke waarden zijn *donker* en *licht* in jouw kamer?", "Vergelijk je ADC met een multimeter bij tien spanningen en zet de fouten in een tabel."],
   blocks: [
     { t: "h", id: "adc", text: "Van spanning naar getal" },
-    { t: "p", text: "Een ADC met n bits verdeelt het bereik van 0 V tot zijn **referentiespanning** in 2ⁿ stappen. De UNO R3 heeft 10 bits, dus 1024 stappen van 5 V / 1024 = 4,9 mV. De ESP32 en de Pico hebben 12 bits [@analogread]." },
+    { t: "p", text: "Een ADC met n bits verdeelt het bereik van 0 V tot zijn **referentiespanning** in 2ⁿ stappen. De UNO R3 heeft 10 bits, dus 1024 stappen van 5 V / 1024 = 4,9 mV. De ADC's van de ESP32 en de Pico hebben 12 bits. Maar kijk wat `analogRead` teruggeeft: een ESP32 geeft 12 bits [@esp32adc], terwijl een UNO R4 en een Pico beginnen met 10 bits, om compatibel te blijven, tot je `analogReadResolution(12)` aanroept [@analogread]." },
     { t: "lab", id: "lab-adc", lab: "adc", title: "Een analoge ingang", tryThis: ["Zet 1,65 V op een ingang van 5 V en op een van 3,3 V. Waarom verschillen de waarden?", "Ga boven de referentiespanning."] },
     { t: "code", id: "ex-read", title: "Een potmeter uitlezen in volt", run: false, code: `const uint8_t POT = A0;
 const float VREF = 5.0;         // measure your real supply voltage
@@ -455,7 +455,7 @@ Course.lessons.push({
     { t: "p", text: "Elke motor neemt de meeste stroom als hij stilstaat: de **blokkeerstroom**, vaak vijf tot tien keer de normale stroom. Kies de voeding en de driver daarop." },
     { t: "h", id: "hbridge", text: "Vooruit en achteruit" },
     { t: "figure", fig: "hbridge", caption: "S1 en S4 gesloten: de stroom gaat van links naar rechts door de motor. S2 en S3 gesloten: de andere kant op. S1 en S3 tegelijk: een kortsluiting." },
-    { t: "p", text: "Bouw geen H-brug van losse transistors. Een driverchip voorkomt de kortsluiting en heeft de blusdiodes ingebouwd. Goede zijn de TB6612 en DRV8833. De bekende L298N is oud en verliest ongeveer 2 V, dus een motor van 6 V krijgt maar 4 V, en de chip wordt heet." },
+    { t: "p", text: "Bouw geen H-brug van losse transistors. Een moderne driverchip voorkomt de kortsluiting en heeft de blusdiodes ingebouwd. Goede zijn de TB6612 en DRV8833. Beide hebben een stand-bypin (STBY of SLEEP) die HIGH moet zijn, anders beweegt de motor nooit. De bekende L298N is oud, heeft externe diodes nodig (de meeste modules hebben ze) en verliest ongeveer 2 V, dus een motor van 6 V krijgt maar 4 V, en de chip wordt heet." },
     { t: "code", id: "ex-motor", title: "Eén motor aan een TB6612 of vergelijkbare driver", run: false, code: `const uint8_t IN1 = 7, IN2 = 8, PWM_PIN = 9;
 
 /* speed from -255 (full reverse) to 255 (full forward) */
@@ -479,7 +479,7 @@ void loop() {
   motor(0);    delay(500);
 }` },
     { t: "h", id: "servo", text: "Servo's en relais" },
-    { t: "p", text: "Een servo krijgt 50 keer per seconde een puls. De breedte bepaalt de hoek: ongeveer 1 ms voor het ene uiterste en 2 ms voor het andere. De bibliotheek doet dit voor je. Voed een servo uit de **voeding** van 5 V, met 470 µF ernaast, en nooit uit de 3,3 V-pin." },
+    { t: "p", text: "Een servo krijgt 50 keer per seconde een puls. De breedte bepaalt de hoek: ongeveer 1 ms voor het ene uiterste en 2 ms voor het andere, al hebben veel servo's een groter bereik nodig voor hun volle hoek. De bibliotheek doet dit voor je. Voed een servo uit de **voeding** van 5 V, met 470 µF ernaast, en nooit uit de 3,3 V-pin." },
     { t: "p", text: "Een relais is een schakelaar die door een spoel wordt bewogen: elektrisch gescheiden van je schakeling, maar traag, hoorbaar en een grote verbruiker. Voor lage gelijkspanning is een MOSFET bijna altijd beter. Voor netspanning: zie [de regels in les 3](#/lesson/safety/danger)." },
     { t: "h", id: "neopixel", text: "Adresseerbare leds" },
     { t: "p", text: "In een WS2812B-strip (*NeoPixel*) heeft elke led zijn eigen chip. Eén datadraad stuurt er honderden aan. Vier regels voorkomen de meeste ellende [@neopixel]:" },
@@ -488,7 +488,7 @@ void loop() {
     { t: "quiz", id: "q-actuators", questions: [
       { q: "Je robot herstart telkens als de motoren starten. Wat helpt?", options: ["Een langere `delay` in `setup`", "Een aparte voeding (of regelaar) voor de logica, grote condensatoren, en een gedeelde massa", "Snellere PWM"], answer: 1, tag: "brownout", explain: "De startstroom laat de gedeelde voeding inzakken. Scheid de twee, maar houd de massa's verbonden." },
       { q: "Een gordijn moet elke dag op precies dezelfde plek stoppen. Welke motor is de eenvoudigste keuze?", options: ["DC-motor met een vaste tijd", "Stappenmotor met een eindschakelaar", "Modelbouwservo"], answer: 1, tag: "motor-choice", explain: "Een stappenmotor telt stappen en de eindschakelaar geeft hem na het aanzetten een nulpunt. De snelheid van een DC-motor hangt af van belasting en spanning." },
-      { q: "Een driver verliest 2 V, en de motor neemt 1 A van 6 V. Hoeveel warmte zit er in de driver?", options: ["2 W", "4 W", "6 W"], answer: 0, tag: "power", explain: "P = 2 V × 1 A = 2 W: een derde van de energie. Een MOSFET-driver verliest daar een tiende van." },
+      { q: "Een driver verliest 2 V, en de motor neemt 1 A van 6 V. Hoeveel warmte zit er in de driver?", options: ["2 W", "4 W", "6 W"], answer: 0, tag: "power", explain: "P = 2 V × 1 A = 2 W: een derde van de energie. Een TB6612 heeft ongeveer 0,5 Ω weerstand en verliest dus 0,5 W: een kwart daarvan." },
       { q: "Een sensor toont 21,37 °C en heeft een nauwkeurigheid van ±0,5 °C. Wat weet je?", options: ["Het is 21,37 °C", "Het is ergens tussen ongeveer 20,9 en 21,9 °C", "Niets"], answer: 1, tag: "accuracy", explain: "De decimalen zijn resolutie, geen nauwkeurigheid. Ze zijn nuttig om kleine **veranderingen** te zien." },
     ] },
     { t: "exercise", id: "ex-fan", title: "Een ventilator die de temperatuur kent", task: ["Ontwerp en bouw een ventilator (5 of 12 V, DC) die start bij 26 °C, bij 32 °C op volle snelheid draait en daartussen evenredig is. Hij mag pas onder 25 °C stoppen. Gebruik een temperatuursensor en een MOSFET.", "Schrijf eerst de functie die van een temperatuur een PWM-waarde maakt, en test die met verzonnen temperaturen in de seriële monitor."], starter: `/* temperature in °C → PWM value from 0 to 255 */
