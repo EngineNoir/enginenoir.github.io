@@ -6,7 +6,7 @@ The repository for a personal blog, plus a small web CTF for students (English +
 
 ```
 .nojekyll                  tells GitHub Pages to publish every file as it is (no Jekyll)
-index.html                 home page
+index(_nl).html            home page (English / Dutch; change both): a selection screen, and the sections it opens (#projects, #personal, #links)
 misc/videos.html           video recommendations
 content/content_template.html   template for new pages on the main site
 hardware/simulator(_nl).html     hardware simulator (English / Dutch), see "Hardware simulator" below
@@ -43,6 +43,7 @@ js/ctf/hud.js              "x/13 flags" counter in the top bar of challenge page
 js/ctf/devtools-demo.js    animated "where do I find it?" clips with browser toggle
 js/ctf/challenges/*.js     the (deliberately obfuscated) challenge scripts
 
+js/home/sections.js        home page: shows the section named in the address, hides the others
 js/shared/progress.js      progress of all courses: in the browser's localStorage, and one hashed .txt file
 js/shared/review.js        the feedback page and progress bar of the courses
 css/shared/progress.css    their look (classes start with pg-)
