@@ -1,0 +1,101 @@
+/*
+ * encryption.css: the labs of "Encryption" (js/encryption/labs.js). Everything else comes from
+ * css/python/python.css, css/course/course.css and the lab styles in css/electronics/electronics.css.
+ * Classes start with "cy-". Yellow is the letter in use; blue is the result.
+ */
+.cy-wide { grid-column: 1 / -1; }
+.cy-text { grid-column: 1 / -1; width: 100%; padding: 0.45rem 0.6rem; font: 0.95rem var(--py-mono); color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); resize: vertical; }
+.cy-text:focus { border-color: var(--accent); outline: 1px solid var(--accent); }
+.cy-view { margin: 1rem 0; }
+.cy-mono { font-family: var(--py-mono); white-space: pre; }
+.cy-result { display: block; margin: 0 0 0.75rem; padding: 0.6rem 0.75rem; font: 600 1rem/1.5 var(--py-mono); color: var(--py-info); background: var(--bg); border-left: 3px solid var(--py-info); overflow-wrap: anywhere; white-space: pre-wrap; }
+.cy-low { color: var(--py-info); }
+.cy-explain { min-height: 3.3em; margin: 0.5rem 0; }
+.el-lab .el-outs:empty, .el-lab .el-advice:empty { display: none; }
+.el-lab sup { font-size: 0.7em; line-height: 0; }
+.cy-svg { display: block; width: 100%; height: auto; }
+
+/* Caesar: two alphabets */
+.cy-alphabet { display: grid; grid-template-columns: repeat(auto-fit, minmax(1.7rem, 1fr)); gap: 2px; margin-bottom: 0.75rem; }
+.cy-alphabet > span { display: grid; justify-items: center; font: 0.95rem/1.4 var(--py-mono); background: var(--bg); border: 1px solid var(--line); }
+.cy-alphabet > .is-now { border-color: var(--accent); background: rgba(227, 193, 73, 0.2); }
+
+/* lists of attempts */
+.cy-tries { margin: 0 0 0.75rem; padding: 0; list-style: none; max-height: 24rem; overflow: auto; background: var(--bg); border: 1px solid var(--line); }
+.cy-tries li { display: flex; gap: 0.75rem; padding: 0.15rem 0.6rem; font-size: 0.95rem; border-left: 3px solid transparent; overflow-wrap: anywhere; }
+.cy-tries .cy-mono:first-child { color: var(--text-dim); }
+.cy-tries .is-best { border-left-color: var(--accent); background: rgba(227, 193, 73, 0.12); }
+
+/* a message letter by letter */
+.cy-strip { display: flex; gap: 3px; overflow-x: auto; padding: 3px 3px 0.5rem; margin-bottom: 0.4rem; }
+.cy-letter { flex: none; display: grid; justify-items: center; min-width: 2.1rem; padding: 0.2rem 0.3rem; font: 0.95rem/1.4 var(--py-mono); color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); cursor: pointer; }
+.cy-letter:hover { border-color: var(--accent); }
+.cy-letter[aria-pressed="true"] { border-color: var(--accent); background: rgba(227, 193, 73, 0.2); }
+.cy-letter:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.cy-mid { color: var(--text-dim); }
+
+/* the Vigenère table */
+.cy-tabula { overflow-x: auto; border: 1px solid var(--line); background: var(--bg); }
+.cy-tabula table { width: 100%; min-width: 34rem; border-collapse: collapse; font: 0.8rem/1.5 var(--py-mono); text-align: center; }
+.cy-tabula th, .cy-tabula td { padding: 0; font-weight: 400; color: var(--text-dim); transition: background-color 0.12s; }
+.cy-tabula th { color: var(--text); font-weight: 600; background: var(--surface); }
+.cy-tabula tbody th { position: sticky; left: 0; width: 1.6rem; }
+.cy-tabula .is-on > td, .cy-tabula .is-col { color: var(--text); background: rgba(227, 193, 73, 0.18); }
+.cy-tabula th.is-on, .cy-tabula tr.is-on > th { color: var(--bg); background: var(--accent); }
+.cy-tabula .is-on > td.is-cell { color: var(--bg); font-weight: 600; background: var(--py-info); outline: 2px solid var(--text); outline-offset: -1px; }
+
+/* Vernam: one byte */
+.cy-bits { display: grid; grid-template-columns: minmax(6rem, auto) repeat(8, minmax(1.4rem, 2.4rem)); gap: 4px; align-items: center; margin-top: 0.75rem; font-size: 0.92rem; }
+.cy-bits > :not(:nth-child(9n + 1)) { display: grid; place-items: center; min-height: 2rem; padding: 0; font: 1rem var(--py-mono); color: var(--text-dim); background: var(--bg); border: 1px solid var(--line); }
+.cy-bits > button { border-color: var(--line-strong); cursor: pointer; }
+.cy-bits > button:hover, .cy-bits > button:focus-visible { border-color: var(--accent); }
+.cy-bits > .is-one:not(:nth-child(9n + 1)) { color: var(--text); background: rgba(227, 193, 73, 0.25); }
+.cy-pictures { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 0.75rem; }
+.cy-picture { margin: 0; }
+.cy-picture canvas { display: block; width: 100%; image-rendering: pixelated; border: 1px solid var(--line-strong); }
+.cy-picture figcaption { margin-top: 0.3rem; font-size: 0.85rem; color: var(--text-dim); }
+
+/* Enigma */
+.cy-grid { width: 100%; margin: 1rem 0; border-collapse: collapse; font-size: 0.92rem; table-layout: fixed; }
+.cy-grid th { padding: 0.2rem 0.4rem 0.2rem 0; text-align: left; font-weight: 600; }
+.cy-grid td { padding: 0.2rem 0.3rem 0.2rem 0; }
+.cy-grid select { width: 100%; padding: 0.4rem 0.2rem; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); }
+.cy-windows { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; margin-bottom: 0.75rem; text-align: center; }
+.cy-windows > div { display: grid; padding: 0.4rem; font-size: 0.82rem; color: var(--text-dim); background: var(--bg); border: 1px solid var(--line-strong); }
+.cy-windows strong { font: 600 2rem/1.2 var(--py-mono); color: var(--text); }
+.cy-windows .is-moved { border-color: var(--accent); }
+.cy-windows .is-moved strong { color: var(--accent); }
+.cy-keyboard { display: grid; gap: 5px; margin-bottom: 0.75rem; }
+.cy-keyboard > div { display: flex; justify-content: center; gap: 5px; }
+.cy-keyboard button { flex: 0 1 2.4rem; aspect-ratio: 1; min-width: 0; padding: 0; font: 600 0.95rem var(--py-mono); color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); border-radius: 50%; cursor: pointer; }
+.cy-keyboard button:hover { border-color: var(--accent); }
+.cy-keyboard button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cy-keyboard .is-key { border: 2px solid var(--accent); color: var(--accent); }
+.cy-keyboard .is-lamp { color: var(--bg); background: var(--py-info); border-color: var(--py-info); }
+.cy-wiring { margin-top: 0.75rem; border: 1px solid var(--line); }
+.cy-wiring .cy-svg { min-width: 38rem; }
+.cy-wire { fill: none; stroke: var(--line-strong); stroke-width: 0.8; }
+.cy-go, .cy-back { fill: none; stroke-width: 3; stroke-linecap: round; }
+.cy-go { stroke: var(--accent); }
+.cy-back { stroke: var(--py-info); stroke-dasharray: 7 5; }
+.cy-tiny { paint-order: stroke; stroke: var(--surface); stroke-width: 3px; font: 10px var(--py-mono); fill: var(--text-dim); }
+.cy-tiny.is-key { font-weight: 600; font-size: 14px; fill: var(--accent); }
+.cy-tiny.is-lamp { font-weight: 600; font-size: 14px; fill: var(--py-info); }
+.cy-route { margin: 0.6rem 0 0; font-size: 0.95rem; }
+
+/* keys */
+.cy-people { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.75rem; }
+.cy-people > div { padding: 0.75rem 1rem; background: var(--bg); border: 1px solid var(--line-strong); border-top: 3px solid var(--py-bad); }
+.cy-people > .is-public { border-top-color: var(--py-good); }
+.cy-people h4 { margin: 0 0 0.4rem; font: 600 1rem var(--font-display); }
+.cy-people p { margin: 0 0 0.25rem; font-size: 0.95rem; }
+
+/* hashes */
+.cy-hash { font-size: 0.92rem; }
+.cy-hash mark { color: var(--accent); background: none; }
+.cy-same { fill: var(--line); }
+.cy-changed { fill: var(--accent); }
+@media (max-width: 480px) { .cy-table th, .cy-table td { padding: 0.45rem 0.4rem; } }
+.cy-table .is-same td { background: rgba(240, 140, 132, 0.12); }
+
+@media (prefers-reduced-motion: reduce) { .cy-tabula th, .cy-tabula td { transition: none; } }

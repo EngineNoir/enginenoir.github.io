@@ -75,7 +75,7 @@ window.Course = window.Course || {};
     const next = Course.lessons.find((l) => status[l.id].status === "new") || Course.lessons[0];
     Course.fill(view,
       el("header", { class: "py-home-intro" },
-        el("p", { class: "label", text: T("Personal project", "Persoonlijk project") }),
+        el("p", { class: "label", text: own("label") || T("Personal project", "Persoonlijk project") }),
         el("h1", { tabindex: "-1", text: Course.config.title }),
         el("p", { class: "py-lead" }, Course.rich(Course.t("homeLead"))),
         [].concat(Course.t("homeIntro")).map((x) => el("p", null, Course.rich(x))),
@@ -84,13 +84,14 @@ window.Course = window.Course || {};
           el("a", { class: "btn btn-outline", href: "#/feedback", text: T("Feedback and review", "Feedback en herhaling") }))),
       el("section", { class: "py-how" },
         el("h2", { text: T("How each lesson works", "Hoe elke les werkt") }),
-        el("ol", { class: "py-steps" }, [
+        el("ol", { class: "py-steps" }, (own("steps") || [
           [T("Read", "Lees"), own("stepRead") || T("Short explanations with examples and what they print.", "Korte uitleg met voorbeelden en wat ze printen.")],
           [T("Predict", "Voorspel"), Course.t("stepPredict")],
           [T("Check", "Controleer"), T("Quizzes, find-the-bug and put-in-order puzzles, answered on the page.", "Quizzen, zoek-de-fout- en zet-op-volgorde-puzzels, die je op de pagina beantwoordt.")],
           [T("Write", "Schrijf"), Course.t("stepWrite")],
           [T("Review", "Herhaal"), T("The feedback page shows what is going well, what to practise, and exercise and project ideas that fit.", "De feedbackpagina laat zien wat goed gaat, wat je moet oefenen, en opgaven en projectideeën die daarbij passen.")],
-        ].map(([title, text], i) => el("li", { class: "py-step" }, el("span", { class: "py-step-n", text: String(i + 1) }), el("strong", { text: title }), el("span", { text: text }))))),
+        ])
+          .map(([title, text], i) => el("li", { class: "py-step" }, el("span", { class: "py-step-n", text: String(i + 1) }), el("strong", { text: title }), el("span", { text: text }))))),
       Course.parts.map((part) => el("section", { class: "py-level" },
         el("h2", { text: part.title }),
         part.text ? el("p", { class: "py-muted" }, Course.rich(part.text)) : null,

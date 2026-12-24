@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Content-Security-Policy: everything is calculated in the browser. Scripts only come from this
+      site, and nothing is loaded from other sites except the fonts; no connections, no plugins.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Encryption · EngineNoir</title>
+    <meta name="description" content="Learn how encryption works with interactive labs: Caesar, Vigenère with a live table, the one-time pad, a working Enigma, public and private keys, hashing and salting. With quizzes, exercises and sources." />
+    <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../css/python/python.css" />
+    <link rel="stylesheet" href="../css/shared/progress.css" />
+    <link rel="stylesheet" href="../css/course/course.css" />
+    <link rel="stylesheet" href="../css/electronics/electronics.css" />
+    <link rel="stylesheet" href="../css/encryption/encryption.css" />
+    <link rel="stylesheet" href="../css/shared/cite.css" />
+  </head>
+
+  <!--
+    Encryption (en). The other language: learn_nl.html. This page only holds the frame. Everything
+    inside #course-view is drawn by js/course/app.js from the lessons in js/encryption/content/.
+    See README.md, "Encryption".
+  -->
+  <body>
+    <a class="skip-link" href="#course-view">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">EngineNoir</a>
+        <nav class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="learn_nl.html" hreflang="nl" lang="nl" data-keep-hash>Nederlands</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="py-app">
+      <aside class="py-side" aria-label="Lessons">
+        <div class="py-save" id="course-bar"></div>
+        <button class="py-menu-toggle btn btn-outline" type="button" aria-expanded="false" aria-controls="course-nav">Menu</button>
+        <nav id="course-nav" class="py-nav" aria-label="Lessons"></nav>
+      </aside>
+
+      <div id="course-view" class="py-view" tabindex="-1">
+        <noscript><p>This page needs JavaScript.</p></noscript>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Everything is calculated in your browser. Nothing you type is sent anywhere. Your progress is kept in this browser: save it as a file with <strong>Save progress</strong> (one file for all courses).</p>
+      </div>
+    </footer>
+
+    <script src="../js/shared/progress.js" defer></script>
+    <script src="../js/shared/review.js" defer></script>
+    <script src="../js/encryption/course.js" defer></script>
+    <script src="../js/course/core.js" defer></script>
+    <script src="../js/shared/cite.js" defer></script>
+    <script src="../js/encryption/sources.js" defer></script>
+    <script src="../js/course/widgets.js" defer></script>
+    <script src="../js/encryption/ciphers.js" defer></script>
+    <script src="../js/encryption/labs.js" defer></script>
+    <script src="../js/encryption/content/parts.js" defer></script>
+    <script src="../js/encryption/content/part1.js" defer></script>
+    <script src="../js/encryption/content/part2.js" defer></script>
+    <script src="../js/encryption/content/part3.js" defer></script>
+    <script src="../js/encryption/content/projects.js" defer></script>
+    <script src="../js/course/views.js" defer></script>
+    <script src="../js/course/feedback.js" defer></script>
+    <script src="../js/course/app.js" defer></script>
+  </body>
+</html>
