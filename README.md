@@ -20,6 +20,7 @@ dutch/practice.html        personal project: practise de/het/die/dat/deze/dit (E
 pydeep/learn.html          personal project: "Python in depth", Python beyond the basics (English), see below
 rust/learn.html            personal project: "Rust in depth", a complete Rust course plus WebAssembly (English), see below
 aideep/learn.html          personal project: "AI in depth", agents, alignment and AI safety (English), see below
+godot/learn.html           personal project: "Godot in depth", making games with Godot 4 (English; learn_nl.html: Dutch), see below
 electronics/learn.html     personal project: "Electronics in depth", circuits, microcontrollers and embedded design (English; learn_nl.html: Dutch), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
@@ -54,6 +55,7 @@ images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
 tools/hash-flags.js        generates verifiers for new flags
 tools/pydeep-record.js     records the outputs of "Python in depth" with real Python, and checks its content
 tools/rust-record.js       records the outputs and compiler messages of "Rust in depth" with real Rust, and checks its content
+tools/godot-record.js      runs the scripts of "Godot in depth" in Godot and plays them (godot-tests/)
 tools/electronics-record.js  compiles the sketches of "Electronics in depth", records what they print, and checks its content
 tools/nl-check.js          checks that the Dutch lessons of the personal projects match the English ones
 ```
@@ -243,6 +245,7 @@ in its part of the same store and file; see below):
 | Python in depth | `#/feedback` | one per lesson; also misconceptions, reading versus writing code, extra exercises and projects that fit |
 | Rust in depth | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
 | Electronics in depth | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
+| Godot in depth | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
 | AI in depth | `#/feedback` | one per chapter (its quiz), as How AI learns (the same engine, `js/ai/`) |
 
 ## Sources and citations
@@ -913,9 +916,45 @@ citations. It can't check wiring or timing on a real chip: try new sketches on a
 The words in the schematics and labs are written as `T(en, nl)` in `figures.js` and `labs.js`; on the
 Dutch page their numbers get a decimal comma by themselves (`Course.schematic.local`).
 
+## Godot in depth
+
+`godot/learn.html` is a personal project (listed under "Personal projects" on the home page): a course
+of nineteen lessons for Godot 4.8. Dutch version: `godot/learn_nl.html`, see "Dutch versions of the
+personal projects" below. The lessons go from the first node to a small finished platformer (movement, signals,
+GDScript, tiles, enemies, animation, sound, menus, scenes, saving), and then to 3D, shaders, speed and
+publishing. It uses the course engine (`js/course/`), the styles of the electronics labs, and progress
+under `godot`.
+
+```
+godot/learn.html, learn_nl.html  the pages (frame only)
+js/godot/course.js               the config of this course (Course.config)
+js/godot/highlight.js            highlighter for GDScript and shaders (GD.highlight)
+js/godot/labs.js                 the drawings and labs; GDLab holds the calculations
+js/godot/sources.js              the sources, nearly all from the Godot 4.8 documentation
+js/godot/content/                the lessons, parts and tags, projects, and the recordings; nl/: the Dutch texts
+tools/godot-tests/               test scripts: <lesson>.<block>.gd; kit.gd has the helpers
+```
+
+After changing a lesson, run
+
+```
+GODOT=/path/to/godot node tools/godot-record.js
+```
+
+(needs Node.js, Godot 4.8 and, for the shaders, `Xvfb`; about 15 seconds). In the real engine, it
+
+- runs every example and prediction, and compares the output with the lesson;
+- checks that the "find the bug" scripts fail, or work wrongly, and that the repaired ones work;
+- lets every exercise play through a test. Lines `# breaks: old => new` at the top of a test are mistakes
+  that the test must notice: the tool makes each one in the solution, and the test has to fail;
+- compares the calculations of the labs with the engine (`GDLab.checks` and `labs.gd`);
+- finds unknown or unused sources, tags, drawings and labs.
+
+It can't check steps in the editor, exporting, or whether something looks or feels good.
+
 ## Dutch versions of the personal projects
 
-"Python in depth", "Rust in depth", "AI in depth" and "Electronics in depth" each have a Dutch page next to the English one
+"Python in depth", "Rust in depth", "AI in depth", "Electronics in depth" and "Godot in depth" each have a Dutch page next to the English one
 (`<course>/learn_nl.html`, linked both ways in the menu and from the home page). The Dutch page loads
 the same engine and widgets, and its lessons or chapters from `js/<course>/content/nl/`. Each file
 there is a copy of the English file with only the prose translated: ids, code, answers, outputs,
