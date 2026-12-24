@@ -16,6 +16,7 @@ ai/learn(_nl).html         "How AI learns": interactive course on neural network
 numbers/learn(_nl).html    "Number systems": binary, hex, any base, bits, colours, text (English / Dutch), see below
 sql/mystery(_nl).html      "SQL murder mysteries": two cases with downloadable CSV data (English / Dutch), see below
 automata/learn(_nl).html   "Automata, grammars and Turing machines" course with question generator (English / Dutch), see below
+encryption/learn(_nl).html "Encryption": Caesar, Vigenère, one-time pad, Enigma, public keys, hashing, salting (English / Dutch), see below
 dutch/practice.html        personal project: practise de/het/die/dat/deze/dit (English interface), see below
 pydeep/learn.html          personal project: "Python in depth", Python beyond the basics (English), see below
 rust/learn.html            personal project: "Rust in depth", a complete Rust course plus WebAssembly (English), see below
@@ -48,7 +49,7 @@ css/shared/progress.css    their look (classes start with pg-)
 js/shared/cite.js          numbered citations ([@id] in a text) and the list of sources under a page
 css/shared/cite.css        their look (classes start with ct-)
 js/*/sources.js            the sources of one course (numbers, os, automata, sql, dutch, python,
-                           pydeep, rust, hardware, electronics), with the hook that turns [@id] into citations
+                           pydeep, rust, hardware, electronics, encryption), with the hook that turns [@id] into citations
 
 images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
                            (after changing favicon.svg, raise ?v=2 in the icon links so browsers reload it)
@@ -57,7 +58,8 @@ tools/pydeep-record.js     records the outputs of "Python in depth" with real Py
 tools/rust-record.js       records the outputs and compiler messages of "Rust in depth" with real Rust, and checks its content
 tools/godot-record.js      runs the scripts of "Godot in depth" in Godot and plays them (godot-tests/)
 tools/electronics-record.js  compiles the sketches of "Electronics in depth", records what they print, and checks its content
-tools/nl-check.js          checks that the Dutch lessons of the personal projects match the English ones
+tools/encryption-check.js  tests the ciphers of "Encryption" against published values, and checks its content
+tools/nl-check.js          checks that the Dutch lessons in js/*/content/nl/ match the English ones
 ```
 
 ## How flags are checked and saved
@@ -200,7 +202,7 @@ Common changes:
 ## Progress and feedback in the courses
 
 Every course with exercises (Number systems, Operating systems, How AI learns, SQL murder mysteries,
-Automata, Dutch practice, Learn Python, Python in depth, Rust in depth and AI in depth) has a **feedback page**: what the student has done, what
+Automata, Encryption, Dutch practice, Learn Python, Python in depth, Rust in depth and AI in depth) has a **feedback page**: what the student has done, what
 is going well, what needs more practice (and why: "only 1 of 4 right the first time", "you needed a
 hint for 3 of 5"), and what to do next, with links to the sections to read again and to practice of
 exactly that part. The hardware simulator, the web CTF and the escape room have none.
@@ -246,6 +248,7 @@ in its part of the same store and file; see below):
 | Rust in depth | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
 | Electronics in depth | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
 | Godot in depth | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
+| Encryption | `#/feedback` | the same as Python in depth (the same engine, `js/course/`) |
 | AI in depth | `#/feedback` | one per chapter (its quiz), as How AI learns (the same engine, `js/ai/`) |
 
 ## Sources and citations
@@ -662,6 +665,45 @@ js/automata/feedback.js              progress record (AU.progress) and the feedb
 js/automata/app.js                   menu, routing, blocks
 ```
 
+## Encryption
+
+`encryption/learn.html` (English) and `encryption/learn_nl.html` (Dutch) are a course of seven lessons:
+Caesar, Vigenère, Vernam (the one-time pad), Enigma, private and public keys, hashing, and salting.
+Every lesson has one or more interactive labs, a quiz, and an exercise on paper or in Python. Everything
+is calculated in the browser; nothing is sent anywhere. The ciphers are for learning, not for real
+secrets: the public keys use tiny numbers, and the pages say so.
+
+It uses the course engine of "Python in depth" (`js/course/`, see below) with the lab styles of
+"Electronics in depth"; progress is kept under `encryption`. The lessons show no recorded programs, so
+`label` and `steps` in the config replace the texts of the start page that are about code.
+
+```
+encryption/learn(_nl).html           the pages (frame only)
+css/encryption/encryption.css        the labs (classes start with cy-)
+js/encryption/course.js              the config of this course (Course.config)
+js/encryption/ciphers.js             all calculations, without any page (Ciphers)
+js/encryption/labs.js                the 15 labs: shift, try every key, live Vigenère table, XOR per bit,
+                                     any message fits, reused key with pictures, guessing words, Enigma,
+                                     Diffie-Hellman, RSA, signing, two hashes, finding a PIN, the stolen
+                                     database, the cost of a guess (PBKDF2, really run by the browser)
+js/encryption/sources.js             the sources
+js/encryption/content/               the lessons (part1–3.js), parts and tags, projects; nl/: the Dutch texts
+```
+
+**Changing something.** Edit it (a lesson: also the Dutch file), then run
+
+```
+node tools/encryption-check.js
+node tools/nl-check.js
+```
+
+(needs only Node.js, about a second). The first compares the ciphers with published values: the Enigma
+message of the 1930 manual, a German army message of 1941, Hamer's double-step table, the example of the
+RSA paper, the SHA-256 values of NIST and known Vigenère examples. Then it does round trips with random
+keys, tries every choice of the public key labs, and checks quiz answers, tags, links, labs and sources.
+It can't check how the labs look or feel. The words in the labs are written as `T(en, nl)` in `labs.js`.
+The advice in the table of the last lesson comes from OWASP and changes over time: look at it once a year.
+
 ## Dutch practice
 
 `dutch/practice.html` is a personal project (listed under "Personal projects" on the home page):
@@ -953,6 +995,8 @@ GODOT=/path/to/godot node tools/godot-record.js
 It can't check steps in the editor, exporting, or whether something looks or feels good.
 
 ## Dutch versions of the personal projects
+
+("Encryption" keeps its Dutch lessons in the same way, and everything below holds for it too.)
 
 "Python in depth", "Rust in depth", "AI in depth", "Electronics in depth" and "Godot in depth" each have a Dutch page next to the English one
 (`<course>/learn_nl.html`, linked both ways in the menu and from the home page). The Dutch page loads
