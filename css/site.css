@@ -13,7 +13,8 @@
  *   5. Intro
  *   6. Cards, buttons, link lists
  *   7. Videos page
- *   8. Accessibility helpers
+ *   8. Home page: selection + sections
+ *   9. Accessibility helpers
  */
 
 /* ===================== 1. Design tokens ===================== */
@@ -428,7 +429,50 @@ a[target="_blank"]:not(.btn)::after {
   border: 0;
 }
 
-/* ===================== 8. Accessibility helpers ===================== */
+/* ===================== 8. Home page: selection + sections ===================== */
+/* js/home/sections.js sets data-view; without it every section stays visible */
+[data-view="home"] #main > :not(#home),
+[data-view="projects"] #main > :not(#projects),
+[data-view="personal"] #main > :not(#personal),
+[data-view="links"] #main > :not(#links) { display: none; }
+
+[data-view] #main > .section { border-top: 0; }
+
+#main > .section { scroll-margin-top: 6rem; }
+
+/* these only get focus from the script, after switching sections */
+#main [tabindex="-1"]:focus { outline: none; }
+
+.picker { margin-top: clamp(2.5rem, 5vw, 4rem); }
+
+/* a card that is one big link */
+.card-link h3 a { text-decoration: none; }
+
+.card-link h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.card-link h3::after {
+  content: " →";
+  color: var(--accent);
+}
+
+.card-link:hover,
+.card-link:focus-within { border-color: var(--accent); }
+
+/* the clipped corner would cut off an outline around the card, so draw it inside */
+.card-link h3 a:focus-visible { outline: none; }
+
+.card-link h3 a:focus-visible::after {
+  outline: 2px solid var(--accent);
+  outline-offset: -4px;
+}
+
+.back-link { font-size: 1rem; }
+
+/* ===================== 9. Accessibility helpers ===================== */
 .skip-link {
   position: absolute;
   left: 1rem;

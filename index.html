@@ -11,6 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&display=swap" />
     <link rel="stylesheet" href="css/site.css" />
+    <script src="js/home/sections.js"></script>
   </head>
 
   <body>
@@ -23,7 +24,7 @@
         </a>
         <nav class="site-nav" aria-label="Main">
           <ul>
-            <li><a href="#projects">CS projects</a></li>
+            <li><a href="#projects">CS education</a></li>
             <li><a href="#personal">Personal</a></li>
             <li><a href="#links">Links</a></li>
             <li><a href="misc/videos.html">Videos</a></li>
@@ -35,10 +36,10 @@
 
     <main id="main">
       <!-- ============ Intro ============ -->
-      <section class="section">
+      <section class="section" id="home">
         <div class="container intro">
           <div class="intro-text">
-            <h1>EngineNoir</h1>
+            <h1 tabindex="-1">EngineNoir</h1>
             <p>This is my little web page where I list some things I like, and what I'm up to.</p>
           </div>
 
@@ -47,12 +48,48 @@
             <div><dt>Interests</dt><dd>Cybersecurity · Programming Education</dd></div>
           </dl>
         </div>
+
+        <!-- The selection: each card opens one of the sections below (js/home/sections.js). -->
+        <div class="container picker">
+          <h2 class="section-title">Choose a section</h2>
+
+          <div class="grid">
+            <article class="card card-link">
+              <p class="label">For the classroom</p>
+              <h3><a href="#projects">Computer Science (Education)</a></h3>
+              <p>
+                Courses, simulators and puzzles I made for my students: number systems, hardware,
+                operating systems, Python, SQL, automata, encryption and AI, plus an escape room and
+                a web CTF. In English and Dutch.
+              </p>
+            </article>
+
+            <article class="card card-link">
+              <p class="label">For the curious</p>
+              <h3><a href="#personal">Personal projects</a></h3>
+              <p>
+                Things I made outside my lessons: in-depth courses on Python, Rust, AI, electronics and
+                making games with Godot, and a page to practise Dutch articles.
+              </p>
+            </article>
+
+            <article class="card card-link">
+              <p class="label">Elsewhere on the web</p>
+              <h3><a href="#links">Important links</a></h3>
+              <p>
+                Sites and groups I follow or support: news and blogs, digital rights organisations,
+                resources for learning about security and programming, and videos I recommend.
+              </p>
+            </article>
+          </div>
+        </div>
       </section>
 
       <!-- ============ Computer Science projects ============ -->
       <section class="section" id="projects">
         <div class="container">
-          <h2 class="section-title"><span class="section-index">01</span> Computer Science projects</h2>
+          <p class="back-link"><a href="#home">← All sections</a></p>
+          <h2 class="section-title" tabindex="-1"><span class="section-index">01</span> Computer Science (Education)</h2>
 
           <div class="grid">
             <article class="card">
@@ -197,7 +234,8 @@
       <!-- ============ Personal projects ============ -->
       <section class="section" id="personal">
         <div class="container">
-          <h2 class="section-title"><span class="section-index">02</span> Personal projects</h2>
+          <p class="back-link"><a href="#home">← All sections</a></p>
+          <h2 class="section-title" tabindex="-1"><span class="section-index">02</span> Personal projects</h2>
 
           <div class="grid grid-fill">
             <article class="card">
@@ -296,7 +334,8 @@
       <!-- ============ Links ============ -->
       <section class="section" id="links">
         <div class="container">
-          <h2 class="section-title"><span class="section-index">03</span> Important links</h2>
+          <p class="back-link"><a href="#home">← All sections</a></p>
+          <h2 class="section-title" tabindex="-1"><span class="section-index">03</span> Important links</h2>
           <p>Links to various sites, groups and media I follow or support.</p>
 
           <!--
