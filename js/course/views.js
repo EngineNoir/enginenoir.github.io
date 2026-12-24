@@ -9,7 +9,7 @@
  * Lesson blocks (see the top of content/part1.js for every field):
  *   p, h (section, has an id), h3, list, olist, note (kind: tip | warn | deeper | notebook), table,
  *   code (example with recorded output), predict, quiz, bug, order, exercise, links,
- *   figure and lab (only in courses that define Course.widgets.figure and .lab: js/electronics/)
+ *   figure and lab (only in courses that define Course.widgets.figure and .lab: js/electronics/, js/godot/)
  */
 window.Course = window.Course || {};
 
