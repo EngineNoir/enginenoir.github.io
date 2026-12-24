@@ -20,7 +20,7 @@ dutch/practice.html        personal project: practise de/het/die/dat/deze/dit (E
 pydeep/learn.html          personal project: "Python in depth", Python beyond the basics (English), see below
 rust/learn.html            personal project: "Rust in depth", a complete Rust course plus WebAssembly (English), see below
 aideep/learn.html          personal project: "AI in depth", agents, alignment and AI safety (English), see below
-godot/learn.html           personal project: "Godot in depth", making games with Godot 4 (English), see below
+godot/learn.html           personal project: "Godot in depth", making games with Godot 4 (English; learn_nl.html: Dutch), see below
 electronics/learn.html     personal project: "Electronics in depth", circuits, microcontrollers and embedded design (English; learn_nl.html: Dutch), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
@@ -919,18 +919,19 @@ Dutch page their numbers get a decimal comma by themselves (`Course.schematic.lo
 ## Godot in depth
 
 `godot/learn.html` is a personal project (listed under "Personal projects" on the home page): a course
-of nineteen lessons (English only), for Godot 4.8. The lessons go from the first node to a small finished platformer (movement, signals,
+of nineteen lessons for Godot 4.8. Dutch version: `godot/learn_nl.html`, see "Dutch versions of the
+personal projects" below. The lessons go from the first node to a small finished platformer (movement, signals,
 GDScript, tiles, enemies, animation, sound, menus, scenes, saving), and then to 3D, shaders, speed and
 publishing. It uses the course engine (`js/course/`), the styles of the electronics labs, and progress
 under `godot`.
 
 ```
-godot/learn.html                 the page (frame only)
+godot/learn.html, learn_nl.html  the pages (frame only)
 js/godot/course.js               the config of this course (Course.config)
 js/godot/highlight.js            highlighter for GDScript and shaders (GD.highlight)
 js/godot/labs.js                 the drawings and labs; GDLab holds the calculations
 js/godot/sources.js              the sources, nearly all from the Godot 4.8 documentation
-js/godot/content/                the lessons, parts and tags, projects, and the recordings
+js/godot/content/                the lessons, parts and tags, projects, and the recordings; nl/: the Dutch texts
 tools/godot-tests/               test scripts: <lesson>.<block>.gd; kit.gd has the helpers
 ```
 
@@ -953,7 +954,7 @@ It can't check steps in the editor, exporting, or whether something looks or fee
 
 ## Dutch versions of the personal projects
 
-"Python in depth", "Rust in depth", "AI in depth" and "Electronics in depth" each have a Dutch page next to the English one
+"Python in depth", "Rust in depth", "AI in depth", "Electronics in depth" and "Godot in depth" each have a Dutch page next to the English one
 (`<course>/learn_nl.html`, linked both ways in the menu and from the home page). The Dutch page loads
 the same engine and widgets, and its lessons or chapters from `js/<course>/content/nl/`. Each file
 there is a copy of the English file with only the prose translated: ids, code, answers, outputs,

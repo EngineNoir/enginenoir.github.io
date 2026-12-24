@@ -196,7 +196,7 @@ Course.lessons.push({
     { t: "h", id: "budget", text: "Your budget: 16.7 milliseconds" },
     { t: "p", text: "At 60 frames per second, everything has to fit in 1000 / 60 = 16.7 milliseconds: scripts, physics and drawing. At 144 it is only 6.9. So count in **milliseconds**, not in frames per second: from 60 to 50 costs 3.3 ms, from 200 to 190 only 0.3 ms." },
     { t: "h", id: "measure", text: "Measure first" },
-    { t: "list", items: ["***Profiler* tab** in the Debugger: which functions take how much time. Look at a frame in which it stutters [@gdprofiler].", "***Monitors* tab**: graphs of the number of nodes, the memory, the drawing. Does the number of nodes keep going up? Then you forget to clean something up.", "***Visual Profiler* tab**: how much time the drawing takes, on the processor and the graphics card."] },
+    { t: "list", items: ["The *Profiler* tab in the Debugger: which functions take how much time. Look at a frame in which it stutters [@gdprofiler].", "The *Monitors* tab: graphs of the number of nodes, the memory, the drawing. Does the number of nodes keep going up? Then you forget to clean something up.", "The *Visual Profiler* tab: how much time the drawing takes, on the processor and the graphics card."] },
     { t: "p", text: "Do you want to time one piece of your own code? Use the clock in microseconds:" },
     { t: "code", id: "ex-time", title: "How long does this take?", output: "4950\nthat took 21 microseconds", varies: "Output (the time will be different for you)", code: `extends Node
 
