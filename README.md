@@ -6,7 +6,7 @@ The repository for a personal blog, plus a small web CTF for students (English +
 
 ```
 .nojekyll                  tells GitHub Pages to publish every file as it is (no Jekyll)
-index.html                 home page: a selection screen, and the sections it opens (#projects, #personal, #links)
+index(_nl).html            home page (English / Dutch; change both): a selection screen, and the sections it opens (#projects, #personal, #links)
 misc/videos.html           video recommendations
 content/content_template.html   template for new pages on the main site
 hardware/simulator(_nl).html     hardware simulator (English / Dutch), see "Hardware simulator" below

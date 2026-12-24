@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EngineNoir</title>
+    <meta name="description" content="EngineNoir: informaticaonderwijs, cybersecurity, games maken en besturingssystemen." />
+    <link rel="alternate" hreflang="en" href="index.html" />
+    <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=Oxanium:wght@500;600;700&display=swap" />
+    <link rel="stylesheet" href="css/site.css" />
+    <script src="js/home/sections.js"></script>
+  </head>
+
+  <!-- The English version is index.html: after changing something there, change it here too. -->
+  <body>
+    <a class="skip-link" href="#main">Naar de inhoud</a>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="index_nl.html">
+          EngineNoir
+        </a>
+        <nav class="site-nav" aria-label="Hoofdmenu">
+          <ul>
+            <li><a href="#projects">Informatica</a></li>
+            <li><a href="#personal">Persoonlijk</a></li>
+            <li><a href="#links">Links</a></li>
+            <li><a href="misc/videos.html" hreflang="en">Video's</a></li>
+            <li><a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Language / Taal">
+          <a href="index.html" hreflang="en" lang="en" aria-label="English" data-keep-hash>EN</a>
+          <a href="index_nl.html" hreflang="nl" lang="nl" aria-label="Nederlands" aria-current="page" data-keep-hash>NL</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ Intro ============ -->
+      <section class="section" id="home">
+        <div class="container intro">
+          <div class="intro-text">
+            <h1 tabindex="-1">EngineNoir</h1>
+            <p>Dit is mijn kleine webpagina met dingen die ik leuk vind en waar ik mee bezig ben.</p>
+          </div>
+
+          <dl class="spec">
+            <div><dt>Rol</dt><dd>Docent informatica</dd></div>
+            <div><dt>Interesses</dt><dd>Cybersecurity · Programmeeronderwijs</dd></div>
+          </dl>
+        </div>
+
+        <!-- The selection: each card opens one of the sections below (js/home/sections.js). -->
+        <div class="container picker">
+          <h2 class="section-title">Kies een onderdeel</h2>
+
+          <div class="grid">
+            <article class="card card-link">
+              <p class="label">Voor in de klas</p>
+              <h3><a href="#projects">Informatica (onderwijs)</a></h3>
+              <p>
+                Cursussen, simulators en puzzels die ik voor mijn leerlingen heb gemaakt:
+                talstelsels, hardware, besturingssystemen, Python, SQL, automaten, versleuteling en
+                AI, plus een escaperoom en een web-CTF. In het Nederlands en Engels.
+              </p>
+            </article>
+
+            <article class="card card-link">
+              <p class="label">Voor nieuwsgierigen</p>
+              <h3><a href="#personal">Persoonlijke projecten</a></h3>
+              <p>
+                Dingen die ik buiten mijn lessen heb gemaakt: verdiepende cursussen over Python,
+                Rust, AI, elektronica en games maken met Godot, en een pagina om Nederlandse
+                lidwoorden te oefenen.
+              </p>
+            </article>
+
+            <article class="card card-link">
+              <p class="label">Elders op het web</p>
+              <h3><a href="#links">Belangrijke links</a></h3>
+              <p>
+                Sites en organisaties die ik volg of steun: nieuws en blogs, digitale burgerrechten,
+                leermateriaal over security en programmeren, en video's die ik aanraad.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Computer Science projects ============ -->
+      <section class="section" id="projects">
+        <div class="container">
+          <p class="back-link"><a href="#home">← Alle onderdelen</a></p>
+          <h2 class="section-title" tabindex="-1"><span class="section-index">01</span> Informatica (onderwijs)</h2>
+
+          <div class="grid">
+            <article class="card">
+              <p class="label">Cursus</p>
+              <h3>Talstelsels</h3>
+              <p>
+                Binair, hexadecimaal en elk grondtal tot en met 36: bits en bytes, omrekenen,
+                rekenen, two's complement, kleurcodes, ASCII en UTF-8. Met uitgewerkte voorbeelden
+                die elke stap laten zien, en een oefengenerator die printbare werkbladen maakt.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="numbers/learn_nl.html">Openen</a>
+                <a class="btn btn-outline" href="numbers/learn.html" hreflang="en">In het Engels</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Interactief</p>
+              <h3>Hardwaresimulator</h3>
+              <p>
+                Bouw een pc door onderdelen op hun plaats te slepen en zie hoe elk onderdeel de
+                prestaties, het stroomverbruik, de warmte en het geluid verandert. Interactieve
+                verdiepingen laten zien hoe de onderdelen van binnen werken.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="hardware/simulator_nl.html">Openen</a>
+                <a class="btn btn-outline" href="hardware/simulator.html" hreflang="en">In het Engels</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Cursus · Simulator</p>
+              <h3>Besturingssystemen</h3>
+              <p>
+                Linux, Windows en macOS naast elkaar in gesimuleerde bureaubladen, en daarna een
+                kijkje van binnen: user space en kernel space, processen, drivers, geheugen,
+                bestandssystemen, en virtuele machines naast containers. Met missies,
+                stap-voor-stap-widgets en opdrachten met commando's.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="os/learn_nl.html">Openen</a>
+                <a class="btn btn-outline" href="os/learn.html" hreflang="en">In het Engels</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Cursus</p>
+              <h3>Python leren</h3>
+              <p>
+                Extra uitleg, voorbeelden met hun uitvoer om stap voor stap te doorlopen, quizzen,
+                opdrachten met feedback voor je Jupyter-notebook, projectideeën en hulp bij
+                foutmeldingen.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="python/learn_nl.html">Openen</a>
+                <a class="btn btn-outline" href="python/learn.html" hreflang="en">In het Engels</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Puzzel · Cursus</p>
+              <h3>SQL-moordmysteries</h3>
+              <p>
+                Twee moordzaken voor twee lessen. Download de politiedossiers als CSV-tabellen, laad
+                ze in een SQL-programma en vind met query's de dader, van SELECT en WHERE tot JOIN
+                en GROUP BY. Met een SQL-gids, hints en antwoordcontrole.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="sql/mystery_nl.html">Openen</a>
+                <a class="btn btn-outline" href="sql/mystery.html" hreflang="en">In het Engels</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Cursus · Oefenen</p>
+              <h3>Automaten, grammatica's en Turingmachines</h3>
+              <p>
+                Van grammatica's en automaatgrafen tot parsen, Turingmachines, het stopprobleem en
+                complexiteit. Met interactieve machines, ontleedbomen, een grammaticalab en een
+                vragengenerator: controleer strings met grammatica's en schrijf zelf grammatica's.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="automata/learn_nl.html">Openen</a>
+                <a class="btn btn-outline" href="automata/learn.html" hreflang="en">In het Engels</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Cursus</p>
+              <h3>Versleuteling</h3>
+              <p>
+                Van Caesar en Vigenère tot de one-time pad, een werkende Enigma, publieke sleutels
+                en privésleutels, hashen en salten. Verander het bericht of de sleutel en volg elke
+                stap, kraak zelf een paar geheimschriften, en test je kennis met quizzen en opgaven.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="encryption/learn_nl.html">Openen</a>
+                <a class="btn btn-outline" href="encryption/learn.html" hreflang="en">In het Engels</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Cursus</p>
+              <h3>Hoe AI leert</h3>
+              <p>
+                Train neurale netwerken in je browser en kijk erin, zie hoe trainingsdata het
+                resultaat verandert, probeer temperature en top-k uit, haal een transformer uit
+                elkaar, en bespreek de risico's en controverses van AI. Met bronnen.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="ai/learn_nl.html">Openen</a>
+                <a class="btn btn-outline" href="ai/learn.html" hreflang="en">In het Engels</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Puzzel</p>
+              <h3>Operatie Diepvries</h3>
+              <p>
+                Een hackers-escaperoom voor de eerste en tweede klas. Kraak 13 lagen met OSINT,
+                geheimschrift, phishing, brute force en bestandsherstel, met een korte les en hints
+                in elke laag.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="escaperoom/escape_room_nl.html">Spelen</a>
+                <a class="btn btn-outline" href="escaperoom/escape_room.html" hreflang="en">In het Engels</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Capture the flag</p>
+              <h3>Web-CTF</h3>
+              <p>
+                Een kleine CTF-uitdaging die ik voor mijn leerlingen heb gemaakt om te leren over
+                webtechnologie zoals HTML, CSS, JS, cookies en meer!
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="ctf_nl/flag_submit_nl.html">Spelen</a>
+                <a class="btn btn-outline" href="ctf/flag_submit.html" hreflang="en">In het Engels</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Personal projects ============ -->
+      <section class="section" id="personal">
+        <div class="container">
+          <p class="back-link"><a href="#home">← Alle onderdelen</a></p>
+          <h2 class="section-title" tabindex="-1"><span class="section-index">02</span> Persoonlijke projecten</h2>
+
+          <div class="grid grid-fill">
+            <article class="card">
+              <p class="label">Nederlands oefenen</p>
+              <h3 lang="nl">de, het, die, dat, deze, dit</h3>
+              <p>
+                Flashcards en invulzinnen om de Nederlandse lidwoorden en aanwijzende
+                voornaamwoorden te oefenen, met de vuistregels erachter. Elke keer dat je de pagina
+                opent een nieuwe willekeurige set uit honderden veelgebruikte woorden. De uitleg is
+                in het Engels.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="dutch/practice.html">Oefenen</a>
+                <a class="btn btn-outline" href="dutch/practice.html#rules">Lees de regels</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Python verdiept</p>
+              <h3>Voorbij de basis</h3>
+              <p>
+                Voor als je Python kunt schrijven en wilt weten hoe het echt werkt: namen en
+                objecten, iterators en generators, decorators, context managers, diepere klassen en
+                overerving, bits en bytes, threads en <code>async</code>. Met voorspellingen,
+                quizzen, notebookopgaven, een feedbackpagina en projectideeën.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="pydeep/learn_nl.html">Start</a>
+                <a class="btn btn-outline" href="pydeep/learn.html" hreflang="en">In het Engels</a>
+                <a class="btn btn-outline" href="pydeep/learn_nl.html#/projects">Projectideeën</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Rust verdiept</p>
+              <h3>Een complete cursus Rust</h3>
+              <p>
+                Rust vanaf het eerste programma: ownership en borrowing, structs en enums, fouten,
+                generics en traits, closures en iterators, smart pointers, threads en
+                <code>async</code>, patronen, een webserver, en daarna Rust in de browser met
+                WebAssembly. Met voorspellingen, compilermeldingen om te lezen, editoropgaven en
+                projectideeën.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="rust/learn_nl.html">Start</a>
+                <a class="btn btn-outline" href="rust/learn.html" hreflang="en">In het Engels</a>
+                <a class="btn btn-outline" href="rust/learn_nl.html#/projects">Projectideeën</a>
+              </div>
+            </article>
+            <article class="card">
+              <p class="label">AI verdiept</p>
+              <h3>Agents, alignment en AI-veiligheid</h3>
+              <p>
+                Het gevorderde vervolg op "Hoe AI leert": hoe agents en hun harness werken,
+                redeneren en test-time compute, prompt injection, scaling laws en generalisatie,
+                leren van menselijke voorkeuren, alignment, toezicht en controle,
+                interpreteerbaarheid, evaluaties en beleid. Met 22 demo's om mee te experimenteren,
+                quizzen en bronnen.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="aideep/learn_nl.html">Start</a>
+                <a class="btn btn-outline" href="aideep/learn.html" hreflang="en">In het Engels</a>
+                <a class="btn btn-outline" href="aideep/learn_nl.html#/sources">Bronnen</a>
+              </div>
+            </article>
+            <article class="card">
+              <p class="label">Elektronica verdiept</p>
+              <h3>Schakelingen, Arduino, ESP32 en meer</h3>
+              <p>
+                Bouw je eigen elektronica en begrijp die: spanning, stroom en de wet van Ohm,
+                onderdelen, voedingen, een board kiezen, sensoren en motoren, embedded ontwerpen,
+                laag stroomverbruik, fouten zoeken en je eigen printplaat. Met schema's, 10
+                interactieve labs, quizzen, praktijkopgaven en projectideeën.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="electronics/learn_nl.html">Start</a>
+                <a class="btn btn-outline" href="electronics/learn.html" hreflang="en">In het Engels</a>
+                <a class="btn btn-outline" href="electronics/learn_nl.html#/projects">Projectideeën</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <p class="label">Godot verdiept</p>
+              <h3>Games maken met Godot</h3>
+              <p>
+                Van je eerste node tot een kleine, complete platformgame: beweging, signalen, tiles,
+                vijanden, animatie, geluid, menu's en opslaan, en daarna 3D, shaders, snelheid en
+                publiceren. Met scripts die zijn getest in Godot 4.8, 11 interactieve labs, quizzen,
+                opgaven en projectideeën.
+              </p>
+              <div class="card-actions">
+                <a class="btn" href="godot/learn_nl.html">Start</a>
+                <a class="btn btn-outline" href="godot/learn.html" hreflang="en">In het Engels</a>
+                <a class="btn btn-outline" href="godot/learn_nl.html#/projects">Projectideeën</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Links ============ -->
+      <section class="section" id="links">
+        <div class="container">
+          <p class="back-link"><a href="#home">← Alle onderdelen</a></p>
+          <h2 class="section-title" tabindex="-1"><span class="section-index">03</span> Belangrijke links</h2>
+          <p>Links naar sites, organisaties en media die ik volg of steun.</p>
+
+          <!--
+            To add a link (also to index.html), copy a line like this into one of the lists:
+            <li><a href="LINK" target="_blank" rel="noopener">LINKNAME</a></li>
+            Add <span class="tag">free</span> after the link for a small label.
+          -->
+
+          <div class="grid">
+            <article class="card">
+              <h3>Video's</h3>
+              <p>Een aparte pagina (in het Engels) met video's die ik je aanraad.</p>
+              <div class="card-actions">
+                <a class="btn" href="misc/videos.html" hreflang="en">Open de videopagina</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3>Nieuws en blogs</h3>
+              <ul class="link-list">
+                <li><a href="https://www.404media.co/" target="_blank" rel="noopener">404 Media</a></li>
+                <li><a href="https://news.ycombinator.com/" target="_blank" rel="noopener">Hacker News</a></li>
+                <li><a href="https://www.theregister.com/" target="_blank" rel="noopener">The Register</a></li>
+                <li><a href="https://tweakers.net/" target="_blank" rel="noopener">Tweakers</a></li>
+                <li><a href="https://www.wired.com/" target="_blank" rel="noopener">Wired</a></li>
+                <li><a href="https://www.usermag.co/" target="_blank" rel="noopener">Usermag</a></li>
+                <li><a href="https://futurism.com/" target="_blank" rel="noopener">Futurism</a></li>
+                <li><a href="https://www.wheresyoured.at/" target="_blank" rel="noopener">Ed Zitron</a></li>
+                <li><a href="http://www.ccru.net/abcult.htm" target="_blank" rel="noopener">CCRU</a></li>
+                <li><a href="https://kerkour.com/blog" target="_blank" rel="noopener">Sylvain Kerkour</a></li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Organisaties</h3>
+              <ul class="link-list">
+                <li><a href="https://www.eff.org/" target="_blank" rel="noopener">Electronic Frontier Foundation</a></li>
+                <li><a href="https://www.surveillancewatch.io/" target="_blank" rel="noopener">Surveillance Watch</a></li>
+                <li><a href="https://racismandtechnology.center/" target="_blank" rel="noopener">Racism and Technology Center</a></li>
+                <li><a href="https://www.bitsoffreedom.nl/english/" target="_blank" rel="noopener">Bits of Freedom</a></li>
+                <li><a href="https://netzpolitik.org/en/" target="_blank" rel="noopener">Netzpolitik</a></li>
+                <li><a href="https://justiceforprosperity.org/" target="_blank" rel="noopener">Justice For Prosperity</a></li>
+                <li><a href="https://www.laquadrature.net/en/" target="_blank" rel="noopener">La Quadrature Du Net</a></li>
+                <li><a href="https://openmedia.org/" target="_blank" rel="noopener">Open Media</a></li>
+                <li><a href="https://whodis.org/" target="_blank" rel="noopener">WhoDis</a></li>
+                <li><a href="https://www.sidnfonds.nl/" target="_blank" rel="noopener">SIDN</a></li>
+              </ul>
+            </article>
+
+            <article class="card card-wide">
+              <h3>Bronnen en leermateriaal</h3>
+              <ul class="link-list">
+                <li><a href="https://ddosecrets.com/" target="_blank" rel="noopener">Distributed Denial of Secrets</a></li>
+                <li><a href="https://book.hacktricks.wiki/en/index.html" target="_blank" rel="noopener">HackTricks</a></li>
+                <li><a href="https://pwn.college/dojos" target="_blank" rel="noopener">pwn.college</a> <span class="tag">gratis</span></li>
+                <li><a href="https://www.hackthebox.com/" target="_blank" rel="noopener">HackTheBox</a> <span class="tag">betaald</span></li>
+                <li><a href="https://learn.cylabacademy.org/" target="_blank" rel="noopener">picoCTF/CyLab</a> <span class="tag">gratis</span></li>
+                <li><a href="https://overthewire.org/wargames/" target="_blank" rel="noopener">OverTheWire (wargames)</a> <span class="tag">gratis</span></li>
+                <li><a href="https://ctf.studsec.nl/challenges" target="_blank" rel="noopener">VU Student Security CTF</a> <span class="tag">gratis</span></li>
+                <li><a href="https://european-alternatives.eu/" target="_blank" rel="noopener">European Alternatives</a></li>
+                <li><a href="https://consumerrights.wiki/w/Main_Page" target="_blank" rel="noopener">Consumer Rights Wiki</a></li>
+                <li><a href="https://discourse.32bit.cafe/t/resources-list-for-the-personal-web/49" target="_blank" rel="noopener">32bit Cafe: Personal Web</a></li>
+                <li><a href="https://musclewiki.com/" target="_blank" rel="noopener">Muscle Wiki</a></li>
+                <li><a href="https://wiki.archlinux.org/title/Main_page" target="_blank" rel="noopener">Arch Wiki</a></li>
+                <li><a href="https://www.humblebundle.com/books" target="_blank" rel="noopener">Humble Bundle</a></li>
+                <li><a href="https://cyberscape.isak.me/resources/" target="_blank" rel="noopener">Cyberscape</a></li>
+                <li><a href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener">Rust Book</a> <span class="tag">boek</span></li>
+                <li><a href="https://learnyouahaskell.github.io/chapters.html" target="_blank" rel="noopener">Learn You A Haskell for Great Good!</a> <span class="tag">boek</span></li>
+                <li><a href="https://craftinginterpreters.com/contents.html" target="_blank" rel="noopener">Crafting Interpreters</a> <span class="tag">boek</span></li>
+                <li><a href="https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html" target="_blank" rel="noopener">Terminus</a></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <span>EngineNoir</span>
+        <a href="https://github.com/EngineNoir" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </footer>
+  </body>
+</html>

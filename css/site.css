@@ -212,6 +212,37 @@ img { max-width: 100%; height: auto; }
   border-bottom-color: var(--accent);
 }
 
+/* EN / NL */
+.lang-switch {
+  display: flex;
+  border: 1px solid var(--line-strong);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+
+.lang-switch a {
+  padding: 0.15rem 0.6rem;
+  color: var(--text-dim);
+  text-decoration: none;
+}
+
+.lang-switch a:hover { color: var(--text); }
+
+.lang-switch a[aria-current="page"] {
+  color: var(--bg);
+  background: var(--text);
+}
+
+/* the menu moves next to the language switch, away from the site name */
+.site-header .site-nav:has(+ .lang-switch) { margin-left: auto; }
+
+@media (max-width: 859px) {
+  /* name and language on the first line, the menu below */
+  .site-header .site-nav:has(+ .lang-switch) { order: 1; width: 100%; }
+}
+
 .site-footer {
   margin-top: auto;
   padding: 1.5rem 0;
@@ -279,7 +310,7 @@ img { max-width: 100%; height: auto; }
   padding-top: 0.2rem;
 }
 
-.spec dd { margin: 0; }
+.spec dd { margin: 0; min-width: 0; overflow-wrap: break-word; hyphens: auto; }
 
 /* ===================== 6. Cards, buttons, link lists ===================== */
 .card {
