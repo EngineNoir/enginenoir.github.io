@@ -82,7 +82,7 @@ AI.widgets.gradient = function () {
     ctx.globalAlpha = 1;
     for (const w of state.path.slice(0, -1)) {
       if (Math.abs(w) > 3.2) continue;
-      ctx.fillStyle = "rgba(227,193,73,0.45)";
+      ctx.fillStyle = "rgba(245,225,74,0.45)";
       ctx.beginPath();
       ctx.arc(X(w), Y(f(w)), 3, 0, Math.PI * 2);
       ctx.fill();

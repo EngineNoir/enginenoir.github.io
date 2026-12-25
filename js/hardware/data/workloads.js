@@ -21,7 +21,7 @@ HW.VRAM_KINDS = {
     about: { en: "Always reserved: the graphics driver and the desktop itself.", nl: "Altijd gereserveerd: de grafische driver en het bureaublad zelf." },
   },
   framebuffer: {
-    color: "#e3c149",
+    color: "#f5e14a",
     name: { en: "Frame buffers / render targets", nl: "Framebuffers / render targets" },
     about: { en: "The finished picture and the in-between images used to build it. Grows with resolution.", nl: "Het uiteindelijke beeld en de tussenbeelden waarmee het gemaakt wordt. Groeit mee met de resolutie." },
   },

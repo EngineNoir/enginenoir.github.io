@@ -150,7 +150,7 @@ AI.widgets.qlearn = function (options) {
         const px = x * CELL;
         const py = y * CELL;
         let fill = mid;
-        if (WALLS.includes(k)) fill = "#3b3e42";
+        if (WALLS.includes(k)) fill = "#3a4a5c";
         else if (state.values && !TRAPS.includes(k) && !same([x, y], GOAL)) {
           const v = Math.max(...Q[k]);
           const rgb = AI.color.diverging(AI.clamp(v / 8, -1, 1), c0, mid, c1);
@@ -158,11 +158,11 @@ AI.widgets.qlearn = function (options) {
         }
         ctx.fillStyle = fill;
         ctx.fillRect(px + 1, py + 1, CELL - 2, CELL - 2);
-        ctx.fillStyle = "#e8e6e1";
+        ctx.fillStyle = "#dde3ee";
         if (same([x, y], GOAL)) {
           ctx.fillStyle = c1;
           ctx.fillRect(px + 1, py + 1, CELL - 2, CELL - 2);
-          ctx.fillStyle = "#0c0d0e";
+          ctx.fillStyle = "#080b12";
           ctx.fillText("★", px + CELL / 2, py + CELL / 2 - 8);
           ctx.font = "11px system-ui, sans-serif";
           ctx.fillText(AI.t("qlGoal"), px + CELL / 2, py + CELL / 2 + 12);
@@ -170,7 +170,7 @@ AI.widgets.qlearn = function (options) {
         } else if (TRAPS.includes(k)) {
           ctx.fillStyle = c0;
           ctx.fillRect(px + 1, py + 1, CELL - 2, CELL - 2);
-          ctx.fillStyle = "#0c0d0e";
+          ctx.fillStyle = "#080b12";
           ctx.fillText("✕", px + CELL / 2, py + CELL / 2 - 8);
           ctx.font = "11px system-ui, sans-serif";
           ctx.fillText(AI.t("qlTrap"), px + CELL / 2, py + CELL / 2 + 12);
@@ -197,8 +197,8 @@ AI.widgets.qlearn = function (options) {
       }
     }
     if (state.agent) {
-      ctx.fillStyle = "#e8e6e1";
-      ctx.strokeStyle = "#0c0d0e";
+      ctx.fillStyle = "#dde3ee";
+      ctx.strokeStyle = "#080b12";
       ctx.lineWidth = 3;
       ctx.beginPath();
       ctx.arc(state.agent[0] * CELL + CELL / 2, state.agent[1] * CELL + CELL / 2, 13, 0, Math.PI * 2);

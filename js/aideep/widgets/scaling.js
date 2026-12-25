@@ -85,7 +85,7 @@ AI.widgets.scaling = function () {
       x: { min: 1e18, max: 1e27, log: true, label: AI.t("scCompute"), ticks: [1e18, 1e20, 1e22, 1e24, 1e26] },
       y: { min: 1.7, max: 3.6, label: AI.t("scLoss") },
       series: [{ points: frontier, color: AI.color.get("--ai-c1"), label: AI.t("scFrontier"), labelAt: 20, labelDy: -10 }],
-      vlines: [{ x: c, color: "rgba(227,193,73,0.6)" }],
+      vlines: [{ x: c, color: "rgba(245,225,74,0.6)" }],
       points: MODELS.map((m) => ({ x: 6 * m.n * m.d, y: loss(m.n, m.d), color: m.name === "Chinchilla" ? AI.color.get("--ai-c2") : AI.color.get("--ai-c0"), label: m.name, dx: m.dx, dy: m.dy })),
     });
     info.textContent = AI.t("scOpt", { n: AI.fmtBig(opt.n), d: AI.fmtBig(opt.d), r: Math.round(opt.d / opt.n), l: AI.format(opt.l, 3) });

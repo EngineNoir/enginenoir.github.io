@@ -55,9 +55,9 @@ AI.widgets.horizon = function () {
       bands: [{ upper: line(s.doubling * 0.75), lower: line(s.doubling * 1.5), color: "rgba(51,140,237,0.15)" }],
       series: [{ points: line(s.doubling), color: AI.color.get("--ai-c1"), label: AI.t("hzTrend"), labelAt: 60 }],
       hlines: [
-        { y: 8 * 60, label: AI.t("hzDay"), color: "rgba(227,193,73,0.5)" },
-        { y: 40 * 60, label: AI.t("hzWeek"), color: "rgba(227,193,73,0.5)" },
-        { y: 167 * 60, label: AI.t("hzMonth"), color: "rgba(227,193,73,0.5)" },
+        { y: 8 * 60, label: AI.t("hzDay"), color: "rgba(245,225,74,0.5)" },
+        { y: 40 * 60, label: AI.t("hzWeek"), color: "rgba(245,225,74,0.5)" },
+        { y: 167 * 60, label: AI.t("hzMonth"), color: "rgba(245,225,74,0.5)" },
       ],
       points: [{ x: T0, y: s.start, color: AI.color.get("--accent") }],
     });

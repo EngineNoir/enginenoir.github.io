@@ -31,7 +31,7 @@
   const FILES = [
     { id: "video", name: "holiday.mp4", size: 72, color: "#5b8bd0" },
     { id: "game", name: "level3.pak", size: 64, color: "#7fb069" },
-    { id: "photos", name: "photos.zip", size: 48, color: "#e3c149" },
+    { id: "photos", name: "photos.zip", size: 48, color: "#f5e14a" },
     { id: "music", name: "album.flac", size: 36, color: "#de8a5a" },
     { id: "essay", name: { en: "essay.docx", nl: "werkstuk.docx" }, size: 10, color: "#a88ac4" },
     { id: "cache", name: { en: "browser cache", nl: "browsercache" }, size: 24, color: "#4fb3a9" },
@@ -307,14 +307,14 @@
     const headR = outer - (state.armTrack + 0.5) * ring;
     const hx = c + 6 + headR, hy = c + 6;
     const px = size - 8, py = size - 8;
-    ctx.strokeStyle = "#e8e6e1";
+    ctx.strokeStyle = "#dde3ee";
     ctx.lineWidth = 4;
     ctx.lineCap = "round";
     ctx.beginPath();
     ctx.moveTo(px, py);
     ctx.lineTo(hx, hy);
     ctx.stroke();
-    ctx.fillStyle = "#e3c149";
+    ctx.fillStyle = "#f5e14a";
     ctx.beginPath();
     ctx.arc(hx, hy, 4, 0, Math.PI * 2);
     ctx.fill();
@@ -392,7 +392,7 @@
           <div class="defrag-map" aria-hidden="true">${blocks}</div>
           <figcaption>${L("Block map: one row per track", "Blokkenkaart: één rij per spoor")}
             <span class="defrag-key"><span class="vram-swatch" style="background:${SYSTEM_COLOR}"></span>${L("system (does not move)", "systeem (blijft staan)")}
-            <span class="vram-swatch" style="background:${FREE_COLOR};outline:1px solid #3b3e42"></span>${L("free", "vrij")}</span>
+            <span class="vram-swatch" style="background:${FREE_COLOR};outline:1px solid #3a4a5c"></span>${L("free", "vrij")}</span>
           </figcaption>
         </figure>
       </div>

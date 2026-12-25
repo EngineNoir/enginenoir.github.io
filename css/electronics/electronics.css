@@ -5,7 +5,7 @@
  */
 
 /* ---------- drawings ---------- */
-.el-figure { margin: 1.5rem 0; padding: 1rem; background: var(--surface); border: 1px solid var(--line); }
+.el-figure { margin: 1.5rem 0; padding: 1rem; background: var(--panel); border: 1px solid var(--line); clip-path: var(--panel-cut); }
 .el-figure figcaption { margin-top: 0.75rem; font-size: 0.95rem; color: var(--text-dim); }
 .el-scroll { overflow-x: auto; }
 .el-svg { display: block; max-width: 100%; min-width: 20rem; height: auto; margin: 0 auto; }
@@ -45,7 +45,7 @@
 .el-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 0.9rem 1.5rem; margin: 1rem 0; }
 .el-control { display: grid; grid-template-columns: 1fr auto; gap: 0.3rem 0.75rem; align-content: start; font-size: 0.95rem; }
 .el-control input, .el-control select { grid-column: 1 / -1; width: 100%; }
-.el-control input { accent-color: var(--accent); }
+.el-control input { accent-color: var(--cyan); }
 .el-control select { padding: 0.45rem 0.5rem; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); }
 .el-output { font: 600 0.9rem var(--py-mono); }
 .el-outs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: 0.6rem; margin: 1rem 0 0.75rem; }

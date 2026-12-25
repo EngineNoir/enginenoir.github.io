@@ -117,7 +117,7 @@ AI.widgets.kmeans = function () {
       marker(ctx, cx, cy, i, 9);
       ctx.fill();
       ctx.stroke();
-      ctx.fillStyle = "#0c0d0e";
+      ctx.fillStyle = "#080b12";
       ctx.font = "600 10px system-ui, sans-serif";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";

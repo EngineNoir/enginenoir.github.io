@@ -105,7 +105,7 @@ AI.widgets.misgen = function () {
     ctx.fillStyle = AI.color.get("--ai-plot-bg");
     ctx.fillRect(0, 0, w, h);
     for (let i = 0; i < LEN; i++) {
-      ctx.fillStyle = i === LEN - 1 ? "#e8e6e1" : "#26282b";
+      ctx.fillStyle = i === LEN - 1 ? "#dde3ee" : "#1c2936";
       ctx.fillRect(i * cell + 2, 20, cell - 4, h - 40);
     }
     if (coin != null) {

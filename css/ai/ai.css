@@ -17,8 +17,8 @@
   --ai-c0: #e76624;          /* class 0 / negative: orange */
   --ai-c1: #338ced;          /* class 1 / positive: blue */
   --ai-c2: #00a888;          /* a third series: aqua */
-  --ai-mid: #3b3e42;         /* neutral: "not sure", zero */
-  --ai-plot-bg: #17181b;
+  --ai-mid: #3a4a5c;         /* neutral: "not sure", zero */
+  --ai-plot-bg: #101621;
   --ai-line: #338ced;        /* first line in a line chart */
   --ai-line2: #e76624;       /* second line */
   --ai-k1: #338ced;          /* groups in k-means (also shown by shape) */
@@ -37,7 +37,7 @@
   width: min(100% - 2rem, 1320px);
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 15rem minmax(0, 1fr);
+  grid-template-columns: 17rem minmax(0, 1fr);
   gap: clamp(1.5rem, 3vw, 3rem);
   padding: clamp(1.5rem, 3vw, 2.5rem) 0 4rem;
 }
@@ -45,6 +45,10 @@
 .ai-app [hidden] { display: none !important; }
 
 .ai-side {
+  padding: 1rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  clip-path: var(--panel-cut);
   position: sticky;
   top: 4.5rem;
   align-self: start;
@@ -64,10 +68,8 @@
 
 .ai-nav-title {
   margin: 0 0 0.35rem;
-  font: 600 0.75rem var(--font-display);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-dim);
+  font: 600 0.9rem var(--font-display);
+  color: var(--red);
 }
 
 .ai-nav-link {
@@ -84,7 +86,7 @@
 
 .ai-nav-link[aria-current="page"] {
   color: var(--text);
-  border-left-color: var(--accent);
+  border-left-color: var(--cyan);
   background: var(--surface);
 }
 
@@ -97,14 +99,12 @@
 
 .ai-view { min-width: 0; max-width: 58rem; }
 .ai-view:focus { outline: none; }
-.ai-view h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.ai-view h1 { }
 
 .ai-kicker {
   margin: 0 0 0.4rem;
-  font: 600 0.8rem var(--font-display);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--accent);
+  font: 600 0.96rem var(--font-display);
+  color: var(--red);
 }
 
 .ai-lead { font-size: 1.2rem; color: var(--text); }
@@ -133,15 +133,14 @@
   margin: 1.5rem 0 2rem;
   padding: 1rem 1.25rem;
   border: 1px solid var(--line);
-  background: var(--surface);
+  background: var(--panel);
+  clip-path: var(--panel-cut);
 }
 
 .ai-toc-title {
   margin: 0 0 0.4rem;
-  font: 600 0.75rem var(--font-display);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-dim);
+  font: 600 0.9rem var(--font-display);
+  color: var(--red);
 }
 
 .ai-toc ol { margin: 0; padding-left: 1.25rem; columns: 2 16rem; column-gap: 2rem; }
@@ -151,7 +150,7 @@
 .ai-list li + li { margin-top: 0.35rem; }
 
 .ai-cite { font-size: 0.72em; line-height: 0; margin-left: 0.1em; }
-.ai-cite a { text-decoration: none; padding: 0 0.1em; color: var(--accent); }
+.ai-cite a { text-decoration: none; padding: 0 0.1em; color: var(--cyan); }
 .ai-cite a:hover { text-decoration: underline; }
 .ai-cite::before { content: "["; color: var(--text-dim); }
 .ai-cite::after { content: "]"; color: var(--text-dim); }
@@ -160,13 +159,13 @@ code {
   font-family: var(--ai-mono);
   font-size: 0.9em;
   padding: 0.05em 0.3em;
-  background: #1c1d20;
+  background: #151c28;
 }
 
 .ai-note {
   max-width: 46rem;
   padding: 0.9rem 1.1rem;
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--cyan);
   background: var(--surface);
 }
 
@@ -175,10 +174,8 @@ code {
 
 .ai-note-title {
   margin-bottom: 0.3rem !important;
-  font: 600 0.75rem var(--font-display);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent);
+  font: 600 0.9rem var(--font-display);
+  color: var(--cyan);
 }
 
 .ai-note.is-careful { border-left-color: var(--ai-bad); }
@@ -205,7 +202,7 @@ code {
   gap: 1rem;
 }
 
-.ai-card { padding: 1rem 1.1rem; border: 1px solid var(--line); background: var(--surface); }
+.ai-card { padding: 1rem 1.1rem; border: 1px solid var(--line); background: var(--panel); clip-path: var(--panel-cut); }
 .ai-card h3 { margin: 0 0 0.4rem; font-size: 1.1rem; }
 .ai-card p { margin: 0; color: var(--text-dim); }
 
@@ -235,9 +232,7 @@ code {
 .ai-source-kind {
   display: inline-block;
   padding: 0 0.35rem;
-  font: 600 0.68rem var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 0.82rem var(--font-display);
   color: var(--text-dim);
   border: 1px solid var(--line-strong);
 }
@@ -245,7 +240,7 @@ code {
 .ai-source-used { display: block; color: var(--text-dim); font-size: 0.85rem; }
 
 .is-flash { animation: ai-flash 1.6s ease-out; }
-@keyframes ai-flash { from { background: rgba(227, 193, 73, 0.25); } to { background: transparent; } }
+@keyframes ai-flash { from { background: rgba(245, 225, 74, 0.25); } to { background: transparent; } }
 
 /* Home: chapter cards */
 .ai-chapter-cards {
@@ -264,13 +259,14 @@ code {
   height: 100%;
   padding: 0.9rem 1rem;
   border: 1px solid var(--line);
-  background: var(--surface);
+  background: var(--panel);
   color: var(--text);
   text-decoration: none;
+  clip-path: var(--panel-cut);
 }
 
-.ai-chapter-card:hover { border-color: var(--accent); }
-.ai-chapter-num { grid-row: span 2; font: 700 1.4rem var(--font-display); color: var(--accent); }
+.ai-chapter-card:hover { border-color: var(--cyan); }
+.ai-chapter-num { grid-row: span 2; font: 700 1.4rem var(--font-display); color: var(--cyan); }
 .ai-chapter-name { font-family: var(--font-display); font-weight: 600; }
 .ai-chapter-sum { color: var(--text-dim); font-size: 0.9rem; }
 
@@ -279,7 +275,8 @@ code {
   margin: 1.75rem 0 !important;
   padding: clamp(0.9rem, 2vw, 1.4rem);
   border: 1px solid var(--line-strong);
-  background: var(--surface);
+  background: var(--panel);
+  clip-path: var(--panel-cut);
 }
 
 .ai-widget-title { margin: 0 0 1rem; font-size: 1.15rem; }
@@ -288,16 +285,14 @@ code {
   display: inline-block;
   margin-right: 0.4rem;
   padding: 0.05rem 0.45rem;
-  font: 600 0.7rem var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 0.84rem var(--font-display);
   vertical-align: 0.15em;
   color: var(--bg);
   background: var(--accent);
 }
 
 .ai-try { margin-top: 1.25rem; padding-top: 0.9rem; border-top: 1px dashed var(--line-strong); }
-.ai-try-title { margin: 0 0 0.3rem; font: 600 0.75rem var(--font-display); letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); }
+.ai-try-title { margin: 0 0 0.3rem; font: 600 0.9rem var(--font-display); color: var(--red); }
 .ai-try ul { margin: 0; padding-left: 1.2rem; }
 .ai-try li + li { margin-top: 0.25rem; }
 
@@ -334,7 +329,7 @@ code {
 .ai-control label { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.92rem; color: var(--text-dim); }
 .ai-control output { font-family: var(--ai-mono); color: var(--text); }
 
-.ai-control input[type="range"] { width: 100%; accent-color: var(--accent); }
+.ai-control input[type="range"] { width: 100%; accent-color: var(--cyan); }
 
 .ai-control select,
 .ai-input,
@@ -351,10 +346,10 @@ code {
 
 .ai-control select:focus-visible,
 .ai-input:focus-visible,
-.ai-textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.ai-textarea:focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }
 
 .ai-toggle { display: flex; gap: 0.5rem; align-items: flex-start; font-size: 0.92rem; color: var(--text-dim); cursor: pointer; }
-.ai-toggle input { margin-top: 0.25rem; accent-color: var(--accent); }
+.ai-toggle input { margin-top: 0.25rem; accent-color: var(--cyan); }
 
 .ai-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .ai-actions .btn { padding: 0.45rem 0.9rem; font-size: 0.9rem; }
@@ -398,7 +393,7 @@ code {
   cursor: pointer;
 }
 
-.ai-mini:hover:not(:disabled) { border-color: var(--accent); }
+.ai-mini:hover:not(:disabled) { border-color: var(--cyan); }
 .ai-mini:disabled { opacity: 0.4; cursor: default; }
 
 /* Bars made from HTML (sampling, attention, bias lab). Bars at most 24px, round data end. */
@@ -462,7 +457,7 @@ code {
 .ai-arch { display: grid; gap: 1rem; }
 .ai-arch.is-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .ai-arch-col { display: flex; flex-direction: column; gap: 0.5rem; }
-.ai-arch-col-title { margin: 0; font: 600 0.75rem var(--font-display); letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); text-align: center; }
+.ai-arch-col-title { margin: 0; font: 600 0.9rem var(--font-display); color: var(--red); text-align: center; }
 .ai-arch-stack { position: relative; display: flex; flex-direction: column; gap: 0.4rem; padding: 0.6rem 0.6rem 0.6rem 2.6rem; border: 1px dashed var(--line-strong); }
 .ai-arch-n { position: absolute; left: 0.3rem; top: 50%; transform: translateY(-50%); padding: 0.2rem 0.3rem; font: 600 0.8rem var(--font-display); color: var(--accent); background: var(--surface); border: 1px solid var(--line-strong); cursor: pointer; }
 .ai-arch-block {
@@ -477,9 +472,9 @@ code {
   text-align: center;
 }
 .ai-arch-block:hover,
-.ai-arch-n:hover { border-color: var(--accent); }
+.ai-arch-n:hover { border-color: var(--cyan); }
 .ai-arch-block[aria-pressed="true"],
-.ai-arch-n[aria-pressed="true"] { outline: 2px solid var(--accent); outline-offset: 1px; }
+.ai-arch-n[aria-pressed="true"] { outline: 2px solid var(--cyan); outline-offset: 1px; }
 .ai-arch-block.is-attn { border-left-color: var(--ai-c1); }
 .ai-arch-block.is-ffn { border-left-color: var(--ai-c2); }
 .ai-arch-block.is-norm { border-left-color: var(--ai-k4); padding: 0.25rem 0.5rem; font-size: 0.78rem; }
@@ -514,7 +509,7 @@ code {
   border: 1px solid var(--line-strong);
   cursor: pointer;
 }
-.ai-quiz-option:hover { border-color: var(--accent); }
+.ai-quiz-option:hover { border-color: var(--cyan); }
 .ai-quiz-option.is-right { border-color: var(--ai-good); box-shadow: inset 4px 0 0 var(--ai-good); }
 .ai-quiz-option.is-wrong { border-color: var(--ai-bad); box-shadow: inset 4px 0 0 var(--ai-bad); }
 .ai-quiz-feedback { margin-top: 0.5rem; font-size: 0.95rem; }
@@ -524,7 +519,7 @@ code {
 /* ===================== 6. Small screens, reduced motion, print ===================== */
 @media (max-width: 860px) {
   .ai-app { grid-template-columns: minmax(0, 1fr); padding-top: 1rem; }
-  .ai-side { position: static; max-height: none; overflow: visible; }
+  .ai-side { position: static; max-height: none; overflow: visible; padding: 0; background: none; border: 0; clip-path: none; }
   .ai-menu-toggle { display: inline-flex; }
   .ai-nav { display: none; margin-top: 0.75rem; }
   .ai-nav.is-open { display: block; }

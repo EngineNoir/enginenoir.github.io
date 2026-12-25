@@ -7,11 +7,8 @@
 .du-hero { padding-bottom: 0; }
 .du-hero h1 {
   margin: 0 0 0.75rem;
-  font-family: var(--font-display);
-  font-size: clamp(1.8rem, 5vw, 3rem);
-  letter-spacing: 0.02em;
 }
-.du-hero p { max-width: 62ch; color: var(--text-dim); }
+.du-hero p:not(.label) { max-width: 62ch; color: var(--text-dim); }
 .du-pool { font-size: 0.9rem; }
 
 .du-tabs {
@@ -23,9 +20,7 @@
 }
 .du-tabs button {
   padding: 0.7rem 1.1rem;
-  font: 600 0.85rem var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 1rem var(--font-display);
   color: var(--text-dim);
   background: none;
   border: none;
@@ -34,8 +29,8 @@
   cursor: pointer;
 }
 .du-tabs button:hover { color: var(--text); }
-.du-tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
-.du-tabs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.du-tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--cyan); }
+.du-tabs button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 
 .du-panel { padding-top: 1.5rem; }
 
@@ -61,9 +56,9 @@
 }
 .du-settings input[type="search"] { width: min(20rem, 70vw); }
 .du-settings select:focus-visible,
-.du-settings input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.du-settings input:focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }
 .du-check { display: inline-flex; align-items: center; gap: 0.45rem; cursor: pointer; }
-.du-check input { accent-color: var(--accent); width: 1rem; height: 1rem; }
+.du-check input { accent-color: var(--cyan); width: 1rem; height: 1rem; }
 .du-types { margin: 0; padding: 0; border: 0; min-width: 0; flex: 1 1 100%; }
 .du-types legend { padding: 0; margin-bottom: 0.4rem; }
 .du-types > div { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
@@ -83,10 +78,11 @@
 
 .du-card {
   padding: clamp(1.25rem, 4vw, 2rem);
-  background: var(--surface);
+  background: var(--panel);
   border: 1px solid var(--line);
   border-left: 3px solid var(--line-strong);
   clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%);
+  clip-path: var(--panel-cut);
 }
 .du-card.is-right { border-left-color: #7fcf8a; }
 .du-card.is-wrong { border-left-color: #e8837a; }
@@ -117,7 +113,7 @@
 }
 .du-choice:focus-visible,
 .du-actions .btn:focus-visible,
-.du-skip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.du-skip:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .du-key {
   font: 0.7rem "JetBrains Mono", monospace;
   opacity: 0.55;
@@ -189,8 +185,9 @@ kbd {
 .du-rules .container { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
 .du-rule {
   padding: clamp(1.25rem, 3vw, 1.75rem);
-  background: var(--surface);
+  background: var(--panel);
   border: 1px solid var(--line);
+  clip-path: var(--panel-cut);
 }
 .du-rule h2 { margin-top: 0; font-family: var(--font-display); font-size: 1.3rem; }
 .du-rule h3 { font-family: var(--font-display); font-size: 1.05rem; }
@@ -198,7 +195,7 @@ kbd {
 .du-rule li { margin: 0.35rem 0; }
 .du-flow > li { margin-bottom: 0.75rem; }
 .du-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr)); gap: 0 2rem; }
-.du-tip { padding: 0.75rem 1rem; background: var(--bg); border-left: 2px solid var(--accent); }
+.du-tip { padding: 0.75rem 1rem; background: var(--bg); border-left: 2px solid var(--cyan); }
 .du-note { font-size: 0.9rem; color: var(--text-dim); }
 .du-en { color: var(--text-dim); font-size: 0.9em; }
 

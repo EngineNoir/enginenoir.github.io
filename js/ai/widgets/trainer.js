@@ -223,7 +223,7 @@ AI.widgets.trainer = function (options) {
         if (flow) {
           ctx.fillStyle = "rgba(12,13,14,0.75)";
           ctx.fillRect(p.x, p.y + p.size - 14, p.size, 14);
-          ctx.fillStyle = "#e8e6e1";
+          ctx.fillStyle = "#dde3ee";
           ctx.font = "10px system-ui, sans-serif";
           ctx.fillText(AI.format(flow[l][j], 2), p.x + 3, p.y + p.size - 3);
         }

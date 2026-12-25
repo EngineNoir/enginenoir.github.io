@@ -455,7 +455,7 @@
 .os-crash.is-logout { display: grid; justify-items: center; align-content: center; gap: 0.6em; color: #fff; text-align: center; background: rgba(15, 15, 25, 0.92); }
 .os-login-avatar { display: grid; place-items: center; width: 4em; height: 4em; font-size: 1.5em; font-weight: 700; border-radius: 50%; background: #6b7280; }
 .os-login-name { margin: 0; font-size: 1.3em; font-weight: 600; }
-.os-crash-explain { max-width: 36em; margin: 0.8em 0 1em; padding: 0.7em 0.9em; color: #1d1d1f; text-align: left; background: #fffbe6; border-left: 0.3em solid #e3c149; border-radius: 0.3em; }
+.os-crash-explain { max-width: 36em; margin: 0.8em 0 1em; padding: 0.7em 0.9em; color: #1d1d1f; text-align: left; background: #fffbe6; border-left: 0.3em solid #f5e14a; border-radius: 0.3em; }
 .os-crash-explain p { margin: 0 0 0.4em; }
 .os-crash-explain p:last-child { margin: 0; }
 .os-crash-q { font-weight: 700; }
