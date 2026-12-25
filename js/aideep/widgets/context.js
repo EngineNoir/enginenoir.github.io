@@ -126,7 +126,7 @@ AI.widgets.context = function () {
       y: { min: 0, max, label: AI.t("cxTokens"), format: (v) => (v >= 1000 ? Math.round(v / 1000) + "k" : String(v)) },
       series: [{ points: r.sizes, color: AI.color.get("--ai-c1"), dots: true }],
       hlines: [{ y: s.window, label: AI.t("cxWindowLine") + " " + Math.round(s.window / 1000) + "k", color: AI.color.get("--ai-c0") }],
-      vlines: [6, 12].map((x) => ({ x, color: "rgba(227,193,73,0.35)" })),
+      vlines: [6, 12].map((x) => ({ x, color: "rgba(245,225,74,0.35)" })),
     });
     const mark = { known: "✓ " + AI.t("cxKnown"), notes: "✓ " + AI.t("cxNotesKnown"), lost: "✗ " + AI.t("cxLost") };
     AI.fill(

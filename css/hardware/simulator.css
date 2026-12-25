@@ -22,7 +22,7 @@
 
 /* ===================== 1. Extra tokens ===================== */
 :root {
-  --surface-2: #1a1c1f;
+  --surface-2: #151c28;
   --pcb: #121714;            /* motherboard: a hint of circuit-board green */
   --good: #7fb069;
   --bad: #e06c6c;
@@ -82,17 +82,17 @@
 .sim-layout .card:hover { border-color: var(--line); }
 
 .sim-layout h2,
-.sim-panels h2 { font-size: 1rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.9rem; }
+.sim-panels h2 { font-size: 1rem; margin-bottom: 0.9rem;
+  color: var(--red);
+}
 
 .sim-layout h3 { font-size: 1.05rem; }
 
 .sim-layout h4 {
   margin: 1.1rem 0 0.4rem;
   font-family: var(--font-display);
-  font-size: 0.75rem;
+  font-size: 0.9rem;
   font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--text-dim);
 }
 
@@ -116,7 +116,7 @@
 .chip:hover { color: var(--text); border-color: var(--text-dim); }
 
 .chip.is-active,
-.chip[aria-pressed="true"] { color: var(--bg); background: var(--text); border-color: var(--text); }
+.chip[aria-pressed="true"] { color: var(--bg); background: var(--cyan); border-color: var(--cyan); }
 
 .chip-quiet { border-style: dashed; }
 
@@ -124,21 +124,19 @@
 
 .btn-mini {
   padding: 0.25rem 0.6rem;
-  font: 600 0.72rem/1.4 var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 0.86rem/1.4 var(--font-display);
   color: var(--bg);
-  background: var(--text);
-  border: 1px solid var(--text);
+  background: var(--accent);
+  border: 1px solid var(--accent);
   cursor: pointer;
   white-space: nowrap;
 }
 
-.btn-mini:hover { background: var(--accent); border-color: var(--accent); }
+.btn-mini:hover { background: var(--cyan); border-color: var(--cyan); }
 
 .btn-mini--outline { color: var(--text); background: transparent; border-color: var(--line-strong); }
 
-.btn-mini--outline:hover { color: var(--text); background: transparent; border-color: var(--accent); }
+.btn-mini--outline:hover { color: var(--text); background: transparent; border-color: var(--cyan); }
 
 /* ===================== 4. Parts drawer ===================== */
 .drawer-tabs { display: grid; gap: 0.6rem; }
@@ -148,9 +146,7 @@
 .drawer-group-name {
   width: 100%;
   font-family: var(--font-display);
-  font-size: 0.68rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-size: 0.82rem;
   color: var(--text-dim);
 }
 
@@ -175,7 +171,7 @@
 
 .part-card.is-selected { border-color: var(--text-dim); }
 
-.part-card.is-armed { border-color: var(--accent); }
+.part-card.is-armed { border-color: var(--cyan); }
 
 .part-card.is-installed { background: transparent; }
 
@@ -293,10 +289,8 @@
 
 .slot-label {
   font-family: var(--font-display);
-  font-size: 0.66rem;
+  font-size: 0.79rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--text-dim);
 }
 
@@ -386,16 +380,16 @@
 
 .slot.is-unavailable:not(.is-error) { opacity: 0.55; }
 
-.slot.is-target { border-color: var(--accent); border-style: solid; }
+.slot.is-target { border-color: var(--cyan); border-style: solid; }
 
-.slot.is-over { background: rgba(227, 193, 73, 0.14); box-shadow: 0 0 0 2px var(--accent); }
+.slot.is-over { background: rgba(245, 225, 74, 0.14); box-shadow: 0 0 0 2px var(--cyan); }
 
 /* ===================== 7. Inspector ===================== */
 .inspector-status { color: var(--text-dim); font-size: 0.85rem !important; margin-bottom: 0.5rem; }
 
 .inspector-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 
-.inspector-tip { margin-top: 0.6rem; font-size: 0.85rem !important; color: var(--accent); }
+.inspector-tip { margin-top: 0.6rem; font-size: 0.85rem !important; color: var(--cyan); }
 
 .spec-table { margin: 0; border-top: 1px solid var(--line); font-size: 0.88rem; }
 
@@ -430,7 +424,7 @@
   color: var(--text-dim);
 }
 
-.boot-log:not(:empty) { padding: 0.7rem; background: #08090a; border: 1px solid var(--line); }
+.boot-log:not(:empty) { padding: 0.7rem; background: #060910; border: 1px solid var(--line); }
 
 .boot-log .is-ok { color: var(--good); }
 .boot-log .is-warn { color: var(--accent); }
@@ -440,10 +434,8 @@
 
 .sim-report h3 {
   margin: 1.3rem 0 0.5rem;
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-dim);
+  font-size: 0.9rem;
+  color: var(--red);
 }
 
 .issue-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.35rem; }
@@ -466,9 +458,7 @@
 
 .issue-level {
   font-family: var(--font-display);
-  font-size: 0.65rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 0.78rem;
   color: var(--text-dim);
 }
 
@@ -548,7 +538,7 @@
   grid-template-columns: repeat(16, minmax(0, 1fr));
   gap: 3px;
   padding: 0.6rem;
-  background: #08090a;
+  background: #060910;
   border: 1px solid var(--line-strong);
 }
 
@@ -570,7 +560,7 @@
 
 /* colours per kind of data; keep in sync with HW.VRAM_KINDS in data/workloads.js */
 [data-kind="system"] { background: #6b6e73; }
-[data-kind="framebuffer"] { background: #e3c149; }
+[data-kind="framebuffer"] { background: #f5e14a; }
 [data-kind="textures"] { background: #5b8bd0; }
 [data-kind="geometry"] { background: #7fb069; }
 [data-kind="shaders"] { background: #a88ac4; }
@@ -604,7 +594,7 @@
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
   padding: 0.5rem 0.6rem;
   background: var(--surface-2);
-  border: 1px solid var(--accent) !important;
+  border: 1px solid var(--cyan) !important;
   list-style: none;
 }
 
@@ -632,11 +622,11 @@ body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12);
 .icon--card { width: 1.6rem; height: 1.6rem; color: var(--text-dim); }
 
 .part-card.is-selected .icon--card,
-.part-card.is-armed .icon--card { color: var(--accent); }
+.part-card.is-armed .icon--card { color: var(--cyan); }
 
 .icon--label { width: 0.95rem; height: 0.95rem; margin-top: -0.05rem; }
 
-.slot:not(.is-empty) .slot-label .icon { color: var(--accent); }
+.slot:not(.is-empty) .slot-label .icon { color: var(--cyan); }
 
 /* big faint icon in an empty slot, so the case shows where everything goes */
 .icon--ghost {
@@ -654,7 +644,7 @@ body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12);
 
 .inspector-label { display: flex; align-items: center; gap: 0.4rem; }
 
-.inspector-label .icon { color: var(--accent); }
+.inspector-label .icon { color: var(--cyan); }
 
 .viewer { margin: 0.6rem 0 0.8rem; }
 
@@ -662,7 +652,7 @@ body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12);
   display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
-  background: radial-gradient(circle at 50% 40%, #1d2024, #0d0e10 75%);
+  background: radial-gradient(circle at 50% 40%, #1d2024, #070a11 75%);
   border: 1px solid var(--line);
   cursor: grab;
   touch-action: none;
@@ -703,7 +693,7 @@ body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12);
   grid-template-columns: repeat(32, minmax(0, 1fr));
   gap: 2px;
   padding: 0.5rem;
-  background: #08090a;
+  background: #060910;
   border: 1px solid var(--line-strong);
 }
 
@@ -775,7 +765,7 @@ body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12);
   grid-template-columns: repeat(24, minmax(0, 1fr));
   gap: 2px;
   padding: 0.4rem;
-  background: #08090a;
+  background: #060910;
   border: 1px solid var(--line-strong);
 }
 
@@ -854,7 +844,7 @@ body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12);
 
 .is-active.cpu-reg, .is-active.cpu-cu, .is-active.cpu-alu, .is-active.cpu-bus {
   border-color: var(--accent);
-  background: rgba(227, 193, 73, 0.12);
+  background: rgba(245, 225, 74, 0.12);
 }
 
 .cpu-ram-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; }
@@ -863,7 +853,7 @@ body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12);
 
 .cpu-ram-table th { color: var(--text-dim); font-weight: 400; }
 
-.cpu-ram-table tr.is-active td { background: rgba(227, 193, 73, 0.18); }
+.cpu-ram-table tr.is-active td { background: rgba(245, 225, 74, 0.18); }
 
 .cpu-pc-arrow { margin-right: 0.25rem; color: var(--accent); }
 
@@ -882,7 +872,7 @@ body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12);
 
 .mem-table td:nth-child(3) { min-width: 12rem; }
 
-.mem-bar { height: 0.55rem; margin-bottom: 0.2rem; background: #08090a; border: 1px solid var(--line); }
+.mem-bar { height: 0.55rem; margin-bottom: 0.2rem; background: #060910; border: 1px solid var(--line); }
 
 .mem-bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--good), var(--accent), var(--bad)); }
 
@@ -890,13 +880,13 @@ body.is-over-remove .drawer-remove-hint { background: rgba(224, 108, 108, 0.12);
 
 .mem-slider { display: flex; align-items: center; gap: 0.6rem; font-size: 0.85rem; }
 
-.mem-slider input { flex: 1; max-width: 20rem; accent-color: var(--accent); }
+.mem-slider input { flex: 1; max-width: 20rem; accent-color: var(--cyan); }
 
 .mem-slider output { font-family: var(--font-mono); min-width: 3em; }
 
 .thermal-figure { margin: 0.5rem 0 1rem; }
 
-.thermal-canvas { display: block; width: 100%; height: 16rem; background: #08090a; border: 1px solid var(--line-strong); }
+.thermal-canvas { display: block; width: 100%; height: 16rem; background: #060910; border: 1px solid var(--line-strong); }
 
 .thermal-figure figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; margin-top: 0.4rem; font-size: 0.78rem; color: var(--text-dim); }
 

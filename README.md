@@ -25,7 +25,8 @@ godot/learn.html           personal project: "Godot in depth", making games with
 electronics/learn.html     personal project: "Electronics in depth", circuits, microcontrollers and embedded design (English; learn_nl.html: Dutch), see below
 content/web/, content/no_secrets_here.html   separate projects (unchanged)
 
-css/site.css               look of the main site (home, videos, template)
+css/site.css               look of the main site and base of every course: colours, fonts, panels (red = titles, cyan = clickable or
+                           selected, yellow = main button and highlights in figures; lesson texts call those "yellow")
 css/ctf/ctf.css            "terminal" look shared by every CTF page
 css/ctf/devtools-demo.css  the animated browser clips
 css/style_flag(_nl).css    challenge stylesheet of the "What is CSS?" page (contains a flag!)
@@ -53,7 +54,7 @@ js/*/sources.js            the sources of one course (numbers, os, automata, sql
                            pydeep, rust, hardware, electronics, encryption), with the hook that turns [@id] into citations
 
 images/ctf                 CTF emblem (SVG); favicon.svg is the main-site icon
-                           (after changing favicon.svg, raise ?v=2 in the icon links so browsers reload it)
+                           (after changing favicon.svg, raise ?v=3 in the icon links so browsers reload it)
 tools/hash-flags.js        generates verifiers for new flags
 tools/pydeep-record.js     records the outputs of "Python in depth" with real Python, and checks its content
 tools/rust-record.js       records the outputs and compiler messages of "Rust in depth" with real Rust, and checks its content

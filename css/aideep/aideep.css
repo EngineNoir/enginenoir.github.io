@@ -21,7 +21,7 @@
 .ad-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
 .ad-two-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem 1.4rem; align-items: start; }
 
-.ad-subtitle { margin: 0 0 0.4rem; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-dim); }
+.ad-subtitle { margin: 0 0 0.4rem; font-size: 1rem; color: var(--red); }
 .ad-good { color: var(--ai-good); }
 .ad-bad { color: var(--ai-bad); }
 
@@ -68,7 +68,7 @@
 .ad-trace-wrap { max-height: 26rem; overflow-y: auto; border: 1px solid var(--line); background: var(--bg); }
 .ad-trace { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
 .ad-trace-item { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 0.6rem; padding: 0.45rem 0.7rem; border-bottom: 1px solid var(--line); }
-.ad-trace-role { font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-dim); }
+.ad-trace-role { font-size: 0.94rem; color: var(--text-dim); }
 .ad-trace-text { margin: 0; font-family: var(--ai-mono); font-size: 0.85rem; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--text); }
 .ad-trace-item.is-system .ad-trace-text { font-family: inherit; color: var(--text-dim); }
 .ad-trace-item.is-user { border-left: 3px solid var(--accent); }
@@ -94,7 +94,7 @@
 
 /* ---------------------------------------------------------------- permissions */
 .ad-rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.6rem 1.2rem; }
-.ad-tag { display: inline-block; margin-left: 0.5rem; padding: 0 0.35rem; font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; border: 1px solid currentColor; }
+.ad-tag { display: inline-block; margin-left: 0.5rem; padding: 0 0.35rem; font-size: 0.86rem; border: 1px solid currentColor; }
 .ad-tag.is-bad { color: var(--ai-bad); }
 .ad-actions-table tr.is-bad td { color: var(--ai-bad); }
 .ad-actions-table tr.is-half td { color: var(--ai-k4); }
@@ -114,7 +114,7 @@
   border: 1px solid var(--line-strong);
   cursor: pointer;
 }
-.ad-ttt-cell:hover:not(:disabled) { border-color: var(--accent); }
+.ad-ttt-cell:hover:not(:disabled) { border-color: var(--cyan); }
 .ad-ttt-cell:disabled { cursor: default; }
 .ad-ttt-cell.is-last { border-color: var(--ai-c0); }
 .ad-ttt-mark { font: 700 2.2rem var(--font-display); line-height: 1; }

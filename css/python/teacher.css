@@ -15,20 +15,20 @@
   --tc-o1: #1757ac;
   --tc-o2: #338ced;
   --tc-o3: #9dc8f7;
-  --tc-none: #3b3e42;
+  --tc-none: #3a4a5c;
   --tc-bar: #338ced;
-  --tc-grid: #26282b;
+  --tc-grid: #1c2936;
 }
 
 .tc-app { padding: clamp(1.5rem, 3vw, 2.5rem) 0 4rem; }
-.tc-app h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.tc-app h1 { }
 .tc-small { font-size: 0.85rem; margin: 0.5rem 0 0; }
 .tc-sub { display: block; font-size: 0.8rem; color: var(--text-dim); font-weight: 400; }
 
 /* Loading files */
 .tc-load { max-width: 60rem; }
 .tc-drop { padding: 1rem 1.25rem; border: 1px dashed var(--line-strong); background: var(--surface); }
-.tc-drop.is-over { border-color: var(--accent); }
+.tc-drop.is-over { border-color: var(--cyan); }
 .tc-drop .py-actions { margin-top: 0; }
 .tc-file-input { display: none; }
 .tc-status { margin: 0.5rem 0 0; }
@@ -40,17 +40,17 @@
 .tc-tabs { display: flex; gap: 0.25rem; margin: 2rem 0 1.5rem; border-bottom: 1px solid var(--line); }
 .tc-tab { padding: 0.6rem 1rem; color: var(--text-dim); text-decoration: none; border-bottom: 2px solid transparent; font-family: var(--font-display); }
 .tc-tab:hover { color: var(--text); }
-.tc-tab[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
+.tc-tab[aria-current="page"] { color: var(--text); border-bottom-color: var(--cyan); }
 .tc-view:focus { outline: none; }
 .tc-empty { padding: 2rem 0; }
 .tc-warn { margin: 1rem 0; }
 
 /* Big numbers */
 .tc-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.75rem; margin: 1.25rem 0 2rem; }
-.tc-tile { padding: 0.9rem 1rem; background: var(--surface); border: 1px solid var(--line); }
+.tc-tile { padding: 0.9rem 1rem; background: var(--panel); border: 1px solid var(--line); clip-path: var(--panel-cut); }
 .tc-tile dt { font-size: 0.85rem; color: var(--text-dim); }
 .tc-tile dd { margin: 0.3rem 0 0; }
-.tc-tile-value { display: block; font: 600 2rem/1.15 var(--font-display); color: var(--text); }
+.tc-tile-value { display: block; font: 700 1.8rem/1.15 var(--font-wide); color: var(--text); }
 .tc-tile-note { font-size: 0.85rem; color: var(--text-dim); }
 
 /* Charts */
@@ -67,7 +67,7 @@
 .tc-row { display: grid; grid-template-columns: minmax(8rem, 15rem) minmax(0, 1fr); gap: 0.75rem; align-items: center; }
 .tc-label { font-size: 0.88rem; line-height: 1.3; }
 .tc-label code { font-size: 0.85em; }
-.tc-group { margin: 0.6rem 0 0; font: 600 0.75rem var(--font-display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); }
+.tc-group { margin: 0.6rem 0 0; font: 600 0.9rem var(--font-display); color: var(--red); }
 
 /* The track carries hairline gridlines at 0, 25, 50, 75 and 100%. */
 .tc-track {
@@ -89,7 +89,7 @@
 
 .tc-seg:focus-visible,
 .tc-bar:focus-visible,
-.tc-col-bar:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tc-col-bar:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .tc-seg:hover,
 .tc-bar:hover,
 .tc-col-bar:hover { filter: brightness(1.2); }
@@ -119,14 +119,14 @@
   font-size: 0.85rem;
   line-height: 1.35;
   color: var(--text);
-  background: #1c1e21;
+  background: #151c28;
   border: 1px solid var(--line-strong);
   pointer-events: none;
 }
 
 /* Students */
 .tc-check { display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer; }
-.tc-check input { accent-color: var(--accent); }
+.tc-check input { accent-color: var(--cyan); }
 .tc-sort {
   padding: 0;
   font: inherit;
@@ -136,8 +136,8 @@
   border: 0;
   cursor: pointer;
 }
-.tc-sort:hover { color: var(--accent); }
-th[aria-sort] .tc-sort::after { content: " ▲"; font-size: 0.7em; color: var(--accent); }
+.tc-sort:hover { color: var(--cyan); }
+th[aria-sort] .tc-sort::after { content: " ▲"; font-size: 0.7em; color: var(--cyan); }
 th[aria-sort="descending"] .tc-sort::after { content: " ▼"; }
 .tc-students td,
 .tc-students th { white-space: nowrap; }
@@ -158,7 +158,7 @@ th[aria-sort="descending"] .tc-sort::after { content: " ▼"; }
   font-size: 0.8rem;
   font-weight: 700;
   border-radius: 4px;
-  color: #0c0d0e;
+  color: #080b12;
 }
 .tc-ex.is-self { background: var(--tc-s1); }
 .tc-ex.is-help { background: var(--tc-s2); }

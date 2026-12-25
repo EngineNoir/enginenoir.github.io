@@ -33,7 +33,7 @@
   width: min(100% - 2rem, 1320px);
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 15rem minmax(0, 1fr);
+  grid-template-columns: 17rem minmax(0, 1fr);
   gap: clamp(1.5rem, 3vw, 3rem);
   padding: clamp(1.5rem, 3vw, 2.5rem) 0 4rem;
 }
@@ -41,6 +41,10 @@
 .nb-app [hidden] { display: none !important; }
 
 .nb-side {
+  padding: 1rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  clip-path: var(--panel-cut);
   position: sticky;
   top: 4.5rem;
   align-self: start;
@@ -60,10 +64,8 @@
 
 .nb-nav-title {
   margin: 0 0 0.35rem;
-  font: 600 0.75rem var(--font-display);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-dim);
+  font: 600 0.9rem var(--font-display);
+  color: var(--red);
 }
 
 .nb-nav-link {
@@ -80,7 +82,7 @@
 
 .nb-nav-link[aria-current="page"] {
   color: var(--text);
-  border-left-color: var(--accent);
+  border-left-color: var(--cyan);
   background: var(--surface);
 }
 
@@ -93,14 +95,12 @@
 
 .nb-view { min-width: 0; max-width: 58rem; }
 .nb-view:focus { outline: none; }
-.nb-view h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.nb-view h1 { }
 
 .nb-kicker {
   margin: 0 0 0.4rem;
-  font: 600 0.8rem var(--font-display);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--accent);
+  font: 600 0.96rem var(--font-display);
+  color: var(--red);
 }
 
 .nb-lead { font-size: 1.2rem; color: var(--text); }
@@ -129,15 +129,14 @@
   margin: 1.5rem 0 2rem;
   padding: 1rem 1.25rem;
   border: 1px solid var(--line);
-  background: var(--surface);
+  background: var(--panel);
+  clip-path: var(--panel-cut);
 }
 
 .nb-toc-title {
   margin: 0 0 0.4rem;
-  font: 600 0.75rem var(--font-display);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-dim);
+  font: 600 0.9rem var(--font-display);
+  color: var(--red);
 }
 
 .nb-toc ol { margin: 0; padding-left: 1.25rem; columns: 2 16rem; column-gap: 2rem; }
@@ -150,13 +149,13 @@ code {
   font-family: var(--nb-mono);
   font-size: 0.9em;
   padding: 0.05em 0.3em;
-  background: #1c1d20;
+  background: #151c28;
 }
 
 .nb-note {
   max-width: 46rem;
   padding: 0.9rem 1.1rem;
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--cyan);
   background: var(--surface);
 }
 
@@ -165,10 +164,8 @@ code {
 
 .nb-note-title {
   margin-bottom: 0.3rem !important;
-  font: 600 0.75rem var(--font-display);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent);
+  font: 600 0.9rem var(--font-display);
+  color: var(--cyan);
 }
 
 .nb-note.is-careful { border-left-color: var(--nb-bad); }
@@ -206,13 +203,14 @@ code {
   height: 100%;
   padding: 0.9rem 1rem;
   border: 1px solid var(--line);
-  background: var(--surface);
+  background: var(--panel);
   color: var(--text);
   text-decoration: none;
+  clip-path: var(--panel-cut);
 }
 
-.nb-topic-card:hover { border-color: var(--accent); }
-.nb-topic-num { grid-row: span 2; font: 700 1.4rem var(--font-display); color: var(--accent); }
+.nb-topic-card:hover { border-color: var(--cyan); }
+.nb-topic-num { grid-row: span 2; font: 700 1.4rem var(--font-display); color: var(--cyan); }
 .nb-topic-name { font-family: var(--font-display); font-weight: 600; }
 .nb-topic-sum { color: var(--text-dim); font-size: 0.9rem; }
 
@@ -220,7 +218,8 @@ code {
   margin: 1.75rem 0 !important;
   padding: clamp(0.9rem, 2vw, 1.4rem);
   border: 1px solid var(--line-strong);
-  background: var(--surface);
+  background: var(--panel);
+  clip-path: var(--panel-cut);
 }
 
 .nb-widget-title { margin: 0 0 1rem; font-size: 1.15rem; }
@@ -229,16 +228,14 @@ code {
   display: inline-block;
   margin-right: 0.4rem;
   padding: 0.05rem 0.45rem;
-  font: 600 0.7rem var(--font-display);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font: 600 0.84rem var(--font-display);
   vertical-align: 0.15em;
   color: var(--bg);
   background: var(--accent);
 }
 
 .nb-try { margin-top: 1.25rem; padding-top: 0.9rem; border-top: 1px dashed var(--line-strong); }
-.nb-try-title { margin: 0 0 0.3rem; font: 600 0.75rem var(--font-display); letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); }
+.nb-try-title { margin: 0 0 0.3rem; font: 600 0.9rem var(--font-display); color: var(--red); }
 .nb-try ul { margin: 0; padding-left: 1.2rem; }
 .nb-try li + li { margin-top: 0.25rem; }
 
@@ -260,7 +257,7 @@ code {
 .nb-control label { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.92rem; color: var(--text-dim); }
 .nb-control output { font-family: var(--nb-mono); color: var(--text); }
 
-.nb-control input[type="range"] { width: 100%; accent-color: var(--accent); }
+.nb-control input[type="range"] { width: 100%; accent-color: var(--cyan); }
 
 .nb-control select,
 .nb-control input[type="text"],
@@ -275,10 +272,10 @@ code {
 
 .nb-control select:focus-visible,
 .nb-control input[type="text"]:focus-visible,
-.nb-answer:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.nb-answer:focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }
 
 .nb-toggle { display: flex; gap: 0.5rem; align-items: flex-start; font-size: 0.92rem; color: var(--text-dim); cursor: pointer; }
-.nb-toggle input { margin-top: 0.25rem; accent-color: var(--accent); }
+.nb-toggle input { margin-top: 0.25rem; accent-color: var(--cyan); }
 
 .nb-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .nb-actions .btn { padding: 0.45rem 0.9rem; font-size: 0.9rem; }
@@ -306,7 +303,7 @@ code {
 .nb-control .nb-mono { font-family: var(--nb-mono); letter-spacing: 0.04em; }
 .btn-small { padding: 0.4rem 0.8rem; font-size: 0.78rem; }
 .nb-badge.is-example { background: var(--nb-c1); color: #fff; }
-.nb-badge.is-practice { background: var(--nb-c3); color: #0c0d0e; }
+.nb-badge.is-practice { background: var(--nb-c3); color: #080b12; }
 .nb-table th,
 .nb-table td { overflow-wrap: anywhere; }
 .nb-table td code,
@@ -327,7 +324,8 @@ code {
   padding: clamp(0.9rem, 2vw, 1.3rem);
   border: 1px solid var(--line);
   border-left: 3px solid var(--nb-c1);
-  background: var(--surface);
+  background: var(--panel);
+  clip-path: var(--panel-cut);
 }
 
 .nb-example-title { margin: 0 0 0.75rem; font-size: 1.1rem; }
@@ -416,16 +414,16 @@ code {
   border: 1px solid var(--line-strong);
   cursor: pointer;
 }
-.nb-bit:hover { border-color: var(--accent); }
-.nb-bit:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.nb-bit:hover { border-color: var(--cyan); }
+.nb-bit:focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }
 .nb-bit.is-nibble { margin-right: 0.45rem; }
 .nb-bit-value { font: 600 1.3rem var(--nb-mono); }
 .nb-bit-weight { font: 0.7rem var(--nb-mono); }
 .nb-bit.is-on { color: var(--bg); background: var(--text); border-color: var(--text); }
 .nb-bit.is-sign { border-color: var(--nb-c2); }
 .nb-bit.is-sign .nb-bit-weight { color: var(--nb-c2); }
-.nb-bit.is-sign.is-on { background: var(--nb-c2); border-color: var(--nb-c2); color: #0c0d0e; }
-.nb-bit.is-sign.is-on .nb-bit-weight { color: #0c0d0e; }
+.nb-bit.is-sign.is-on { background: var(--nb-c2); border-color: var(--nb-c2); color: #080b12; }
+.nb-bit.is-sign.is-on .nb-bit-weight { color: #080b12; }
 
 .nb-values { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.25rem 1rem; margin: 0; }
 .nb-values dt { color: var(--text-dim); }
@@ -452,7 +450,7 @@ code {
   cursor: pointer;
 }
 .nb-preset:hover,
-.nb-link-button:hover { border-color: var(--accent); }
+.nb-link-button:hover { border-color: var(--cyan); }
 
 /* ASCII table */
 .nb-ascii { display: grid; grid-template-columns: repeat(8, minmax(3.6rem, 1fr)); gap: 2px; min-width: 30rem; }
@@ -468,16 +466,16 @@ code {
   border: 1px solid var(--line);
   cursor: pointer;
 }
-.nb-ascii-cell:hover { border-color: var(--accent); }
+.nb-ascii-cell:hover { border-color: var(--cyan); }
 .nb-ascii-cell.is-control { color: var(--text-dim); }
 .nb-ascii-cell.is-control .nb-ascii-char { font-size: 0.62rem; }
-.nb-ascii-cell.is-picked { border-color: var(--accent); background: #24221a; }
+.nb-ascii-cell.is-picked { border-color: var(--accent); background: #24231a; }
 .nb-ascii-code { font: 0.7rem var(--nb-mono); color: var(--text-dim); }
 .nb-ascii-char { font: 600 0.95rem var(--nb-mono); }
 
 /* Text encoder */
 .nb-encoder tbody tr { cursor: pointer; }
-.nb-encoder tbody tr.is-picked { background: #1d1e22; }
+.nb-encoder tbody tr.is-picked { background: #151c28; }
 .nb-encoder tbody tr.is-picked th { box-shadow: inset 3px 0 0 var(--accent); }
 .nb-byte { margin-right: 0.35rem; }
 .nb-byte.bc { color: #5fd3b8; }
@@ -502,7 +500,7 @@ code {
 .nb-settings .nb-widget-title { font-size: 1.05rem; }
 .nb-groups-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.75rem; margin-bottom: 1rem; }
 .nb-fieldset { margin: 0; padding: 0.6rem 0.8rem 0.75rem; border: 1px solid var(--line); display: grid; gap: 0.35rem; }
-.nb-fieldset legend { padding: 0 0.3rem; font: 600 0.8rem var(--font-display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.nb-fieldset legend { padding: 0 0.3rem; font: 600 0.96rem var(--font-display); color: var(--red); }
 .nb-seed-row { margin-top: 0.8rem; display: flex; flex-wrap: wrap; align-items: end; gap: 0.6rem; }
 .nb-seed-row .btn { justify-content: center; }
 .nb-settings > p { margin: 0.6rem 0 0; }
@@ -518,7 +516,7 @@ code {
 /* ===================== 8. Small screens, reduced motion, print ===================== */
 @media (max-width: 860px) {
   .nb-app { grid-template-columns: minmax(0, 1fr); padding-top: 1rem; }
-  .nb-side { position: static; max-height: none; overflow: visible; }
+  .nb-side { position: static; max-height: none; overflow: visible; padding: 0; background: none; border: 0; clip-path: none; }
   .nb-menu-toggle { display: inline-flex; }
   .nb-nav { display: none; margin-top: 0.75rem; }
   .nb-nav.is-open { display: block; }
@@ -540,7 +538,8 @@ code {
 /* Printing the practice page gives a worksheet: the exercises with room for the answers,
    and the answer key only if it is open. */
 @media print {
-  :root { --bg: #fff; --surface: #fff; --text: #000; --text-dim: #444; --line: #bbb; --line-strong: #888; --accent: #000; }
+  :root { --bg: #fff; --surface: #fff; --text: #000; --text-dim: #444; --line: #bbb; --line-strong: #888; --accent: #000; --cyan: #000; --red: #000; }
+  body::before { display: none; }
   body { background: #fff; color: #000; }
   .nb-side,
   .site-header,

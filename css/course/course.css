@@ -12,9 +12,7 @@
 /* labels above outputs and code */
 .cr-out-label {
   margin: 0.75rem 0 0.3rem;
-  font: 600 0.72rem var(--font-display);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font: 600 0.86rem var(--font-display);
   color: var(--text-dim);
 }
 .py-block-head .cr-out-label { margin: 0; }
@@ -44,7 +42,7 @@
   font: 0.9rem/1.6 var(--py-mono);
 }
 .cr-line:hover:not(:disabled),
-.cr-line:focus-visible { background: rgba(227, 193, 73, 0.1); border-left-color: var(--accent); outline: none; }
+.cr-line:focus-visible { background: rgba(245, 225, 74, 0.1); border-left-color: var(--cyan); outline: none; }
 .cr-line:disabled { cursor: default; }
 .cr-line.is-wrong { background: rgba(240, 140, 132, 0.12); border-left-color: var(--py-bad); }
 .cr-line.is-right { background: rgba(143, 209, 158, 0.15); border-left-color: var(--py-good); }

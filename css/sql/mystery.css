@@ -19,21 +19,19 @@
   display: block;
   padding: 0.7rem 1rem;
   margin-bottom: -1px;
-  font: 600 0.85rem var(--font-display);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 1rem var(--font-display);
   text-decoration: none;
   color: var(--text-dim);
   border-bottom: 2px solid transparent;
 }
 .sq-nav a:hover { color: var(--text); }
-.sq-nav a[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
+.sq-nav a[aria-current="page"] { color: var(--text); border-bottom-color: var(--cyan); }
 .sq-nav-count { font: 0.75rem "JetBrains Mono", monospace; color: var(--text-dim); text-transform: none; letter-spacing: 0; }
 
 /* ---------- page ---------- */
 .sq-view { max-width: 52rem; }
 .sq-view:focus { outline: none; }
-.sq-page-head h1 { margin: 0 0 0.75rem; font-family: var(--font-display); font-size: clamp(1.8rem, 5vw, 2.6rem); }
+.sq-page-head h1 { margin: 0 0 0.75rem; }
 .sq-page-head h1:focus { outline: none; }
 .sq-lead { font-size: 1.1rem; color: var(--text-dim); }
 .sq-h2 { margin-top: 2.5rem; font-family: var(--font-display); font-size: 1.4rem; scroll-margin-top: 5rem; }
@@ -41,21 +39,21 @@
 .sq-h3 { font-family: var(--font-display); font-size: 1.1rem; }
 .sq-body p, .sq-body li { line-height: 1.65; }
 .sq-list li { margin: 0.35rem 0; }
-.sq-view a { color: var(--text); text-decoration-color: var(--accent); text-underline-offset: 3px; }
-.sq-view a:hover { color: var(--accent); }
+.sq-view a { color: var(--text); text-decoration-color: var(--cyan); text-underline-offset: 3px; }
+.sq-view a:hover { color: var(--cyan); }
 .sq-view code { font-family: "JetBrains Mono", monospace; font-size: 0.88em; padding: 0.05em 0.3em; background: var(--surface); border: 1px solid var(--line); overflow-wrap: anywhere; }
 
-.sq-toc { margin: 1.5rem 0; padding: 1rem 1.25rem; background: var(--surface); border: 1px solid var(--line); }
-.sq-toc-title { margin: 0 0 0.5rem; font: 600 0.8rem var(--font-display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); }
+.sq-toc { margin: 1.5rem 0; padding: 1rem 1.25rem; background: var(--panel); border: 1px solid var(--line); clip-path: var(--panel-cut); }
+.sq-toc-title { margin: 0 0 0.5rem; font: 600 0.96rem var(--font-display); color: var(--red); }
 .sq-toc ol { margin: 0; padding-left: 1.4rem; columns: 2 16rem; }
 .sq-toc li { margin: 0.2rem 0; break-inside: avoid; }
 
 /* ---------- notes ---------- */
 .sq-note { margin: 1.25rem 0; padding: 0.9rem 1.1rem; background: var(--surface); border-left: 3px solid var(--line-strong); }
 .sq-note p { margin: 0.4rem 0; }
-.sq-note-title { font: 600 0.8rem var(--font-display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); }
+.sq-note-title { font: 600 0.96rem var(--font-display); color: var(--text-dim); }
 .sq-note.is-careful { border-left-color: #e8837a; }
-.sq-note.is-tip { border-left-color: var(--accent); }
+.sq-note.is-tip { border-left-color: var(--cyan); }
 
 /* ---------- SQL and results ---------- */
 .sq-example { margin: 1.25rem 0; }
@@ -65,14 +63,14 @@
   padding: 0.9rem 1rem;
   overflow-x: auto;
   font: 0.9rem/1.55 "JetBrains Mono", monospace;
-  background: #08090a;
+  background: #060910;
   border: 1px solid var(--line);
   white-space: pre;
 }
-.sq-code:focus-visible { outline: 2px solid var(--accent); }
+.sq-code:focus-visible { outline: 2px solid var(--cyan); }
 .sq-code code { padding: 0; background: none; border: 0; font-size: inherit; overflow-wrap: normal; }
 .sq-k { color: #7cb7ff; font-weight: 600; }
-.sq-s { color: #e3c149; }
+.sq-s { color: #f5e14a; }
 .sq-n { color: #c79bff; }
 .sq-c { color: #8a8c8f; font-style: italic; }
 
@@ -88,7 +86,7 @@
 
 /* ---------- downloads ---------- */
 .sq-downloads { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 0.75rem; margin: 1rem 0; }
-.sq-file { padding: 1rem 1.1rem; background: var(--surface); border: 1px solid var(--line); min-width: 0; }
+.sq-file { padding: 1rem 1.1rem; background: var(--panel); border: 1px solid var(--line); min-width: 0; clip-path: var(--panel-cut); }
 .sq-file-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; }
 .sq-file-head h3 { margin: 0; font-size: 1rem; }
 .sq-file-head h3 code { background: none; border: 0; padding: 0; font-size: 1rem; color: var(--accent); }
@@ -102,19 +100,20 @@
 .sq-step {
   min-width: 0;
   padding: clamp(1rem, 3vw, 1.5rem);
-  background: var(--surface);
+  background: var(--panel);
   border: 1px solid var(--line);
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--cyan);
   scroll-margin-top: 5rem;
+  clip-path: var(--panel-cut);
 }
 .sq-step.is-solved { border-left-color: #7fcf8a; }
 .sq-step.is-skipped { border-left-color: var(--line-strong); }
 .sq-step.is-locked { border-left-color: var(--line); opacity: 0.65; }
 .sq-step-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; }
-.sq-step-num { margin: 0; font: 600 0.8rem var(--font-display); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.sq-step-num { margin: 0; font: 600 0.96rem var(--font-display); color: var(--red); }
 .sq-step-head h3 { margin: 0; font-family: var(--font-display); font-size: 1.2rem; flex: 1 1 12rem; }
 .sq-step-head h3:focus { outline: none; }
-.sq-badge { font: 600 0.75rem var(--font-display); letter-spacing: 0.08em; text-transform: uppercase; color: #7fcf8a; }
+.sq-badge { font: 600 0.9rem var(--font-display); color: #7fcf8a; }
 .is-skipped .sq-badge { color: var(--text-dim); }
 .sq-chips { flex-basis: 100%; margin: 0.4rem 0 0; font-size: 0.8rem; color: var(--text-dim); }
 .sq-view .sq-chip {
@@ -125,9 +124,9 @@
   text-decoration: none;
   border: 1px solid var(--line-strong);
 }
-.sq-view .sq-chip:hover { border-color: var(--accent); }
+.sq-view .sq-chip:hover { border-color: var(--cyan); }
 .sq-locked { margin: 0.75rem 0 0; color: var(--text-dim); font-style: italic; }
-.sq-task { padding: 0.75rem 1rem; background: var(--bg); border-left: 2px solid var(--accent); }
+.sq-task { padding: 0.75rem 1rem; background: var(--bg); border-left: 2px solid var(--cyan); }
 
 .sq-answer { margin-top: 1rem; }
 .sq-answer label { display: block; margin-bottom: 0.35rem; font-size: 0.9rem; color: var(--text-dim); }
@@ -142,7 +141,7 @@
   background: var(--bg);
   border: 1px solid var(--line-strong);
 }
-.sq-answer input:focus-visible, .sq-step .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sq-answer input:focus-visible, .sq-step .btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 .sq-step .btn { cursor: pointer; }
 .sq-feedback { min-height: 1.4em; margin: 0.5rem 0 0; font-size: 0.92rem; }
 .sq-feedback.is-wrong { color: #e8837a; }
@@ -151,16 +150,18 @@
 .sq-hints { margin-top: 0.75rem; }
 .sq-hint { margin: 0.75rem 0; padding: 0.6rem 0.9rem; border: 1px dashed var(--line-strong); }
 .sq-hint p { margin: 0.3rem 0; }
-.sq-hint .sq-hint-title { font: 600 0.75rem var(--font-display); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); }
+.sq-hint .sq-hint-title { font: 600 0.9rem var(--font-display); color: var(--text-dim); }
 .sq-hint-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .sq-after { margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
 .sq-skipnote { color: var(--text-dim); font-size: 0.9rem; }
 
-.sq-epilogue { padding: 1.5rem; border: 1px solid #7fcf8a; background: var(--surface); }
+.sq-epilogue { padding: 1.5rem; border: 1px solid #7fcf8a; background: var(--panel); clip-path: var(--panel-cut); }
 .sq-epilogue h2 { margin-top: 0; font-family: var(--font-display); color: #7fcf8a; }
 .sq-reset { margin-top: 2.5rem; }
 
 /* buttons that are links keep the button colours (the .sq-view a rule above would override them) */
 .sq-view a.btn { color: var(--bg); text-decoration: none; }
 .sq-view a.btn:hover { color: var(--bg); }
+.sq-view a.btn-outline { color: var(--text); }
+.sq-view a.btn-outline:hover { color: var(--cyan); }
 .sq-file-head .btn { text-transform: none; letter-spacing: 0.02em; }

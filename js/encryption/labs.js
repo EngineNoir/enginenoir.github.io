@@ -233,7 +233,7 @@ window.Course = window.Course || {};
         const canvas = el("canvas", { width: N, height: N, role: "img", "aria-label": title });
         const g = canvas.getContext("2d");
         const image = g.createImageData(N, N);
-        pixels.forEach((p, i) => image.data.set(p ? [227, 193, 73, 255] : [19, 20, 22, 255], i * 4));
+        pixels.forEach((p, i) => image.data.set(p ? [245, 225, 74, 255] : [11, 15, 24, 255], i * 4));
         g.putImageData(image, 0, 0);
         return el("figure", { class: "cy-picture" }, canvas, el("figcaption", { text: title }));
       };

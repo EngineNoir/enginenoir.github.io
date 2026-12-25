@@ -2,8 +2,9 @@
  * site.css — main EngineNoir site (home page, videos page, content template).
  * The CTF has its own theme in css/ctf/ctf.css.
  *
- * Style: minimal and structured. Dark graphite surfaces, hairline borders,
- * warm off-white text and a single signal colour used sparingly.
+ * Style: a dark blue-black dashboard with a red glow behind it. Panels have one cut corner
+ * (bottom right). Red names things, cyan is for what you can click or have selected, and
+ * yellow is for the main button and for highlights inside figures.
  *
  * Sections:
  *   1. Design tokens  — colours and fonts live here
@@ -19,22 +20,36 @@
 
 /* ===================== 1. Design tokens ===================== */
 :root {
-  --bg: #0c0d0e;
-  --surface: #131416;
-  --line: #26282b;
-  --line-strong: #3b3e42;
+  --bg: #080b12;
+  --surface: #0b0f18;     /* panels */
+  --surface-2: #151c28;   /* fields and quiet buttons on a panel */
+  --line: #1c2936;
+  --line-strong: #3a4a5c;
 
-  --text: #e8e6e1;        /* warm off-white */
-  --text-dim: #9c9b96;    /* secondary text, still AA on --bg and --surface */
-  --accent: #e3c149;      /* signal yellow: markers, hover and focus only */
+  --text: #dde3ee;
+  --text-dim: #8b95a7;    /* secondary text, still AA on --bg and --surface */
+  --red: #ff4655;         /* titles and labels */
+  --cyan: #62e0e8;        /* links, hover, focus, the selected item */
+  --accent: #f5e14a;      /* yellow: main button, highlights in figures (texts call these "yellow") */
 
-  /* Oxanium: futuristic display face. Chakra Petch: techy but very readable body text. */
-  --font-display: "Oxanium", "Segoe UI", system-ui, sans-serif;
+  /* Orbitron: wide display face, only for the site name, page titles and big numbers. */
+  --font-wide: "Orbitron", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
   --font-body: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
 
-  --max-width: 1180px;
-  --gap: clamp(1rem, 2.5vw, 1.5rem);
-  --cut: 10px;            /* size of the clipped card corner */
+  --max-width: 1240px;
+  --gap: clamp(0.75rem, 1.5vw, 1rem);
+
+  /*
+   * A panel with a cut corner needs both: background: var(--panel) draws the slanted edge,
+   * clip-path: var(--panel-cut) cuts the corner off. The shape reaches far outside the box
+   * on the other sides, so focus outlines are not cut.
+   */
+  --cut: 18px;
+  --panel:
+    linear-gradient(135deg, transparent calc(50% - 1.5px), var(--line) calc(50% - 1.5px)) right bottom / var(--cut) var(--cut) no-repeat border-box,
+    var(--surface);
+  --panel-cut: polygon(-9px -9px, calc(100% + 9px) -9px, calc(100% + 9px) calc(100% - var(--cut) - 9px), calc(100% - var(--cut) - 9px) calc(100% + 9px), -9px calc(100% + 9px));
 }
 
 /* ===================== 2. Base elements ===================== */
@@ -71,28 +86,48 @@ h3 {
   letter-spacing: 0.01em;
 }
 
-h1 { font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 700; }
+h1 {
+  font-family: var(--font-wide);
+  font-size: clamp(1.45rem, 4.2vw, 2.6rem);
+  font-weight: 700;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
 h2 { font-size: clamp(1.4rem, 2.5vw, 1.75rem); }
 h3 { font-size: 1.2rem; }
 
 p { margin: 0 0 1em; }
 
 a {
-  color: var(--text);
+  color: var(--cyan);
   text-decoration: underline;
-  text-decoration-color: var(--line-strong);
+  text-decoration-color: rgba(98, 224, 232, 0.35);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
 
-a:hover { text-decoration-color: var(--accent); }
+a:hover { text-decoration-color: var(--cyan); }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--cyan);
   outline-offset: 3px;
 }
 
 img { max-width: 100%; height: auto; }
+
+::selection { color: var(--bg); background: var(--cyan); }
+
+/* the red glow behind the page */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(42rem 26rem at 0 0, rgba(190, 70, 92, 0.42), transparent),
+    radial-gradient(30rem 22rem at 18% 62%, rgba(150, 40, 60, 0.2), transparent),
+    radial-gradient(46rem 26rem at 100% 0, rgba(80, 110, 145, 0.16), transparent);
+}
 
 /* ===================== 3. Layout helpers + section headings ===================== */
 .container {
@@ -121,68 +156,94 @@ img { max-width: 100%; height: auto; }
 }
 
 .section-index {
+  font-family: var(--font-wide);
   font-size: 0.8rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  color: var(--accent);
+  color: var(--red);
 }
 
 .label {
   margin: 0 0 0.4rem;
-  font-family: var(--font-display);
-  font-size: 0.75rem;
+  font-size: 1rem;
   font-weight: 500;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--text-dim);
+  color: var(--red);
 }
 
 .grid {
   display: grid;
   gap: var(--gap);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
 }
 
 /* a grid that may hold only one or two cards: keep the cards at their normal width */
-.grid-fill { grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
+.grid-fill { grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
 
 /* ===================== 4. Header + footer ===================== */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--bg);
-  border-bottom: 1px solid var(--line);
+  background: linear-gradient(90deg, #44212c, #1d1620 24rem, var(--bg) 48rem);
 }
 
 .site-header .container {
+  position: relative;
+  isolation: isolate;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem 1.5rem;
-  padding: 0.9rem 0;
+  padding: 0.8rem 0;
+}
+
+/* the dark bar with a red edge that holds the menu */
+.site-header .container::before,
+.site-header .container::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 15rem;
+  z-index: -1;
+  background: var(--red);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 16px 100%, 0 calc(100% - 16px));
+}
+
+.site-header .container::after {
+  bottom: 2px;
+  background: var(--surface);
+}
+
+@media (min-width: 860px) {
+  .site-header .container > :last-child { margin-right: 1.25rem; }
+}
+
+@media (max-width: 859px) {
+  .site-header { border-bottom: 2px solid var(--red); }
+  .site-header .container::before,
+  .site-header .container::after { display: none; }
 }
 
 .brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.65rem;
   color: var(--text);
   text-decoration: none;
-  font-family: var(--font-display);
+  font-family: var(--font-wide);
   font-weight: 700;
-  font-size: 1.15rem;
-  letter-spacing: 0.12em;
+  font-size: 1.3rem;
+  line-height: 1.4;
   text-transform: uppercase;
 }
 
-/* small square marker instead of a logo */
-.brand::before {
+/* the o of Noir: a red zero with a slash */
+.brand-o {
+  position: relative;
+  color: var(--red);
+}
+
+.brand-o::after {
   content: "";
-  width: 0.6rem;
-  height: 0.6rem;
-  background: var(--accent);
+  position: absolute;
+  inset: 34% 22% 32%;
+  background: linear-gradient(to bottom right, transparent 42%, currentColor 42% 58%, transparent 58%);
 }
 
 .site-nav ul {
@@ -192,11 +253,8 @@ img { max-width: 100%; height: auto; }
   margin: 0;
   padding: 0;
   list-style: none;
-  font-family: var(--font-display);
   font-weight: 500;
-  font-size: 0.85rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 1.05rem;
 }
 
 .site-nav a {
@@ -208,8 +266,8 @@ img { max-width: 100%; height: auto; }
 
 .site-nav a:hover,
 .site-nav a[aria-current="page"] {
-  color: var(--text);
-  border-bottom-color: var(--accent);
+  color: var(--cyan);
+  border-bottom-color: var(--cyan);
 }
 
 /* EN / NL */
@@ -218,8 +276,7 @@ img { max-width: 100%; height: auto; }
   border: 1px solid var(--line-strong);
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 0.8rem;
-  letter-spacing: 0.08em;
+  font-size: 0.9rem;
 }
 
 .lang-switch a {
@@ -232,7 +289,7 @@ img { max-width: 100%; height: auto; }
 
 .lang-switch a[aria-current="page"] {
   color: var(--bg);
-  background: var(--text);
+  background: var(--cyan);
 }
 
 /* the menu moves next to the language switch, away from the site name */
@@ -248,10 +305,7 @@ img { max-width: 100%; height: auto; }
   padding: 1.5rem 0;
   border-top: 1px solid var(--line);
   color: var(--text-dim);
-  font-family: var(--font-display);
-  font-size: 0.8rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 0.95rem;
 }
 
 .site-footer .container {
@@ -301,13 +355,7 @@ img { max-width: 100%; height: auto; }
 }
 
 .spec dt {
-  font-family: var(--font-display);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--text-dim);
-  padding-top: 0.2rem;
 }
 
 .spec dd { margin: 0; min-width: 0; overflow-wrap: break-word; hyphens: auto; }
@@ -317,23 +365,11 @@ img { max-width: 100%; height: auto; }
   position: relative;
   display: flex;
   flex-direction: column;
-  padding: clamp(1.25rem, 2.5vw, 1.6rem);
-  background: var(--surface);
+  padding: clamp(1.1rem, 2vw, 1.4rem);
+  background: var(--panel);
   border: 1px solid var(--line);
-  /* one clipped corner: the only "cyber" flourish */
-  clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, 0 100%);
+  clip-path: var(--panel-cut);
   transition: border-color 0.2s;
-}
-
-/* short accent tick on the top edge */
-.card::before {
-  content: "";
-  position: absolute;
-  top: -1px;
-  left: -1px;
-  width: 2.5rem;
-  height: 2px;
-  background: var(--accent);
 }
 
 .card:hover { border-color: var(--line-strong); }
@@ -341,6 +377,8 @@ img { max-width: 100%; height: auto; }
 .card > :last-child { margin-bottom: 0; }
 
 .card p { color: var(--text-dim); }
+
+.card .label { color: var(--red); }
 
 .card-actions {
   display: flex;
@@ -354,35 +392,33 @@ img { max-width: 100%; height: auto; }
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.55rem 1.1rem;
+  padding: 0.5rem 1.1rem;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 0.85rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 1rem;
   text-decoration: none;
   color: var(--bg);
-  background: var(--text);
-  border: 1px solid var(--text);
+  background: var(--accent);
+  border: 1px solid var(--accent);
   transition: background 0.15s, border-color 0.15s, color 0.15s;
 }
 
 .btn:hover {
   color: var(--bg);
-  background: var(--accent);
-  border-color: var(--accent);
+  background: var(--cyan);
+  border-color: var(--cyan);
 }
 
 .btn-outline {
   color: var(--text);
-  background: transparent;
-  border-color: var(--line-strong);
+  background: var(--surface-2);
+  border-color: var(--surface-2);
 }
 
 .btn-outline:hover {
-  color: var(--text);
-  background: transparent;
-  border-color: var(--accent);
+  color: var(--cyan);
+  background: var(--surface-2);
+  border-color: var(--cyan);
 }
 
 .link-list {
@@ -402,17 +438,15 @@ img { max-width: 100%; height: auto; }
 
 .link-list li:last-child { border-bottom: 0; }
 
-.link-list a { text-decoration: none; }
+.link-list a { color: var(--text); text-decoration: none; }
 
-.link-list a:hover { color: var(--accent); }
+.link-list a:hover { color: var(--cyan); }
 
 .tag {
   padding: 0 0.45rem;
   border: 1px solid var(--line-strong);
   font-family: var(--font-display);
-  font-size: 0.7rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
   color: var(--text-dim);
 }
 
@@ -448,8 +482,9 @@ a[target="_blank"]:not(.btn)::after {
 
 .video-grid li {
   padding: 0.5rem;
-  background: var(--surface);
+  background: var(--panel);
   border: 1px solid var(--line);
+  clip-path: var(--panel-cut);
 }
 
 .video-grid iframe {
@@ -477,7 +512,7 @@ a[target="_blank"]:not(.btn)::after {
 .picker { margin-top: clamp(2.5rem, 5vw, 4rem); }
 
 /* a card that is one big link */
-.card-link h3 a { text-decoration: none; }
+.card-link h3 a { color: var(--text); text-decoration: none; }
 
 .card-link h3 a::after {
   content: "";
@@ -487,17 +522,17 @@ a[target="_blank"]:not(.btn)::after {
 
 .card-link h3::after {
   content: " →";
-  color: var(--accent);
+  color: var(--cyan);
 }
 
 .card-link:hover,
-.card-link:focus-within { border-color: var(--accent); }
+.card-link:focus-within { border-color: var(--cyan); }
 
 /* the clipped corner would cut off an outline around the card, so draw it inside */
 .card-link h3 a:focus-visible { outline: none; }
 
 .card-link h3 a:focus-visible::after {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--cyan);
   outline-offset: -4px;
 }
 
@@ -510,7 +545,7 @@ a[target="_blank"]:not(.btn)::after {
   top: -10rem;
   z-index: 100;
   padding: 0.5rem 1rem;
-  background: var(--accent);
+  background: var(--cyan);
   color: var(--bg);
 }
 
@@ -523,6 +558,10 @@ a[target="_blank"]:not(.btn)::after {
   overflow: hidden;
   clip: rect(0 0 0 0);
   white-space: nowrap;
+}
+
+@media print {
+  body::before { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
